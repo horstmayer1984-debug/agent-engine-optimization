@@ -2,6 +2,7 @@
 title: "UCP vs ACP vs MCP: The Three Protocols That Power Agent Engine Optimization in 2026"
 metaTitle: "UCP vs ACP vs MCP: Protocol Comparison"
 date: 2026-04-14
+lastmod: 2026-11-28
 weight: 90
 category: "Framework"
 description: "MCP provides context, UCP handles commerce lifecycles, ACP enables ChatGPT-native checkout. How the three core agent protocols differ and when to implement."
@@ -29,6 +30,8 @@ MCP answers one question: what can this system tell me and what tools can I use?
 Use MCP when agents need access to your company data (product catalogs, documentation, knowledge bases), when you want any MCP-compatible agent to discover and use your tools without custom integration, and when the interaction is read or query oriented rather than transactional.
 
 The technical implementation is a JSON-RPC 2.0 server that advertises tools (functions agents can call), resources (data agents can read), and prompts (templates agents can use). The [MCP vs API guide](/docs/mcp-vs-api-for-agents/) covers implementation in detail.
+
+By November 2026, official MCP SDKs have passed 5 billion cumulative downloads, with the specification prioritizing stateless server operation for horizontal scaling. Core primitives—including [MCP Elicitation](/docs/mcp-elicitation-human-input/), now generally available in Claude and Claude Code—remain distinct from extensions such as Skills and Tasks (see [open-source agent interfaces](/docs/open-source-agent-interfaces/) for the current ecosystem status).
 
 ## UCP: managing the full commerce lifecycle
 

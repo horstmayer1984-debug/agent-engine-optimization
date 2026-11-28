@@ -2,6 +2,7 @@
 title: "UCP, ACP y MCP: los tres protocolos que impulsarán."
 metaTitle: "UCP vs ACP vs MCP: comparación de protocolos."
 date: 2026-04-14
+lastmod: 2026-11-28
 weight: 90
 category: "Framework"
 description: "MCP proporciona contexto, UCP maneja los ciclos de vida del comercio, ACP permite el pago nativo de ChatGPT. En qué se diferencian los tres protocolos."
@@ -28,6 +29,8 @@ MCP responde una pregunta: ¿qué me puede decir este sistema y qué herramienta
 Utilice MCP cuando los agentes necesiten acceder a los datos de su empresa (catálogos de productos, documentación, bases de conocimiento), cuando desee que cualquier agente compatible con MCP descubra y utilice sus herramientas sin una integración personalizada y cuando la interacción sea de lectura o de consultas en lugar de transaccional.
 
 La implementación técnica es un servidor JSON-RPC 2.0 que anuncia herramientas (funciones que los agentes pueden llamar), recursos (datos que los agentes pueden leer) y mensajes (plantillas que los agentes pueden usar). La [guía MCP vs API] (/docs/mcp-vs-api-for-agents/) cubre la implementación en detalle.
+
+Para noviembre de 2026, los SDK oficiales de MCP han superado los 5.000 millones de descargas acumuladas, con la especificación priorizando una operación de servidor sin estado (stateless) para el escalado horizontal. Las primitivas centrales —incluida [MCP Elicitation](/es/docs/mcp-elicitation-human-input/), ya disponible de forma general en Claude y Claude Code— se mantienen diferenciadas de extensiones como Skills y Tasks (consulte [interfaces de agentes open source](/es/docs/open-source-agent-interfaces/) para ver el estado actual del ecosistema).
 
 ## UCP: gestionar el ciclo de vida completo del comercio
 

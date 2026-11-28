@@ -2,9 +2,11 @@
 title: "KI-Empfehlungsattribution für AEO SEO: Messung."
 metaTitle: "KI-Empfehlungsattribution für AEO SEO."
 date: 2026-06-16
+lastmod: 2026-11-28
 weight: 165
 category: "Guide"
 description: "Erfahren Sie, wie Sie AEO SEO mit Search Console-Abfragen, KI-Verweise, Agent-Quellensitzungen, Attributionslücken und Ebenenergebnissen messen."
+metaDescription: "KI-Verweise und Attributionslücken messen. Similarweb (Nov. 2026): Nur 8,8 % der ChatGPT-beeinflussten Besuche kommen über KI; die meisten über die Suche."
 summary: "Ein Messleitfaden für AEO SEO, der Search Console-Abfragesignale, KI-Verweise, Agent-Commerce-Attribution, llms.txt-Erkennung und Aufgabenergebnisse abdeckt."
 keywords:
   - "AI Referral Attribution SEO"
@@ -86,6 +88,19 @@ Der [AEO SEO Implementation Plan](/de/docs/aeo-seo-implementation-plan/) macht d
 | Direkter Traffic nach Einsatz von AI | Der Benutzer kommt später zurück | Vergleichen Sie das Abfragewachstum und die Conversion-Pfade |
 | Agentenaktion ohne Seitenaufruf | Der Agent verwendet einen Endpunkt oder eine strukturierte Datei | Verfolgung von llms.txt, API und Aktionsprotokollen |
 
+### Empirische Daten zur Attributionslücke: Similarweb (Nov. 2026)
+
+Last-Click-Analytics unterschätzt KI-gestützte Produkt- und Informationssuche systematisch. Eine im November 2026 veröffentlichte Analyse von [Similarweb](https://www.similarweb.com/) zeigt, dass die meisten Nutzer nach einer ChatGPT-Interaktion keinen direkten KI-Referral-Link anklicken, sondern zur Google-Suche wechseln oder die Website direkt aufrufen – wodurch eine große Lücke zwischen direkten KI-Verweisen und tatsächlich KI-beeinflussten Sitzungen entsteht.
+
+| Studie / Segment | Direkter KI-Referral-Anteil | KI-beeinflusster / -gestützter Anteil | Attributionslücke |
+|---|---|---|---|
+| **US Desktop Funnel Fragmentation** | 8,8 % der durch ChatGPT beeinflussten Besuche kommen über direkten KI-Referral | Die Mehrheit der durch ChatGPT beeinflussten Besuche landet über Suche und andere Kanäle | Ein Großteil der KI-Nachfrage wird organischer Suche oder Direct Traffic zugerechnet |
+| **UK Retail Product Pages (Jun.–Aug. 2026)** | 0,25 % bis 1,2 % der Besuche über direkte KI-Referral-Klicks | 10,2 % bis 11,0 % der Besuche erfolgten innerhalb von 30 Minuten nach einer KI-Konversation | 9-fach (Unterhaltungselektronik) bis 41-fach (Beauty) höher als der Last-Click-Anteil |
+
+**Plattformübergreifende Checkout-Flows:** Die Attribution fragmentiert noch stärker, wenn Entdeckung und Checkout über verschiedene Oberflächen laufen. So ermöglicht etwa der am 15. Oktober 2026 eingeführte Google Universal Cart plattformübergreifende Warenkorb- und Checkout-Flows über KI- und Suchoberflächen hinweg – eine in einer KI-Antwort begonnene Reise kann auf einer separaten Commerce-Oberfläche ohne klassischen Referrer-Header abgeschlossen werden.
+
+Siehe auch: [Bezahlt vs. zitiert in ChatGPT](/de/docs/paid-vs-cited-in-chatgpt/), [AEO-KPI-Messung](/de/docs/aeo-kpis-measurement/) und [Agentic Commerce](/de/docs/agentic-commerce/).
+
 ## Häufig gestellte Fragen
 
 ### Kann die Search Console KI-Empfehlungen messen?Die Search Console misst die Leistung der Google-Suche, nicht alle KI-Benchmarks. Verwenden Sie es, um Nachfrage und Seitenleistung abzufragen, und kombinieren Sie es dann mit Analysen und Protokollen.
@@ -101,6 +116,10 @@ Nein. Verbessern Sie zuerst die Seite, die am besten passt. Erstellen Sie neue S
 ### Wie entspricht llms.txt den Messungen?
 
 llms.txt hilft Agenten dabei, wichtige Seiten zu finden. Serverprotokolle können angezeigt werden, wenn sie von KI-Systemen oder -Tools angefordert werden.
+
+### Wie groß ist der Unterschied zwischen direkten KI-Referral-Klicks und KI-gestützten Besuchen innerhalb von 30 Minuten?
+
+Auf ausgewählten britischen Retail-Produktseiten (Juni–August 2026) maß Similarweb direkte KI-Referral-Klicks bei 0,25 % bis 1,2 % der Besuche, während Besuche innerhalb von 30 Minuten nach einer beliebigen KI-Konversation 10,2 % bis 11,0 % erreichten – das 9-Fache (Unterhaltungselektronik) bis 41-Fache (Beauty) des Last-Click-Anteils.
 
 ## Quellen
 

@@ -2,6 +2,7 @@
 title: "MCP, WebMCP und Agent-Browser: Die wichtigsten Repositories im Ranking"
 metaTitle: "Beste Open Source MCP & Agent-Browser Repos (2026)"
 description: "Ranking der besten Open-Source-Tools für Agent-Interaktionen: browser-use, Playwright MCP, Firecrawl MCP, WebMCP und offizielle SDKs."
+metaDescription: "Vergleichen Sie Open-Source-MCP- und Browser-Tools. Aktualisiert Nov. 2026 mit 5 Mrd.+ MCP-SDK-Downloads, Stateless-Spec-Status und Skills/Tasks."
 summary: "Vergleichendes Ranking von Ausführungswerkzeugen für AEO: Browser-Testing, Tool-Server, W3C WebMCP und Entwicklungs-SDKs."
 keywords:
   - "browser-use"
@@ -11,6 +12,7 @@ keywords:
   - "MCP Python SDK"
   - "AEO Ausführungsebene"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 212
 category: "Open Source"
 ---
@@ -60,6 +62,14 @@ Dieses Ranking vergleicht die wichtigsten Open-Source-Projekte für Browser-Auto
 ### 4. Wichtiger Hinweis zu NLWeb
 - **Status:** Trotz anfänglicher Aufmerksamkeit weist NLWeb **seit dem 11. August 2026 (21:35 Europe/Berlin) keine neuen Commits** mehr auf. Es sollte aktuell nur mit diesem Hinweis und nicht als aktiv gepflegte Produktivlösung bewertet werden.
 - **Repository:** [github.com/nlweb-ai/NLWeb](https://github.com/nlweb-ai/NLWeb)
+
+---
+
+## MCP-Protokollstatus (Nov. 2026)
+
+Bis November 2026 haben die offiziellen MCP-SDKs **über 5 Milliarden kumulierte Downloads** überschritten, was die breite Produktivnutzung in Python, TypeScript und Enterprise-Agent-Frameworks widerspiegelt. Die Spezifikation richtet sich zunehmend auf **stateless Server-Betrieb** für horizontale Skalierbarkeit aus und trennt Kern-Primitive (Tools, Ressourcen, Prompts sowie [MCP Elicitation](/de/docs/mcp-elicitation-human-input/), inzwischen GA in Claude und Claude Code) klar von neueren **Extensions** wie **Skills** und **Tasks**.
+
+Für Teams, die agentenfähige Schnittstellen entwickeln, bedeutet dies: Sie können heute zustandslose MCP-Tool-Server für Katalog- und Buchungsabfragen aufbauen, `elicitation/create` für menschliche Rückfragen ergänzen und [UCP vs. ACP vs. MCP](/de/docs/ucp-vs-acp-vs-mcp/) sowie [WebMCP](/de/docs/webmcp-agent-ready-websites/) für browserseitige Aktionen einordnen.
 
 ---
 

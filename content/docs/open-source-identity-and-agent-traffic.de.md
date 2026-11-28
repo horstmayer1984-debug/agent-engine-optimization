@@ -2,6 +2,7 @@
 title: "Agent-Besuche erkennen und verifizieren: Die besten Open-Source-Tools im Ranking"
 metaTitle: "KI-Agenten Traffic-Analyse & Verifikation Tools (2026)"
 description: "Ranking der besten Open-Source-Tools zur Erkennung und Verifikation von KI-Agents: Web Bot Auth, AgentCake, mintlify/agent-traffic, Botscent und AgentReady."
+metaDescription: "Open-Source-Tools zur Erkennung und Verifizierung von KI-Agents sowie der AAF-Entwurf (Nov. 2026) für pseudonyme, lokal prüfbare Agent-IDs."
 summary: "Praxisleitfaden zur Erkennung von KI-Agents: Signaturprüfung nach RFC 9421, Session-Replay, Traffic-Klassifizierung und Readiness-Checks."
 keywords:
   - "Web Bot Auth"
@@ -11,6 +12,7 @@ keywords:
   - "AgentReady"
   - "Agent-Traffic Verifikation"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 213
 category: "Open Source"
 ---
@@ -56,6 +58,14 @@ Dieses Ranking vergleicht spezialisierte Open-Source-Werkzeuge zur Identifikatio
 - **Fokus:** Frischer Readiness-Check.
 - **Nutzen für AEO:** Ermöglicht die unkomplizierte Ausführung lokaler Audits via CLI. *Hinweis:* Es handelt sich um ein noch sehr junges Projekt; in der GitHub-API war am 22.11.2026 keine Lizenz hinterlegt (keine Lizenz erfinden).
 - **Repository:** [github.com/agentready-org/standard](https://github.com/agentready-org/standard)
+
+---
+
+## Kommende Identitäts-Entwürfe: Accountable Agents Framework (Nov. 2026)
+
+Anders als die oben bewerteten produktiven Tools ist das [Accountable Agents Framework (AAF)](https://www.accountableagents.ai/) – veröffentlicht am 24. November 2026 vom Center for AI Safety und Co-Autoren aus Wissenschaft, Standardisierungsgremien und Industrie – ein Architektur-Entwurf und kein direkt einsetzbares Open-Source-Tool. AAF schlägt unabhängige Verzeichnisse vor, die einen rechtlich verantwortlichen Principal prüfen und pseudonyme, lokal verifizierbare Agent-IDs ausgeben (um Cross-Site-Tracking zu verhindern, bei Schäden aber eine De-Anonymisierung zu ermöglichen). Da bislang keine breit verfügbare Verzeichnis-Infrastruktur läuft, sollten Website-Betreiber heute auf produktive Verifizierungstools wie Web Bot Auth setzen und AAF als mittelfristiges Governance-Framework im Blick behalten.
+
+Siehe auch: [Agent-Zugang und Identität](/de/docs/agent-security-agent-access-and-identity/), [Agentic Authentication & Commerce](/de/docs/agentic-authentication-commerce/) und [Open-Source-Agent-Interfaces](/de/docs/open-source-agent-interfaces/).
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Die Ausführungsebene: Hier agieren KI-Agenten"
 metaTitle: "AI Agent Execution Layer: Wie Websites Aktionen bereitstellen"
 description: "Erfahren Sie, was die Ausführungsebene ist, warum KI-Agenten sie benötigen und wie Websites Aktionen, Echtzeitdaten und Überprüfungen offenlegen."
+metaDescription: "Erfahren Sie, wie die Agent-Ausführungsebene Aktionen und Echtzeitdaten bereitstellt – inklusive experimenteller Browser-Tools via WebMCP (Nov. 2026)."
 summary: "Ein Leitfaden zur Ausführungsschicht: die Infrastruktur, die es autonomen KI-Agenten ermöglicht, über APIs, Tools, Daten und Transaktionsendpunkte zu agieren."
 keywords:
   - "Ausführungsebene"
@@ -9,6 +10,7 @@ keywords:
   - "Agentenaktionen"
   - "agentenfähige Infrastruktur"
 date: 2026-11-25
+lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
 ---
@@ -86,6 +88,10 @@ Was der Agent braucht:
 
 Organisationen, die diese Protokolle frühzeitig implementieren, werden zur Standardoption für die Erledigung von Agentenaufgaben.
 
+### Strukturierte Seiten-Tools: WebMCP
+
+Wo serverseitige APIs oder MCP-Server noch nicht bereitstehen, ergänzt [WebMCP](/de/docs/webmcp-agent-ready-websites/) eine experimentelle browserseitige Schicht: Webseiten können Formularaktionen deklarieren oder strukturierte Seiten-Tools über `document.modelContext.registerTool()` registrieren, sodass Browser-Agenten nicht aus Screenshots oder fragilen DOM-Labels raten müssen. Stand November 2026 ist das WebMCP-Tooling noch experimentell (und erfordert Chrome-Test-Flags sowie Preview-Adapter); es ergänzt serverseitige Ausführungsendpunkte, ersetzt sie aber nicht.
+
 ### Zustandsübergänge
 
 Agenten müssen überprüfen, ob die Aktionen die erwarteten Ergebnisse liefern. Dies erfordert beobachtbare Zustandsübergänge:
@@ -131,6 +137,7 @@ Nein. Stellen Sie nur Aktionen mit einem definierten Benutzernutzen, Berechtigun
 * [Agent-Handelsarchitektur](/de/docs/agentic-commerce/)
 * [Sichere Schnittstellen für Agenten: APIs, MCP und WebMCP](/de/docs/agent-security-secure-interfaces/)
 * [Agent Security im Überblick](/de/docs/agent-security/)
+* [Agent Security: Zugriff und Identität](/de/docs/agent-security-agent-access-and-identity/)
 * [Open-Source-Agenten-Schnittstellen: MCP, WebMCP und Browser](/de/docs/open-source-agent-interfaces/)
 
 ## Primäre Referenzen

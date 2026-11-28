@@ -2,6 +2,7 @@
 title: "La capa de ejecución: donde actúan los agentes de IA"
 metaTitle: "AI Agent Execution Layer: Cómo los sitios web exponen acciones"
 description: "Descubra qué es la capa de ejecución, por qué la necesitan los agentes de IA y cómo los sitios web exponen acciones, datos en tiempo real, verificación."
+metaDescription: "Aprende cómo la capa de ejecución de agentes expone acciones y datos en tiempo real, incluyendo herramientas de página vía WebMCP (nov 2026)."
 summary: "Una guía para la capa de ejecución: la infraestructura que permite a los agentes autónomos de IA actuar a través de API, herramientas, datos y puntos finales de transacciones."
 keywords:
   - capa de ejecución
@@ -9,6 +10,7 @@ keywords:
   - acciones del agente
   - infraestructura lista para agentes
 date: 2026-11-25
+lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
 ---
@@ -88,6 +90,10 @@ Qué necesita el agente:
 
 Las organizaciones que implementan estos protocolos tempranamente se convierten en las opciones predeterminadas para la finalización de tareas de los agentes.
 
+### Herramientas de página estructuradas: WebMCP
+
+Donde aún no existen API del lado del servidor ni servidores MCP, [WebMCP](/es/docs/webmcp-agent-ready-websites/) añade una capa experimental en el navegador: las páginas web pueden declarar acciones de formulario o registrar herramientas de página estructuradas mediante `document.modelContext.registerTool()`, evitando que los agentes del navegador tengan que adivinar a partir de capturas de pantalla o etiquetas DOM frágiles. En noviembre de 2026, el tooling de WebMCP sigue siendo experimental (requiere flags de prueba en Chrome y adaptadores preliminares), por lo que complementa y no sustituye a los puntos finales de ejecución en el servidor.
+
 ### Transiciones estatales
 
 Los agentes necesitan verificar que las acciones produzcan los resultados esperados. Esto requiere transiciones de estado observables:
@@ -133,6 +139,7 @@ No. Exponga únicamente acciones con un beneficio de usuario definido, modelo de
 * [arquitectura de comercio agente](/es/docs/agentic-commerce/)
 * [Interfaces seguras para agentes: APIs, MCP y WebMCP](/es/docs/agent-security-secure-interfaces/)
 * [Resumen de Agent Security](/es/docs/agent-security/)
+* [Agent Security: Acceso e identidad](/es/docs/agent-security-agent-access-and-identity/)
 * [Interfaces Open Source para agentes: MCP y WebMCP](/es/docs/open-source-agent-interfaces/)
 
 ## Referencias primarias

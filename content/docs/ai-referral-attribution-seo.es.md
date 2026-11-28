@@ -2,9 +2,11 @@
 title: "Atribución de referencias de IA para AEO SEO: medición."
 metaTitle: "Atribución de referencias de IA para AEO SEO."
 date: 2026-06-16
+lastmod: 2026-11-28
 weight: 165
 category: "Guide"
 description: "Aprenda a medir el SEO AEO con consultas de Search Console, referencias de IA, sesiones de origen del agente, brechas de atribución y resultados de la capa."
+metaDescription: "Mida referencias de IA y brechas de atribución. Similarweb (nov. 2026): solo el 8,8 % de visitas influidas por ChatGPT llegan vía IA; la mayoría por búsqueda."
 summary: "Una guía de medición para AEO SEO, que cubre las señales de consulta de Search Console, referencias de IA, atribución de comercio agente, descubrimiento de llms.txt y resultados de tareas."
 keywords:
   - SEO de atribución de referencias de IA
@@ -86,6 +88,19 @@ El [plan de implementación de AEO SEO](/es/docs/aeo-seo-implementation-plan/) c
 | Tráfico directo después del uso de IA | El usuario vuelve más tarde | Comparar el aumento de consultas y las rutas de conversión |
 | Acción del agente sin página vista | El agente utiliza un punto final o un archivo estructurado | Seguimiento de llms.txt, API y registros de acciones |
 
+### Datos empíricos sobre la brecha de atribución: Similarweb (nov. 2026)
+
+La analítica de último clic subestima sistemáticamente el descubrimiento asistido por IA. Un estudio de [Similarweb](https://www.similarweb.com/) publicado en noviembre de 2026 muestra que la mayoría de los usuarios que investigan en ChatGPT no hacen clic en un enlace de referencia directo de IA, sino que pasan a Google Search o navegan directamente, generando una amplia brecha entre las referencias directas de IA y las sesiones realmente influidas por IA.
+
+| Estudio / Segmento | Cuota de referencia directa de IA | Cuota influida / asistida por IA | Brecha de atribución |
+|---|---|---|---|
+| **US Desktop Funnel Fragmentation** | El 8,8 % de las visitas influidas por ChatGPT llegan vía referencia directa de IA | La mayoría de las visitas influidas por ChatGPT aterrizan vía búsqueda y otros canales | La mayor parte de la demanda impulsada por IA se atribuye a búsqueda orgánica o tráfico directo |
+| **UK Retail Product Pages (jun.–ago. 2026)** | 0,25 % a 1,2 % de las visitas vía clics directos de referencia de IA | 10,2 % a 11,0 % de las visitas ocurrieron dentro de los 30 minutos posteriores a una conversación de IA | Entre 9x (electrónica de consumo) y 41x (belleza) mayor que la cuota de último clic |
+
+**Flujos de compra multiplataforma:** La atribución se fragmenta aún más cuando el descubrimiento y el pago ocurren en distintas superficies. Por ejemplo, Google Universal Cart (lanzado el 15 de octubre de 2026) habilita carritos y flujos de pago multiplataforma entre superficies de IA y búsqueda, lo que significa que una sesión iniciada en una respuesta de IA puede completarse en otra superficie comercial sin un encabezado de referencia tradicional.
+
+Véase también: [Pagado vs. citado en ChatGPT](/es/docs/paid-vs-cited-in-chatgpt/), [Medición de KPI de AEO](/es/docs/aeo-kpis-measurement/) y [Comercio Agéntico](/es/docs/agentic-commerce/).
+
 ## Preguntas frecuentes
 
 ### ¿Puede Search Console medir las referencias de IA?
@@ -103,6 +118,10 @@ No. Mejore primero la página que mejor coincida. Cree nuevas páginas solo para
 ### ¿Cómo se ajusta llms.txt a las medidas?
 
 llms.txt ayuda a los agentes a descubrir páginas importantes. Los registros del servidor pueden mostrar si los sistemas o herramientas de inteligencia artificial lo solicitan.
+
+### ¿Qué magnitud tiene la diferencia entre los clics directos de referencia de IA y las visitas asistidas por IA en 30 minutos?
+
+En páginas de producto seleccionadas del comercio minorista del Reino Unido (junio–agosto de 2026), Similarweb midió los clics directos de referencia de IA entre el 0,25 % y el 1,2 % de las visitas, mientras que las visitas ocurridas dentro de los 30 minutos posteriores a cualquier conversación de IA alcanzaron entre el 10,2 % y el 11,0 %: entre 9 veces (electrónica de consumo) y 41 veces (belleza) la cuota de último clic.
 
 ## Fuentes
 

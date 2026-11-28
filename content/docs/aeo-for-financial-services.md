@@ -1,9 +1,11 @@
 ---
 title: "AEO for Financial Services: Agent Readiness"
 date: 2026-05-13
+lastmod: 2026-11-28
 weight: 105
 category: "Industry"
 description: "How banks, fintechs, advisors, and financial platforms can prepare content, disclosures, APIs, and trust signals for AI agents."
+metaDescription: "How banks and fintechs prepare APIs and governance for AI agents. Updated Nov 2026 with Chase and Wells Fargo third-party AI agent restrictions."
 summary: "A financial-services AEO guide for making products, eligibility rules, disclosures, support flows, and agent-facing actions readable and governed."
 keywords:
   - AEO financial services
@@ -92,6 +94,23 @@ Useful external references:
 
 The SEC Regulation S-P materials are relevant for covered financial institutions under SEC rules because they address customer information safeguards and privacy requirements. They are not a universal rule for every business, so each organization still needs its own legal review.
 
+### US bank restrictions on third-party AI agents (Oct–Nov 2026)
+
+In late 2026, major US retail banks drew a sharp line between approved API access and third-party AI agents logging into customer accounts with shared passwords or screen-scraping sessions.
+
+| Institution | Effective date | Policy change |
+|---|---|---|
+| JPMorgan Chase | October 27, 2026 | Updated its Digital Services Agreement to prohibit External AI from using customer login credentials and restrict access to approved APIs. |
+| Wells Fargo | November 24, 2026 | Updated its Online Access Agreement to warn that third-party AI agent use is "AT YOUR OWN RISK" and shifts liability for unauthorized or erroneous actions to the customer. |
+| Citi, PNC, Bank of America, Citizens | Oct–Nov 2026 | Issued similar customer advisories and terms updates restricting credential-sharing bots and unapproved automated access. |
+
+JPMorgan Chase later clarified that broader enforcement and related customer-facing changes take effect on January 1, 2027, giving banks and aggregators a short window to migrate from password-based scraping to [agentic authentication](/docs/agentic-authentication-commerce/) and explicit [agent security and identity](/docs/agent-security-agent-access-and-identity/) controls alongside [AP2 vs x402](/docs/ap2-vs-x402/) authorization patterns.
+
+**What financial services teams should do now:**
+- Audit whether third-party AI agents or aggregators currently hit your web login flows instead of OAuth/API endpoints.
+- Publish clear machine-readable guidance in `llms.txt` and developer portals stating that credential sharing is prohibited and linking to approved APIs.
+- Align compliance, fraud, and product teams on delegated authorization standards before enforcing blocks or liability shifts.
+
 ## Implementation checklist
 
 1. Create structured product pages with current fees, rates, and eligibility rules.
@@ -127,3 +146,7 @@ Fintech SEO optimizes ranking and traffic. AEO optimizes whether AI systems can 
 ### What should never be hidden from agents?
 
 Fees, eligibility limits, risk disclosures, jurisdiction constraints, and update dates. If an agent cannot see those, it cannot compare the product responsibly.
+
+### Are third-party AI agents allowed to log into US bank accounts with customer passwords?
+
+No. JPMorgan Chase's Digital Services Agreement (effective October 27, 2026) explicitly prohibits External AI from using login credentials and permits access only via approved APIs, while Wells Fargo's Online Access Agreement (effective November 24, 2026) warns that any AI agent use is "AT YOUR OWN RISK."

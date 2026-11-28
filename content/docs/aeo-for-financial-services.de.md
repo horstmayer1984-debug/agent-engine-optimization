@@ -1,9 +1,11 @@
 ---
 title: "AEO für Finanzdienstleistungen: Vorbereitung von Agenten."
 date: 2026-05-13
+lastmod: 2026-11-28
 weight: 105
 category: "Industry"
 description: "Wie Banken, Fintechs, Berater und Finanzplattformen Inhalte, Offenlegungen, APIs und Vertrauenssignale für KI-Agenten aufbereiten können."
+metaDescription: "Wie Banken und Fintechs APIs und Governance für KI-Agenten vorbereiten. Aktualisiert Nov. 2026 zu KI-Agent-Einschränkungen bei Chase und Wells Fargo."
 summary: "Ein AEO-Leitfaden für Finanzdienstleistungen, um Produkte, Berechtigungsregeln, Offenlegungen, Supportabläufe und Aktionen für Agenten lesbar und steuerbar zu machen."
 keywords:
   - "AEO-Finanzdienstleistungen"
@@ -95,6 +97,23 @@ Nützliche externe Referenzen:
 
 Die Materialien zur SEC-Regel S-P sind für Finanzinstitute relevant, die unter die SEC-Regeln fallen, da sie sich mit dem Schutz von Kundeninformationen und Datenschutzanforderungen befassen. Da es sich nicht um eine allgemeingültige Regel für alle Unternehmen handelt, bedarf jede Organisation dennoch einer eigenen rechtlichen Prüfung.
 
+### US-Banken schränken Drittanbieter-KI-Agents ein (Okt.–Nov. 2026)
+
+Ende 2026 zogen große US-Privatkundenbanken eine klare Grenze zwischen genehmigtem API-Zugriff und Drittanbieter-KI-Agenten, die sich mit geteilten Passwörtern oder Screen-Scraping-Sitzungen in Kundenkonten anmelden.
+
+| Institut | Datum des Inkrafttretens | Richtlinienänderung |
+|---|---|---|
+| JPMorgan Chase | 27. Oktober 2026 | Aktualisierte sein Digital Services Agreement, um externer KI die Nutzung von Kunden-Anmeldedaten zu untersagen und den Zugriff auf genehmigte APIs zu beschränken. |
+| Wells Fargo | 24. November 2026 | Aktualisierte sein Online Access Agreement mit dem Hinweis, dass die Nutzung von Drittanbieter-KI-Agenten „AT YOUR OWN RISK“ („auf eigenes Risiko“) erfolgt und die Haftung für unbefugte oder fehlerhafte Aktionen auf den Kunden übergeht. |
+| Citi, PNC, Bank of America, Citizens | Okt.–Nov. 2026 | Veröffentlichten ähnliche Kundenhinweise und AGB-Updates zur Einschränkung von Bots mit Zugangsdatenaustausch und nicht genehmigtem automatisiertem Zugriff. |
+
+JPMorgan Chase stellte später klar, dass eine umfassendere Durchsetzung und damit verbundene kundenorientierte Änderungen am 1. Januar 2027 in Kraft treten. Banken und Aggregatoren bleibt damit nur ein kurzes Zeitfenster, um von passwortbasiertem Scraping auf [agentische Authentifizierung](/de/docs/agentic-authentication-commerce/) und explizite [Agenten-Sicherheit und -Identität](/de/docs/agent-security-agent-access-and-identity/) sowie Autorisierungsmuster wie [AP2 vs. x402](/de/docs/ap2-vs-x402/) umzustellen.
+
+**Was Finanzdienstleistungsteams jetzt tun sollten:**
+- Prüfen Sie, ob Drittanbieter-KI-Agenten oder Aggregatoren derzeit Ihre Web-Login-Flows statt OAuth-/API-Endpunkten aufrufen.
+- Veröffentlichen Sie klare maschinenlesbare Hinweise in `llms.txt` und Entwicklerportalen, die klarstellen, dass das Teilen von Zugangsdaten untersagt ist, und auf genehmigte APIs verweisen.
+- Stimmen Sie Compliance-, Betrugs- und Produktteams auf Standards für delegierte Autorisierung ab, bevor Sie Sperren oder Haftungsverlagerungen durchsetzen.
+
 ## Checkliste für die Bereitstellung
 
 1. Erstellen Sie strukturierte Produktseiten mit aktuellen Tarifen, Gebühren und Teilnahmebedingungen.
@@ -126,3 +145,7 @@ Sie können öffentliche APIs für Produkte, Tarife und Support-Routing veröffe
 ### Was sollte Agenten niemals verborgen bleiben?
 
 Gebühren, Berechtigungsgrenzen, Risikohinweise, Zuständigkeitsbeschränkungen und Aktualisierungstermine. Wenn ein Agent sie nicht sehen kann, kann er das Produkt nicht verantwortungsvoll vergleichen.
+
+### Dürfen Drittanbieter-KI-Agenten sich mit Kundenpasswörtern bei US-Bankkonten anmelden?
+
+Nein. Das Digital Services Agreement von JPMorgan Chase (wirksam seit 27. Oktober 2026) untersagt externer KI ausdrücklich die Verwendung von Anmeldedaten und erlaubt den Zugriff nur über genehmigte APIs, während das Online Access Agreement von Wells Fargo (wirksam seit 24. November 2026) warnt, dass jede Nutzung von KI-Agenten „AT YOUR OWN RISK“ („auf eigenes Risiko“) erfolgt.

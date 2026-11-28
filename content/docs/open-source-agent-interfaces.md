@@ -2,6 +2,7 @@
 title: "MCP, WebMCP, and Agent Browsers: Essential Open Source Repositories Ranked"
 metaTitle: "Best Open Source MCP & Agent Browser Repos (2026)"
 description: "Rankings of open-source tools for agent interaction and execution: browser-use, Playwright MCP, Firecrawl MCP, WebMCP, and official SDKs."
+metaDescription: "Compare open-source MCP and browser tools. Updated Nov 2026 with 5B+ MCP SDK downloads, stateless spec status, and Skills/Tasks extensions."
 summary: "Comparative ranking of execution-layer tools for AEO: browser testing, tool servers, W3C WebMCP drafts, and development frameworks."
 keywords:
   - "browser-use"
@@ -11,6 +12,7 @@ keywords:
   - "MCP Python SDK"
   - "AEO execution layer"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 212
 category: "Open Source"
 ---
@@ -60,6 +62,14 @@ This benchmark ranks the leading open-source repositories powering browser autom
 ### 4. NLWeb (Status Notice)
 - **Status Notice:** Although widely discussed in early 2026, `NLWeb` has recorded **no new commits since August 11, 2026** (last commit at 21:35 Europe/Berlin). It should only be evaluated as an archival reference.
 - **Repository:** [github.com/nlweb-ai/NLWeb](https://github.com/nlweb-ai/NLWeb)
+
+---
+
+## MCP protocol status (Nov 2026)
+
+By November 2026, official MCP SDKs have surpassed **5 billion cumulative downloads**, reflecting broad production adoption across Python, TypeScript, and enterprise agent frameworks. The specification is increasingly oriented toward **stateless server operation** for horizontal scaling, while keeping core primitives (tools, resources, prompts, and [MCP Elicitation](/docs/mcp-elicitation-human-input/), now GA in Claude and Claude Code) distinct from newer **extensions** such as **Skills** and **Tasks**.
+
+For teams designing agent-facing interfaces, this means you can build stateless MCP tool servers for catalog and booking queries today, layer in `elicitation/create` when human confirmation is needed, and evaluate [UCP vs ACP vs MCP](/docs/ucp-vs-acp-vs-mcp/) alongside [WebMCP](/docs/webmcp-agent-ready-websites/) for browser-side actions.
 
 ---
 

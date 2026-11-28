@@ -1,9 +1,11 @@
 ---
 title: "AP2 vs x402: Authorization Layer vs Payment Settlement Layer"
 date: 2026-05-08
+lastmod: 2026-11-28
 weight: 120
 category: "Architecture"
 description: "AP2 and x402 compared for AI agent payments: mandates, trust, authorization, HTTP 402 settlement, stablecoins, and hybrid stacks."
+metaDescription: "Compare AP2 authorization and x402 payment settlement. Updated Nov 2026 with AWS Marketplace x402 billing in USD via AgentCore without crypto wallets."
 summary: "A comparison of Google's AP2 and x402, explaining why AP2 is a trust layer while x402 is a payment settlement layer."
 keywords:
   - AP2 vs x402
@@ -87,6 +89,17 @@ Good x402 use cases include:
 5. Per request inference
 6. Machine readable research files
 
+### Fiat settlement over x402: AWS Marketplace & AgentCore (Nov 2026)
+
+For much of 2026, comparing AP2 and x402 meant contrasting a payment-method-agnostic trust layer (AP2) with a crypto-first HTTP settlement rail (x402). On November 19, 2026, AWS narrowed that gap by launching USD billing for x402-enabled AWS Marketplace products through Amazon Bedrock AgentCore payments—allowing AI agents to pay over HTTP 402 without a cryptocurrency wallet and settle charges on the customer's regular AWS bill.
+
+This makes the hybrid AP2 + x402 pattern practical for enterprise procurement teams that want per-request [x402 agent payments](/docs/x402-agent-payments/) in fiat currency alongside [agentic authentication](/docs/agentic-authentication-commerce/) and verifiable authorization boundaries on their [execution layer](/docs/execution-layer/).
+
+**What site and API operators should do now:**
+- Decide whether your API or MCP tool needs only x402 settlement (HTTP 402 pay-per-request) or also AP2/mandate authorization for higher-value or delegated actions.
+- If you sell through AWS Marketplace, evaluate USD settlement via AgentCore alongside stablecoin rails so enterprise buyers without crypto wallets can pay per request.
+- Document supported settlement rails (USDC, USD via AWS Marketplace, or card-backed flows) clearly in machine-readable endpoint metadata.
+
 ## AEO implications
 
 AEO teams should expose both payment and authorization requirements in machine readable form.
@@ -116,6 +129,9 @@ Most API providers should look at x402 or MPP first. AP2 becomes more important 
 
 **Should ecommerce merchants implement x402?**
 Not as the first protocol in most cases. Ecommerce merchants usually need commerce and authorization layers before raw per request settlement.
+
+**Does x402 still require stablecoins or a crypto wallet?**
+Not necessarily. Since November 19, 2026, AWS Marketplace supports x402 payments in US dollars via Amazon Bedrock AgentCore payments, settling directly on the customer's AWS bill without a crypto wallet.
 
 ## Sources
 

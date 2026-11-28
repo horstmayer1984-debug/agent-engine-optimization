@@ -2,6 +2,7 @@
 title: "MCP、WebMCP、エージェントブラウザ：重要リポジトリ徹底ランキング"
 metaTitle: "MCP・WebMCP・エージェントブラウザ主要リポジトリ（2026年）"
 description: "エージェント実行・連携のための主要オープンソースランキング：browser-use、Playwright MCP、Firecrawl MCP、WebMCPなど。"
+metaDescription: "オープンソースのMCP・ブラウザツールを比較。2026年11月更新：MCP SDK 50億DL突破、ステートレス仕様の状況、Skills/Tasks拡張を解説。"
 summary: "AEO実行レイヤーの主要ツール比較：ブラウザ検証、MCPサーバー、W3C WebMCP仕様、開発SDK。"
 keywords:
   - "browser-use"
@@ -10,6 +11,7 @@ keywords:
   - "WebMCP"
   - "AEO実行レイヤー"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 212
 category: "オープンソース"
 ---
@@ -57,6 +59,14 @@ category: "オープンソース"
 ### 4. NLWeb（ステータス注記）
 - **ステータス:** 2026年前半には広く議論されましたが、`NLWeb`は**2026年8月11日以降、新規コミットがありません**（最終コミットはEurope/Berlin 21:35）。アーカイブ参照としてのみ評価してください。
 - **リポジトリ:** [github.com/nlweb-ai/NLWeb](https://github.com/nlweb-ai/NLWeb)
+
+---
+
+## MCPプロトコルの現状（2026年11月）
+
+2026年11月時点で、公式MCP SDKの累計ダウンロード数は**50億回を突破**しており、Python、TypeScript、およびエンタープライズ向けエージェントフレームワーク全体での広範な本番採用を反映しています。仕様は水平スケーリングに向けた**ステートレスなサーバー運用**へと軸足を移しつつ、コアプリミティブ（ツール、リソース、プロンプト、およびClaude・Claude CodeでGAとなった[MCP Elicitation](/ja/docs/mcp-elicitation-human-input/)）と、**Skills**や**Tasks**などの新しい**拡張機能（Extensions）**を明確に分離しています。
+
+エージェント向けインターフェースを設計するチームにとって、これはカタログや予約照会用のステートレスなMCPツールサーバーを今すぐ構築し、人間の確認が必要な場面で `elicitation/create` を組み合わせ、ブラウザ側のアクションについては[UCP vs ACP vs MCP](/ja/docs/ucp-vs-acp-vs-mcp/)や[WebMCP](/ja/docs/webmcp-agent-ready-websites/)と併せて評価できることを意味します。
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Detecting and Verifying AI Agent Visits: Top Open Source Tools Ranked"
 metaTitle: "AI Agent Traffic Analytics & Verification Tools (2026)"
 description: "Rankings of open-source tools for identifying and verifying AI agents: Web Bot Auth, AgentCake, mintlify/agent-traffic, Botscent, and AgentReady."
+metaDescription: "Open-source tools for identifying and verifying AI agents, plus the Nov 2026 Accountable Agents Framework (AAF) blueprint for pseudonymous IDs."
 summary: "Comparative guide for agent detection: RFC 9421 signature verification, session replay analytics, traffic classification, and readiness linters."
 keywords:
   - "Web Bot Auth"
@@ -11,6 +12,7 @@ keywords:
   - "AgentReady"
   - "agent traffic verification"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 213
 category: "Open Source"
 ---
@@ -56,6 +58,14 @@ This benchmark evaluates the leading open-source libraries and analytics engines
 - **Focus:** Early-stage heuristic auditing.
 - **Why it matters for AEO:** Useful for local developers checking basic accessibility for agents (via `npx is-agentic`). Note that this is an early-stage project without an official license declared in the GitHub API.
 - **Repository:** [github.com/agentready-org/standard](https://github.com/agentready-org/standard)
+
+---
+
+## Emerging Identity Blueprints: Accountable Agents Framework (Nov 2026)
+
+Unlike the production tools ranked above, the [Accountable Agents Framework (AAF)](https://www.accountableagents.ai/)—published on November 24, 2026 by the Center for AI Safety and co-authors from academia, standards bodies, and industry—is a design blueprint, not a deployable open-source tool. AAF proposes independent directories that verify a legal principal and issue pseudonymous, locally verifiable agent IDs (preventing cross-site tracking while allowing deanonymization if an agent causes harm). Because no widespread directory infrastructure is running yet, site operators should rely on live verification tools like Web Bot Auth today and treat AAF as a medium-term governance framework to watch.
+
+See also: [Agent Access and Identity](/docs/agent-security-agent-access-and-identity/), [Agentic Authentication & Commerce](/docs/agentic-authentication-commerce/), and [Open-Source Agent Interfaces](/docs/open-source-agent-interfaces/).
 
 ---
 

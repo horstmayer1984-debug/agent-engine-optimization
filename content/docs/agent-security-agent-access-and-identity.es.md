@@ -2,6 +2,7 @@
 title: "Acceso e Identidad de Agentes: Reconocimiento y verificación de agentes de IA"
 metaTitle: "Acceso e Identidad de Agentes: Web Bot Auth y RFC 9421"
 description: "Cómo los sitios web reconocen agentes firmados criptográficamente, configuran la protección antibot y asignan identidades dedicadas."
+metaDescription: "Cómo verifican los sitios web a agentes IA firmados, configuran reglas antibot y evalúan el diseño del Accountable Agents Framework (AAF) (nov. 2026)."
 summary: "Análisis de acceso e identidad de agentes: Web Bot Auth, políticas de Cloudflare, ChatGPT Wallet e identidades dedicadas."
 keywords:
   - "acceso de agentes"
@@ -10,6 +11,7 @@ keywords:
   - "RFC 9421"
   - "Cloudflare"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 202
 category: "Seguridad"
 ---
@@ -22,7 +24,7 @@ Un esquema de acceso seguro se basa en la verificación criptográfica de firmas
 
 ---
 
-## Tendencias Actuales (Investigación del 22 de noviembre de 2026)
+## Tendencias Actuales (Investigación del 28 de noviembre de 2026)
 
 ### 1. ChatGPT Wallet exige admitir agentes firmados
 OpenAI solicita expresamente que los sistemas antibot no bloqueen a los agentes Dots. En Cloudflare, la guía de OpenAI indica configurar en **Personal Agents** la opción **"dots, OpenAI"** como **Allow (do not block)**, o aplicar una regla WAF con el identificador Bot Detection ID `129220581` (ChatGPT Operator).
@@ -49,6 +51,23 @@ Web Bot Auth garantiza que la petición proviene de un operador reconocido (ej. 
 
 ### 5. Enfoque alternativo: WorkOS Agent Vault
 WorkOS ofrece Agent Vault, donde los usuarios almacenan credenciales directas para que los agentes inicien sesión ([WorkOS Docs](https://workos.com/docs/agent-vault)).
+
+### 6. Accountable Agents Framework (AAF): Diseño para IDs vinculados a un responsable
+El 24 de noviembre de 2026, el Center for AI Safety ([@CAIS](https://x.com/CAIS/status/2125230881489166444)) y coautores de organizaciones como Stanford, Harvard, MIT, OpenID Foundation, Google DeepMind y Microsoft Research publicaron el [Accountable Agents Framework (AAF)](https://www.accountableagents.ai/), un diseño agnóstico al protocolo para vincular agentes de IA con responsables legales (principals) mediante IDs seudónimos y verificables. Aborda directamente la brecha señalada arriba: las firmas criptográficas por sí solas suelen identificar al operador, no a quien responde si un agente causa daños.
+
+Cómo funciona la arquitectura propuesta:
+- **Registro:** Un responsable se registra a sí mismo y a su agente en un directorio de confianza (comparable a una autoridad de certificación, pero para agentes en lugar de sitios web).
+- **Emisión:** El directorio verifica la identidad del responsable, conserva registros de inscripción y emite IDs seudónimos y atestaciones.
+- **Verificación local:** Los agentes presentan IDs que los sitios web pueden verificar localmente usando la clave pública del directorio, sin contactar al directorio en cada solicitud. A diferencia de una matrícula, un agente puede presentar un ID distinto en cada visita para no ser rastreado en la web solo por su ID.
+- **Desanonimización controlada:** En transacciones normales, la identidad del responsable permanece oculta; si un agente causa daños, el directorio puede revelar los datos de atribución bajo un proceso establecido.
+
+**Estado y límites:** AAF es actualmente un documento de diseño y requisitos, no una infraestructura activa ni ampliamente desplegada. Cualquiera puede operar un directorio solo si las contrapartes confían en él; si una plataforma importante no confía en un directorio, puede rechazar sus IDs.
+
+#### Qué deben hacer los propietarios de sitios ahora
+- [ ] **No esperar a AAF para reforzar el acceso hoy:** Siga utilizando mecanismos en producción como la verificación de agentes firmados y controles de políticas dedicados mientras AAF siga siendo una propuesta.
+- [ ] **Seguir los modelos de confianza de directorios:** Supervise si los proveedores de identidad y las grandes plataformas de comercio adoptan una gobernanza compartida basada en los cinco principios de AAF (Accountable, Verifiable, Minimally Disclosing, Proportionate, Interoperable).
+
+Véase también: [Identidad Open-Source y Tráfico de Agentes](/es/docs/open-source-identity-and-agent-traffic/), [Autenticación Agéntica y Comercio](/es/docs/agentic-authentication-commerce/) y [Seguridad de Agentes y Desarrollo Seguro](/es/docs/agent-security-secure-development/).
 
 ---
 

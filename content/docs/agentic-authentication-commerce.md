@@ -2,9 +2,11 @@
 title: "Agentic Authentication for Commerce: FIDO, AP2, and Verifiable Intent"
 metaTitle: "Agentic Authentication for Commerce"
 date: 2026-05-25
+lastmod: 2026-11-28
 weight: 152
 category: "Architecture"
 description: "Learn how agentic authentication is emerging for commerce, how FIDO, AP2, and Verifiable Intent support delegated buying, and what merchants should prepare."
+metaDescription: "Why credential sharing fails for AI agents and how FIDO, AP2, and Verifiable Intent enable delegated buying—with Nov 2026 US bank liability rules."
 summary: "A guide to agentic authentication in commerce, covering FIDO working groups, AP2 mandates, Mastercard Verifiable Intent, identity, privacy, and merchant trust."
 keywords:
   - agentic authentication commerce
@@ -31,6 +33,12 @@ That raises new questions:
 - What evidence exists if the transaction is disputed?
 
 The [AP2 documentation](https://ap2-protocol.org/) frames this as a need for verifiable intent and audit trails.
+
+### Why credential delegation is now a legal liability (Nov 2026)
+
+In late 2026, major US financial institutions moved from discouraging password sharing to making it an explicit contractual and liability boundary. JPMorgan Chase's Digital Services Agreement (effective October 27, 2026) prohibits External AI from using customer login credentials and restricts access to approved APIs, while Wells Fargo's Online Access Agreement (effective November 24, 2026) warns that third-party AI agent use is "AT YOUR OWN RISK" and leaves the customer liable for unauthorized, unintended, or erroneous actions.
+
+This makes standards-based delegation essential. Instead of handing an agent a human password, FIDO's agentic authentication work, Google's AP2 mandates, and Mastercard's Verifiable Intent give merchants and banks cryptographic proof of scope, identity, and user consent—aligning [AEO for financial services](/docs/aeo-for-financial-services/), [agent security and identity](/docs/agent-security-agent-access-and-identity/), and [AP2 vs x402](/docs/ap2-vs-x402/) architectures.
 
 ## What FIDO is doing
 
@@ -95,6 +103,10 @@ Not yet. Most merchants should first prepare product data, policies, and checkou
 ### How does this affect AEO?
 
 Agents need trusted execution paths. Authentication is one of the gates between readable content and safe action.
+
+### Why can't users just give their login credentials to an AI shopping or banking agent?
+
+Sharing credentials violates major terms of service and shifts full liability to the user. In late 2026, both JPMorgan Chase (effective October 27, 2026) and Wells Fargo (effective November 24, 2026) updated their agreements so customers bear full risk for unauthorized, unintended, or erroneous actions taken by third-party AI agents using their logins.
 
 ## Sources
 

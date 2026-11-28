@@ -2,6 +2,7 @@
 title: "Detección y Verificación de Visitas de Agentes: Mejores herramientas open source"
 metaTitle: "Herramientas para verificar tráfico de agentes IA (2026)"
 description: "Herramientas open source para identificar y verificar tráfico de agentes: Web Bot Auth, AgentCake, mintlify/agent-traffic, Botscent y AgentReady."
+metaDescription: "Herramientas open source para identificar y verificar agentes IA, más el diseño del Accountable Agents Framework (AAF, nov. 2026) para IDs seudónimos."
 summary: "Guía práctica para detectar agentes: verificación criptográfica RFC 9421, repetición de sesiones y clasificación de tráfico."
 keywords:
   - "Web Bot Auth"
@@ -9,6 +10,7 @@ keywords:
   - "mintlify agent-traffic"
   - "verificación de agentes"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 213
 category: "Código Abierto"
 ---
@@ -52,6 +54,14 @@ Los análisis web convencionales no distinguen eficazmente entre usuarios humano
 - **Enfoque:** Auditoría heurística en fase temprana.
 - **Por qué importa para AEO:** Útil para que los desarrolladores comprueben en local la accesibilidad básica para agentes (mediante `npx is-agentic`). Se trata de un proyecto en fase inicial sin licencia oficial declarada en la API de GitHub.
 - **Repositorio:** [github.com/agentready-org/standard](https://github.com/agentready-org/standard)
+
+---
+
+## Diseños de Identidad Emergentes: Accountable Agents Framework (Nov. 2026)
+
+A diferencia de las herramientas en producción evaluadas arriba, el [Accountable Agents Framework (AAF)](https://www.accountableagents.ai/) —publicado el 24 de noviembre de 2026 por el Center for AI Safety y coautores del ámbito académico, organismos de estándares e industria— es un plano de diseño y no una herramienta open source desplegable. AAF propone directorios independientes que verifican a un responsable legal y emiten IDs de agentes seudónimos y verificables localmente (evitando el rastreo entre sitios, pero permitiendo la desanonimización si un agente causa daños). Dado que aún no existe una infraestructura de directorios extendida, los operadores de sitios deben apoyarse hoy en herramientas activas como Web Bot Auth y seguir AAF como un marco de gobernanza a medio plazo.
+
+Véase también: [Acceso e Identidad de Agentes](/es/docs/agent-security-agent-access-and-identity/), [Autenticación Agéntica y Comercio](/es/docs/agentic-authentication-commerce/) e [Interfaces Open-Source para Agentes](/es/docs/open-source-agent-interfaces/).
 
 ---
 

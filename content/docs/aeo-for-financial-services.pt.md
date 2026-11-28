@@ -1,9 +1,11 @@
 ---
 title: "AEO para serviços financeiros: preparação de agentes."
 date: 2026-05-13
+lastmod: 2026-11-28
 weight: 105
 category: "Industry"
 description: "Como bancos, fintechs, consultores e plataformas financeiras podem preparar conteúdos, divulgações, APIs e sinais de confiança para agentes de IA."
+metaDescription: "Como bancos e fintechs preparam APIs e governança para agentes de IA. Atualizado em nov. 2026 com restrições do Chase e Wells Fargo a agentes de terceiros."
 summary: "Um guia AEO de serviços financeiros para tornar os produtos voltados para os agentes, regras de elegibilidade, divulgações, fluxos de apoio e ações legíveis e governadas."
 keywords:
   - "Serviços financeiros AEO"
@@ -95,6 +97,23 @@ Referências externas úteis:
 
 Os materiais da Regra SP da SEC são relevantes para instituições financeiras cobertas pelas regras da SEC porque abordam as proteções das informações do cliente e os requisitos de privacidade. Não são uma regra universal para todas as empresas, pelo que cada organização ainda necessita da sua própria revisão jurídica.
 
+### Restrições de bancos dos EUA a agentes de IA de terceiros (out.–nov. 2026)
+
+No final de 2026, grandes bancos de varejo dos EUA traçaram uma linha clara entre o acesso aprovado via API e agentes de IA de terceiros que fazem login em contas de clientes com senhas compartilhadas ou sessões de raspagem de tela (screen-scraping).
+
+| Instituição | Data de vigência | Mudança de política |
+|---|---|---|
+| JPMorgan Chase | 27 de outubro de 2026 | Atualizou seu Digital Services Agreement para proibir que IA externa use credenciais de login de clientes e restringir o acesso a APIs aprovadas. |
+| Wells Fargo | 24 de novembro de 2026 | Atualizou seu Online Access Agreement para alertar que o uso de agentes de IA de terceiros é "AT YOUR OWN RISK" ("por sua conta e risco") e transfere ao cliente a responsabilidade por ações não autorizadas ou errôneas. |
+| Citi, PNC, Bank of America, Citizens | Out.–nov. 2026 | Emitiram comunicados semelhantes aos clientes e atualizações de termos restringindo bots que compartilham credenciais e acesso automatizado não aprovado. |
+
+O JPMorgan Chase esclareceu posteriormente que a aplicação mais ampla e as mudanças relacionadas voltadas ao cliente entram em vigor em 1º de janeiro de 2027, dando aos bancos e agregadores uma janela curta para migrar da raspagem baseada em senhas para a [autenticação agêntica](/pt/docs/agentic-authentication-commerce/) e controles explícitos de [segurança e identidade de agentes](/pt/docs/agent-security-agent-access-and-identity/) junto com padrões de autorização como [AP2 vs x402](/pt/docs/ap2-vs-x402/).
+
+**O que as equipes de serviços financeiros devem fazer agora:**
+- Audite se agentes de IA de terceiros ou agregadores atualmente acessam seus fluxos de login na web em vez de endpoints OAuth/API.
+- Publique orientações claras e legíveis por máquina no `llms.txt` e nos portais de desenvolvedores informando que o compartilhamento de credenciais é proibido e vinculando às APIs aprovadas.
+- Alinhe as equipes de conformidade, fraude e produto sobre padrões de autorização delegada antes de aplicar bloqueios ou transferências de responsabilidade.
+
 ## Lista de verificação de implantação
 
 1. Crie páginas de produtos estruturadas com taxas, taxas e regras de elegibilidade atuais.
@@ -126,3 +145,7 @@ Eles podem publicar APIs públicas para produtos, taxas e roteamento de suporte.
 ### O que nunca deve ser escondido dos agentes?
 
 Taxas, limites de elegibilidade, divulgações de riscos, restrições de jurisdição e datas de atualização. Se um agente não puder vê-los, ele não poderá comparar o produto de forma responsável.
+
+### Agentes de IA de terceiros têm permissão para fazer login em contas bancárias dos EUA com senhas de clientes?
+
+Não. O Digital Services Agreement do JPMorgan Chase (em vigor desde 27 de outubro de 2026) proíbe explicitamente que IA externa use credenciais de login e permite acesso apenas por meio de APIs aprovadas, enquanto o Online Access Agreement do Wells Fargo (em vigor desde 24 de novembro de 2026) alerta que qualquer uso de agentes de IA é "AT YOUR OWN RISK" ("por sua conta e risco").

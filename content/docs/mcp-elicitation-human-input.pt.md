@@ -1,9 +1,11 @@
 ---
 title: "Obtenção de MCP: contribuição humana para fluxos de trabalho."
 date: 2026-05-23
+lastmod: 2026-11-28
 weight: 134
 category: "Architecture"
 description: "A Elicitação MCP permite que os servidores solicitem entradas estruturadas do usuário por meio do cliente. Saiba quando ajuda, o que não pedir e como."
+metaDescription: "MCP Elicitation agora é GA no Claude e Claude Code (nov 2026). Saiba como funciona elicitation/create, como combina com Tasks e o que evitar."
 summary: "Um guia prático para obter MCP, entrada estruturada do usuário, fluxos de aceitação/rejeição/cancelamento, design humano no circuito e implicações do fluxo de trabalho AEO."
 keywords:
   - "Elicitação MCP"
@@ -86,7 +88,27 @@ A especificação MCP diz que os servidores não devem usar get para solicitar i
 
 O padrão é simples: provocar preferências e escolhas não sensíveis e não secretas.
 
-## Implicações do AEOA obtenção é importante para empresas legíveis pelos agentes porque nem todas as ações podem ser completamente autônomas. Às vezes, a melhor experiência do usuário é uma pausa clara:
+## Disponibilidade em clientes (nov 2026)
+
+Desde novembro de 2026, o MCP Elicitation está disponível de forma geral (GA) no Claude e no Claude Code, permitindo que os servidores disparem solicitações `elicitation/create` diretamente em sessões ativas de usuários.
+
+### Especificação central vs. extensões
+
+O Elicitation faz parte da especificação central do MCP em vez de ser um experimento opcional, enquanto recursos como Tasks e Skills ficam na camada de extensões do MCP. Para contexto mais amplo de protocolo, consulte [interfaces de agentes open source](/pt/docs/open-source-agent-interfaces/), [UCP vs ACP vs MCP](/pt/docs/ucp-vs-acp-vs-mcp/) e [WebMCP para sites prontos para agentes](/pt/docs/webmcp-agent-ready-websites/).
+
+### Como o Elicitation combina com Tasks
+
+Quando uma Task de MCP de longa duração pausa no estado `input_required`, o servidor pode emitir uma solicitação `elicitation/create` para coletar do usuário o parâmetro faltante antes de retomar a execução. Isso mantém fluxos assíncronos auditáveis sem forçar o modelo a adivinhar.
+
+### O que proprietários de sites devem fazer agora
+
+- [ ] **Definir esquemas de elicitação não sensíveis:** Exponha campos planos e primitivos (datas, SKUs, preferências de entrega) para que clientes como o Claude possam validá-los com clareza.
+- [ ] **Manter segredos em OAuth, não em elicitação:** Direcione credenciais, cartões de pagamento e tokens por fluxos de autorização dedicados em vez de `elicitation/create`.
+- [ ] **Acompanhar estados `input_required` com rótulos claros:** Quando uma tarefa assíncrona pausar aguardando entrada humana, retorne mensagens concisas e tratamento explícito de aceitar/rejeitar/cancelar.
+
+## Implicações do AEO
+
+A obtenção é importante para empresas legíveis pelos agentes porque nem todas as ações podem ser completamente autônomas. Às vezes, a melhor experiência do usuário é uma pausa clara:
 
 “Posso continuar, mas preciso de uma opção aprovada.”
 
@@ -129,6 +151,14 @@ Não. As credenciais de pagamento e outros segredos devem usar autorização ou 
 ### Por que isso é importante para proprietários de sites?
 
 Os fluxos de trabalho prontos para os agentes precisam de momentos claros em que os agentes possam solicitar aos humanos as opções que faltam, em vez de adivinhar. A elicitação dá a esse padrão uma forma padrão.
+
+### O MCP Elicitation está disponível de forma geral no Claude?
+
+Sim. Desde novembro de 2026, o MCP Elicitation está disponível de forma geral (GA) tanto no Claude quanto no Claude Code, permitindo que servidores solicitem entradas estruturadas do usuário via `elicitation/create`.
+
+### Como o MCP Elicitation se relaciona com MCP Tasks e input_required?
+
+O Elicitation faz parte da especificação central do MCP, enquanto Tasks é uma extensão do MCP para operações de longa duração. Quando uma Task entra no estado `input_required`, o servidor pode usar `elicitation/create` para pedir ao usuário a entrada faltante e depois retomar.
 
 ## Conclusão
 
