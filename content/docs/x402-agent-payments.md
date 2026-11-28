@@ -1,10 +1,11 @@
 ---
 title: "How x402 Changes Agent Engine Optimization in 2026"
 date: 2026-04-12
+lastmod: 2026-11-28
 weight: 70
 category: "Analysis"
 description: "x402 adds the missing economic layer to AEO. AI agents can now discover, act, and pay in one HTTP flow using stablecoins. How this transforms agent-ready."
-metaDescription: "Learn how x402 lets AI agents discover, act, and pay in one HTTP flow using stablecoins, policy controls, and agent-readable endpoints."
+metaDescription: "Learn how x402 lets AI agents pay per request in one HTTP flow—using stablecoins or USD billing on AWS Marketplace via AgentCore (Nov 2026)."
 summary: "x402 turns AEO from discoverability and action into a monetizable autonomous economy. Agents pay per request using USDC over HTTP 402, with no accounts, sessions, or human approval needed."
 keywords:
   - x402 agent payments
@@ -45,6 +46,22 @@ Base (Coinbase's Layer 2 network) handles approximately 75 percent of x402 trans
 
 Nevermined launched agent card payments on April 9, 2026, combining x402 with Visa rails for agents that need to use traditional payment infrastructure.
 
+### USD billing without crypto wallets: AWS Marketplace (Nov 2026)
+
+On November 19, 2026, AWS launched support for x402-enabled AWS Marketplace products with US dollar billing through Amazon Bedrock AgentCore payments. Rather than requiring an AI agent to hold a cryptocurrency wallet or manage on-chain tokens, enterprise buyers can pay per request over HTTP 402 and settle charges directly on their regular AWS bill while sellers receive standard AWS Marketplace disbursements.
+
+**How the AWS Marketplace x402 flow works (per AWS):**
+1. **Signed quote:** The agent requests a protected API or MCP endpoint and receives an HTTP `402` response containing a cryptographically signed quote in USD.
+2. **Verification & token:** Amazon Bedrock AgentCore verifies the quote and buyer entitlement (via the `AWSServiceRoleForMarketplaceAgenticCommerce` IAM role) and issues a payment token.
+3. **Execution & billing:** Using the `AWS Marketplace x402 SDK`, the seller validates the token, serves the resource in the same HTTP flow, and meters the USD charge onto the buyer's AWS bill.
+
+This expands [AP2 vs x402](/docs/ap2-vs-x402/) and [agentic commerce](/docs/agentic-commerce/) stacks for enterprise teams whose compliance policies prohibit holding crypto assets on their [execution layer](/docs/execution-layer/).
+
+**What site operators should do now:**
+- If you list APIs, data feeds, or MCP servers on AWS Marketplace, evaluate the `AWS Marketplace x402 SDK` to offer USD pay-per-request billing alongside USDC.
+- Keep your HTTP 402 response schema machine-readable so agents know whether to attach an on-chain `X-PAYMENT` proof or an AgentCore payment token.
+- Document both fiat (AWS Marketplace USD) and stablecoin settlement options in your endpoint metadata and `llms.txt`.
+
 ## Comparison: AEO before and after x402
 
 | Aspect | Pre-x402 AEO | x402-enabled AEO |
@@ -71,7 +88,7 @@ The [agent-native business models article](/docs/agent-native-business-models/) 
 An open protocol that uses HTTP status code 402 (Payment Required) to enable instant micropayments between AI agents and web services. Agents pay with stablecoins (primarily USDC) directly over HTTP.
 
 **Do I need cryptocurrency infrastructure to implement x402?**
-You need a wallet address to receive payments. The x402 middleware handles payment validation. You do not need to build blockchain infrastructure. Pre-built middleware exists for Node.js, Python, Cloudflare Workers, and other platforms.
+No longer in all cases. While x402 originated with stablecoin settlement, AWS launched USD billing for x402-enabled AWS Marketplace products via Amazon Bedrock AgentCore payments on November 19, 2026—allowing buyers to settle on their AWS bill and sellers to receive standard AWS Marketplace disbursements without crypto wallets.
 
 **How much can I charge per request?**
 Any amount. Typical ranges are 0.001 dollars for simple data queries to several dollars for complex computations or premium data. Price each endpoint based on the value it delivers.

@@ -2,6 +2,7 @@
 title: "Agent Access and Identity: Distinguishing and Verifying AI Agents"
 metaTitle: "Agent Access and Identity: Web Bot Auth and RFC 9421"
 description: "How websites recognize cryptographically signed agents like ChatGPT Dots, configure bot protections, and assign dedicated agent identities."
+metaDescription: "How websites verify signed AI agents, configure bot rules, and evaluate the Accountable Agents Framework (AAF) blueprint for agent IDs (Nov 2026)."
 summary: "Analysis of agent access and identity: Web Bot Auth, Cloudflare Personal Agents policies, ChatGPT Wallet, and dedicated agent credentials."
 keywords:
   - "agent access"
@@ -11,6 +12,7 @@ keywords:
   - "Cloudflare Personal Agents"
   - "ChatGPT Dots"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 202
 category: "Security"
 ---
@@ -23,7 +25,7 @@ Securing agent access requires cryptographic verification, granular edge policie
 
 ---
 
-## Current Industry Developments (November 22, 2026)
+## Current Industry Developments (November 28, 2026)
 
 ### 1. ChatGPT Wallet Forces Merchants to Permit Signed Agents
 OpenAI explicitly mandates that site firewalls do not block personal browser agents acting on behalf of users. OpenAI documentation instructs administrators on configuring Cloudflare: under **Personal Agents**, set the entry **"dots, OpenAI"** to **Allow (do not block)**. Alternatively, merchants can deploy a WAF custom rule targeting Bot Detection ID `129220581` (ChatGPT Operator).
@@ -56,6 +58,23 @@ Identity and Access Management (IAM) providers increasingly treat autonomous age
 In contrast to dedicated cryptographic agent principals, WorkOS Agent Vault allows human users to deposit existing session credentials for agents to log in on their behalf.
 
 - **Documentation & Stance:** [WorkOS Agent Vault Documentation](https://workos.com/docs/agent-vault) and [WorkOS Agent Vault Launch Blog](https://workos.com/blog/agent-vault).
+
+### 6. Accountable Agents Framework (AAF): Blueprint for Principal-Linked IDs
+On November 24, 2026, the Center for AI Safety ([@CAIS](https://x.com/CAIS/status/2125230881489166444)) and co-authors from organizations including Stanford, Harvard, MIT, the OpenID Foundation, Google DeepMind, and Microsoft Research published the [Accountable Agents Framework (AAF)](https://www.accountableagents.ai/)—a protocol-agnostic blueprint for linking AI agents to responsible principals (such as a legal person) via pseudonymous, verifiable IDs. It directly addresses the gap noted above: cryptographic signatures alone often identify an operator, not who is accountable if an agent causes harm.
+
+How the proposed architecture works:
+- **Registration:** A principal registers itself and its agent with a trusted directory (comparable to a certificate authority, but for agents instead of websites).
+- **Issuance:** The directory verifies the principal's identity, keeps registration records, and issues pseudonymous IDs and attestations.
+- **Local verification:** Agents present IDs that websites can verify locally using the directory's public key—without contacting the directory on every request. Unlike a license plate, an agent can present a different ID per site visit so it cannot be tracked across the web by its ID alone.
+- **Controlled deanonymization:** In normal transactions, the principal's identity stays hidden; if an agent causes harm, the directory can disclose attribution details under an established process.
+
+**Status and limits:** AAF is currently a blueprint and requirements paper, not live, widely deployed infrastructure. Anyone can operate a directory only if counterparties trust it—if a major platform does not trust a directory, it can reject its IDs.
+
+#### What site owners should do now
+- [ ] **Do not wait for AAF to harden access today:** Continue using production mechanisms such as signed agent verification and dedicated policy controls while AAF remains a proposal.
+- [ ] **Track directory trust models:** Monitor whether identity providers and major commerce platforms adopt shared directory governance based on AAF's five principles (Accountable, Verifiable, Minimally Disclosing, Proportionate, Interoperable).
+
+See also: [Open-Source Identity and Agent Traffic](/docs/open-source-identity-and-agent-traffic/), [Agentic Authentication & Commerce](/docs/agentic-authentication-commerce/), and [Agent Security & Secure Development](/docs/agent-security-secure-development/).
 
 ---
 

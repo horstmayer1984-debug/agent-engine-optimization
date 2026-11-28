@@ -1,9 +1,11 @@
 ---
 title: "Obtención de MCP: aportación humana para flujos de trabajo."
 date: 2026-05-23
+lastmod: 2026-11-28
 weight: 134
 category: "Architecture"
 description: "MCP Elicitation permite a los servidores solicitar entradas estructuradas del usuario a través del cliente. Aprenda cuándo ayuda, qué no debe pedir y cómo."
+metaDescription: "MCP Elicitation ya es GA en Claude y Claude Code (nov 2026). Aprende cómo funciona elicitation/create, cómo se combina con Tasks y qué evitar."
 summary: "Una guía práctica para la obtención de MCP, la entrada estructurada del usuario, aceptar/rechazar/cancelar flujos, diseño humano en el circuito e implicaciones del flujo de trabajo AEO."
 keywords:
   - Elicitación de MCP
@@ -86,6 +88,24 @@ La especificación MCP dice que los servidores no deben utilizar la obtención p
 
 El patrón es simple: provocar preferencias y elecciones no sensibles, no secretos.
 
+## Disponibilidad en clientes (nov 2026)
+
+Desde noviembre de 2026, MCP Elicitation está disponible de forma general (GA) en Claude y Claude Code, lo que permite a los servidores activar solicitudes `elicitation/create` directamente dentro de sesiones activas de usuario.
+
+### Especificación central frente a extensiones
+
+Elicitation forma parte de la especificación central de MCP y no es un experimento opcional, mientras que capacidades como Tasks y Skills se ubican en la capa de extensiones de MCP. Para un contexto más amplio del protocolo, consulte [interfaces de agentes open source](/es/docs/open-source-agent-interfaces/), [UCP vs ACP vs MCP](/es/docs/ucp-vs-acp-vs-mcp/) y [WebMCP para sitios web listos para agentes](/es/docs/webmcp-agent-ready-websites/).
+
+### Cómo se combina Elicitation con Tasks
+
+Cuando una tarea (Task) de MCP de larga duración se pausa en estado `input_required`, el servidor puede emitir una solicitud `elicitation/create` para recopilar del usuario el parámetro faltante antes de reanudar la ejecución. Esto mantiene auditables los flujos asíncronos sin obligar al modelo a adivinar.
+
+### Qué deben hacer ahora los propietarios de sitios
+
+- [ ] **Definir esquemas de obtención no sensibles:** Exponga campos planos y primitivos (fechas, SKU, preferencias de envío) para que clientes como Claude puedan validarlos con claridad.
+- [ ] **Mantener los secretos en OAuth, no en obtención:** Dirija credenciales, tarjetas de pago y tokens mediante flujos de autorización dedicados en lugar de `elicitation/create`.
+- [ ] **Acompañar los estados `input_required` con etiquetas claras:** Cuando una tarea asíncrona se pause esperando entrada humana, devuelva mensajes concisos y opciones explícitas de aceptar, rechazar o cancelar.
+
 ## Implicaciones AEO
 
 La obtención es importante para las empresas legibles por agentes porque no todas las acciones pueden ser completamente autónomas. A veces, la mejor experiencia de usuario es una pausa clara:
@@ -131,6 +151,14 @@ No. Las credenciales de pago y otros secretos deben utilizar autorización o flu
 ### ¿Por qué esto es importante para los propietarios de sitios web?
 
 Los flujos de trabajo listos para los agentes necesitan momentos claros en los que los agentes puedan preguntar a los humanos las opciones que faltan en lugar de adivinar. La elicitación le da a ese patrón una forma estándar.
+
+### ¿MCP Elicitation está disponible de forma general en Claude?
+
+Sí. Desde noviembre de 2026, MCP Elicitation está disponible de forma general (GA) tanto en Claude como en Claude Code, lo que permite a los servidores solicitar entradas estructuradas del usuario mediante `elicitation/create`.
+
+### ¿Cómo se relaciona MCP Elicitation con MCP Tasks e input_required?
+
+Elicitation forma parte de la especificación central de MCP, mientras que Tasks es una extensión de MCP para operaciones de larga duración. Cuando una tarea entra en estado `input_required`, el servidor puede usar `elicitation/create` para pedir al usuario la entrada faltante y luego reanudar.
 
 ## Conclusión
 

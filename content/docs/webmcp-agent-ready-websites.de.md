@@ -2,9 +2,11 @@
 title: "WebMCP für agentenbereite Websites."
 metaTitle: "WebMCP für agentenbereite Websites: Leitfaden."
 date: 2026-05-17
+lastmod: 2026-11-28
 weight: 109
 category: "Architecture"
 description: "WebMCP ermöglicht es Websites, native Browser-Tools KI-Agenten zur Verfügung zu stellen. Erfahren Sie, wann Sie WebMCP verwenden sollten und wie es sich von MCP unterscheidet."
+metaDescription: "WebMCP ermöglicht Websites browser-native Tools. Behandelt experimentelle Tools (AI SDK, mcp-handler, agent-browser) und Chrome-Test-Flags (Nov. 2026)."
 summary: "Ein praktischer Leitfaden zu WebMCP für agentenbereite Websites, der native Browser-Tools, MCP-Unterschiede, Formulare, Bereitstellungsmuster und AEO-Auswirkungen behandelt."
 keywords:
   - "WebMCP"
@@ -52,7 +54,7 @@ Das ist ein stärkeres [Ausführungsschicht](/de/docs/execution-layer/)-Signal a
 
 ## Implementierungsmuster
 
-In der Lighthouse-Dokumentation von Chrome heißt es, dass Tools mit deklarativen Attributen in Formularen oder mit einer zwingenden JavaScript-API wie „navigator.modelContext.registerTool“ registriert werden können.
+Tools können über deklarative Attribute in HTML-Formularen oder über eine imperative JavaScript-API registriert werden – konkret `document.modelContext.registerTool()` im aktuellen W3C-WebMCP-Entwurf und in den experimentellen Chrome-Implementierungen (anstelle früherer Referenzen auf `navigator.modelContext.registerTool`).
 
 | Muster | Das Beste für | Beispiel |
 |
@@ -65,7 +67,29 @@ In der Lighthouse-Dokumentation von Chrome heißt es, dass Tools mit deklarative
 
 Bei den meisten Websites sollte die erste nützliche WebMCP-Aktion ein Formular mit geringem Risiko sein: Lead-Anfrage, Terminanfrage, Support-Pfad oder Produktfilter.
 
-## Was macht ein gutes WebMCP-Tool aus?Der Toolname sollte handlungsorientiert und stabil sein. Die Beschreibung sollte dem Agenten mitteilen, wann er es verwenden soll und welches Ergebnis zu erwarten ist.
+## Tooling-Unterstützung (Nov. 2026)
+
+Bis November 2026 hat sich WebMCP über reine Spezifikationsentwürfe hinaus in frühe experimentelle Entwickler-Tools weiterentwickelt, ist jedoch noch kein standardmäßig ausgelieferter Cross-Browser-Standard.
+
+### Chronologie experimenteller Tools
+
+- **AI SDK WebMCP Transport:** Experimentelle Adapter ermöglichen es Vercel-AI-SDK-Clients, im Browser registrierte Seiten-Tools in Standard-Tool-Calling-Schleifen von Modellen einzubinden.
+- **`mcp-handler`:** Server- und Edge-Frameworks können Backend-MCP-Handler mit clientseitigen WebMCP-Deklarationen für hybride Workflows kombinieren.
+- **`agent-browser`:** Headless- und lokale Browser-Runner (neben [Open-Source-Agent-Schnittstellen](/de/docs/open-source-agent-interfaces/) wie `browser-use` und `webmcp-tools`) können über `document.modelContext.registerTool()` registrierte Aktionen bei automatisierten Tests prüfen und aufrufen.
+
+### Browser-Unterstützung und Sicherheitshinweise
+
+Im November 2026 bleibt die native Browser-Unterstützung auf Chromes experimentellen Kanal hinter `chrome://flags/#enable-webmcp-testing` sowie Lighthouse-Audits für Agentic Browsing beschränkt. Produktive Websites müssen weiterhin serverseitige Validierung, Origin-Prüfungen und explizite Nutzerbestätigungen erzwingen – clientseitige Tool-Registrierungen dürfen niemals allein als vertrauenswürdig gelten (siehe [Agent Security: Zugriff und Identität](/de/docs/agent-security-agent-access-and-identity/)).
+
+### Was Website-Betreiber jetzt tun sollten
+
+- [ ] **Mit deklarativen Formularattributen beginnen:** Annotieren Sie risikoarme Lead-, Angebots- oder Suchformulare, bevor Sie eigene imperative JavaScript-Handler schreiben.
+- [ ] **Lokal mit `chrome://flags/#enable-webmcp-testing` testen:** Prüfen Sie die Tool-Erkennung mit Chrome-Lighthouse-Audits für Agentic Browsing und `webmcp-tools`.
+- [ ] **Serverseitige Guardrails verpflichtend halten:** Behandeln Sie WebMCP als Browser-UX-Schicht über authentifizierten, rate-limitierten Backend-Endpunkten.
+
+## Was macht ein gutes WebMCP-Tool aus?
+
+Der Toolname sollte handlungsorientiert und stabil sein. Die Beschreibung sollte dem Agenten mitteilen, wann er es verwenden soll und welches Ergebnis zu erwarten ist.
 
 Schwach:
 
@@ -131,4 +155,12 @@ Beginnen Sie mit einer Aktion mit geringem Risiko, z. B. der Anforderung eines A
 
 ### Wie teste ich WebMCP?
 
-Verwenden Sie die Chrome-Browsing-Agent-Audits und Browser-Tools von Lighthouse, die registrierte WebMCP-Tools auflisten können.
+Aktivieren Sie `chrome://flags/#enable-webmcp-testing` in Chrome und nutzen Sie die Chrome-Lighthouse-Audits für Agentic Browsing sowie Browser-Tools (wie `webmcp-tools` oder `agent-browser`), die registrierte WebMCP-Tools auflisten können.
+
+### Wie funktioniert der AI SDK WebMCP Transport?
+
+Der experimentelle AI SDK WebMCP Transport verbindet im Browser-Seitenkontext registrierte Tools (`document.modelContext.registerTool()`) mit der Tool-Calling-Schleife des Modells, sodass ein Agent Aktionen auf Seitenebene erkennen und aufrufen kann, ohne das DOM zu scrapen.
+
+### Welche Browser unterstützen WebMCP im November 2026?
+
+Stand November 2026 ist WebMCP experimentell und primär in Chrome hinter `chrome://flags/#enable-webmcp-testing` zusammen mit Chrome-Labs-Tools testbar. Es ist noch nicht standardmäßig in allen gängigen Browsern aktiviert.

@@ -1,9 +1,11 @@
 ---
 title: "AEO para servicios financieros: preparación de los agentes."
 date: 2026-05-13
+lastmod: 2026-11-28
 weight: 105
 category: "Industry"
 description: "Cómo los bancos, fintechs, asesores y plataformas financieras pueden preparar contenido, divulgaciones, API y señales de confianza para los agentes de IA."
+metaDescription: "Cómo los bancos y fintechs preparan APIs y gobernanza para agentes de IA. Actualizado en nov. 2026 con restricciones de Chase y Wells Fargo a agentes externos."
 summary: "A Guía de AEO de servicios financieros para hacer que los productos, las reglas de elegibilidad, las divulgaciones, los flujos de soporte y las acciones orientadas a los agentes sean legibles y gobernados."
 keywords:
   - AEO financiero servicios
@@ -97,6 +99,23 @@ Referencias externas útiles:
 
 Los materiales del Reglamento S-P de la SEC son relevantes para las instituciones financieras cubiertas según las reglas de la SEC porque abordan las salvaguardias de la información del cliente y los requisitos de privacidad. No son una regla universal para todas las empresas, por lo que cada organización aún necesita su propia revisión legal.
 
+### Restricciones de los bancos estadounidenses a los agentes de IA de terceros (oct.–nov. 2026)
+
+A finales de 2026, los principales bancos minoristas de EE. UU. trazaron una línea clara entre el acceso aprobado mediante API y los agentes de IA de terceros que inician sesión en cuentas de clientes con contraseñas compartidas o sesiones de extracción de pantalla (screen-scraping).
+
+| Institución | Fecha de entrada en vigor | Cambio de política |
+|---|---|---|
+| JPMorgan Chase | 27 de octubre de 2026 | Actualizó su Digital Services Agreement para prohibir que la IA externa utilice credenciales de inicio de sesión de clientes y restringir el acceso a APIs aprobadas. |
+| Wells Fargo | 24 de noviembre de 2026 | Actualizó su Online Access Agreement para advertir que el uso de agentes de IA de terceros es "AT YOUR OWN RISK" ("bajo su propio riesgo") y traslada al cliente la responsabilidad por acciones no autorizadas o erróneas. |
+| Citi, PNC, Bank of America, Citizens | Oct.–nov. 2026 | Emitieron avisos similares a clientes y actualizaciones de términos que restringen los bots que comparten credenciales y el acceso automatizado no aprobado. |
+
+JPMorgan Chase aclaró posteriormente que una aplicación más amplia y los cambios relacionados orientados al cliente entrarán en vigor el 1 de enero de 2027, lo que otorga a bancos y agregadores un breve margen para migrar de la extracción basada en contraseñas a la [autenticación agéntica](/es/docs/agentic-authentication-commerce/) y controles explícitos de [seguridad e identidad de agentes](/es/docs/agent-security-agent-access-and-identity/) junto con patrones de autorización como [AP2 frente a x402](/es/docs/ap2-vs-x402/).
+
+**Qué deben hacer ahora los equipos de servicios financieros:**
+- Audite si los agentes de IA de terceros o agregadores acceden actualmente a sus flujos de inicio de sesión web en lugar de a puntos finales OAuth/API.
+- Publique orientación clara y legible por máquina en `llms.txt` y portales para desarrolladores indicando que compartir credenciales está prohibido y enlazando a las APIs aprobadas.
+- Alinee a los equipos de cumplimiento, fraude y producto en estándares de autorización delegada antes de aplicar bloqueos o traslados de responsabilidad.
+
 ## Lista de verificación de implementación
 
 1. Cree páginas de productos estructuradas con tarifas, tarifas y reglas de elegibilidad actuales.
@@ -130,3 +149,7 @@ Fintech SEO optimiza la clasificación y el tráfico. AEO optimiza si los sistem
 ### ¿Qué es lo que nunca se debe ocultar a los agentes?
 
 Tarifas, límites de elegibilidad, divulgaciones de riesgos, restricciones de jurisdicción y fechas de actualización. Si un agente no puede verlos, no puede comparar el producto de manera responsable.
+
+### ¿Pueden los agentes de IA de terceros iniciar sesión en cuentas bancarias de EE. UU. con contraseñas de clientes?
+
+No. El Digital Services Agreement de JPMorgan Chase (vigente desde el 27 de octubre de 2026) prohíbe explícitamente que la IA externa utilice credenciales de inicio de sesión y permite el acceso solo mediante APIs aprobadas, mientras que el Online Access Agreement de Wells Fargo (vigente desde el 24 de noviembre de 2026) advierte que cualquier uso de agentes de IA es "AT YOUR OWN RISK" ("bajo su propio riesgo").

@@ -2,9 +2,11 @@
 title: "Agentenauthentifizierung für den Handel: FIDO, AP2 und Absicht."
 metaTitle: "Agentenauthentifizierung für den Handel."
 date: 2026-05-25
+lastmod: 2026-11-28
 weight: 152
 category: "Architecture"
 description: "Erfahren Sie, wie sich die Agentenauthentifizierung für den Handel entwickelt, wie FIDO, AP2 und Verifiable Intent den delegierten Einkauf unterstützen und was sie tun sollten."
+metaDescription: "Warum Zugangsdatenaustausch bei KI-Agenten scheitert und wie FIDO, AP2 und Verifiable Intent delegiertes Kaufen sichern – inkl. US-Bankregeln Nov. 2026."
 summary: "Ein Leitfaden zur Agentenauthentifizierung im Handel, der FIDO-Arbeitsgruppen, AP2-Vorschriften, überprüfbare Absichten von Mastercard, Identität, Datenschutz und Händlervertrauen abdeckt."
 keywords:
   - "Agenten-Authentifizierungshandel"
@@ -30,6 +32,12 @@ Das wirft neue Fragen auf:
 - Welche Beweise liegen vor, wenn die Transaktion strittig ist?
 
 In der [AP2-Dokumentation](https://ap2-protocol.org/) wird dies als Bedarf an überprüfbaren Absichten und Prüfprotokollen dargelegt.
+
+### Warum Login-Delegation jetzt ein konkretes Haftungsrisiko ist (Nov. 2026)
+
+Ende 2026 gingen große US-Finanzinstitute dazu über, vom bloßen Abraten bei der Passwortweitergabe zu einer ausdrücklichen Vertrags- und Haftungsgrenze überzugehen. Das Digital Services Agreement von JPMorgan Chase (wirksam seit 27. Oktober 2026) untersagt externer KI die Nutzung von Kunden-Anmeldedaten und beschränkt den Zugriff auf genehmigte APIs, während das Online Access Agreement von Wells Fargo (wirksam seit 24. November 2026) warnt, dass die Nutzung von Drittanbieter-KI-Agenten „AT YOUR OWN RISK“ („auf eigenes Risiko“) erfolgt und den Kunden für unbefugte, unbeabsichtigte oder fehlerhafte Aktionen haftbar macht.
+
+Damit wird eine standardbasierte Delegation unverzichtbar. Statt einem Agenten ein menschliches Passwort zu übergeben, liefern die Arbeiten von FIDO zur Agentenauthentifizierung, Googles AP2-Mandate und Mastercards Verifiable Intent Händlern und Banken kryptografische Nachweise über Umfang, Identität und Nutzereinwilligung – und verbinden so Architekturen für [AEO für Finanzdienstleistungen](/de/docs/aeo-for-financial-services/), [Agenten-Sicherheit und -Identität](/de/docs/agent-security-agent-access-and-identity/) sowie [AP2 vs. x402](/de/docs/ap2-vs-x402/).
 
 ## Was macht FIDO?
 
@@ -95,6 +103,10 @@ Noch nicht. Die meisten Händler sollten zunächst Produktdaten, Richtlinien und
 ### Wie wirkt sich das auf AEO aus?
 
 Agenten benötigen vertrauenswürdige Ausführungspfade. Die Authentifizierung ist eine der Türen zwischen lesbarem Inhalt und sicherem Handeln.
+
+### Warum können Nutzer ihre Login-Daten nicht einfach einem KI-Shopping- oder Banking-Agenten geben?
+
+Das Teilen von Zugangsdaten verstößt gegen wichtige Nutzungsbedingungen und verlagert die volle Haftung auf den Nutzer. Ende 2026 aktualisierten sowohl JPMorgan Chase (wirksam seit 27. Oktober 2026) als auch Wells Fargo (wirksam seit 24. November 2026) ihre Vereinbarungen dahingehend, dass Kunden das volle Risiko für unbefugte, unbeabsichtigte oder fehlerhafte Aktionen tragen, die Drittanbieter-KI-Agenten mit ihren Logins ausführen.
 
 ## Quellen
 

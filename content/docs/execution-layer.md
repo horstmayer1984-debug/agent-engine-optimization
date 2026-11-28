@@ -2,6 +2,7 @@
 title: "The Execution Layer: Where AI Agents Act"
 metaTitle: "AI Agent Execution Layer: How Websites Expose Actions"
 description: "Learn what the execution layer is, why AI agents need it, and how websites expose actions, real-time data, verification, and protocols."
+metaDescription: "Learn how the agent execution layer exposes actions and real-time data, including experimental browser-side page tools via WebMCP (Nov 2026)."
 summary: "A guide to the execution layer: the infrastructure that lets autonomous AI agents act through APIs, tools, data, and transaction endpoints."
 keywords:
   - execution layer
@@ -9,6 +10,7 @@ keywords:
   - agent actions
   - agent-ready infrastructure
 date: 2026-11-25
+lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
 ---
@@ -91,6 +93,10 @@ What the agent needs:
 
 Organizations that implement these protocols early become the default options for agent task completion.
 
+### Structured page tools: WebMCP
+
+Where server-side APIs or MCP servers are not yet exposed, [WebMCP](/docs/webmcp-agent-ready-websites/) adds an experimental browser-side layer: web pages can declare form actions or register structured page tools via `document.modelContext.registerTool()` so browser agents do not have to guess from screenshots or fragile DOM labels. As of November 2026, WebMCP tooling remains experimental (requiring Chrome testing flags and preview adapters), so it complements rather than replaces server-side execution endpoints.
+
 ### State Transitions
 
 Agents need to verify that actions produce expected results. This requires observable state transitions:
@@ -138,6 +144,7 @@ No. Expose only actions with a defined user benefit, permission model, owner, au
 * [agentic commerce architecture](/docs/agentic-commerce/)
 * [Secure Interfaces for Agents: Hardening APIs, MCP, and WebMCP](/docs/agent-security-secure-interfaces/)
 * [Agent Security Overview](/docs/agent-security/)
+* [Agent Security: Access and Identity](/docs/agent-security-agent-access-and-identity/)
 * [Open Source Agent Interfaces: MCP, WebMCP & Agent Browsers](/docs/open-source-agent-interfaces/)
 
 ## Primary references

@@ -1,9 +1,11 @@
 ---
 title: "AP2 vs. x402: Autorisierungsschicht versus Abrechnungsschicht."
 date: 2026-05-08
+lastmod: 2026-11-28
 weight: 120
 category: "Architecture"
 description: "Vergleich von AP2 und x402 für AI-Agent-Zahlungen: Mandate, Vertrauen, Autorisierung, HTTP 402-Abwicklung, Stablecoins und Hybrid-Stacks."
+metaDescription: "Vergleichen Sie AP2-Autorisierung und x402-Zahlungsabwicklung. Aktualisiert Nov. 2026 mit AWS Marketplace x402-USD-Abrechnung über AgentCore ohne Krypto-Wallet."
 summary: "Ein Vergleich von AP2 und Googles x402, der erklärt, warum AP2 eine Vertrauensschicht und x402 eine Zahlungsabwicklungsschicht ist."
 keywords:
   - "AP2 vs. x402"
@@ -86,6 +88,17 @@ Zu den guten Anwendungsfällen für x402 gehören:
 5. Rückschluss auf Anfrage
 6. Maschinenlesbare Forschungsdateien
 
+### Fiat-Abrechnung über x402: AWS Marketplace & AgentCore (Nov. 2026)
+
+Über weite Strecken des Jahres 2026 bedeutete der Vergleich zwischen AP2 und x402, eine zahlungsmethodenunabhängige Vertrauensschicht (AP2) einer kryptozentrierten HTTP-Abwicklungsschiene (x402) gegenüberzustellen. Am 19. November 2026 schloss AWS diese Lücke mit der Einführung der USD-Abrechnung für x402-fähige AWS-Marketplace-Produkte über Amazon Bedrock AgentCore Payments – sodass KI-Agenten über HTTP 402 ohne Krypto-Wallet bezahlen und Gebühren direkt über die reguläre AWS-Rechnung des Kunden abrechnen können.
+
+Damit wird das hybride AP2-+-x402-Muster für Einkaufsteams in Unternehmen praxistauglich, die nutzungsbasierte [x402-Agentenzahlungen](/de/docs/x402-agent-payments/) in Fiat-Währung zusammen mit [agentischer Authentifizierung](/de/docs/agentic-authentication-commerce/) und überprüfbaren Autorisierungsgrenzen auf ihrer [Ausführungsschicht](/de/docs/execution-layer/) nutzen möchten.
+
+**Was Website- und API-Betreiber jetzt tun sollten:**
+- Entscheiden Sie, ob Ihre API oder Ihr MCP-Tool nur eine x402-Abwicklung (HTTP 402 Pay-per-Request) benötigt oder auch eine AP2-/Mandatsautorisierung für höherwertige oder delegierte Aktionen.
+- Wenn Sie über den AWS Marketplace verkaufen, prüfen Sie die USD-Abrechnung über AgentCore neben Stablecoin-Schienen, damit Unternehmenskäufer ohne Krypto-Wallet pro Anfrage bezahlen können.
+- Dokumentieren Sie unterstützte Abwicklungsschienen (USDC, USD über AWS Marketplace oder kartenbasierte Abläufe) klar in maschinenlesbaren Endpunkt-Metadaten.
+
 ## AEO-Auswirkungen
 
 AEO-Teams müssen Zahlungs- und Autorisierungsanforderungen in maschinenlesbarer Form anzeigen.
@@ -115,6 +128,9 @@ Die meisten API-Anbieter sollten zuerst x402 oder MPP in Betracht ziehen. AP2 wi
 
 **Sollten E-Commerce-Händler x402 implementieren?**
 In den meisten Fällen nicht als erstes Protokoll. E-Commerce-Händler benötigen in der Regel mehrere Handels- und Autorisierungsebenen, bevor sie eine reine Abrechnung pro Anfrage vornehmen können.
+
+**Erfordert x402 weiterhin Stablecoins oder eine Krypto-Wallet?**
+Nicht unbedingt. Seit dem 19. November 2026 unterstützt der AWS Marketplace x402-Zahlungen in US-Dollar über Amazon Bedrock AgentCore Payments und rechnet direkt über die AWS-Rechnung des Kunden ab – ganz ohne Krypto-Wallet.
 
 ## Quellen
 

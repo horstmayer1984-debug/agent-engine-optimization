@@ -2,9 +2,11 @@
 title: "AI Referral Attribution for AEO SEO: Measuring Search, Answers, and Agents"
 metaTitle: "AI Referral Attribution for AEO SEO"
 date: 2026-06-16
+lastmod: 2026-11-28
 weight: 165
 category: "Guide"
 description: "Learn how to measure AEO SEO with Search Console queries, AI referrals, agent-origin sessions, attribution gaps, and execution-layer outcomes."
+metaDescription: "Measure AI referrals and attribution gaps. Similarweb (Nov 2026) found only 8.8% of ChatGPT-influenced visits arrive via AI; most land in Search."
 summary: "A measurement guide for AEO SEO, covering Search Console query signals, AI referrals, agentic commerce attribution, llms.txt discovery, and task outcomes."
 keywords:
   - AI referral attribution SEO
@@ -82,6 +84,19 @@ The [AEO SEO implementation plan](/docs/aeo-seo-implementation-plan/) turns this
 | Direct traffic after AI use | User comes back later | Compare query lift and conversion paths |
 | Agent action without pageview | Agent uses endpoint or structured file | Track llms.txt, API, and action logs |
 
+### Empirical attribution gap data: Similarweb (Nov 2026)
+
+Last-click analytics systematically undercounts AI-assisted discovery. [Similarweb](https://www.similarweb.com/) research published in November 2026 shows that most users who discover or research products in ChatGPT do not click a direct AI referral link—they switch to Google Search or navigate directly, creating a wide gap between direct AI referrals and total AI-influenced sessions.
+
+| Study / Segment | Direct AI Referral Share | AI-Influenced / Assisted Share | Attribution Gap |
+|---|---|---|---|
+| **US Desktop Funnel Fragmentation** | 8.8% of ChatGPT-influenced visits arrive via direct AI referral | Majority of ChatGPT-influenced visits land via Search and other channels | Most AI-driven demand is credited to organic search or direct traffic |
+| **UK Retail Product Pages (Jun–Aug 2026)** | 0.25% to 1.2% of visits via direct AI referral clicks | 10.2% to 11.0% of visits occurred within 30 minutes of any AI conversation | 9x (consumer electronics) to 41x (beauty) larger than last-click share |
+
+**Cross-platform checkout flows:** Attribution fragments even further when discovery and checkout span different surfaces. For example, Google Universal Cart (introduced October 15, 2026) enables cross-platform cart and checkout flows across AI and search surfaces, meaning a session that starts in an AI answer may complete on a separate commerce surface without a traditional referral header.
+
+See also: [Paid vs. Cited in ChatGPT](/docs/paid-vs-cited-in-chatgpt/), [AEO KPI Measurement](/docs/aeo-kpis-measurement/), and [Agentic Commerce](/docs/agentic-commerce/).
+
 ## FAQ
 
 ### Can Search Console measure AI referrals?
@@ -99,6 +114,10 @@ No. Improve the best matching page first. Create new pages only for distinct int
 ### How does llms.txt fit measurement?
 
 llms.txt helps agents discover important pages. Server logs can show whether AI systems or tools request it.
+
+### How big is the difference between direct AI referral clicks and 30-minute AI-assisted visits?
+
+On select UK retail product pages (June–August 2026), Similarweb measured direct AI referral clicks at 0.25% to 1.2% of visits, while visits occurring within 30 minutes of any AI conversation reached 10.2% to 11.0%—between 9x (consumer electronics) and 41x (beauty) the last-click share.
 
 ## Sources
 

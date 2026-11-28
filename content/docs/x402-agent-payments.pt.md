@@ -1,9 +1,11 @@
 ---
 title: "Como o x402 altera a otimização do Agent Engine em 2026."
 date: 2026-04-12
+lastmod: 2026-11-28
 weight: 70
 category: "Analysis"
 description: "O x402 adiciona a camada econômica que faltava ao AEO. Os agentes de IA agora podem descobrir, agir e pagar em um fluxo HTTP usando stablecoins. Como."
+metaDescription: "Saiba como o x402 permite que agentes de IA paguem por solicitação em um fluxo HTTP com stablecoins ou USD no AWS Marketplace via AgentCore (nov. 2026)."
 summary: "O x402 converte o AEO de capacidade de descoberta e ação para uma economia autônoma monetizável. Os agentes pagam por solicitação usando USDC por HTTP 402, sem necessidade de contas, sessões ou aprovação humana."
 keywords:
   - "pagamentos de agente x402"
@@ -41,6 +43,22 @@ A Coinbase transferiu o x402 para a Linux Foundation em 2 de abril de 2026. Os m
 
 A Base (rede Camada 2 da Coinbase) lida com aproximadamente 75% do volume de transações x402 com finalização em menos de um segundo e taxas quase zero. Solana é a segunda rede mais ativa. Nevermined lançou pagamentos com cartão de agente em 9 de abril de 2026, combinando x402 com Visa Rails para agentes que precisam usar infraestrutura de pagamento tradicional.
 
+### Cobrança em USD sem carteiras cripto: AWS Marketplace (nov. 2026)
+
+Em 19 de novembro de 2026, a AWS lançou suporte para produtos do AWS Marketplace habilitados para x402 com cobrança em dólares americanos por meio do Amazon Bedrock AgentCore Payments. Em vez de exigir que um agente de IA mantenha uma carteira de criptomoedas ou gerencie tokens on-chain, compradores corporativos podem pagar por solicitação via HTTP 402 e liquidar as cobranças diretamente na fatura regular da AWS, enquanto vendedores recebem repasses padrão do AWS Marketplace.
+
+**Como funciona o fluxo x402 no AWS Marketplace (segundo a AWS):**
+1. **Cotação assinada:** O agente solicita um endpoint de API ou MCP protegido e recebe uma resposta HTTP `402` contendo uma cotação assinada criptograficamente em USD.
+2. **Verificação e token:** O Amazon Bedrock AgentCore verifica a cotação e o direito do comprador (por meio da função IAM `AWSServiceRoleForMarketplaceAgenticCommerce`) e emite um token de pagamento.
+3. **Execução e cobrança:** Usando o `AWS Marketplace x402 SDK`, o vendedor valida o token, entrega o recurso no mesmo fluxo HTTP e contabiliza a cobrança em USD na fatura da AWS do comprador.
+
+Isso amplia as pilhas de [AP2 vs x402](/pt/docs/ap2-vs-x402/) e [comércio agêntico](/pt/docs/agentic-commerce/) para equipes corporativas cujas políticas de conformidade proíbem manter criptoativos em sua [camada de execução](/pt/docs/execution-layer/).
+
+**O que os operadores de sites devem fazer agora:**
+- Se você lista APIs, feeds de dados ou servidores MCP no AWS Marketplace, avalie o `AWS Marketplace x402 SDK` para oferecer cobrança pay-per-request em USD ao lado de USDC.
+- Mantenha seu esquema de resposta HTTP 402 legível por máquina para que os agentes saibam se devem anexar uma prova `X-PAYMENT` on-chain ou um token de pagamento do AgentCore.
+- Documente tanto as opções de liquidação em moeda fiduciária (USD no AWS Marketplace) quanto em stablecoins nos metadados do endpoint e no `llms.txt`.
+
 ## Comparação: AEO antes e depois do x402
 
 | Aparência | AEO antes do x402 | AEO habilitado para x402 |
@@ -65,7 +83,7 @@ O [artigo sobre modelos de negócios nativos de agentes] (/docs/agent-native-bus
 Um protocolo aberto que usa o código de status HTTP 402 (pagamento obrigatório) para permitir micropagamentos instantâneos entre agentes de IA e serviços da web. Os agentes pagam com stablecoins (principalmente USDC) diretamente via HTTP.
 
 **Preciso de uma infraestrutura de criptomoeda para implantar o x402?**
-Você precisa de um endereço de carteira para receber pagamentos. O middleware x402 lida com a validação de pagamentos. Não há necessidade de construir uma infraestrutura blockchain. Existe middleware pré-construído para Node.js, Python, Cloudflare Workers e outras plataformas.
+Não mais em todos os casos. Embora o x402 tenha se originado com liquidação em stablecoins, a AWS lançou a cobrança em USD para produtos do AWS Marketplace habilitados para x402 via Amazon Bedrock AgentCore Payments em 19 de novembro de 2026 — permitindo que compradores liquidem na fatura da AWS e vendedores recebam repasses padrão do AWS Marketplace sem carteiras cripto.
 
 **Quanto posso cobrar por solicitação?**
 Qualquer quantia. Os intervalos típicos vão de US$ 0,001 para consultas de dados simples a vários dólares para cálculos complexos ou dados premium. Avalie cada terminal com base no valor que ele oferece.

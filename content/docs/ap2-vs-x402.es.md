@@ -1,9 +1,11 @@
 ---
 title: "AP2 vs x402: capa de autorización versus capa de liquidación."
 date: 2026-05-08
+lastmod: 2026-11-28
 weight: 120
 category: "Architecture"
 description: "Comparación de AP2 y x402 para pagos de agentes de IA: mandatos, confianza, autorización, liquidación HTTP 402, monedas estables y pilas híbridas."
+metaDescription: "Compara la autorización AP2 y la liquidación de pagos x402. Actualizado en nov. 2026 con facturación en USD en AWS Marketplace vía AgentCore sin criptocarteras."
 summary: "Una comparación de AP2 y x402 de Google, que explica por qué AP2 es una capa de confianza mientras que x402 es una capa de liquidación de pagos."
 keywords:
   - AP2 frente a x402
@@ -88,6 +90,17 @@ Los buenos casos de uso de x402 incluyen:
 5. Inferencia por solicitud
 6. Archivos de investigación legibles por máquina
 
+### Liquidación en fiat mediante x402: AWS Marketplace y AgentCore (nov. 2026)
+
+Durante gran parte de 2026, comparar AP2 y x402 significaba contrastar una capa de confianza independiente del método de pago (AP2) con un riel de liquidación HTTP centrado en criptomonedas (x402). El 19 de noviembre de 2026, AWS redujo esa brecha al lanzar la facturación en USD para productos de AWS Marketplace habilitados para x402 a través de Amazon Bedrock AgentCore Payments, lo que permite a los agentes de IA pagar mediante HTTP 402 sin una billetera de criptomonedas y liquidar los cargos en la factura habitual de AWS del cliente.
+
+Esto hace que el patrón híbrido AP2 + x402 sea práctico para los equipos de compras empresariales que desean [pagos de agentes x402](/es/docs/x402-agent-payments/) por solicitud en moneda fiduciaria junto con [autenticación agéntica](/es/docs/agentic-authentication-commerce/) y límites de autorización verificables en su [capa de ejecución](/es/docs/execution-layer/).
+
+**Qué deben hacer ahora los operadores de sitios y API:**
+- Decida si su API o herramienta MCP solo necesita liquidación x402 (pago por solicitud HTTP 402) o también autorización mediante AP2/mandatos para acciones de mayor valor o delegadas.
+- Si vende a través de AWS Marketplace, evalúe la liquidación en USD mediante AgentCore junto con los rieles de monedas estables para que los compradores empresariales sin billeteras cripto puedan pagar por solicitud.
+- Documente los rieles de liquidación admitidos (USDC, USD mediante AWS Marketplace o flujos respaldados por tarjeta) de forma clara en los metadatos legibles por máquina del punto final.
+
 ## Implicaciones AEO
 
 Los equipos AEO deben exponer los requisitos de pago y autorización en forma legible por máquina.
@@ -117,6 +130,9 @@ La mayoría de los proveedores de API deberían considerar primero x402 o MPP. A
 
 **¿Deberían los comerciantes de comercio electrónico implementar x402?**
 No como primer protocolo en la mayoría de los casos. Los comerciantes de comercio electrónico generalmente necesitan capas de comercio y autorización antes de la liquidación sin procesar por solicitud.
+
+**¿x402 sigue requiriendo monedas estables o una billetera de criptomonedas?**
+No necesariamente. Desde el 19 de noviembre de 2026, AWS Marketplace admite pagos x402 en dólares estadounidenses a través de Amazon Bedrock AgentCore Payments, liquidando directamente en la factura de AWS del cliente sin necesidad de una billetera cripto.
 
 ## Fuentes
 

@@ -2,9 +2,11 @@
 title: "AEO para viagens e reservas: como o setor está se reestruturando"
 metaTitle: "Agentes de IA para reservas de viagens: guia para hotéis e companhias aéreas"
 date: 2026-11-25
+lastmod: 2026-11-28
 weight: 100
 category: "Industry"
 description: "Descubra como os sites de viagens e reservas podem expor disponibilidade, preços, políticas e ações de reserva realizadas pelos agentes."
+metaDescription: "Saiba como o checkout como convidado, políticas de devolução e agregadores como a Expedia moldam reservas de IA, com dados da a16z e Stripe Link (nov 2026)."
 summary: "As viagens são um dos campos de batalha mais claros do AEO. Os agentes de IA que reservam voos, comparam hotéis e criam itinerários precisam de APIs em tempo real, dados estruturados de disponibilidade e rotas de pagamento determinísticas."
 keywords:
   - "Indústria de viagens AEO"
@@ -48,6 +50,8 @@ O endpoint da reserva deve aceitar parâmetros estruturados (datas, dados do hó
 
 As políticas de cancelamento, reembolso, alteração e não comparecimento devem ser publicadas como dados estruturados, e não enterrados em prosa jurídica. Um agente que avalia um hotel para um viajante de negócios que talvez precise cancelar verifica a política de cancelamento antes de fazer a reserva. Se a apólice existir apenas como um parágrafo de texto, o agente perde a propriedade ou corre o risco de ser mal interpretado.
 
+Nos [testes de varejo B2A da a16z de 23 de novembro de 2026](https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/) (11.307 execuções concluídas com Muse, Instinct, Grok Bot e Dots), quando dois varejistas ofereciam o mesmo preço, os agentes selecionaram o vendedor com a melhor política de devolução — definida como devoluções gratuitas, prazo de devolução mais longo e reembolso no método de pagamento original — em 86% dos testes. Embora esse teste tenha medido compras no varejo, é razoável esperar que regras claras e legíveis por máquina de cancelamento e reembolso influenciem de forma semelhante se um agente conclui uma reserva direta de viagem.
+
 ## Plataformas de reservas: o desafio do agregador
 
 As plataformas de reservas enfrentam um desafio específico: agregar ofertas de milhares de fornecedores com qualidade de dados inconsistente. Para o AEO, isto significa que a plataforma deve normalizar os dados de todos os fornecedores em formatos consistentes e legíveis por máquina.
@@ -55,6 +59,22 @@ As plataformas de reservas enfrentam um desafio específico: agregar ofertas de 
 Uma plataforma que apresenta os serviços de um hotel como uma lista estruturada e os de outro como um parágrafo de marketing força o agente a lidar com dois padrões de extração diferentes. Os agentes preferem plataformas que normalizem todas as listagens em dados estruturados consistentes porque reduzem a complexidade da extração.
 
 As plataformas que investem agora na normalização de dados irão capturar a proporção crescente de reservas feitas pelos agentes. O [guia da camada de execução](/pt/docs/execution-layer/) explica os requisitos arquitetônicos.
+
+## O que os dados de gastos de agentes mostram (nov 2026)
+
+Viagens são atualmente a maior categoria de gastos observada para agentes de IA de consumo, e os agregadores capturam uma parcela substancial do gasto total dos agentes. De acordo com o [estudo da Andreessen Horowitz de 23 de novembro de 2026](https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/) (combinando 11.307 execuções de agentes com uma amostra de painel de cartões da YipitData até 11 de novembro de 2026), 32% (quase um terço) dos gastos observados entre os 50 principais comerciantes foram para marketplaces e agregadores. Nessa amostra, Expedia e Booking.com ficaram em #1 e #2 em gastos, à frente da American Airlines (#4) e da United (#6).
+
+Em uma atualização separada em sua conta pessoal no X ([20 de novembro de 2026](https://x.com/ernietedeschi/status/2123852064027471901)), o economista-chefe da Stripe, Ernie Tedeschi, informou que 43% dos gastos da Link Agent Wallet nos sete dias até 19 de novembro de 2026 foram para passagens aéreas, viagens e hospedagem (descrito como "mais de 40%" no texto, em comparação com 34% para o varejo).
+
+**Escopo e limites:** Nenhum dos conjuntos de dados representa o volume global total de viagens. A amostra da YipitData exclui a Amazon, não distingue entre Muse e Instinct e reflete apenas a amostra do painel — não a receita total dos comerciantes (e a [i-SCOOP](https://www.i-scoop.eu/agentic-commerce-europe/) observa que o estudo é inteiramente americano). A publicação de Tedeschi não é um comunicado oficial de imprensa da Stripe e não divulga valores absolutos em dólares (como observado pela [OneSafe](https://www.onesafe.io/blog/stripe-link-agent-wallet-spend-80x-agentic-payments-data)). Além disso, o volume absoluto de reservas autônomas permanece pequeno: em sua teleconferência de resultados do 3º trimestre (relatada via [Single Grain](https://www.singlegrain.com/blog-posts/ai-bot-traffic/) / Business Insider), o CEO do Airbnb descreveu as reservas feitas por agentes como Muse e Instinct como uma parcela "muito pouco material" de quase 500.000 reservas diárias. Enquanto isso, a [Everything AI in Travel](https://everythingaiintravel.beehiiv.com/p/chatgpt-will-now-show-you-how-people-are-finding-you-there) (13 de novembro de 2026) relatou que a United Airlines proíbe agentes terceirizados não autorizados de fazer reservas e atualmente não possui agentes terceirizados autorizados, priorizando primeiro integrações seguras e padronizadas.
+
+### O que os provedores de viagens devem fazer agora
+
+- [ ] **Habilitar checkout como convidado nos fluxos de reserva direta:** Nos testes da a16z, os agentes chegaram ao final do checkout em 81% das execuções em sites com checkout como convidado, enquanto todas as execuções pararam antes do fim em sites que exigiam conta conectada.
+- [ ] **Igualar ou superar a clareza dos agregadores nas políticas:** Publique janelas de reembolso, opções de pagamento (pagar agora vs. na propriedade) e preços totais em texto simples e dados estruturados nas páginas de reserva direta.
+- [ ] **Auditar os anúncios na Expedia e no Booking.com:** Segundo a a16z, os agregadores reúnem opções, preços e ferramentas de reserva que os agentes atualmente usam por padrão; verifique se seu inventário e regras de cancelamento estão corretos nas OTAs.
+
+Para um contexto mais amplo sobre fluxos de checkout, KPIs e identidade de agentes, consulte [comércio agêntico](/pt/docs/agentic-commerce/), [KPIs e medição de AEO](/pt/docs/aeo-kpis-measurement/) e [autenticação agêntica para comércio](/pt/docs/agentic-authentication-commerce/).
 
 ## Operadores turísticos e atividades locais
 
@@ -94,7 +114,15 @@ Os agentes lidam bem com preços dinâmicos, desde que o preço retornado pela A
 **Os pequenos hotéis devem investir em AEO?**
 Se eles listarem em plataformas com APIs voltadas para agentes (Booking.com, Expedia), a plataforma lidará com AEO para eles. Reservar diretamente através do seu próprio site requer seus próprios dados estruturados e endpoint de reserva.
 
+**Quanto dos gastos dos agentes de IA vai atualmente para viagens?**
+De acordo com a publicação pessoal no X do economista-chefe da Stripe, Ernie Tedeschi (20 de novembro de 2026), 43% dos gastos da Link Agent Wallet nos sete dias até 19 de novembro foram para passagens aéreas, viagens e hospedagem (nenhum valor absoluto em dólares foi divulgado). Separadamente, a amostra da YipitData da a16z de 23 de novembro de 2026 classificou Expedia e Booking.com como os dois principais comerciantes por gastos de agentes.
+
+**Por que os agentes de IA atualmente reservam pela Expedia ou Booking.com em vez de diretamente?**
+Na análise da a16z de novembro de 2026, marketplaces e agregadores capturaram 32% dos gastos entre os 50 principais comerciantes; segundo a a16z, os agregadores reúnem opções, preços e ferramentas de reserva em um só lugar. Sites diretos de hotéis ou companhias aéreas que exigem login de conta também bloqueiam agentes: todas as execuções de teste da a16z em um checkout com barreira de login pararam antes do fim.
+
 ## Referências primárias
 
 * [Estrutura de gerenciamento de risco de IA do NIST](https://www.nist.gov/itl/ai-risk-management-framework)
 * [Documentação do Schema.org](https://schema.org/docs/documents.html)
+* [Andreessen Horowitz: Welcome to the B2A Economy: How Agents Buy (23 nov 2026)](https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/)
+* [Ernie Tedeschi sobre gastos de viagens na Link Agent Wallet (20 nov 2026)](https://x.com/ernietedeschi/status/2123852064027471901)

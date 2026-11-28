@@ -2,6 +2,7 @@
 title: "実行層: AI エージェントが動作する層"
 metaTitle: "AIエージェント実行層（Execution Layer）：Webサイトのアクション設計"
 description: "実行レイヤーとは何か、AI エージェントが実行レイヤーを必要とする理由、Web サイトがアクション、リアルタイム データ、検証をどのように公開するかを調べます。"
+metaDescription: "エージェント実行層がアクションとリアルタイムデータを公開する方法を解説。WebMCPによる実験的なブラウザ側ページツール（2026年11月）も含みます。"
 summary: "実行層へのガイド: 自律型 AI エージェントが API、ツール、データ、トランザクション エンドポイントを通じて動作できるようにするインフラストラクチャ。"
 keywords:
   - "実行層"
@@ -9,6 +10,7 @@ keywords:
   - "エージェントのアクション"
   - "エージェント対応のインフラストラクチャ"
 date: 2026-11-25
+lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
 ---
@@ -86,6 +88,10 @@ Schema.org では、BuyAction、ReserveAction、OrderAction などのアクシ�
 
 これらのプロトコルを早期に実装した組織は、エージェントのタスクを完了するためのデフォルトのオプションになります。
 
+### 構造化ページツール：WebMCP
+
+サーバー側のAPIやMCPサーバーがまだ公開されていない場合でも、[WebMCP](/ja/docs/webmcp-agent-ready-websites/) は実験的なブラウザ側レイヤーを追加します。Webページはフォームアクションを宣言するか、`document.modelContext.registerTool()` を通じて構造化されたページツールを登録できるため、ブラウザエージェントがスクリーンショットや壊れやすいDOMラベルから推測する必要がなくなります。2026年11月時点で、WebMCPのツール群は引き続き実験段階（Chromeのテストフラグおよびプレビューアダプターが必要）であり、サーバー側の実行エンドポイントを置き換えるのではなく補完する位置づけです。
+
 ### 状態遷移
 
 エージェントは、アクションが期待どおりの結果を生み出すことを確認する必要があります。これには、観察可能な状態遷移が必要です。
@@ -131,6 +137,7 @@ Schema.org では、BuyAction、ReserveAction、OrderAction などのアクシ�
 * [エージェント取引アーキテクチャ](/ja/docs/agentic-commerce/)
 * [エージェント向けセキュアインターフェース：API・MCP・WebMCP](/ja/docs/agent-security-secure-interfaces/)
 * [Agent Security概要](/ja/docs/agent-security/)
+* [Agent Security：アクセス制御とID検証](/ja/docs/agent-security-agent-access-and-identity/)
 * [エージェント接続向けオープンソース：MCPとWebMCP](/ja/docs/open-source-agent-interfaces/)
 
 ## 主な参考文献

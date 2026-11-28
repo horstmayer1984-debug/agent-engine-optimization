@@ -2,9 +2,11 @@
 title: "Atribuição de referência de IA para AEO SEO: medição."
 metaTitle: "Atribuição de referência de IA para AEO SEO."
 date: 2026-06-16
+lastmod: 2026-11-28
 weight: 165
 category: "Guide"
 description: "Aprenda como medir o AEO SEO com consultas do Search Console, referências de IA, sessões de origem de agentes, lacunas de atribuição e resultados de camadas."
+metaDescription: "Meça referências de IA e lacunas de atribuição. Similarweb (nov. 2026): só 8,8% das visitas influenciadas pelo ChatGPT vêm via IA; a maioria via busca."
 summary: "Um guia de medição para AEO SEO, abrangendo sinais de consulta do Search Console, referências de IA, atribuição de comércio de agentes, descoberta de llms.txt e resultados de tarefas."
 keywords:
   - "Atribuição de referência de IA SEO"
@@ -86,6 +88,19 @@ O [Plano de implementação de SEO AEO](/pt/docs/aeo-seo-implementation-plan/) t
 | Tráfego direto após usar IA | O usuário volta mais tarde | Compare o crescimento da consulta e os caminhos de conversão |
 | Ação do agente sem visualização de página | O agente usa um endpoint ou um arquivo estruturado | Rastreamento de llms.txt, API e logs de ação |
 
+### Dados empíricos sobre lacunas de atribuição: Similarweb (nov. 2026)
+
+A análise de último clique subestima sistematicamente a descoberta assistida por IA. Uma pesquisa da [Similarweb](https://www.similarweb.com/) publicada em novembro de 2026 mostra que a maioria dos usuários que pesquisa produtos no ChatGPT não clica em um link direto de referência de IA — eles vão para o Google Search ou acessam diretamente, criando uma grande lacuna entre referências diretas de IA e sessões de fato influenciadas por IA.
+
+| Estudo / Segmento | Parcela de referência direta de IA | Parcela influenciada / assistida por IA | Lacuna de atribuição |
+|---|---|---|---|
+| **US Desktop Funnel Fragmentation** | 8,8% das visitas influenciadas pelo ChatGPT chegam via referência direta de IA | A maioria das visitas influenciadas pelo ChatGPT chega via busca e outros canais | Grande parte da demanda gerada por IA é atribuída à busca orgânica ou tráfego direto |
+| **UK Retail Product Pages (jun.–ago. 2026)** | 0,25% a 1,2% das visitas via cliques diretos de referência de IA | 10,2% a 11,0% das visitas ocorreram em até 30 minutos após uma conversa com IA | 9x (eletrônicos de consumo) a 41x (beleza) maior que a parcela de último clique |
+
+**Fluxos de checkout multiplataforma:** A atribuição se fragmenta ainda mais quando descoberta e checkout ocorrem em superfícies diferentes. Por exemplo, o Google Universal Cart (lançado em 15 de outubro de 2026) permite fluxos de carrinho e checkout multiplataforma entre superfícies de IA e busca, o que significa que uma sessão iniciada em uma resposta de IA pode ser concluída em outra superfície comercial sem um cabeçalho de referência tradicional.
+
+Veja também: [Pago vs. Citado no ChatGPT](/pt/docs/paid-vs-cited-in-chatgpt/), [Medição de KPIs de AEO](/pt/docs/aeo-kpis-measurement/) e [Comércio Agêntico](/pt/docs/agentic-commerce/).
+
 ## Perguntas frequentes
 
 ### O Search Console pode medir referências de IA?O Search Console mede o desempenho da Pesquisa Google, não todos os benchmarks de IA. Use-o para consultar a demanda e o desempenho da página e, em seguida, combine-o com análises e registros.
@@ -101,6 +116,10 @@ Não. Melhore primeiro a página que melhor corresponde. Crie novas páginas ape
 ### Como o llms.txt está em conformidade com as medições?
 
 llms.txt ajuda os agentes a descobrir páginas importantes. Os logs do servidor podem ser exibidos se solicitados por sistemas ou ferramentas de IA.
+
+### Qual é a diferença entre cliques diretos de referência de IA e visitas assistidas por IA em 30 minutos?
+
+Em páginas de produtos selecionadas do varejo do Reino Unido (junho–agosto de 2026), a Similarweb mediu cliques diretos de referência de IA em 0,25% a 1,2% das visitas, enquanto visitas ocorridas em até 30 minutos após qualquer conversa com IA chegaram a 10,2% a 11,0% — entre 9x (eletrônicos de consumo) e 41x (beleza) a parcela de último clique.
 
 ## Fontes
 

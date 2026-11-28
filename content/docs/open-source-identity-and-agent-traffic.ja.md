@@ -2,6 +2,7 @@
 title: "AIエージェントアクセスの検知と検証：主要オープンソースランキング"
 metaTitle: "AIエージェントトラフィック分析・検証ツール（2026年）"
 description: "AIエージェントのアクセス識別・署名検証ツールのランキング：Web Bot Auth、AgentCake、mintlify/agent-trafficなど。"
+metaDescription: "AIエージェントの識別・検証向けオープンソースツールと、仮名IDを提案するAccountable Agents Framework（AAF、2026年11月）設計案を解説。"
 summary: "エージェントアクセスの識別実践：RFC 9421署名検証、セッションリプレイ分析、トラフィック分類、適合性テスト。"
 keywords:
   - "Web Bot Auth"
@@ -9,6 +10,7 @@ keywords:
   - "mintlify agent-traffic"
   - "エージェント検証"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 213
 category: "オープンソース"
 ---
@@ -52,6 +54,14 @@ AIエージェントによるアクセスは、従来のWeb解析ツールでは
 - **焦点:** 初期段階のヒューリスティック監査。
 - **AEOで重要な理由:** エージェント向けの基本的な対応状況をローカルで確認する開発者に有用です（`npx is-agentic`）。GitHub API上で公式ライセンスが宣言されていない初期段階のプロジェクトである点に注意してください。
 - **リポジトリ:** [github.com/agentready-org/standard](https://github.com/agentready-org/standard)
+
+---
+
+## 新興のID設計案：Accountable Agents Framework（2026年11月）
+
+上記でランク付けされた実運用ツールとは異なり、2026年11月24日にCenter for AI Safetyおよび学術界・標準化団体・産業界の共著者によって公開された[Accountable Agents Framework（AAF）](https://www.accountableagents.ai/)は、そのまま導入できるオープンソースツールではなく設計ブループリントです。AAFは、法的責任主体を検証し、仮名化されローカルで検証可能なエージェントIDを発行する独立ディレクトリを提案しています（サイト間の追跡を防ぎつつ、エージェントが損害を与えた場合には匿名解除が可能）。広く稼働しているディレクトリ基盤はまだ存在しないため、サイト運営者は現時点ではWeb Bot Authのような実運用中の検証ツールに依存しつつ、AAFを中期的なガバナンス枠組みとして注視すべきです。
+
+関連ページ：[エージェントのアクセスとアイデンティティ](/ja/docs/agent-security-agent-access-and-identity/)、[エージェンティック認証とコマース](/ja/docs/agentic-authentication-commerce/)、[オープンソースのエージェントインターフェース](/ja/docs/open-source-agent-interfaces/)。
 
 ---
 

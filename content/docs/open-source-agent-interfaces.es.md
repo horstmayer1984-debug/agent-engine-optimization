@@ -2,6 +2,7 @@
 title: "MCP, WebMCP y Navegadores de Agentes: Repositorios esenciales evaluados"
 metaTitle: "Mejores repositorios de MCP y Agentes Web (2026)"
 description: "Evaluación de herramientas open source para interacción de agentes: browser-use, Playwright MCP, Firecrawl MCP, WebMCP y SDKs oficiales."
+metaDescription: "Compara herramientas open-source de MCP y navegadores. Actualizado nov 2026 con 5B+ descargas del SDK MCP, estado stateless y extensiones Skills/Tasks."
 summary: "Ranking de herramientas de la capa de ejecución para AEO: pruebas con navegadores, servidores de herramientas y WebMCP."
 keywords:
   - "browser-use"
@@ -10,6 +11,7 @@ keywords:
   - "WebMCP"
   - "capa de ejecución AEO"
 date: 2026-11-22
+lastmod: 2026-11-28
 weight: 212
 category: "Código Abierto"
 ---
@@ -57,6 +59,14 @@ La capa de ejecución de AEO permite que los agentes completen acciones interact
 ### 4. NLWeb (aviso de estado)
 - **Aviso de estado:** Aunque se debatió ampliamente a principios de 2026, `NLWeb` no registra **commits nuevos desde el 11 de agosto de 2026** (último commit a las 21:35 Europe/Berlin). Solo debe evaluarse como referencia de archivo.
 - **Repositorio:** [github.com/nlweb-ai/NLWeb](https://github.com/nlweb-ai/NLWeb)
+
+---
+
+## Estado del protocolo MCP (nov 2026)
+
+Para noviembre de 2026, los SDK oficiales de MCP han superado los **5.000 millones de descargas acumuladas**, lo que refleja una amplia adopción en producción en Python, TypeScript y frameworks empresariales de agentes. La especificación se orienta cada vez más hacia una **operación de servidor sin estado (stateless)** para escalado horizontal, manteniendo separadas las primitivas centrales (herramientas, recursos, prompts y [MCP Elicitation](/es/docs/mcp-elicitation-human-input/), ahora GA en Claude y Claude Code) de las **extensiones** más recientes como **Skills** y **Tasks**.
+
+Para los equipos que diseñan interfaces para agentes, esto significa que pueden implementar hoy servidores de herramientas MCP sin estado para consultas de catálogo y reservas, añadir `elicitation/create` cuando haga falta confirmación humana y evaluar [UCP vs ACP vs MCP](/es/docs/ucp-vs-acp-vs-mcp/) junto con [WebMCP](/es/docs/webmcp-agent-ready-websites/) para acciones en el navegador.
 
 ---
 

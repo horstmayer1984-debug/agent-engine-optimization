@@ -2,9 +2,11 @@
 title: "AEO KPIs: How to Measure Agent Engine Optimization"
 metaTitle: "AEO KPIs and Metrics: How to Measure Agent Engine Optimization"
 date: 2026-11-25
+lastmod: 2026-11-28
 weight: 54
 category: "Guide"
 description: "Five AEO KPIs that measure AI citations, agent usage, conversions, accuracy, and retention beyond traffic and bounce rate."
+metaDescription: "Track AI citations, agent usage, and conversions. Includes Nov 2026 benchmarks from a16z (81% guest checkout) and Stripe Link (56% repeat buyers)."
 summary: "Traditional web analytics do not capture AEO performance. These five KPIs measure AI citation rate, agent usage, agent-driven conversions, feedback loop accuracy, and agent retention."
 keywords:
   - AEO KPIs
@@ -52,6 +54,12 @@ Compare this to human conversion rates. In most categories, agent-driven convers
 
 Target: agent conversion rates at or above your human conversion rates within 3 months of implementing action endpoints.
 
+### Attribution blind spots: why last-click misses AI influence (Nov 2026)
+
+Measuring AI-driven conversions purely by last-click AI referrals severely undercounts actual impact. In a [Similarweb analysis published November 15, 2026](https://aisearch.similarweb.com/blog/where-is-my-customer/) (promoted on X on November 24), US desktop journeys across finance, travel, and beauty (July–December 2025) showed that users who received an organic brand recommendation in ChatGPT were 2.5x more likely to visit that brand than a competitor within seven days—yet only 8.8% of those visits arrived via an AI referral channel, while 55.9% arrived through Search and 19.9% through Direct.
+
+For KPI dashboards, this means AI referral conversion rate is only a lower bound. Teams should pair direct AI referral tracking with branded search lift and post-purchase attribution questions ("Where did you research this product?") to capture the silent majority of AI-influenced visits.
+
 ## 4. Feedback loop accuracy
 
 What it measures: the percentage of agent interactions that produce correct results, and how that percentage improves over time.
@@ -92,6 +100,18 @@ These benchmarks will shift as adoption increases, but they provide useful targe
 
 The [AEO Readiness Audit](/docs/audit/) provides a structured assessment of where your current implementation stands against these benchmarks.
 
+### External benchmarks (a16z, Stripe, Nov 2026)
+
+| Metric | Observed benchmark | Source & scope |
+|---|---|---|
+| Checkout completion | 81% on guest-checkout sites vs. 0% on login-walled sites | a16z B2A retail tests (Nov 23, 2026; 11,307 runs) |
+| Agent retention | 56% repeat buyers | Stripe Link Agent Wallet (Nov 20, 2026) |
+| Wallet spend growth | 80x growth in Link Agent Wallet spend | Stripe Chief Economist Ernie Tedeschi (Nov 20, 2026) |
+| Share of agent decisions | 86% chose seller with better return policy at equal price | a16z B2A retail tests (Nov 23, 2026) |
+| Discount threshold | Return-policy clarity outweighed price parity in 86% of equal-price runs | a16z B2A retail tests (Nov 23, 2026) |
+
+**Methodological caveats:** a16z's 11,307 test runs measured US retail merchants across Muse, Instinct, Grok Bot, and Dots, and its YipitData card-panel sample excludes Amazon. Stripe Link figures come from Chief Economist Ernie Tedeschi's personal X post without absolute dollar totals. Similarweb's 2.5x visit lift and 8.8% AI-referral share reflect US desktop journeys in finance, travel, and beauty from July–December 2025.
+
 ---
 
 ## FAQ
@@ -111,11 +131,25 @@ User agent strings, request patterns (no rendering, rapid sequential requests), 
 **What is a good agent retention rate?**
 Above 40 percent at 30 days indicates healthy trust. Below 20 percent suggests data quality or endpoint reliability problems that need investigation.
 
+**What is a realistic guest-checkout completion rate for AI agents in late 2026?**
+In a16z's November 23, 2026 B2A retail tests (11,307 runs), agents reached the end of checkout in 81% of runs on guest-checkout sites, whereas every run on login-walled sites stopped early.
+
+**Do consumers repeat purchases through AI agents?**
+Yes. According to Stripe Chief Economist Ernie Tedeschi's November 20, 2026 update, 56% of Link Agent Wallet buyers made repeat purchases.
+
+**Why do most ChatGPT-influenced visits show up as Search or Direct in analytics?**
+Similarweb's November 2026 study found that users who received a ChatGPT brand recommendation were 2.5x more likely to visit that brand within seven days, yet only 8.8% arrived via an AI referral—55.9% arrived via Search and 19.9% via Direct because users frequently open a new tab or search the brand name afterward.
+
 ## Related guides
 
 * [AI agent protocols](/docs/protocols/)
 * [Detecting and Verifying AI Agent Visits (Open Source Tools)](/docs/open-source-identity-and-agent-traffic/)
 * [Agent Security: Access and Identity](/docs/agent-security-agent-access-and-identity/)
+* [AEO for Travel and Booking](/docs/aeo-travel-booking/)
+* [Agentic Commerce Architecture](/docs/agentic-commerce/)
+* [x402 Agent Payments](/docs/x402-agent-payments/)
+* [Paid vs Cited in ChatGPT](/docs/paid-vs-cited-in-chatgpt/)
+* [AI Referral Attribution & SEO](/docs/ai-referral-attribution-seo/)
 
 ## Primary references
 

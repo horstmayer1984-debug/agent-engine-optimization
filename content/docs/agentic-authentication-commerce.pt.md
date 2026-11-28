@@ -2,9 +2,11 @@
 title: "Autenticação de agentes para comércio: FIDO, AP2 e intenção."
 metaTitle: "Autenticação Agentic para Comércio."
 date: 2026-05-25
+lastmod: 2026-11-28
 weight: 152
 category: "Architecture"
 description: "Descubra como a autenticação de agente está surgindo para o comércio, como FIDO, AP2 e Verifiable Intent oferecem suporte à compra delegada e o que deveriam."
+metaDescription: "Por que o compartilhamento de credenciais falha para agentes de IA e como FIDO, AP2 e Verifiable Intent viabilizam compras delegadas (regras bancárias nov. 2026)."
 summary: "Um guia para autenticação de agentes no comércio, abrangendo grupos de trabalho FIDO, mandatos AP2, intenção verificável da Mastercard, identidade, privacidade e confiança do comerciante."
 keywords:
   - "comércio de autenticação de agente"
@@ -30,6 +32,12 @@ Isso levanta novas questões:
 - Que provas existem se a transação for contestada?
 
 A [documentação AP2](https://ap2-protocol.org/) enquadra isso como uma necessidade de intenção verificável e trilhas de auditoria.
+
+### Por que a delegação de credenciais agora é uma responsabilidade legal (nov. 2026)
+
+No final de 2026, grandes instituições financeiras dos EUA passaram de desencorajar o compartilhamento de senhas a torná-lo um limite contratual e de responsabilidade explícito. O Digital Services Agreement do JPMorgan Chase (em vigor desde 27 de outubro de 2026) proíbe que IA externa use credenciais de login de clientes e restringe o acesso a APIs aprovadas, enquanto o Online Access Agreement do Wells Fargo (em vigor desde 24 de novembro de 2026) alerta que o uso de agentes de IA de terceiros é "AT YOUR OWN RISK" ("por sua conta e risco") e responsabiliza o cliente por ações não autorizadas, não intencionais ou errôneas.
+
+Isso torna essencial a delegação baseada em padrões. Em vez de entregar a um agente uma senha humana, o trabalho de autenticação agêntica da FIDO, os mandatos AP2 do Google e o Verifiable Intent da Mastercard fornecem a comerciantes e bancos provas criptográficas de escopo, identidade e consentimento do usuário — alinhando arquiteturas de [AEO para serviços financeiros](/pt/docs/aeo-for-financial-services/), [segurança e identidade de agentes](/pt/docs/agent-security-agent-access-and-identity/) e [AP2 vs x402](/pt/docs/ap2-vs-x402/).
 
 ## O que a FIDO está fazendo
 
@@ -95,6 +103,10 @@ Ainda não. A maioria dos comerciantes deve primeiro preparar os dados do produt
 ### Como isso afeta o AEO?
 
 Os agentes precisam de caminhos de execução confiáveis. A autenticação é uma das portas entre o conteúdo legível e a ação segura.
+
+### Por que os usuários não podem simplesmente fornecer suas credenciais de login a um agente de compras ou bancário de IA?
+
+Compartilhar credenciais viola os principais termos de serviço e transfere toda a responsabilidade para o usuário. No final de 2026, tanto o JPMorgan Chase (em vigor desde 27 de outubro de 2026) quanto o Wells Fargo (em vigor desde 24 de novembro de 2026) atualizaram seus contratos para que os clientes assumam todo o risco por ações não autorizadas, não intencionais ou errôneas realizadas por agentes de IA de terceiros usando seus logins.
 
 ## Fontes
 

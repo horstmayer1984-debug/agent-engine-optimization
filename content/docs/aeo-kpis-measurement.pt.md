@@ -2,9 +2,11 @@
 title: "KPIs de AEO: como medir Agent Engine Optimization"
 metaTitle: "KPIs e métricas de AEO: como medir Agent Engine Optimization"
 date: 2026-11-25
+lastmod: 2026-11-28
 weight: 54
 category: "Guide"
 description: "Cinco KPIs AEO que medem compromissos de IA, uso de agentes, conversões, precisão e retenção além do tráfego e da taxa de rejeição."
+metaDescription: "Acompanhe citações de IA, uso de agentes e conversões. Inclui benchmarks de nov 2026 da a16z (81% convidado) e Stripe Link (56% recorrentes)."
 summary: "A análise da web tradicional não captura o desempenho do AEO. Esses cinco KPIs medem a taxa de nomeação de IA, o uso do agente, as conversões orientadas pelo agente, a precisão do ciclo de feedback e a retenção do agente."
 keywords:
   - "KPI AEO"
@@ -51,6 +53,12 @@ Compare isso com as taxas de conversão humana. Na maioria das categorias, as co
 
 Meta: Taxas de conversão de agentes iguais ou superiores às taxas de conversão humana dentro de 3 meses após a implementação dos endpoints de ação.
 
+### Pontos cegos de atribuição: por que o último clique subestima a influência da IA (nov 2026)
+
+Medir conversões impulsionadas por IA puramente por referências de IA de último clique subestima severamente o impacto real. Em uma [análise da Similarweb publicada em 15 de novembro de 2026](https://aisearch.similarweb.com/blog/where-is-my-customer/) (promovida no X em 24 de novembro), jornadas de desktop nos EUA em finanças, viagens e beleza (julho–dezembro de 2025) mostraram que usuários que receberam uma recomendação orgânica de marca no ChatGPT tiveram 2,5x mais probabilidade de visitar essa marca do que um concorrente em sete dias — mas apenas 8,8% dessas visitas chegaram por um canal de referência de IA, enquanto 55,9% chegaram via Busca e 19,9% diretamente.
+
+Para painéis de KPI, isso significa que a taxa de conversão por referência de IA é apenas um limite inferior. As equipes devem combinar o rastreamento direto de referências de IA com o aumento de buscas pela marca e perguntas de atribuição pós-compra ("Onde você pesquisou este produto?") para capturar a maioria silenciosa das visitas influenciadas por IA.
+
 ## 4. Precisão do ciclo de feedback
 
 O que mede: A percentagem de interações entre agentes que produzem resultados corretos e como essa percentagem melhora ao longo do tempo.
@@ -87,6 +95,18 @@ Esses benchmarks mudarão à medida que a adoção aumentar, mas fornecem metas 
 
 A [Auditoria de Preparação AEO](/pt/docs/audit/) fornece uma avaliação estruturada de onde sua implementação atual é comparada a esses benchmarks.
 
+### Benchmarks externos (a16z, Stripe, nov 2026)
+
+| Métrica | Benchmark observado | Fonte e escopo |
+|---|---|---|
+| Conclusão de checkout | 81% em sites com checkout como convidado vs. 0% com barreira de login | Testes B2A da a16z (23 nov 2026; 11.307 execuções) |
+| Retenção de agentes | 56% de compradores recorrentes | Stripe Link Agent Wallet (20 nov 2026) |
+| Crescimento de gastos na wallet | Crescimento de 80x nos gastos da Link Agent Wallet | Economista-chefe da Stripe Ernie Tedeschi (20 nov 2026) |
+| Participação nas decisões | 86% escolheram o vendedor com melhor política de devolução a preço igual | Testes B2A da a16z (23 nov 2026) |
+| Limiar de desconto | Clareza na devolução superou paridade de preço em 86% das execuções | Testes B2A da a16z (23 nov 2026) |
+
+**Ressalvas metodológicas:** As 11.307 execuções de teste da a16z mediram varejistas dos EUA com Muse, Instinct, Grok Bot e Dots, e sua amostra de painel de cartões YipitData exclui a Amazon. Os números do Stripe Link vêm da publicação pessoal no X do economista-chefe Ernie Tedeschi sem valores absolutos em dólares. O aumento de 2,5x nas visitas e a parcela de 8,8% de referências de IA da Similarweb refletem jornadas de desktop nos EUA em finanças, viagens e beleza de julho a dezembro de 2025.
+
 ---
 
 ## Perguntas frequentes
@@ -106,11 +126,25 @@ Por strings de User-Agent, padrões de solicitação (sem renderização, requis
 **O que é uma boa taxa de retenção de agentes?**
 Mais de 40% em 30 dias indica confiança saudável. Abaixo de 20% sugere problemas de qualidade de dados ou confiabilidade de endpoint que precisam ser investigados.
 
+**Qual é uma taxa realista de conclusão de checkout como convidado para agentes de IA no final de 2026?**
+Nos testes de varejo B2A da a16z de 23 de novembro de 2026 (11.307 execuções), os agentes chegaram ao final do checkout em 81% das execuções em sites com checkout como convidado, enquanto todas as execuções em sites com barreira de login pararam antes do fim.
+
+**Os consumidores repetem compras por meio de agentes de IA?**
+Sim. De acordo com a atualização do economista-chefe da Stripe, Ernie Tedeschi, em 20 de novembro de 2026, 56% dos compradores da Link Agent Wallet fizeram compras repetidas.
+
+**Por que a maioria das visitas influenciadas pelo ChatGPT aparece como Search ou Direct na análise?**
+O estudo da Similarweb de novembro de 2026 descobriu que os usuários que receberam uma recomendação de marca no ChatGPT tiveram 2,5x mais probabilidade de visitar essa marca em sete dias, mas apenas 8,8% chegaram por referência de IA — 55,9% chegaram via Busca e 19,9% via Acesso Direto porque os usuários frequentemente abrem uma nova aba ou pesquisam o nome da marca depois.
+
 ## Guias relacionados
 
 * [Protocolos de Agente AI](/pt/docs/protocols/)
 * [Detectar e verificar visitas de agentes de IA (Open Source)](/pt/docs/open-source-identity-and-agent-traffic/)
 * [Agent Security: Acesso e identidade](/pt/docs/agent-security-agent-access-and-identity/)
+* [AEO para viagens e reservas](/pt/docs/aeo-travel-booking/)
+* [Arquitetura de comércio agêntico](/pt/docs/agentic-commerce/)
+* [Pagamentos de agentes x402](/pt/docs/x402-agent-payments/)
+* [Paid vs Cited no ChatGPT](/pt/docs/paid-vs-cited-in-chatgpt/)
+* [Atribuição de referências de IA e SEO](/pt/docs/ai-referral-attribution-seo/)
 
 ## Referências primárias
 

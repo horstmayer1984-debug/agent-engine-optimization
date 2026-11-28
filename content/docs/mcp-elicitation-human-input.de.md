@@ -1,9 +1,11 @@
 ---
 title: "Einholen von MCP: menschlicher Input für Arbeitsabläufe."
 date: 2026-05-23
+lastmod: 2026-11-28
 weight: 134
 category: "Architecture"
 description: "Mit MCP Elicitation können Server über den Client strukturierte Eingaben vom Benutzer anfordern. Erfahren Sie, wann es hilft, worum Sie nicht bitten sollten und wie."
+metaDescription: "MCP Elicitation ist GA in Claude und Claude Code (Nov. 2026). Wie elicitation/create funktioniert, mit Tasks zusammenspielt und was Sie vermeiden sollten."
 summary: "Ein praktischer Leitfaden zum Erhalten von MCP, strukturierter Benutzereingabe, Annahme-/Ablehnungs-/Abbruchabläufen, Human-in-the-Loop-Design und AEO-Workflow-Auswirkungen."
 keywords:
   - "MCP-Erhebung"
@@ -86,6 +88,24 @@ Die MCP-Spezifikation besagt, dass Server get nicht zum Anfordern vertraulicher 
 
 Das Muster ist einfach: provozieren Sie unempfindliche, nicht geheime Vorlieben und Entscheidungen.
 
+## Verfügbarkeit in Clients (Nov. 2026)
+
+Seit November 2026 ist MCP Elicitation in Claude und Claude Code allgemein verfügbar (GA), sodass Server `elicitation/create`-Abfragen direkt in laufenden Nutzersitzungen auslösen können.
+
+### Core-Spezifikation vs. Extensions
+
+Elicitation gehört zur Kern-Spezifikation von MCP und ist kein optionales Experiment, während Fähigkeiten wie Tasks und Skills in der MCP-Extensions-Schicht angesiedelt sind. Weiteren Protokollkontext bieten [Open-Source-Agent-Schnittstellen](/de/docs/open-source-agent-interfaces/), [UCP vs. ACP vs. MCP](/de/docs/ucp-vs-acp-vs-mcp/) und [WebMCP für agentenbereite Websites](/de/docs/webmcp-agent-ready-websites/).
+
+### Wie Elicitation mit Tasks zusammenspielt
+
+Wenn ein langlaufender MCP Task im Status `input_required` pausiert, kann der Server eine `elicitation/create`-Anfrage senden, um den fehlenden Parameter vom Nutzer einzuholen, bevor die Ausführung fortgesetzt wird. So bleiben asynchrone Workflows nachvollziehbar, ohne dass das Modell raten muss.
+
+### Was Website-Betreiber jetzt tun sollten
+
+- [ ] **Nicht-sensible Elicitation-Schemas definieren:** Stellen Sie flache, primitive Felder (Daten, SKUs, Versandpräferenzen) bereit, damit Clients wie Claude sie sauber validieren können.
+- [ ] **Geheimnisse über OAuth statt Elicitation abwickeln:** Leiten Sie Zugangsdaten, Zahlungskarten und Tokens über dedizierte Autorisierungs-Flows statt über `elicitation/create`.
+- [ ] **`input_required`-Zustände mit klaren Labels versehen:** Wenn ein asynchroner Task auf menschliche Eingabe wartet, liefern Sie prägnante Hinweise und eindeutige Akzeptieren-/Ablehnen-/Abbrechen-Optionen.
+
 ## AEO-AuswirkungenFür agentenlesbare Unternehmen ist die Erreichbarkeit wichtig, da nicht alle Aktionen vollständig autonom sein können. Manchmal ist das beste Benutzererlebnis eine klare Pause:
 
 „Ich kann weitermachen, aber ich brauche eine genehmigte Option.“
@@ -129,6 +149,14 @@ Nein. Zahlungsdaten und andere Geheimnisse müssen durch Autorisierung oder sich
 ### Warum ist das für Websitebesitzer wichtig?
 
 Agentenbereite Arbeitsabläufe benötigen klare Momente, in denen Agenten Menschen nach fehlenden Optionen fragen können, anstatt zu raten. Durch die Erhebung erhält dieses Muster eine Standardform.
+
+### Ist MCP Elicitation in Claude allgemein verfügbar?
+
+Ja. Seit November 2026 ist MCP Elicitation sowohl in Claude als auch in Claude Code allgemein verfügbar (GA), sodass Server strukturierte Benutzereingaben über `elicitation/create` anfordern können.
+
+### Wie hängt MCP Elicitation mit MCP Tasks und input_required zusammen?
+
+Elicitation ist Teil der MCP-Kernspezifikation, während Tasks eine MCP-Erweiterung für langlaufende Operationen ist. Wenn ein Task in den Status `input_required` wechselt, kann der Server per `elicitation/create` die fehlende Eingabe vom Nutzer anfordern und anschließend fortfahren.
 
 ## Fazit
 
