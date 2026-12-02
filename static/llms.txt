@@ -158,6 +158,7 @@ Spanish-language documentation is available at https://agent-engine-optimization
 - [The B2A Economy and ChatGPT Wallet: How Autonomous Agents Are Redefining Commerce in Late 2026](https://agent-engine-optimization.com/docs/b2a-economy-chatgpt-wallet-agentic-commerce/)
 - [Paid vs. Cited in ChatGPT: Ads, Organic & Attribution](https://agent-engine-optimization.com/docs/paid-vs-cited-in-chatgpt/)
 - [Product Structured Data for AI Shopping Agents](https://agent-engine-optimization.com/docs/product-structured-data-ai-shopping/)
+- [OpenAEO and the December 2026 AEO Agent-Skill Wave](https://agent-engine-optimization.com/docs/openaeo-agent-skills-ecosystem/)
 
 ## Industry, country, and audience guides
 
@@ -204,4 +205,4 @@ Spanish-language documentation is available at https://agent-engine-optimization
 
 ## Last updated
 
-2026-11-28
+2026-12-02
