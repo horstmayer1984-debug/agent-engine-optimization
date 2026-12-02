@@ -26,7 +26,7 @@ El SEO sigue siendo la base sobre la que se basan todas las demás capas de opti
 
 ## GEO: optimización para citas de IA
 
-La optimización generativa del motor tiene como objetivo la visibilidad dentro de las respuestas generadas por IA. La audiencia es el sistema de inteligencia artificial que genera respuestas. La métrica de éxito es la frecuencia de citas.
+[Generative Engine Optimization (GEO)](/es/docs/generative-engine-optimization/) tiene como objetivo la visibilidad dentro de las respuestas generadas por IA. La audiencia es el sistema de inteligencia artificial que genera respuestas. La métrica de éxito es la frecuencia de citas.
 
 Cuando alguien hace una pregunta a ChatGPT, Claude o Perplexity, el sistema recupera información de múltiples fuentes y sintetiza una respuesta. GEO garantiza que su contenido esté entre las fuentes recuperadas y citadas.
 

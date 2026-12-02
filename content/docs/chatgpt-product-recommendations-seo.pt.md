@@ -109,7 +109,7 @@ O [guia de comércio do agente](/pt/docs/agentic-commerce/) aborda o que acontec
 
 ## Feeds de comerciantes e dados estruturados
 
-OpenAI menciona metadados estruturados de fornecedores e comerciantes. Os dados estruturados de produtos do Google e os feeds do Merchant Center continuam importantes porque vários sistemas de IA dependem de índices de pesquisa e comércio.
+OpenAI menciona metadados estruturados de fornecedores e comerciantes. Os dados estruturados de produtos do Google e os feeds do Merchant Center continuam importantes porque vários sistemas de IA dependem de índices de pesquisa e comércio. Veja [dados estruturados de produto para agentes de compras com IA](/pt/docs/product-structured-data-ai-shopping/).
 
 Para lojas, use ambos quando possível:
 

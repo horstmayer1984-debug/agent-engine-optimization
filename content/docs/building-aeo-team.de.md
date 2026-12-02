@@ -22,7 +22,7 @@ Die Agent Engine-Optimierung erfordert Fähigkeiten, die in einer einzelnen trad
 
 Fähigkeiten: Strukturierte Inhalte erstellen, Schema-Markup implementieren, Entitätszuordnung, Antworten zuerst schreiben, FAQs optimieren, KI-Zitatüberwachung.
 
-Dies ist die Domäne der Leseschicht. Menschen mit Erfahrung in SEO, Content-Strategie oder technischem Schreiben passen sich schneller an.
+Dies ist die Domäne der Leseschicht. Menschen mit Erfahrung in SEO, Content-Strategie oder technischem Schreiben passen sich schneller an. Siehe [AEO-Content-Strategie](/de/docs/aeo-content-strategy/).
 
 ### 2. Protokoll- und API-Engineering
 

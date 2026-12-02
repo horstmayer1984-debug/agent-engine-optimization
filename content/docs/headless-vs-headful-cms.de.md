@@ -80,7 +80,7 @@ Headless CMS SEO scheitert meist an einer fehlenden Implementierung:
 - Sitemaps wurden nicht generiert
 - unvollständige Bildfelder
 
-Verwenden Sie [Headless SEO](/de/docs/headless-seo/) und [Bild-SEO in einem Headless CMS](/de/docs/image-seo-headless-cms/), wenn die Website entkoppelt ist.## AEO-Auswirkungen
+Verwenden Sie [Headless SEO](/de/docs/headless-seo/), [Auswirkungen von Headless CMS auf SEO](/de/docs/headless-cms-impact-on-seo/) und [Bild-SEO in einem Headless CMS](/de/docs/image-seo-headless-cms/), wenn die Website entkoppelt ist.## AEO-Auswirkungen
 
 Für [Agent Engine Optimization](/de/docs/what-is-aeo/) können Hybrid- und Headless-Systeme die Bereitstellung von Inhalten als strukturierte Daten erleichtern. Aber Headful-Systeme funktionieren immer noch, wenn sie solide öffentliche Seiten produzieren.
 

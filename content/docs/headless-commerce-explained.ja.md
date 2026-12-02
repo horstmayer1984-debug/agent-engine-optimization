@@ -1,6 +1,6 @@
 ---
 title: "ヘッドレス取引の説明: メリット、リスク、SEO。"
-metaTitle: "ヘッドレス取引: メリット、リスク、SEO。"
+metaTitle: "ヘッドレスコマースとは？メリット・リスク・SEO"
 date: 2026-05-13
 weight: 123
 category: "Guide"

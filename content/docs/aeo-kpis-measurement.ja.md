@@ -1,12 +1,12 @@
 ---
 title: "AEO KPI：Agent Engine Optimizationの測定方法"
-metaTitle: "AEOのKPIと測定指標：Agent Engine Optimizationの評価方法"
+metaTitle: "AEOのKPIと指標：成果の測り方"
 date: 2026-11-25
 lastmod: 2026-11-28
 weight: 54
 category: "Guide"
 description: "トラフィックや直帰率を超えて、AI の予約、エージェントの使用状況、コンバージョン、精度、維持率を測定する 5 つの AEO KPI。"
-metaDescription: "AI引用、エージェント利用、コンバージョンを追跡。2026年11月のa16z（ゲストチェックアウト81%）とStripe Link（リピート購入56%）のベンチマークを収録。"
+metaDescription: "トラフィックを超える5つのAEO KPI：AI引用、エージェント利用、コンバージョン、精度、維持率。2026年11月のa16zとStripe Linkのベンチマーク付き。"
 summary: "従来の Web 分析では AEO のパフォーマンスを捕捉できません。これら 5 つの KPI は、AI 予約率、エージェントの使用率、エージェント主導のコンバージョン、フィードバック ループの精度、エージェントの維持率を測定します。"
 keywords:
   - "AEO KPI"

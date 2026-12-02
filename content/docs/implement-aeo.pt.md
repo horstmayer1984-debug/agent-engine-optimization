@@ -128,7 +128,7 @@ Marcadores confiáveis úteis:
 - condições de devolução, cancelamento ou reembolso
 - prova de verificação, proveniência ou certificação, quando aplicável
 
-Esses sinais ajudam um agente a julgar se uma fonte é confiável o suficiente para citar, recomendar ou negociar. A comparação [AEO, SEO e GEO](/pt/docs/aeo-vs-seo-vs-geo/) explica como a confiança difere entre essas camadas.
+Esses sinais ajudam um agente a julgar se uma fonte é confiável o suficiente para citar, recomendar ou negociar. A comparação [AEO, SEO e GEO](/pt/docs/aeo-vs-seo-vs-geo/) explica como a confiança difere entre essas camadas. Veja [Generative Engine Optimization (GEO)](/pt/docs/generative-engine-optimization/).
 
 ##Etapa 8: teste como um agente, não como um profissional de marketing
 

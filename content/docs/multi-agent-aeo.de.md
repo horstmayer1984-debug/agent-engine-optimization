@@ -74,7 +74,7 @@ Fragen Sie beim Bewerten einer Seite, eines Flusses oder eines Endpunkts Folgend
 
 **Kann ein Dritter das Ergebnis später überprüfen?** Es muss ein beobachtbares Ergebnis vorliegen.
 
-Diese Fragen zeigen, wo gewöhnliches UX zu kurz kommt. Im [AEO-Implementierungsleitfaden] (/docs/implement-aeo/) werden die technischen Schritte zur Behebung dieses Problems erläutert.
+Diese Fragen zeigen, wo gewöhnliches UX zu kurz kommt. Im [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/) werden die technischen Schritte zur Behebung dieses Problems erläutert.
 
 ## Technische Auswirkungen für Websitebesitzer
 

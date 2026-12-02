@@ -1,12 +1,12 @@
 ---
 title: "AEO-KPIs: So messen Sie Agent Engine Optimization"
-metaTitle: "AEO-KPIs und Metriken: Agent Engine Optimization richtig messen"
+metaTitle: "AEO-KPIs und Metriken: So messen Sie AEO-Erfolg"
 date: 2026-11-25
 lastmod: 2026-11-28
 weight: 54
 category: "Guide"
 description: "Fünf AEO-KPIs, die KI-Termine, Agentennutzung, Konvertierungen, Genauigkeit und Bindung über Traffic und Absprungrate hinaus messen."
-metaDescription: "Verfolgen Sie KI-Zitate, Agent-Nutzung und Conversions. Inklusive Nov.-2026-Benchmarks von a16z (81 % Gast-Checkout) und Stripe Link (56 % Wiederkäufer)."
+metaDescription: "Fünf AEO-KPIs jenseits von Traffic: KI-Zitate, Agentennutzung, Conversions, Genauigkeit und Bindung. Mit Benchmarks von a16z und Stripe Link (Nov. 2026)."
 summary: "Herkömmliche Webanalysen erfassen die AEO-Leistung nicht. Diese fünf KPIs messen die KI-Terminrate, die Agentennutzung, die von Agenten gesteuerten Konvertierungen, die Genauigkeit der Feedbackschleife und die Agentenbindung."
 keywords:
   - "AEO-KPI"

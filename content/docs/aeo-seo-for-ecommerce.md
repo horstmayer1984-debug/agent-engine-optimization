@@ -48,7 +48,7 @@ Read the existing [AEO ecommerce use cases](/docs/aeo-use-cases-ecommerce/) page
 | Attribution | Track campaigns | Track AI referrals and agent-origin carts |
 | Checkout | Convert visitors | Support stable handoff or agentic cart flows |
 
-Google's [product structured data documentation](https://developers.google.com/search/docs/appearance/structured-data/product) is a useful baseline for the product layer.
+Google's [product structured data documentation](https://developers.google.com/search/docs/appearance/structured-data/product) is a useful baseline for the product layer. See [product structured data for AI shopping agents](/docs/product-structured-data-ai-shopping/).
 
 ## Product page checklist
 

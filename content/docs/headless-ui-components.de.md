@@ -1,10 +1,11 @@
 ---
 title: "Headless UI-Komponenten: Bedeutung."
-metaTitle: "Headless UI-Komponenten: Vorteile."
+metaTitle: "Was ist Headless UI? Bedeutung, Komponenten, Einsatz"
 date: 2026-05-13
 weight: 125
 category: "Guide"
 description: "Verstehen Sie Headless-UI-Komponenten, wie sie sich von gestalteten Bibliotheken unterscheiden und wann sie React-Anwendungen unterstützen."
+metaDescription: "Headless UI erklärt: Komponenten liefern Zustand, Tastaturbedienung, Fokus und ARIA, das Styling bleibt bei Ihnen. Wann sie sich lohnen und wann nicht."
 summary: "Ein praktischer Leitfaden zu Headless-UI-Komponenten, Barrierefreiheit, Designsystemen, React-Anwendungsfällen, SEO-Überlegungen und wann eine gestaltete Bibliothek einfacher ist."
 keywords:
   - "Headless-UI-Komponenten"

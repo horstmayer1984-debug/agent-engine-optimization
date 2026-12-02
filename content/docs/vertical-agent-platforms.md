@@ -44,7 +44,7 @@ Financial and insurance platforms operate under strict regulatory constraints. T
 
 Platforms automate claims processing, underwriting evaluation, policy servicing, and regulatory reporting. Each agent operates within defined compliance boundaries. Audit trails are generated automatically.
 
-Revenue combines per-policy or per-claim fees with subscription pricing. The compliance encoding itself becomes the moat because rebuilding it from scratch requires deep regulatory expertise.
+Revenue combines per-policy or per-claim fees with subscription pricing. The compliance encoding itself becomes the moat because rebuilding it from scratch requires deep regulatory expertise. See [best AEO tools for insurance companies](/docs/best-aeo-tools-insurance/).
 
 ## Marketing: campaign automation platforms
 
@@ -56,7 +56,7 @@ The [AEO content strategy article](/docs/aeo-content-strategy/) explains how mar
 
 ## Travel: intent-based booking agents
 
-Travel platforms orchestrate multi-leg journey planning, dynamic pricing, availability checking, booking execution, and incident handling through coordinated agent systems.
+Travel platforms orchestrate multi-leg journey planning, dynamic pricing, availability checking, booking execution, and incident handling through coordinated agent systems. See [AEO for travel and booking](/docs/aeo-travel-booking/).
 
 The complexity of travel (multiple suppliers, dynamic pricing, real-time availability, multi-currency, cancellation policies) makes it a natural fit for multi-agent orchestration. Each supplier interaction can be handled by a specialized agent while a coordinator manages the overall itinerary.
 

@@ -74,7 +74,7 @@ Ao avaliar uma página, fluxo ou endpoint, pergunte:
 
 **Um terceiro agente pode verificar o resultado mais tarde?** Deve haver um resultado observável.
 
-Essas questões revelam onde a UX comum fica aquém. O [guia de implementação AEO] (/docs/implement-aeo/) explica as etapas técnicas para resolver esse problema.
+Essas questões revelam onde a UX comum fica aquém. O [guia de implementação de AEO](/pt/docs/implement-aeo/) explica as etapas técnicas para resolver esse problema.
 
 ## Implicações técnicas para proprietários de sites
 

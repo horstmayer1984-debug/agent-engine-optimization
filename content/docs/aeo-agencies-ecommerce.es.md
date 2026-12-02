@@ -32,7 +32,7 @@ Qué hacen: reestructuración de contenido para extracción de IA, implementaci�
 
 Coste: normalmente entre 2.000 y 8.000 euros al mes.
 
-Aquí es donde operarán la mayoría de las agencias en abril de 2026. El trabajo es útil y produce resultados mensurables (tasas de citas de IA, tráfico de referencias) en un plazo de 4 a 8 semanas. La mayoría de las marcas de comercio electrónico deberían comenzar aquí.
+Aquí es donde operarán la mayoría de las agencias en abril de 2026. El trabajo es útil y produce resultados mensurables (tasas de citas de IA, tráfico de referencias) en un plazo de 4 a 8 semanas. La mayoría de las marcas de comercio electrónico deberían comenzar aquí. Véase [estrategia AEO para ecommerce, marcas DTC y empresas](/es/docs/aeo-strategy-ecommerce-dtc-enterprise/).
 
 Plataformas como [HubSpot AEO y Webflow AEO](/es/docs/hubspot-webflow-aeo-launch/) están comenzando a automatizar partes de este nivel, lo que ejercerá presión sobre las agencias que ofrecen solo servicios de capa de lectura.
 
@@ -42,7 +42,7 @@ Lo que agregan: arquitectura de datos estructurados en todo el catálogo de prod
 
 Coste: normalmente entre 5.000 y 15.000 euros al mes.
 
-Menos agencias operan a este nivel. El trabajo requiere personal técnico que entienda el diseño de API, no solo la estrategia de contenido. Busque agencias con capacidad de ingeniería, no solo equipos de marketing.
+Menos agencias operan a este nivel. El trabajo requiere personal técnico que entienda el diseño de API, no solo la [estrategia de contenido AEO](/es/docs/aeo-content-strategy/). Busque agencias con capacidad de ingeniería, no solo equipos de marketing.
 
 ### Nivel 3: implementación completa de la capa de ejecución
 

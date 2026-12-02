@@ -112,6 +112,7 @@ A marcação de esquema e a reestruturação de conteúdo baseada em respostas g
 
 ## Guias relacionados
 
+* [estratégia de AEO para e-commerce, marcas DTC e empresas](/pt/docs/aeo-strategy-ecommerce-dtc-enterprise/)
 * [arquitetura de negociação do agente](/pt/docs/agentic-commerce/)
 * [protocolos de pagamento do agente](/pt/docs/agent-payment-protocols-compared/)
 * [camada de execução](/pt/docs/execution-layer/)

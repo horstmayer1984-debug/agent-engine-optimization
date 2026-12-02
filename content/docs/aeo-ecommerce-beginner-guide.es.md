@@ -117,6 +117,7 @@ El marcado de esquemas y la reestructuración de contenido basada en la respuest
 
 ## Guías relacionadas
 
+* [estrategia AEO para ecommerce, marcas DTC y empresas](/es/docs/aeo-strategy-ecommerce-dtc-enterprise/)
 * [arquitectura de comercio agente](/es/docs/agentic-commerce/)
 * [protocolos de pago del agente](/es/docs/agent-payment-protocols-compared/)
 * [la capa de ejecución](/es/docs/execution-layer/)

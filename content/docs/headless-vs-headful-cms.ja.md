@@ -80,7 +80,7 @@ Headful CMS SEO は通常、コンテンツの品質、プラグインの過負�
 - サイトマップが生成されない
 - 不完全な画像フィールド
 
-サイトが分離されている場合は、[ヘッドレス SEO](/ja/docs/headless-seo/) と [ヘッドレス CMS のイメージ SEO](/ja/docs/image-seo-headless-cms/) を使用してください。## AEO への影響
+サイトが分離されている場合は、[ヘッドレス SEO](/ja/docs/headless-seo/) と [ヘッドレス CMS のイメージ SEO](/ja/docs/image-seo-headless-cms/) を使用してください。[ヘッドレスCMSのSEOへの影響](/ja/docs/headless-cms-impact-on-seo/)も参照してください。## AEO への影響
 
 [エージェント エンジンの最適化](/ja/docs/what-is-aeo/) の場合、ハイブリッドおよびヘッドレス システムにより、コンテンツを構造化データとして公開しやすくなります。しかし、ヘッドフル システムは、しっかりとした公開ページを作成する場合には依然として機能します。
 

@@ -28,7 +28,7 @@ El SEO sin cabeza es más amplio que el SEO CMS sin cabeza. Puede incluir:
 - portales de documentación
 - Capas de contenido legibles por IA
 
-Para obtener orientación más detallada sobre CMS, lea [SEO de CMS sin cabeza](/es/docs/headless-cms-seo/). Para el comercio, lea [Explicación del comercio sin cabeza](/es/docs/headless-commerce-explained/).
+Para obtener orientación más detallada sobre CMS, lea [SEO de CMS sin cabeza](/es/docs/headless-cms-seo/). Véase [impacto del headless CMS en el SEO](/es/docs/headless-cms-impact-on-seo/). Para el comercio, lea [Explicación del comercio sin cabeza](/es/docs/headless-commerce-explained/).
 
 ## Prioridades de SEO sin cabeza
 

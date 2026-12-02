@@ -21,7 +21,7 @@ By late 2026, the discussion around Agent Engine Optimization (AEO) and Agentic 
 
 ## What is Agentic SEO and how does it differ from GEO?
 
-Agentic SEO is the practice of optimizing digital assets, technical architectures, and structured content so autonomous AI agents can discover, comprehend, trust, and execute actions on behalf of human users. While Generative Engine Optimization (GEO) focuses on getting cited in informational AI answers, Agentic SEO enables machine agents to carry out multi-step workflows like comparative evaluation, cart additions, and automated procurement.
+Agentic SEO is the practice of optimizing digital assets, technical architectures, and structured content so autonomous AI agents can discover, comprehend, trust, and execute actions on behalf of human users. While [Generative Engine Optimization (GEO)](/docs/generative-engine-optimization/) focuses on getting cited in informational AI answers, Agentic SEO enables machine agents to carry out multi-step workflows like comparative evaluation, cart additions, and automated procurement.
 
 The evolution from classic search to autonomous agency spans three distinct operational paradigms:
 
