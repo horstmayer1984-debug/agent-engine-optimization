@@ -110,7 +110,7 @@ The [agentic commerce guide](/docs/agentic-commerce/) covers what happens after 
 
 ## Merchant feeds and structured data
 
-OpenAI mentions structured metadata from providers and merchants. Google product structured data and Merchant Center feeds remain important because multiple AI systems rely on search and commerce indexes.
+OpenAI mentions structured metadata from providers and merchants. Google product structured data and Merchant Center feeds remain important because multiple AI systems rely on search and commerce indexes. See [product structured data for AI shopping agents](/docs/product-structured-data-ai-shopping/).
 
 For stores, use both when possible:
 

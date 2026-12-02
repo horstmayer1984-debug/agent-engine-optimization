@@ -1,10 +1,11 @@
 ---
 title: "Como a otimização do Agent Engine funciona na prática?"
-metaTitle: "Um guia passo a passo de otimização do mecanismo do agente."
+metaTitle: "AEO passo a passo: guia prático 2026"
 date: 2026-04-12
 weight: 50
 category: "Guide"
 description: "O manual prático AEO mais detalhado para 2026. Cinco fases, desde a reestruturação do conteúdo até os ciclos de feedback, com metodologia."
+metaDescription: "O manual prático de AEO mais detalhado para 2026: cinco fases, da reestruturação do conteúdo aos ciclos de feedback, com metodologia de testes."
 summary: "Na prática, AEO significa reestruturar o conteúdo para extração automática, expor pontos finais de ação, criar ciclos de feedback do agente e testar com tráfego de agente simulado. Este guia cobre todas as cinco fases."
 keywords:
   - "como funciona o AEO"

@@ -28,7 +28,7 @@ Os sistemas de IA extraem desproporcionalmente do bloco de conteúdo inicial. Se
 
 ## 3. Expanda a marcação de esquema além do básico
 
-A maioria das lojas implementa um esquema de Produto Principal e para. Amplie-o com AggregateRating, marcação de avaliação individual com prós e contras estruturados, oferta com disponibilidade explícita e datas de validade de preço e página de perguntas frequentes para qualquer conteúdo de perguntas e respostas.
+A maioria das lojas implementa um esquema de Produto Principal e para. Amplie-o com AggregateRating, marcação de avaliação individual com prós e contras estruturados, oferta com disponibilidade explícita e datas de validade de preço e página de perguntas frequentes para qualquer conteúdo de perguntas e respostas. Veja [dados estruturados de produto para agentes de compras com IA](/pt/docs/product-structured-data-ai-shopping/).
 
 Quanto mais granular for o seu esboço, mais confiantes os sistemas de IA serão capazes de citar afirmações específicas sobre seus produtos.
 
@@ -98,7 +98,7 @@ Uma auditoria mensal leva menos de duas horas e revela problemas antes que se to
 ---## Perguntas frequentes
 
 **Quais ferramentas ajudam a implementar essas dicas de AEO?**
-Ferramenta de teste de dados estruturados do Google para validação de esquema, Ahrefs ou Semrush para análise de lacunas de conteúdo e rastreadores de visibilidade de IA emergentes para monitoramento de citações. O mercado de ferramentas está amadurecendo rapidamente.
+Ferramenta de teste de dados estruturados do Google para validação de esquema, Ahrefs ou Semrush para análise de lacunas de conteúdo e rastreadores de visibilidade de IA emergentes como [Adobe Brand Visibility](/pt/docs/adobe-brand-visibility-ai-search/) para monitoramento de citações. O mercado de ferramentas está amadurecendo rapidamente.
 
 **Com que rapidez as dicas AEO produzem resultados?**
 A marcação de esquema e a reestruturação do conteúdo de primeira resposta normalmente mostram as primeiras citações de IA dentro de 4 a 6 semanas. O desenvolvimento de autoridade abrangente no tópico leva mais tempo.

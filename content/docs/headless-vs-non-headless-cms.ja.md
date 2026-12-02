@@ -53,7 +53,7 @@ keywords:
 - 内部リンク
 - サイトマップ
 
-選択または移行する前に、[ヘッドレス CMS SEO チェックリスト](/ja/docs/headless-cms-seo/) を使用してください。
+選択または移行する前に、[ヘッドレス CMS SEO チェックリスト](/ja/docs/headless-cms-seo/) を使用してください。[ヘッドレスCMSのSEOへの影響](/ja/docs/headless-cms-impact-on-seo/)も参照してください。
 
 ##AI 最適化の比較
 

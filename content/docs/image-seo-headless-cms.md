@@ -15,7 +15,7 @@ keywords:
 
 # Image SEO in a Headless CMS
 
-Image SEO in a headless CMS depends on asset modeling and frontend rendering. The CMS should store alt text, captions, credits, focal points, dimensions, and usage context. The frontend should render descriptive filenames, responsive images, lazy loading where appropriate, stable URLs, and crawlable image references.
+Image SEO in a headless CMS depends on asset modeling and frontend rendering. The CMS should store alt text, captions, credits, focal points, dimensions, and usage context. The frontend should render descriptive filenames, responsive images, lazy loading where appropriate, stable URLs, and crawlable image references. See [headless CMS impact on SEO](/docs/headless-cms-impact-on-seo/).
 
 ## Why image SEO breaks in headless projects
 

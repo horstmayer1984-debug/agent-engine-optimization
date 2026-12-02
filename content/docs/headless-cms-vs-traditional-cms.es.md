@@ -1,12 +1,13 @@
 ---
 title: "CMS sin cabeza frente a CMS tradicional: ¿cuál es mejor?"
-metaTitle: "CMS vs. Headless CMS vs. CMS tradicional para SEO e IA"
+metaTitle: "Headless CMS vs CMS tradicional: diferencias, SEO e IA"
 date: 2026-11-25
 weight: 122
 category: "Guide"
 aliases:
   - /es/docs/cms-vs-headless-cms/
 description: "Compare CMS sin cabeza y plataformas CMS tradicionales en cuanto a SEO, edición, costo, rendimiento, seguridad y preparación para agentes de IA."
+metaDescription: "Compara headless CMS y CMS tradicional en SEO, edición, rendimiento, seguridad y preparación para agentes de IA. Cuándo elegir cada uno."
 summary: "Una comparación práctica entre la arquitectura de CMS headless y la de CMS tradicional, con riesgos de SEO, compensaciones editoriales, costos y criterios de decisión."
 keywords:
   - CMS sin cabeza versus CMS tradicional

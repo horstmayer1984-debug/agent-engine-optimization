@@ -14,7 +14,7 @@ keywords:
 ---
 # Bild-SEO in einem Headless-CMS
 
-Bild-SEO in einem Headless-CMS hängt von der Asset-Modellierung und dem Front-End-Rendering ab. Das CMS sollte Alternativtext, Untertitel, Credits, Schwerpunkte, Dimensionen und Nutzungskontext speichern. Die Benutzeroberfläche sollte beschreibende Dateinamen, reaktionsfähige Bilder, ggf. Lazy Loading, stabile URLs und crawlbare Bildverweise anzeigen.
+Bild-SEO in einem Headless-CMS hängt von der Asset-Modellierung und dem Front-End-Rendering ab. Das CMS sollte Alternativtext, Untertitel, Credits, Schwerpunkte, Dimensionen und Nutzungskontext speichern. Die Benutzeroberfläche sollte beschreibende Dateinamen, reaktionsfähige Bilder, ggf. Lazy Loading, stabile URLs und crawlbare Bildverweise anzeigen. Siehe [Auswirkungen von Headless CMS auf SEO](/de/docs/headless-cms-impact-on-seo/).
 
 ## Warum Bild-SEO in Headless-Projekten scheitert
 

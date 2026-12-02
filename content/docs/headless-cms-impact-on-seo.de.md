@@ -1,9 +1,11 @@
 ---
 title: "Auswirkungen von Headless CMS auf SEO: Vorteile, Risiken."
+metaTitle: "Headless CMS und SEO: Auswirkungen, Risiken, Lösungen"
 date: 2026-05-23
 weight: 139
 category: "Guide"
 description: "Erfahren Sie, wie sich ein Headless-CMS auf die Suchmaschinenoptimierung auswirkt, wo es das Ranking verbessern kann, welche technischen Risiken die Sichtbarkeit beeinträchtigen und wie man ohne ein CMS startet."
+metaDescription: "Wie ein Headless CMS SEO beeinflusst: wo Rankings profitieren, welche technischen Risiken Sichtbarkeit kosten und wie der Launch ohne Traffic-Verlust gelingt."
 summary: "Ein praktischer Leitfaden zu den SEO-Auswirkungen der Headless-CMS-Architektur, der Rendering, Metadaten, interne Verlinkung, Bilder, Leistung und KI-Suchbereitschaft abdeckt."
 keywords:
   - "Einfluss von Headless CMS auf SEO"

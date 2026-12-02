@@ -28,7 +28,7 @@ Los sistemas de inteligencia artificial extraen de manera desproporcionada del b
 
 ## 3. Ampliar el marcado de esquema más allá de lo básico
 
-La mayoría de las tiendas implementan un esquema de Producto básico y se detienen. Amplíelo con AggregateRating, marcado de revisión individual con pros y contras estructurados, oferta con disponibilidad explícita y fechas de validez de precio, y página de preguntas frecuentes para cualquier contenido de preguntas y respuestas.
+La mayoría de las tiendas implementan un esquema de Producto básico y se detienen. Amplíelo con AggregateRating, marcado de revisión individual con pros y contras estructurados, oferta con disponibilidad explícita y fechas de validez de precio, y página de preguntas frecuentes para cualquier contenido de preguntas y respuestas. Véase [datos estructurados de producto para agentes de compra con IA](/es/docs/product-structured-data-ai-shopping/).
 
 Cuanto más granular sea su esquema, con mayor confianza los sistemas de inteligencia artificial podrán citar afirmaciones específicas sobre sus productos.
 
@@ -102,7 +102,7 @@ Una auditoría mensual dura menos de dos horas y descubre los problemas antes de
 ## Preguntas frecuentes
 
 **¿Qué herramientas ayudan a implementar estos consejos AEO?**
-Herramienta de prueba de datos estructurados de Google para validación de esquemas, Ahrefs o Semrush para análisis de brechas de contenido y rastreadores de visibilidad de IA emergentes para monitoreo de citas. El mercado de herramientas está madurando rápidamente.
+Herramienta de prueba de datos estructurados de Google para validación de esquemas, Ahrefs o Semrush para análisis de brechas de contenido y rastreadores de visibilidad de IA emergentes como [Adobe Brand Visibility](/es/docs/adobe-brand-visibility-ai-search/) para monitoreo de citas. El mercado de herramientas está madurando rápidamente.
 
 **¿Con qué rapidez producen resultados los consejos AEO?**
 El marcado de esquema y la reestructuración de contenido de respuesta primero suelen mostrar las primeras citas de IA en un plazo de 4 a 6 semanas. Desarrollar una autoridad temática integral lleva más tiempo.

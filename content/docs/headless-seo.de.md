@@ -28,7 +28,7 @@ Headless SEO ist umfassender als Headless CMS SEO. Kann Folgendes umfassen:
 - Dokumentationsportale
 - KI-lesbare Inhaltsebenen
 
-Ausführlichere Anleitungen zu CMS finden Sie unter [Headless CMS SEO](/de/docs/headless-cms-seo/). Für den Handel lesen Sie bitte [Headless Trading erklärt](/de/docs/headless-commerce-explained/).
+Ausführlichere Anleitungen zu CMS finden Sie unter [Headless CMS SEO](/de/docs/headless-cms-seo/). Siehe [Auswirkungen von Headless CMS auf SEO](/de/docs/headless-cms-impact-on-seo/). Für den Handel lesen Sie bitte [Headless Trading erklärt](/de/docs/headless-commerce-explained/).
 
 ##Headless SEO-Prioritäten
 

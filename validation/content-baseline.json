@@ -4,13 +4,13 @@
   "generated_at": "2026-11-25T21:39:24Z",
   "source_commit": "98ed01aec5fbb8275f1f2171830388040648bff3",
   "summary": {
-    "occurrences": 4536,
-    "unique_findings": 2089,
-    "files": 749,
+    "occurrences": 4532,
+    "unique_findings": 2085,
+    "files": 745,
     "by_rule": {
       "link.broken_space": {
-        "unique": 297,
-        "occurrences": 304
+        "unique": 293,
+        "occurrences": 300
       },
       "markdown.heading_after_rule": {
         "unique": 3,
@@ -17273,46 +17273,6 @@
         55
       ],
       "message": "Lone pipe where a table separator is required."
-    },
-    {
-      "path": "content/docs/multi-agent-aeo.de.md",
-      "rule": "link.broken_space",
-      "detail": "/docs/implement-aeo/",
-      "count": 1,
-      "lines": [
-        77
-      ],
-      "message": "Markdown link has whitespace between label and target."
-    },
-    {
-      "path": "content/docs/multi-agent-aeo.es.md",
-      "rule": "link.broken_space",
-      "detail": "/docs/implement-aeo/",
-      "count": 1,
-      "lines": [
-        80
-      ],
-      "message": "Markdown link has whitespace between label and target."
-    },
-    {
-      "path": "content/docs/multi-agent-aeo.ja.md",
-      "rule": "link.broken_space",
-      "detail": "/docs/implement-aeo/",
-      "count": 1,
-      "lines": [
-        77
-      ],
-      "message": "Markdown link has whitespace between label and target."
-    },
-    {
-      "path": "content/docs/multi-agent-aeo.pt.md",
-      "rule": "link.broken_space",
-      "detail": "/docs/implement-aeo/",
-      "count": 1,
-      "lines": [
-        77
-      ],
-      "message": "Markdown link has whitespace between label and target."
     },
     {
       "path": "content/docs/nlweb-website-endpoints.de.md",

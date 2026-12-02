@@ -1,10 +1,11 @@
 ---
 title: "Componentes de UI sem cabeça: Significado."
-metaTitle: "Componentes de UI sem cabeça: benefícios."
+metaTitle: "O que é Headless UI? Significado, componentes e usos"
 date: 2026-05-13
 weight: 125
 category: "Guide"
 description: "Entenda os componentes da UI headless, como eles diferem das bibliotecas estilizadas e quando ajudam os aplicativos React."
+metaDescription: "Headless UI explicado: componentes que cuidam de estado, teclado, foco e ARIA, enquanto você controla o estilo. Quando usar e quando é exagero."
 summary: "Um guia prático para componentes de UI headless, acessibilidade, sistemas de design, casos de uso do React, considerações de SEO e quando uma biblioteca estilizada é mais simples."
 keywords:
   - "componentes de interface do usuário sem cabeça"

@@ -21,7 +21,7 @@ A finales de 2026, el debate en torno a la Optimización de Motores de Agentes (
 
 ## ¿Qué es el Agentic SEO y en qué se diferencia del GEO?
 
-El Agentic SEO es la optimización de activos digitales, arquitecturas técnicas y contenidos estructurados para que los agentes autónomos de IA puedan descubrir, comprender, confiar y ejecutar acciones en un sitio web en nombre de los usuarios. Mientras que la Optimización para Motores Generativos (GEO) se centra en obtener citas en respuestas informativas de IA, el Agentic SEO permite a los agentes mecánicos completar flujos de trabajo como comparar productos, añadir artículos al carrito y gestionar compras automatizadas.
+El Agentic SEO es la optimización de activos digitales, arquitecturas técnicas y contenidos estructurados para que los agentes autónomos de IA puedan descubrir, comprender, confiar y ejecutar acciones en un sitio web en nombre de los usuarios. Mientras que [Generative Engine Optimization (GEO)](/es/docs/generative-engine-optimization/) se centra en obtener citas en respuestas informativas de IA, el Agentic SEO permite a los agentes mecánicos completar flujos de trabajo como comparar productos, añadir artículos al carrito y gestionar compras automatizadas.
 
 La evolución desde la búsqueda tradicional hacia la intermediación agéntica autónoma abarca tres etapas operativas:
 

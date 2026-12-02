@@ -127,7 +127,7 @@ Los protocolos empiezan a importar aquí. [AP2 vs x402](/es/docs/ap2-vs-x402/) e
 
 ## Nivel 4: Comercio autónomo regido por políticas
 
-En el Nivel 4, los agentes gestionan tareas de compra complejas dentro de la póliza. Es más probable que esto aparezca primero en adquisiciones B2B, suscripciones, reabastecimiento, reglas de viaje y categorías controladas que en compras emocionales de los consumidores.
+En el Nivel 4, los agentes gestionan tareas de compra complejas dentro de la póliza. Es más probable que esto aparezca primero en adquisiciones B2B, suscripciones, reabastecimiento, reglas de viaje y categorías controladas que en compras emocionales de los consumidores. Véase [AEO para viajes y reservas](/es/docs/aeo-travel-booking/).
 
 Ejemplos:
 

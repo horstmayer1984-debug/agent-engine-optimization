@@ -24,7 +24,7 @@ Use this plan when Search Console shows rising impressions for queries such as `
 
 Search Console's Performance report can show queries, pages, impressions, clicks, CTR, and average position. That makes it the right starting point for deciding what to improve.
 
-For a broader guide, read [Agent Engine Optimization Step-by-Step Guide](/docs/aeo-step-by-step-guide/) and [How to Implement AEO](/docs/implement-aeo/).
+For a broader guide, read [Agent Engine Optimization Step-by-Step Guide](/docs/aeo-step-by-step-guide/) and [AEO implementation guide](/docs/implement-aeo/).
 
 ## Day 1 to 5: Diagnose the query
 

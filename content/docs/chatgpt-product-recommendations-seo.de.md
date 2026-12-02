@@ -109,7 +109,7 @@ Der [Agent-Commerce-Leitfaden](/de/docs/agentic-commerce/) behandelt, was nach d
 
 ## Händler-Feeds und strukturierte Daten
 
-OpenAI erwähnt strukturierte Metadaten von Lieferanten und Händlern. Strukturierte Produktdaten von Google und Merchant Center-Feeds bleiben wichtig, da mehrere KI-Systeme auf Such- und Handelsindizes basieren.
+OpenAI erwähnt strukturierte Metadaten von Lieferanten und Händlern. Strukturierte Produktdaten von Google und Merchant Center-Feeds bleiben wichtig, da mehrere KI-Systeme auf Such- und Handelsindizes basieren. Siehe [strukturierte Produktdaten für KI-Shopping-Agenten](/de/docs/product-structured-data-ai-shopping/).
 
 Verwenden Sie für Geschäfte nach Möglichkeit beides:
 

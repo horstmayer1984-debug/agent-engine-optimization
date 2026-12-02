@@ -1,10 +1,11 @@
 ---
 title: "Adobe Brand Visibility: What It Means for AI Search Optimization"
-metaTitle: "Adobe Brand Visibility for AI Search"
+metaTitle: "Adobe Brand Visibility: AI Search Visibility Tool Explained"
 date: 2026-06-28
 weight: 171
 category: "Analysis"
 description: "Adobe Brand Visibility is a June 2026 enterprise signal for AI search optimization. Learn what it tracks, who needs it, and how to prepare."
+metaDescription: "Adobe Brand Visibility, announced June 17, 2026: what it tracks, how it pairs Semrush AI visibility data with Adobe content tools, and how to prepare."
 summary: "A practical analysis of Adobe Brand Visibility, Semrush prompt data, AI citation tracking, and what enterprise teams should do before buying tooling."
 keywords:
   - Adobe Brand Visibility

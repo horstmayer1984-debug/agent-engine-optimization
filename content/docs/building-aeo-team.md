@@ -24,7 +24,7 @@ Agent Engine Optimization requires skills that do not exist in a single traditio
 
 Skills: structured content creation, schema markup implementation, entity mapping, answer-first writing, FAQ optimization, AI citation monitoring.
 
-This is the read-layer domain. People with SEO, content strategy, or technical writing backgrounds adapt fastest.
+This is the read-layer domain. People with SEO, content strategy, or technical writing backgrounds adapt fastest. See [AEO content strategy](/docs/aeo-content-strategy/).
 
 ### 2. API and protocol engineering
 

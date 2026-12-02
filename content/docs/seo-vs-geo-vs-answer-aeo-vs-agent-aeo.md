@@ -27,7 +27,7 @@ SEO remains the foundation that all other optimization layers build on. Without 
 
 ## GEO: optimizing for AI citations
 
-Generative Engine Optimization targets visibility inside AI-generated responses. The audience is the AI system that generates answers. The success metric is citation frequency.
+[Generative Engine Optimization (GEO)](/docs/generative-engine-optimization/) targets visibility inside AI-generated responses. The audience is the AI system that generates answers. The success metric is citation frequency.
 
 When someone asks ChatGPT, Claude, or Perplexity a question, the system retrieves information from multiple sources and synthesizes an answer. GEO ensures your content is among the sources retrieved and cited.
 

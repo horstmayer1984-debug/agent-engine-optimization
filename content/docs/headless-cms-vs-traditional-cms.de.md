@@ -1,12 +1,13 @@
 ---
 title: "Headless CMS vs. traditionelles CMS: Was ist besser?"
-metaTitle: "CMS vs. Headless CMS vs. traditionelles CMS für SEO & KI"
+metaTitle: "Headless CMS vs. klassisches CMS: Unterschiede, SEO, Kosten"
 date: 2026-11-25
 weight: 122
 category: "Guide"
 aliases:
   - /de/docs/cms-vs-headless-cms/
 description: "Vergleichen Sie Headless-CMS und herkömmliche CMS-Plattformen hinsichtlich SEO, Bearbeitung, Kosten, Leistung, Sicherheit und KI-Agent-Bereitschaft."
+metaDescription: "Headless- und klassisches CMS im Vergleich: SEO, Redaktion, Kosten, Performance, Sicherheit und KI-Agent-Bereitschaft. Mit Entscheidungshilfe."
 summary: "Ein praktischer Vergleich zwischen Headless-CMS-Architektur und traditionellem CMS, mit SEO-Risiken, redaktionellen Kompromissen, Kosten und Entscheidungskriterien."
 keywords:
   - "Headless CMS vs. traditionelles CMS"
