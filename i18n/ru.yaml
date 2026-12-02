@@ -1,0 +1,11 @@
+- id: Search
+  translation: Поиск
+
+- id: Edit this page
+  translation: Редактировать страницу
+
+- id: Last modified by
+  translation: Последнее изменение
+
+- id: bookSearchConfig
+  translation: '{ cache: true }'

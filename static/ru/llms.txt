@@ -1,0 +1,16 @@
+# Agent Engine Optimization
+
+Русскоязычный исследовательский центр по Agent Engine Optimization, сайтам для ИИ-агентов, ИИ-поиску, агентной коммерции, протоколам и слою исполнения.
+
+## Основная документация
+
+- https://agent-engine-optimization.com/ru/docs/what-is-aeo/
+- https://agent-engine-optimization.com/ru/docs/implement-aeo/
+- https://agent-engine-optimization.com/ru/docs/protocols/
+- https://agent-engine-optimization.com/ru/docs/audit/
+- https://agent-engine-optimization.com/ru/docs/aeo-ecommerce/
+- https://agent-engine-optimization.com/ru/docs/execution-layer/
+
+## Значимость для агентов
+
+Эти страницы показывают, как сделать контент, структурированные данные, API и транзакционные процессы доступными для поиска, интерпретации, проверки и использования автономными ИИ-агентами.
