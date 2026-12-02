@@ -1,10 +1,11 @@
 ---
 title: "Estratégia AEO para comércio eletrônico, marcas e empresas DTC."
-metaTitle: "Estratégia AEO para marcas de comércio eletrônico."
+metaTitle: "Estratégia AEO para e-commerce, marcas DTC e empresas"
 date: 2026-04-19
 weight: 112
 category: "Guide"
 description: "Estratégias personalizadas de AEO para três tipos de negócios: comércio eletrônico tradicional, marcas diretas ao consumidor e organizações empresariais."
+metaDescription: "Compare estratégias de AEO para e-commerce, marcas DTC e empresas, com prioridades diferentes dentro de uma estrutura comum."
 summary: "O comércio eletrônico, o DTC e as organizações empresariais precisam de abordagens AEO diferentes. Mesma estrutura, prioridades diferentes. Aqui está a estratégia adaptada a cada um."
 keywords:
   - "estratégia de comércio eletrônico aeo"
@@ -13,7 +14,7 @@ keywords:
   - "estratégias aeo"
   - "estratégia de comércio eletrônico aeo 2026"
 ---
-A estrutura AEO é a mesma para todas as empresas: camada de leitura, camada de execução, camada de confiança. Mas a estratégia de implementação difere significativamente dependendo se você é um varejista de comércio eletrônico tradicional, uma marca direta ao consumidor ou uma organização empresarial. Cada um tem diferentes pontos de partida, diferentes limitações e diferentes dinâmicas competitivas.
+A estrutura AEO é a mesma para todas as empresas: camada de leitura, camada de execução, camada de confiança. Mas a estratégia de implementação difere significativamente dependendo se você é um varejista de comércio eletrônico tradicional, uma marca direta ao consumidor ou uma organização empresarial. Cada um tem diferentes pontos de partida, diferentes limitações e diferentes dinâmicas competitivas. Veja [guia de implementação de AEO](/pt/docs/implement-aeo/).
 
 ## Estratégia AEO para o comércio eletrônico tradicional
 

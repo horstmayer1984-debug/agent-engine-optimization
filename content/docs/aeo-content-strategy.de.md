@@ -1,10 +1,11 @@
 ---
 title: "AEO-Content-Strategie: Wie Marketingteams erstellen."
-metaTitle: "AEO-Content-Strategie für Marketingteams."
+metaTitle: "AEO-Content-Strategie für Marketingteams"
 date: 2026-03-22
 weight: 23
 category: "Guide"
 description: "AEO-Inhalte bewirken mehr als nur ein Ranking. Reduziert die Unsicherheit von KI-Agenten vor dem Handeln. So erstellen Sie Seiten mit Entitätsabdeckung."
+metaDescription: "AEO-Content mit Entitätsabdeckung, Entscheidungsvariablen, typisierten nächsten Schritten, belegten Quellen und echtem Informationsgewinn für KI-Agenten."
 summary: "Auf einer durch Agenten vermittelten Website sind Inhalte nützlich, weil sie die Unsicherheit vor dem Handeln verringern. In diesem Leitfaden wird erläutert, wie Marketingteams Seiten erstellen, die Agenten tatsächlich verwenden können."
 keywords:
   - "AEO-Content-Strategie"

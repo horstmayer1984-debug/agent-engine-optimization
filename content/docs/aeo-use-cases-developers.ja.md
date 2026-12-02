@@ -70,6 +70,7 @@ AEO は、AI コーディング エージェントが情報を正確に特定、
 
 ## 関連ガイド
 
+* [AEO実装ガイド](/ja/docs/implement-aeo/)
 * [エージェント取引アーキテクチャ](/ja/docs/agentic-commerce/)
 
 ## 主な参考文献

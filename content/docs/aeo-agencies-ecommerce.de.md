@@ -31,7 +31,7 @@ Was sie tun: Umstrukturierung von Inhalten für die KI-Extraktion, Schema-Markup
 
 Kosten: normalerweise zwischen 2.000 und 8.000 Euro pro Monat.
 
-Hier werden im April 2026 die meisten Agenturen tätig sein. Die Arbeit ist nützlich und führt innerhalb von 4-8 Wochen zu messbaren Ergebnissen (KI-Zitatraten, Empfehlungsverkehr). Die meisten E-Commerce-Marken sollten hier beginnen.
+Hier werden im April 2026 die meisten Agenturen tätig sein. Die Arbeit ist nützlich und führt innerhalb von 4-8 Wochen zu messbaren Ergebnissen (KI-Zitatraten, Empfehlungsverkehr). Die meisten E-Commerce-Marken sollten hier beginnen. Siehe [AEO-Strategie für E-Commerce, DTC-Marken und Unternehmen](/de/docs/aeo-strategy-ecommerce-dtc-enterprise/).
 
 Plattformen wie [HubSpot AEO und Webflow AEO](/de/docs/hubspot-webflow-aeo-launch/) beginnen, Teile dieser Ebene zu automatisieren, was Druck auf Agenturen ausüben wird, die nur Leseschichtdienste anbieten.
 
@@ -41,7 +41,7 @@ Was sie hinzufügen: strukturierte Datenarchitektur über den gesamten Produktka
 
 Kosten: normalerweise zwischen 5.000 und 15.000 Euro pro Monat.
 
-Auf dieser Ebene sind weniger Agenturen tätig. Für den Job sind technische Mitarbeiter erforderlich, die sich mit API-Design und nicht nur mit Inhaltsstrategien auskennen. Suchen Sie nach Agenturen mit technischen Fähigkeiten, nicht nur nach Marketingteams.
+Auf dieser Ebene sind weniger Agenturen tätig. Für den Job sind technische Mitarbeiter erforderlich, die sich mit API-Design und nicht nur mit [AEO-Content-Strategie](/de/docs/aeo-content-strategy/) auskennen. Suchen Sie nach Agenturen mit technischen Fähigkeiten, nicht nur nach Marketingteams.
 
 ### Level 3: Vollständige Implementierung der Ausführungsschicht
 

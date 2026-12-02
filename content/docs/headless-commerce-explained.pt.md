@@ -1,6 +1,6 @@
 ---
 title: "Explicação do comércio sem cabeça: benefícios, riscos, SEO."
-metaTitle: "Negociação sem cabeça: benefícios, riscos e SEO."
+metaTitle: "Headless commerce explicado: benefícios, riscos e SEO"
 date: 2026-05-13
 weight: 123
 category: "Guide"

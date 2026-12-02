@@ -1,10 +1,11 @@
 ---
 title: "KI-Crawler und robots.txt: Was zulassen, blockieren."
-metaTitle: "AI Trackers und Robots.txt: Leitfaden zur Zugangskontrolle."
+metaTitle: "KI-Crawler und robots.txt: zulassen, blockieren, überwachen"
 date: 2026-05-17
 weight: 129
 category: "Guide"
 description: "Erfahren Sie, wie sich die robots.txt-Datei auf KI-Crawler auswirkt, warum OAI-SearchBot für die ChatGPT-Suche wichtig ist und wie Publisher dies tun können."
+metaDescription: "So wirkt sich robots.txt auf KI-Crawler aus, warum OAI-SearchBot für ChatGPT Search wichtig ist und wie Publisher eine praktikable Crawl-Richtlinie wählen."
 summary: "Ein praktischer Leitfaden für KI-Crawler und robots.txt, der Crawl-Zugriff, OAI-SearchBot, Suchsichtbarkeit, CDN-Prüfungen und Herausgebervergütungen behandelt."
 keywords:
   - "KI-Crawler robots.txt"

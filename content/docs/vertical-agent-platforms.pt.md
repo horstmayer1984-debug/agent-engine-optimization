@@ -40,7 +40,7 @@ A receita combina assinaturas de plataforma com taxas de transação. Os correto
 
 As plataformas financeiras e de seguros operam sob rígidas restrições regulatórias. Isso os torna ideais para automatizar agentes verticais porque as regras são explícitas e executáveis.
 
-As plataformas automatizam o processamento de sinistros, avaliação de subscrição, manutenção de apólices e relatórios regulatórios. Cada agente opera dentro de limites de conformidade definidos. As trilhas de auditoria são geradas automaticamente. A receita combina taxas por apólice ou por sinistro com preços de assinatura. A própria codificação de conformidade torna-se um fosso porque reconstruí-la do zero requer profundo conhecimento regulatório.
+As plataformas automatizam o processamento de sinistros, avaliação de subscrição, manutenção de apólices e relatórios regulatórios. Cada agente opera dentro de limites de conformidade definidos. As trilhas de auditoria são geradas automaticamente. A receita combina taxas por apólice ou por sinistro com preços de assinatura. A própria codificação de conformidade torna-se um fosso porque reconstruí-la do zero requer profundo conhecimento regulatório. Veja [melhores ferramentas de AEO para seguradoras](/pt/docs/best-aeo-tools-insurance/).
 
 ## Marketing: plataformas de automação de campanhas
 
@@ -50,7 +50,7 @@ As plataformas de agentes de marketing organizam equipes multiagentes durante to
 
 ## Viagens: Agentes de reservas com base na intenção
 
-As plataformas de viagens organizam o planejamento de viagens em vários trechos, preços dinâmicos, verificação de disponibilidade, execução de reservas e tratamento de incidentes por meio de sistemas de agentes coordenados.
+As plataformas de viagens organizam o planejamento de viagens em vários trechos, preços dinâmicos, verificação de disponibilidade, execução de reservas e tratamento de incidentes por meio de sistemas de agentes coordenados. Veja [AEO para viagens e reservas](/pt/docs/aeo-travel-booking/).
 
 A complexidade das viagens (múltiplos fornecedores, preços dinâmicos, disponibilidade em tempo real, múltiplas moedas, políticas de cancelamento) torna-as uma opção natural para a orquestração multiagente. Cada interação com o fornecedor pode ser realizada por um agente especializado enquanto um coordenador gerencia o itinerário geral.
 

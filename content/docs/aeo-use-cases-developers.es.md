@@ -73,6 +73,7 @@ Múltiples agentes especializados (planificador, codificador, evaluador, revisor
 
 ## Guías relacionadas
 
+* [guía de implementación de AEO](/es/docs/implement-aeo/)
 * [arquitectura de comercio agente](/es/docs/agentic-commerce/)
 
 ## Referencias primarias

@@ -23,7 +23,7 @@ Utilice este plan cuando Search Console muestre un aumento de impresiones para c
 
 El informe de rendimiento de Search Console puede mostrar consultas, páginas, impresiones, clics, CTR y posición promedio. Eso lo convierte en el punto de partida correcto para decidir qué mejorar.
 
-Para obtener una guía más amplia, lea la [Guía paso a paso de optimización de Agent Engine](/es/docs/aeo-step-by-step-guide/) y [Cómo implementar AEO](/es/docs/implement-aeo/).
+Para obtener una guía más amplia, lea la [Guía paso a paso de optimización de Agent Engine](/es/docs/aeo-step-by-step-guide/) y [guía de implementación de AEO](/es/docs/implement-aeo/).
 
 ## Día 1 al 5: Diagnosticar la consulta
 

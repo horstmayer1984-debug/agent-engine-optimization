@@ -53,7 +53,7 @@ Headless-CMS-Plattformen können hervorragendes SEO erzeugen, aber nur, wenn die
 - interne Links
 - Sitemaps
 
-Nutzen Sie die [Headless CMS SEO Checklist](/de/docs/headless-cms-seo/), bevor Sie sich für ein CMS entscheiden oder migrieren.
+Nutzen Sie die [Headless CMS SEO Checklist](/de/docs/headless-cms-seo/), bevor Sie sich für ein CMS entscheiden oder migrieren. Siehe [Auswirkungen von Headless CMS auf SEO](/de/docs/headless-cms-impact-on-seo/).
 
 ##KI-Optimierungsvergleich
 

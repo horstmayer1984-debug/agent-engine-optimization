@@ -50,7 +50,7 @@ e コマースの AEO SEO とは、商品ページが検索でランク付けさ
 |帰属 |キャンペーンのモニタリング | AI 紹介追跡とエージェントオリジンカート |
 |支払う |訪問者を変換する |安定した転送またはエージェント カート フローをサポート |
 
-Google の [Structured Product Data Documentation] (https://developers.google.com/search/docs/appearance/structured-data/product) は、製品層の有用な基盤です。
+Google の [Structured Product Data Documentation] (https://developers.google.com/search/docs/appearance/structured-data/product) は、製品層の有用な基盤です。[AIショッピングエージェント向けの商品構造化データ](/ja/docs/product-structured-data-ai-shopping/)も参照してください。
 
 ##製品ページのチェックリスト
 

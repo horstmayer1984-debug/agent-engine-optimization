@@ -28,7 +28,7 @@ KI-Systeme extrahieren unverhältnismäßig viel aus dem ursprünglichen Inhalts
 
 ## 3. Erweitern Sie das Schema-Markup über die Grundlagen hinaus
 
-Die meisten Geschäfte führen ein Kernproduktprogramm ein und hören damit auf. Erweitern Sie es mit AggregateRating, einem individuellen Bewertungsmarkup mit strukturierten Vor- und Nachteilen, einem Angebot mit expliziten Verfügbarkeits- und Preisgültigkeitsdaten sowie einer FAQ-Seite für alle Fragen und Antworten.
+Die meisten Geschäfte führen ein Kernproduktprogramm ein und hören damit auf. Erweitern Sie es mit AggregateRating, einem individuellen Bewertungsmarkup mit strukturierten Vor- und Nachteilen, einem Angebot mit expliziten Verfügbarkeits- und Preisgültigkeitsdaten sowie einer FAQ-Seite für alle Fragen und Antworten. Siehe [strukturierte Produktdaten für KI-Shopping-Agenten](/de/docs/product-structured-data-ai-shopping/).
 
 Je detaillierter Ihre Gliederung ist, desto sicherer können KI-Systeme spezifische Aussagen zu Ihren Produkten machen.
 
@@ -98,7 +98,7 @@ Ein monatliches Audit dauert weniger als zwei Stunden und deckt Probleme auf, be
 ---## Häufig gestellte Fragen
 
 **Welche Tools helfen bei der Umsetzung dieser AEO-Tipps?**
-Googles Tool zum Testen strukturierter Daten für die Schemavalidierung, Ahrefs oder SEMrush für die Inhaltslückenanalyse und neue KI-Sichtbarkeits-Tracker für die Zitationsüberwachung. Der Werkzeugmarkt entwickelt sich schnell.
+Googles Tool zum Testen strukturierter Daten für die Schemavalidierung, Ahrefs oder SEMrush für die Inhaltslückenanalyse und neue KI-Sichtbarkeits-Tracker wie [Adobe Brand Visibility](/de/docs/adobe-brand-visibility-ai-search/) für die Zitationsüberwachung. Der Werkzeugmarkt entwickelt sich schnell.
 
 **Wie schnell führen AEO-Tipps zu Ergebnissen?**
 Schema-Markup und Neustrukturierung von First-Response-Inhalten zeigen in der Regel erste KI-Zitate innerhalb von 4 bis 6 Wochen. Die Entwicklung einer umfassenden Themenkompetenz erfordert mehr Zeit.

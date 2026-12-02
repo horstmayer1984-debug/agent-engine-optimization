@@ -23,7 +23,7 @@ Verwenden Sie diesen Plan, wenn die Search Console erhöhte Impressionen für Su
 
 Der Leistungsbericht der Search Console kann Abfragen, Seiten, Impressionen, Klicks, CTR und durchschnittliche Position anzeigen. Das macht es zum richtigen Ausgangspunkt für die Entscheidung, was verbessert werden soll.
 
-Ausführlichere Anleitungen finden Sie in der Schritt-für-Schritt-Anleitung zur Agent Engine-Optimierung (/es/docs/aeo-step-by-step-guide/) und in der Anleitung zur Implementierung von AEO (/es/docs/implement-aeo/).
+Ausführlichere Anleitungen finden Sie in der [Schritt-für-Schritt-Anleitung zur Agent Engine-Optimierung](/de/docs/aeo-step-by-step-guide/) und im [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/).
 
 ## Tag 1 bis 5: Diagnostizieren Sie die Konsultation
 

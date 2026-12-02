@@ -1,10 +1,11 @@
 ---
 title: "Wie funktioniert die Optimierung der Agent Engine in der Praxis?"
-metaTitle: "Eine Schritt-für-Schritt-Anleitung zur Optimierung der Agent-Engine."
+metaTitle: "AEO Schritt für Schritt: Praxisleitfaden 2026"
 date: 2026-04-12
 weight: 50
 category: "Guide"
 description: "Das ausführlichste AEO-Praxishandbuch für 2026. Fünf Phasen von der inhaltlichen Umstrukturierung bis hin zu Feedbackschleifen, mit Methodik."
+metaDescription: "Der ausführlichste AEO-Praxisleitfaden für 2026: fünf Phasen von der inhaltlichen Umstrukturierung bis zu Feedbackschleifen, mit Testmethodik."
 summary: "In der Praxis bedeutet AEO, Inhalte für die automatische Extraktion umzustrukturieren, Aktionsendpunkte offenzulegen, Agenten-Feedbackschleifen zu erstellen und mit simuliertem Agentenverkehr zu testen. Dieser Leitfaden deckt alle fünf Phasen ab."
 keywords:
   - "wie AEO funktioniert"

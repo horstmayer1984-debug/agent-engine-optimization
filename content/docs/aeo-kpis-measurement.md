@@ -1,12 +1,12 @@
 ---
 title: "AEO KPIs: How to Measure Agent Engine Optimization"
-metaTitle: "AEO KPIs and Metrics: How to Measure Agent Engine Optimization"
+metaTitle: "AEO KPIs and Metrics: How to Measure AEO Success"
 date: 2026-11-25
 lastmod: 2026-11-28
 weight: 54
 category: "Guide"
 description: "Five AEO KPIs that measure AI citations, agent usage, conversions, accuracy, and retention beyond traffic and bounce rate."
-metaDescription: "Track AI citations, agent usage, and conversions. Includes Nov 2026 benchmarks from a16z (81% guest checkout) and Stripe Link (56% repeat buyers)."
+metaDescription: "Five AEO KPIs beyond traffic: AI citations, agent usage, conversions, accuracy and retention. Includes Nov 2026 benchmarks from a16z and Stripe Link."
 summary: "Traditional web analytics do not capture AEO performance. These five KPIs measure AI citation rate, agent usage, agent-driven conversions, feedback loop accuracy, and agent retention."
 keywords:
   - AEO KPIs

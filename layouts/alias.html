@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ with .Page }}{{ .Language.LanguageCode }}{{ else }}en{{ end }}">
+<head>
+  <meta charset="utf-8">
+  {{- $title := .Permalink -}}
+  {{- with .Page -}}
+    {{- if .IsHome -}}
+      {{- $title = .Site.Title -}}
+    {{- else -}}
+      {{- $title = or .Params.metaTitle .Params.seoTitle (partial "docs/title" .) -}}
+      {{- $title = $title | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
+    {{- end -}}
+  {{- else -}}
+    {{- if eq .Permalink site.Home.Permalink -}}
+      {{- $title = site.Title -}}
+    {{- end -}}
+  {{- end }}
+  <title>{{ $title }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+  <script>location.replace({{ .Permalink | jsonify | safeJS }})</script>
+</head>
+<body>
+  <p>This page has moved to <a href="{{ .Permalink }}">{{ .Permalink }}</a>.</p>
+</body>
+</html>

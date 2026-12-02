@@ -1,10 +1,11 @@
 ---
 title: "Adobe ブランドの可視性: それが意味するもの。"
-metaTitle: "AI 検索における Adob​​e ブランドの可視性。"
+metaTitle: "Adobe Brand Visibility：AI検索の可視性ツールを解説"
 date: 2026-06-28
 weight: 171
 category: "Analysis"
 description: "Adobe Brand Visibility は、AI 検索最適化に関する 2026 年 6 月のエンタープライズ シグナルです。何を追跡するのか、誰がどのように追跡するのかを学びましょう。"
+metaDescription: "2026年6月17日発表のAdobe Brand Visibility。計測内容、Semrushとの連携、導入前の準備を解説します。"
 summary: "Adobe ブランドの認知度、Semrush のクイックデータ、AI 引用追跡、ツールを購入する前にビジネス チームが行うべきことを実際に見ていきます。"
 keywords:
   - "Adobe ブランドの認知度"

@@ -80,7 +80,7 @@ El SEO de CMS sin cabeza generalmente falla debido a una implementación faltant
 - mapas del sitio no generados
 - campos de imagen incompletos
 
-Utilice [SEO sin cabeza](/es/docs/headless-seo/) y [SEO de imágenes en un CMS sin cabeza](/es/docs/image-seo-headless-cms/) si el sitio está desacoplado.## Implicaciones AEO
+Utilice [SEO sin cabeza](/es/docs/headless-seo/), [impacto del headless CMS en el SEO](/es/docs/headless-cms-impact-on-seo/) y [SEO de imágenes en un CMS sin cabeza](/es/docs/image-seo-headless-cms/) si el sitio está desacoplado.## Implicaciones AEO
 
 Para [Agent Engine Optimization](/es/docs/what-is-aeo/), los sistemas híbridos y sin cabeza pueden hacer que el contenido sea más fácil de exponer como datos estructurados. Pero los sistemas headful aún funcionan si producen páginas públicas sólidas.
 

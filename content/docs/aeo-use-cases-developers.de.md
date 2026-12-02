@@ -70,6 +70,7 @@ Mehrere spezialisierte Agenten (Planer, Programmierer, Tester, Prüfer) benötig
 
 ## Verwandte Anleitungen
 
+* [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/)
 * [Agent-Handelsarchitektur](/de/docs/agentic-commerce/)
 
 ## Primäre Referenzen
