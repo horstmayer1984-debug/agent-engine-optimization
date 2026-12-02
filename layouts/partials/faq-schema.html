@@ -1,5 +1,5 @@
 {{- $raw := replace .RawContent "\r\n" "\n" -}}
-{{- $faqBlocks := findRE `(?ms)^##[[:space:]]+(?:FAQ|Häufig gestellte Fragen|Preguntas frecuentes|Perguntas frequentes|よくある質問)[[:space:]]*\n(?s:.*)\z` $raw 1 -}}
+{{- $faqBlocks := findRE `(?ms)^##[[:space:]]+(?:FAQ|Häufig gestellte Fragen|Preguntas frecuentes|Perguntas frequentes|よくある質問|Часто задаваемые вопросы)[[:space:]]*\n(?s:.*)\z` $raw 1 -}}
 {{- $items := slice -}}
 {{- if gt (len $faqBlocks) 0 -}}
   {{- $afterHeader := replaceRE `(?s)\A##[^\n]*\n` "" (index $faqBlocks 0) -}}
