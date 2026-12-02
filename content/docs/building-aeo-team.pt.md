@@ -22,7 +22,7 @@ O Agent Engine Optimization requer habilidades que não existem em uma única fu
 
 Habilidades: criação de conteúdo estruturado, implementação de marcação de esquema, mapeamento de entidades, redação de respostas primeiro, otimização de perguntas frequentes, monitoramento de citações de IA.
 
-Este é o domínio da camada de leitura. Pessoas com experiência em SEO, estratégia de conteúdo ou redação técnica se adaptam mais rapidamente.
+Este é o domínio da camada de leitura. Pessoas com experiência em SEO, estratégia de conteúdo ou redação técnica se adaptam mais rapidamente. Veja [estratégia de conteúdo AEO](/pt/docs/aeo-content-strategy/).
 
 ### 2. Engenharia de protocolo e API
 

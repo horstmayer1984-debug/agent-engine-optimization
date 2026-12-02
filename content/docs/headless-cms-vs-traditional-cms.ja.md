@@ -1,12 +1,13 @@
 ---
 title: "ヘッドレスCMSと従来型CMS：SEOとAI対応で優れているのは？"
-metaTitle: "CMS対ヘッドレスCMS vs 従来型CMS：SEOとAI検索の比較"
+metaTitle: "ヘッドレスCMSと従来型CMSの違い：SEO・コスト・AI対応"
 date: 2026-11-25
 weight: 122
 category: "Guide"
 aliases:
   - /ja/docs/cms-vs-headless-cms/
 description: "SEO、編集、コスト、パフォーマンス、セキュリティ、AI エージェントの対応状況について、ヘッドレス CMS と従来の CMS プラットフォームを比較します。"
+metaDescription: "ヘッドレスCMSと従来型CMSをSEO、編集、コスト、性能、セキュリティ、AIエージェント対応で比較。どちらを選ぶべきかの判断基準も紹介します。"
 summary: "ヘッドレス CMS アーキテクチャと従来の CMS の実践的な比較を、SEO リスク、編集上のトレードオフ、コスト、意思決定基準とともに示します。"
 keywords:
   - "ヘッドレス CMS と従来の CMS の比較"

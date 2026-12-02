@@ -33,7 +33,7 @@ What they do: content restructuring for AI extraction, schema markup implementat
 
 Cost: typically 2,000 to 8,000 euros per month.
 
-This is where most agencies operate in April 2026. The work is useful and produces measurable results (AI citation rates, referral traffic) within 4 to 8 weeks. Most ecommerce brands should start here.
+This is where most agencies operate in April 2026. The work is useful and produces measurable results (AI citation rates, referral traffic) within 4 to 8 weeks. Most ecommerce brands should start here. See [AEO strategy for ecommerce, DTC brands, and enterprises](/docs/aeo-strategy-ecommerce-dtc-enterprise/).
 
 Platforms like [HubSpot AEO and Webflow AEO](/docs/hubspot-webflow-aeo-launch/) are beginning to automate parts of this tier, which will put pressure on agencies that offer only read-layer services.
 
@@ -43,7 +43,7 @@ What they add: structured data architecture across the full product catalog, rea
 
 Cost: typically 5,000 to 15,000 euros per month.
 
-Fewer agencies operate at this level. The work requires technical staff who understand API design, not just content strategy. Look for agencies with engineering capability, not just marketing teams.
+Fewer agencies operate at this level. The work requires technical staff who understand API design, not just [AEO content strategy](/docs/aeo-content-strategy/). Look for agencies with engineering capability, not just marketing teams.
 
 ### Tier 3: Full execution layer implementation
 

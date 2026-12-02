@@ -1,6 +1,6 @@
 ---
 title: "AEO Strategy for Ecommerce, DTC Brands, and Enterprises in 2026"
-metaTitle: "AEO Strategy for Ecommerce Brands"
+metaTitle: "AEO Strategy for Ecommerce, DTC Brands & Enterprise"
 date: 2026-04-19
 weight: 112
 category: "Guide"
@@ -15,7 +15,7 @@ keywords:
   - ecommerce aeo strategy 2026
 ---
 
-The AEO framework is the same for every business: read layer, execution layer, trust layer. But the implementation strategy differs significantly depending on whether you are a traditional ecommerce retailer, a direct-to-consumer brand, or an enterprise organization. Each has different starting points, different constraints, and different competitive dynamics.
+The AEO framework is the same for every business: read layer, execution layer, trust layer. But the implementation strategy differs significantly depending on whether you are a traditional ecommerce retailer, a direct-to-consumer brand, or an enterprise organization. Each has different starting points, different constraints, and different competitive dynamics. See [AEO implementation guide](/docs/implement-aeo/).
 
 ## AEO strategy for traditional ecommerce
 

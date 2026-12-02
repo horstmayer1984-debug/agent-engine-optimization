@@ -41,7 +41,7 @@ Los ingresos combinan suscripciones a plataformas con comisiones por transacció
 
 Las plataformas financieras y de seguros operan bajo estrictas restricciones regulatorias. Eso los hace ideales para la automatización de agentes verticales porque las reglas son explícitas y ejecutables.
 
-Las plataformas automatizan el procesamiento de reclamos, la evaluación de suscripción, el servicio de pólizas y los informes regulatorios. Cada agente opera dentro de límites de cumplimiento definidos. Los seguimientos de auditoría se generan automáticamente.Los ingresos combinan tarifas por póliza o por reclamo con precios de suscripción. La codificación de cumplimiento en sí misma se convierte en un foso porque reconstruirla desde cero requiere una profunda experiencia regulatoria.
+Las plataformas automatizan el procesamiento de reclamos, la evaluación de suscripción, el servicio de pólizas y los informes regulatorios. Cada agente opera dentro de límites de cumplimiento definidos. Los seguimientos de auditoría se generan automáticamente.Los ingresos combinan tarifas por póliza o por reclamo con precios de suscripción. La codificación de cumplimiento en sí misma se convierte en un foso porque reconstruirla desde cero requiere una profunda experiencia regulatoria. Véase [mejores herramientas AEO para compañías de seguros](/es/docs/best-aeo-tools-insurance/).
 
 ## Marketing: plataformas de automatización de campañas
 
@@ -53,7 +53,7 @@ El [artículo sobre estrategia de contenido de AEO] (/docs/aeo-content-strategy/
 
 ## Viajes: agentes de reservas basados en la intención
 
-Las plataformas de viajes organizan la planificación de viajes de varios tramos, la fijación de precios dinámicos, la verificación de disponibilidad, la ejecución de reservas y el manejo de incidentes a través de sistemas coordinados de agentes.
+Las plataformas de viajes organizan la planificación de viajes de varios tramos, la fijación de precios dinámicos, la verificación de disponibilidad, la ejecución de reservas y el manejo de incidentes a través de sistemas coordinados de agentes. Véase [AEO para viajes y reservas](/es/docs/aeo-travel-booking/).
 
 La complejidad de los viajes (múltiples proveedores, precios dinámicos, disponibilidad en tiempo real, múltiples monedas, políticas de cancelación) los convierte en una opción natural para la orquestación de múltiples agentes. Cada interacción con el proveedor puede ser manejada por un agente especializado mientras un coordinador gestiona el itinerario general.
 

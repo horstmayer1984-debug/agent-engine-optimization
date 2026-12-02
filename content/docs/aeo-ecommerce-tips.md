@@ -31,7 +31,7 @@ AI systems disproportionately extract from the opening content block. If your an
 
 Most stores implement basic Product schema and stop. Extend it with AggregateRating, individual Review markup with structured pros and cons, Offer with explicit availability and price validity dates, and FAQPage for any question and answer content.
 
-The more granular your schema, the more confidently AI systems can cite specific claims about your products.
+The more granular your schema, the more confidently AI systems can cite specific claims about your products. See [product structured data for AI shopping agents](/docs/product-structured-data-ai-shopping/).
 
 ## 4. Cover conversational long tail queries
 
@@ -102,7 +102,7 @@ A monthly audit takes less than two hours and surfaces problems before they comp
 ## FAQ
 
 **Which tools help implement these AEO tips?**
-Google Structured Data Testing Tool for schema validation, Ahrefs or Semrush for content gap analysis, and emerging AI visibility trackers for citation monitoring. The tooling market is maturing rapidly.
+Google Structured Data Testing Tool for schema validation, Ahrefs or Semrush for content gap analysis, and emerging AI visibility trackers such as [Adobe Brand Visibility](/docs/adobe-brand-visibility-ai-search/) for citation monitoring. The tooling market is maturing rapidly.
 
 **How quickly do AEO tips produce results?**
 Schema markup and answer-first content restructuring typically show first AI citations within 4 to 6 weeks. Building comprehensive topical authority takes longer.

@@ -13,7 +13,7 @@
   {{- $description = .Site.Params.description -}}
 {{- end -}}
 {{- $description = $description | plainify | htmlUnescape -}}
-{{- $title := or .Params.metaTitle .Params.seoTitle (partial "docs/title" .) | plainify | htmlUnescape -}}
+{{- $title := or .Params.metaTitle .Params.seoTitle (partial "docs/title" .) | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
 {{- $image := "/images/og-default.png" | absURL -}}
 {{- $locale := "en_US" -}}
 {{- if eq .Language.Lang "es" -}}{{- $locale = "es_ES" -}}

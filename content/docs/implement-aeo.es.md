@@ -131,7 +131,7 @@ Marcadores de confianza útiles:
 - condiciones de devolución, cancelación o reembolso
 - prueba de verificación, procedencia o certificación, cuando corresponda
 
-Estas señales ayudan a un agente a juzgar si una fuente es lo suficientemente confiable como para citarla, recomendarla o realizar transacciones con ella. La comparación [AEO, SEO y GEO](/es/docs/aeo-vs-seo-vs-geo/) explica cómo la confianza difiere entre estas capas.
+Estas señales ayudan a un agente a juzgar si una fuente es lo suficientemente confiable como para citarla, recomendarla o realizar transacciones con ella. La comparación [AEO, SEO y GEO](/es/docs/aeo-vs-seo-vs-geo/) explica cómo la confianza difiere entre estas capas. Véase [Generative Engine Optimization (GEO)](/es/docs/generative-engine-optimization/).
 
 ## Paso 8: Pruebe como un agente, no como un especialista en marketing
 

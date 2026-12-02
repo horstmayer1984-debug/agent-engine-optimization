@@ -77,7 +77,7 @@ Al evaluar una página, flujo o punto final, pregunte:
 
 **¿Puede un tercer agente verificar el resultado más tarde?** Debe haber un resultado observable.
 
-Estas preguntas revelan dónde la UX ordinaria no es suficiente. La [guía de implementación de AEO] (/docs/implement-aeo/) explica los pasos técnicos para abordar este problema.
+Estas preguntas revelan dónde la UX ordinaria no es suficiente. La [guía de implementación de AEO](/es/docs/implement-aeo/) explica los pasos técnicos para abordar este problema.
 
 ## Implicaciones técnicas para los propietarios de sitios
 

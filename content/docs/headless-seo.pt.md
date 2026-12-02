@@ -28,7 +28,7 @@ Headless SEO é mais amplo do que Headless CMS SEO. Pode incluir:
 - portais de documentação
 - Camadas de conteúdo legíveis por IA
 
-Para obter orientações mais detalhadas sobre CMS, leia [Headless CMS SEO](/pt/docs/headless-cms-seo/). Para negociação, leia [Explicação sobre negociação sem cabeça](/pt/docs/headless-commerce-explained/).
+Para obter orientações mais detalhadas sobre CMS, leia [Headless CMS SEO](/pt/docs/headless-cms-seo/). Veja [impacto do headless CMS no SEO](/pt/docs/headless-cms-impact-on-seo/). Para negociação, leia [Explicação sobre negociação sem cabeça](/pt/docs/headless-commerce-explained/).
 
 ##Prioridades de SEO sem cabeça
 

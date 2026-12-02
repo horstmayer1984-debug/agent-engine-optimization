@@ -76,6 +76,7 @@ Multiple specialized agents (planner, coder, tester, reviewer) need different vi
 
 ## Related guides
 
+* [AEO implementation guide](/docs/implement-aeo/)
 * [agentic commerce architecture](/docs/agentic-commerce/)
 
 ## Primary references

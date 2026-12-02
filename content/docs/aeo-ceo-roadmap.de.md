@@ -15,7 +15,7 @@ keywords:
 ---
 Agent Engine Optimization ist keine technische Initiative, die Sie an das SEO-Team delegieren. Es ist eine strategische Entscheidung, die darüber entscheidet, ob Ihr Unternehmen zum Standard-Backend für Tausende von freiberuflichen Agenten wird oder stillschweigend vom am schnellsten wachsenden Vertriebskanal seit einem Jahrzehnt ausgeschlossen wird.
 
-Diese 90-Tage-Roadmap richtet sich an Führungskräfte, die diese Entscheidung treffen.
+Diese 90-Tage-Roadmap richtet sich an Führungskräfte, die diese Entscheidung treffen. Siehe [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/).
 
 ## Tage 1–30: Ausrichtung der Führungskräfte und Budget
 

@@ -25,7 +25,7 @@ SEO bleibt die Grundlage, auf der alle anderen Optimierungsebenen basieren. Ohne
 
 ## GEO: Optimierung für KI-Dating
 
-Die generative Engine-Optimierung zielt auf Sichtbarkeit innerhalb von KI-generierten Antworten ab. Das Publikum ist das künstliche Intelligenzsystem, das Antworten generiert. Die Erfolgsmetrik ist die Zitierhäufigkeit.
+[Generative Engine Optimization (GEO)](/de/docs/generative-engine-optimization/) zielt auf Sichtbarkeit innerhalb von KI-generierten Antworten ab. Das Publikum ist das künstliche Intelligenzsystem, das Antworten generiert. Die Erfolgsmetrik ist die Zitierhäufigkeit.
 
 Wenn jemand ChatGPT, Claude oder Perplexity eine Frage stellt, ruft das System Informationen aus mehreren Quellen ab und synthetisiert eine Antwort. GEO stellt sicher, dass Ihre Inhalte zu den abgerufenen und zitierten Quellen gehören.
 

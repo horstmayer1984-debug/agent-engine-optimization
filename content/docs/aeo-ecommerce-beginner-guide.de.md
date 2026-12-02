@@ -112,6 +112,7 @@ Schema-Markup und reaktionsbasierte Inhaltsrestrukturierung führen oft innerhal
 
 ## Verwandte Anleitungen
 
+* [AEO-Strategie für E-Commerce, DTC-Marken und Unternehmen](/de/docs/aeo-strategy-ecommerce-dtc-enterprise/)
 * [Agent-Handelsarchitektur](/de/docs/agentic-commerce/)
 * [Agent-Zahlungsprotokolle](/de/docs/agent-payment-protocols-compared/)
 * [Ausführungsschicht](/de/docs/execution-layer/)

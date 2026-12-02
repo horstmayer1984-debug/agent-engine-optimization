@@ -14,7 +14,7 @@ keywords:
 ---
 # SEO de imágenes en un CMS headless
 
-El SEO de imágenes en un CMS headless depende del modelado de activos y la representación frontal. El CMS debe almacenar texto alternativo, subtítulos, créditos, puntos focales, dimensiones y contexto de uso. La interfaz debe mostrar nombres de archivos descriptivos, imágenes responsivas, carga diferida cuando corresponda, URL estables y referencias de imágenes rastreables.
+El SEO de imágenes en un CMS headless depende del modelado de activos y la representación frontal. El CMS debe almacenar texto alternativo, subtítulos, créditos, puntos focales, dimensiones y contexto de uso. La interfaz debe mostrar nombres de archivos descriptivos, imágenes responsivas, carga diferida cuando corresponda, URL estables y referencias de imágenes rastreables. Véase [impacto del headless CMS en el SEO](/es/docs/headless-cms-impact-on-seo/).
 
 ## Por qué el SEO de imágenes falla en proyectos headless
 

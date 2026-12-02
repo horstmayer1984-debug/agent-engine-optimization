@@ -120,6 +120,7 @@ Schema markup and answer-first content restructuring often produce measurable AI
 
 ## Related guides
 
+* [AEO strategy for ecommerce, DTC brands, and enterprises](/docs/aeo-strategy-ecommerce-dtc-enterprise/)
 * [agentic commerce architecture](/docs/agentic-commerce/)
 * [agent payment protocols](/docs/agent-payment-protocols-compared/)
 * [the execution layer](/docs/execution-layer/)
