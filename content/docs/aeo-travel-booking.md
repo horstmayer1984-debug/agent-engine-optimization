@@ -1,12 +1,12 @@
 ---
 title: "AEO for Travel and Booking: How the Industry Restructures for AI Agents"
-metaTitle: "AI Agents for Travel Booking: Readiness Guide for Hotels and Airlines"
+metaTitle: "AEO for Travel Brands: AI Agent Booking Readiness Guide"
 date: 2026-11-25
 lastmod: 2026-11-28
 weight: 100
 category: "Industry"
 description: "Learn how travel and booking sites can expose availability, prices, policies, and reservation actions that autonomous AI agents can use."
-metaDescription: "Learn how guest checkout, return policies, and aggregators like Expedia shape AI travel bookings, based on Nov 2026 a16z and Stripe Link data."
+metaDescription: "How hotels, airlines and tour operators become bookable by AI agents: guest checkout on direct booking flows, clear policies and aggregators like Expedia."
 summary: "Travel is one of the clearest AEO battlegrounds. AI agents that book flights, compare hotels, and assemble itineraries need real-time APIs, structured availability data, and deterministic checkout paths."
 keywords:
   - AEO travel industry

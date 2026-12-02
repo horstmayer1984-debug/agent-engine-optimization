@@ -28,7 +28,7 @@ keywords:
 - ドキュメントポータル
 - AI 読み取り可能なコンテンツ レイヤー
 
-CMS の詳細なガイダンスについては、[ヘッドレス CMS SEO](/ja/docs/headless-cms-seo/) を参照してください。取引については、[ヘッドレス取引の説明](/ja/docs/headless-commerce-explained/) をお読みください。
+CMS の詳細なガイダンスについては、[ヘッドレス CMS SEO](/ja/docs/headless-cms-seo/) を参照してください。[ヘッドレスCMSのSEOへの影響](/ja/docs/headless-cms-impact-on-seo/)も参照してください。取引については、[ヘッドレス取引の説明](/ja/docs/headless-commerce-explained/) をお読みください。
 
 ##ヘッドレス SEO の優先順位
 

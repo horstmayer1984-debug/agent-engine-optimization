@@ -1,10 +1,11 @@
 ---
 title: "AI クローラーと robots.txt: 何を許可し、何をブロックするか。"
-metaTitle: "AI Trackers and Robots.txt: アクセス制御ガイド。"
+metaTitle: "AIクローラーとrobots.txt：許可・ブロックの判断ガイド"
 date: 2026-05-17
 weight: 129
 category: "Guide"
 description: "robots.txt ファイルが AI クローラーにどのような影響を与えるか、OAI-SearchBot が ChatGPT 検索にとって重要である理由、およびパブリッシャーがどのように影響するかを調べてください。"
+metaDescription: "robots.txtがAIクローラーに与える影響、ChatGPT検索でOAI-SearchBotが重要な理由、パブリッシャー向けの現実的なクロール方針の選び方を解説します。"
 summary: "AI クローラーと robots.txt の実践的なガイド。クロール アクセス、OAI-SearchBot、検索の可視性、CDN チェック、パブリッシャーの報酬について説明しています。"
 keywords:
   - "AI クローラー robots.txt"

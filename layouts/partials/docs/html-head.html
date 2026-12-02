@@ -32,6 +32,7 @@ https://github.com/alex-shpak/hugo-book
 {{ partial "opengraph.html" . }}
 
 {{- $pageTitle := or .Params.metaTitle .Params.seoTitle (partial "docs/title" .) -}}
+{{- $pageTitle = $pageTitle | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle | plainify | htmlUnescape }}{{ end }}</title>
 {{ partial "docs/html-head-favicon" . }}
 

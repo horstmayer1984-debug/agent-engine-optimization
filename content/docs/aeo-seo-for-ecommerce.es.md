@@ -50,7 +50,7 @@ Lea la página existente [casos de uso de comercio electrónico AEO](/es/docs/ae
 | Atribución | Seguimiento de campañas | Seguimiento de referencias de IA y carritos de origen de agentes |
 | Pagar | Convertir visitantes | Admite transferencia estable o flujos de carritos agentes |
 
-La [documentación de datos estructurados del producto] de Google (https://developers.google.com/search/docs/appearance/structured-data/product) es una base útil para la capa de producto.
+La [documentación de datos estructurados del producto] de Google (https://developers.google.com/search/docs/appearance/structured-data/product) es una base útil para la capa de producto. Véase [datos estructurados de producto para agentes de compra con IA](/es/docs/product-structured-data-ai-shopping/).
 
 ## Lista de verificación de la página del producto
 

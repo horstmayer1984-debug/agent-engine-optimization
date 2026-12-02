@@ -25,7 +25,7 @@ SEO continua sendo a base sobre a qual todas as outras camadas de otimização s
 
 ## GEO: otimização para namoro com IA
 
-A otimização generativa do mecanismo visa a visibilidade nas respostas geradas pela IA. O público é o sistema de inteligência artificial que gera respostas. A métrica de sucesso é a frequência de citação.
+[Generative Engine Optimization (GEO)](/pt/docs/generative-engine-optimization/) visa a visibilidade nas respostas geradas pela IA. O público é o sistema de inteligência artificial que gera respostas. A métrica de sucesso é a frequência de citação.
 
 Quando alguém faz uma pergunta ao ChatGPT, Claude ou Perplexity, o sistema recupera informações de várias fontes e sintetiza uma resposta. GEO garante que seu conteúdo esteja entre as fontes recuperadas e citadas.
 

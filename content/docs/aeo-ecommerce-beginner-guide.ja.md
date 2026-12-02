@@ -112,6 +112,7 @@ AEO は、回答エンジンでの直接引用を対象としています。 GEO
 
 ## 関連ガイド
 
+* [EC・DTC・企業向けAEO戦略](/ja/docs/aeo-strategy-ecommerce-dtc-enterprise/)
 * [エージェント取引アーキテクチャ](/ja/docs/agentic-commerce/)
 * [エージェント支払いプロトコル](/ja/docs/agent-payment-protocols-compared/)
 * [実行層](/ja/docs/execution-layer/)

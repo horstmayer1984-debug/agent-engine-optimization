@@ -17,7 +17,7 @@ Ambas disciplinas pertenecen al futuro de la búsqueda, pero se centran en capas
 
 ## La capa de visibilidad
 
-La optimización generativa del motor mejora las posibilidades de que su marca, página o experiencia se incluyan en las respuestas generadas. Es especialmente relevante cuando los usuarios hacen preguntas como: cuáles son las mejores herramientas para un caso de uso específico, qué proveedor es adecuado para este tipo de empresa, cómo se comparan dos soluciones, qué debo considerar antes de comprar, cuál es la mejor estrategia para un problema.
+[Generative Engine Optimization (GEO)](/es/docs/generative-engine-optimization/) mejora las posibilidades de que su marca, página o experiencia se incluyan en las respuestas generadas. Es especialmente relevante cuando los usuarios hacen preguntas como: cuáles son las mejores herramientas para un caso de uso específico, qué proveedor es adecuado para este tipo de empresa, cómo se comparan dos soluciones, qué debo considerar antes de comprar, cuál es la mejor estrategia para un problema.
 
 En estos casos, la respuesta generada puede mencionar fuentes, resumir posiciones o citar páginas. GEO te ayuda a ser parte de esa respuesta.
 

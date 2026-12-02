@@ -52,7 +52,7 @@ Headless CMS platforms can produce excellent SEO, but only if the frontend rende
 - internal links
 - sitemaps
 
-Use the [Headless CMS SEO checklist](/docs/headless-cms-seo/) before choosing or migrating.
+Use the [Headless CMS SEO checklist](/docs/headless-cms-seo/) before choosing or migrating. See [headless CMS impact on SEO](/docs/headless-cms-impact-on-seo/).
 
 ## AI optimization comparison
 

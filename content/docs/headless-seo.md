@@ -29,7 +29,7 @@ Headless SEO is broader than headless CMS SEO. It can include:
 - documentation portals
 - AI-readable content layers
 
-For narrower CMS guidance, read [Headless CMS SEO](/docs/headless-cms-seo/). For commerce, read [Headless Commerce Explained](/docs/headless-commerce-explained/).
+For narrower CMS guidance, read [Headless CMS SEO](/docs/headless-cms-seo/). See [headless CMS impact on SEO](/docs/headless-cms-impact-on-seo/). For commerce, read [Headless Commerce Explained](/docs/headless-commerce-explained/).
 
 ## Headless SEO priorities
 

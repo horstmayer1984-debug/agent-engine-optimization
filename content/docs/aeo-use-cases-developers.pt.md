@@ -70,6 +70,7 @@ Vários agentes especializados (planejador, codificador, testador, revisor) prec
 
 ## Guias relacionados
 
+* [guia de implementação de AEO](/pt/docs/implement-aeo/)
 * [arquitetura de negociação do agente](/pt/docs/agentic-commerce/)
 
 ## Referências primárias

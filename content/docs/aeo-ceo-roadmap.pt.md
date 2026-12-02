@@ -15,7 +15,7 @@ keywords:
 ---
 Agent Engine Optimization não é uma iniciativa técnica que você delega à equipe de SEO. É uma decisão estratégica que determina se a sua empresa se tornará o back-end padrão para milhares de agentes autônomos ou será discretamente excluída do canal de distribuição que mais cresce em uma década.
 
-Este roteiro de 90 dias é para executivos que tomam essa decisão.
+Este roteiro de 90 dias é para executivos que tomam essa decisão. Veja [guia de implementação de AEO](/pt/docs/implement-aeo/).
 
 ## Dias 1 a 30: Alinhamento Executivo e Orçamento
 

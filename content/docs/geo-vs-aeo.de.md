@@ -16,7 +16,7 @@ Beide Disziplinen gehören zur Zukunft der Suche, konzentrieren sich jedoch auf 
 
 ## Die Sichtbarkeitsebene
 
-Die generative Suchmaschinenoptimierung erhöht die Chancen, dass Ihre Marke, Seite oder Ihr Erlebnis in generierte Antworten einbezogen wird. Dies ist besonders relevant, wenn Benutzer Fragen stellen wie: Was sind die besten Tools für einen bestimmten Anwendungsfall, welcher Anbieter ist der richtige für diese Art von Unternehmen, wie vergleichen sich zwei Lösungen, was sollte ich vor dem Kauf beachten, was ist die beste Strategie für ein Problem.
+[Generative Engine Optimization (GEO)](/de/docs/generative-engine-optimization/) erhöht die Chancen, dass Ihre Marke, Seite oder Ihr Erlebnis in generierte Antworten einbezogen wird. Dies ist besonders relevant, wenn Benutzer Fragen stellen wie: Was sind die besten Tools für einen bestimmten Anwendungsfall, welcher Anbieter ist der richtige für diese Art von Unternehmen, wie vergleichen sich zwei Lösungen, was sollte ich vor dem Kauf beachten, was ist die beste Strategie für ein Problem.
 
 In diesen Fällen kann die generierte Antwort Quellen nennen, Positionen zusammenfassen oder Seiten zitieren. GEO hilft Ihnen, Teil dieser Antwort zu sein.
 
