@@ -18,7 +18,7 @@ Both disciplines belong to the future of search, but they focus on different lay
 
 ## The visibility layer
 
-Generative Engine Optimization improves the chance that your brand, page or expertise is included in generated answers. It is especially relevant when users ask questions such as: what are the best tools for a specific use case, which provider is suitable for this type of company, how do two solutions compare, what should I consider before buying, what is the best strategy for a problem.
+[Generative Engine Optimization (GEO)](/docs/generative-engine-optimization/) improves the chance that your brand, page or expertise is included in generated answers. It is especially relevant when users ask questions such as: what are the best tools for a specific use case, which provider is suitable for this type of company, how do two solutions compare, what should I consider before buying, what is the best strategy for a problem.
 
 In these cases, the generated answer may mention sources, summarize positions or cite pages. GEO helps you become part of that answer.
 

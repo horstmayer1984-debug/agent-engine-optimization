@@ -89,6 +89,7 @@ O agente perde a confiança. Se o prêmio cotado não corresponder ao prêmio do
 
 ## Guias relacionados
 
+* [melhores ferramentas de AEO para seguradoras](/pt/docs/best-aeo-tools-insurance/)
 * [Protocolos de Agente AI](/pt/docs/protocols/)
 
 ## Referências primárias

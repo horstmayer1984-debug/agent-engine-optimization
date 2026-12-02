@@ -40,7 +40,7 @@ Der Umsatz kombiniert Plattformabonnements mit Transaktionsgebühren. Makler zah
 
 Finanz- und Versicherungsplattformen unterliegen strengen regulatorischen Beschränkungen. Dadurch sind sie ideal für die Automatisierung vertikaler Agenten geeignet, da die Regeln explizit und ausführbar sind.
 
-Die Plattformen automatisieren die Schadensbearbeitung, die Underwriting-Bewertung, die Policenverwaltung und die behördliche Berichterstattung. Jeder Agent arbeitet innerhalb definierter Compliance-Grenzwerte. Prüfprotokolle werden automatisch generiert. Der Umsatz kombiniert die Gebühren pro Police oder pro Schadensfall mit den Abonnementpreisen. Die Compliance-Kodierung selbst wird zu einem Graben, da die Neugestaltung von Grund auf umfassendes regulatorisches Fachwissen erfordert.
+Die Plattformen automatisieren die Schadensbearbeitung, die Underwriting-Bewertung, die Policenverwaltung und die behördliche Berichterstattung. Jeder Agent arbeitet innerhalb definierter Compliance-Grenzwerte. Prüfprotokolle werden automatisch generiert. Der Umsatz kombiniert die Gebühren pro Police oder pro Schadensfall mit den Abonnementpreisen. Die Compliance-Kodierung selbst wird zu einem Graben, da die Neugestaltung von Grund auf umfassendes regulatorisches Fachwissen erfordert. Siehe [beste AEO-Tools für Versicherungsunternehmen](/de/docs/best-aeo-tools-insurance/).
 
 ## Marketing: Plattformen zur Kampagnenautomatisierung
 
@@ -50,7 +50,7 @@ Marketingagentenplattformen organisieren Multiagententeams während des gesamten
 
 ## Reisen: Absichtsbasierte Buchungsagenten
 
-Reiseplattformen organisieren die mehrstufige Reiseplanung, dynamische Preisgestaltung, Verfügbarkeitsprüfung, Buchungsdurchführung und Störungsabwicklung über koordinierte Agentensysteme.
+Reiseplattformen organisieren die mehrstufige Reiseplanung, dynamische Preisgestaltung, Verfügbarkeitsprüfung, Buchungsdurchführung und Störungsabwicklung über koordinierte Agentensysteme. Siehe [AEO für Reisen und Buchungen](/de/docs/aeo-travel-booking/).
 
 Aufgrund der Komplexität des Reisens (mehrere Anbieter, dynamische Preise, Echtzeitverfügbarkeit, mehrere Währungen, Stornierungsbedingungen) eignet es sich hervorragend für die Orchestrierung mit mehreren Agenten. Jede Interaktion mit dem Lieferanten kann von einem spezialisierten Agenten abgewickelt werden, während ein Koordinator die gesamte Reiseroute verwaltet.
 

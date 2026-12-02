@@ -78,7 +78,7 @@ Headless CMS SEO usually fails through missing implementation:
 - sitemaps not generated
 - image fields incomplete
 
-Use [Headless SEO](/docs/headless-seo/) and [Image SEO in a Headless CMS](/docs/image-seo-headless-cms/) if the site is decoupled.
+Use [Headless SEO](/docs/headless-seo/), [headless CMS impact on SEO](/docs/headless-cms-impact-on-seo/), and [Image SEO in a Headless CMS](/docs/image-seo-headless-cms/) if the site is decoupled.
 
 ## AEO implications
 

@@ -1,10 +1,11 @@
 ---
 title: "AEO 用の Cloudflare AI クロール コントロール。"
-metaTitle: "Cloudflare AI クロール コントロール: 発行者ガイド。"
+metaTitle: "Cloudflare AI Crawl Control：パブリッシャー向けガイド"
 date: 2026-05-17
 weight: 113
 category: "Guide"
 description: "Cloudflare AI Crawl Control は、AI クローラー、ペイパークロール、コンテンツシグナルへのアクセスの管理に役立ちます。利点を学びましょう。"
+metaDescription: "Cloudflare AI Crawl Controlは、AIクローラーのアクセス、ペイパークロール、コンテンツシグナルを管理します。AEO上のトレードオフを解説。"
 summary: "CloudflareのAI追跡制御、コンテンツフラグポリシー、追跡に対する支払い、トラッカーの可視性、およびアクセスオプションがAEOに与える影響に関するガイド。"
 keywords:
   - "Cloudflare AI クロール制御"

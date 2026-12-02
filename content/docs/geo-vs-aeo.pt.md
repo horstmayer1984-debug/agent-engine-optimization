@@ -16,7 +16,7 @@ Ambas as disciplinas pertencem ao futuro da pesquisa, mas concentram-se em camad
 
 ## A camada de visibilidade
 
-A otimização generativa do mecanismo aumenta as chances de sua marca, página ou experiência ser incluída nas respostas geradas. É especialmente relevante quando os usuários fazem perguntas como: quais são as melhores ferramentas para um caso de uso específico, qual fornecedor é adequado para este tipo de negócio, como duas soluções se comparam, o que devo considerar antes de comprar, qual a melhor estratégia para um problema.
+[Generative Engine Optimization (GEO)](/pt/docs/generative-engine-optimization/) aumenta as chances de sua marca, página ou experiência ser incluída nas respostas geradas. É especialmente relevante quando os usuários fazem perguntas como: quais são as melhores ferramentas para um caso de uso específico, qual fornecedor é adequado para este tipo de negócio, como duas soluções se comparam, o que devo considerar antes de comprar, qual a melhor estratégia para um problema.
 
 Nestes casos, a resposta gerada pode citar fontes, resumir posições ou citar páginas. GEO ajuda você a fazer parte dessa resposta.
 

@@ -53,7 +53,7 @@ Plataformas CMS sem cabeça podem produzir SEO excelente, mas apenas se a interf
 - links internos
 - mapas de sites
 
-Use a [Lista de verificação de SEO do Headless CMS](/pt/docs/headless-cms-seo/) antes de escolher ou migrar.
+Use a [Lista de verificação de SEO do Headless CMS](/pt/docs/headless-cms-seo/) antes de escolher ou migrar. Veja [impacto do headless CMS no SEO](/pt/docs/headless-cms-impact-on-seo/).
 
 ##Comparação de otimização de IA
 

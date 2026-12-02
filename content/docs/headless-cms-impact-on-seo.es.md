@@ -1,9 +1,11 @@
 ---
 title: "Impacto del CMS sin cabeza en el SEO: beneficios, riesgos."
+metaTitle: "Impacto del headless CMS en el SEO: beneficios y riesgos"
 date: 2026-05-23
 weight: 139
 category: "Guide"
 description: "Descubra cómo un CMS headless afecta al SEO, dónde pueden mejorar las clasificaciones, qué riesgos técnicos perjudican la visibilidad y cómo lanzarlo sin."
+metaDescription: "Cómo afecta un headless CMS al SEO: dónde pueden mejorar los rankings, qué riesgos técnicos restan visibilidad y cómo lanzar sin perder tráfico."
 summary: "Una guía práctica sobre el impacto SEO de la arquitectura CMS sin cabeza, que cubre renderizado, metadatos, enlaces internos, imágenes, rendimiento y preparación para búsquedas de IA."
 keywords:
   - Impacto del CMS sin cabeza en el SEO

@@ -128,7 +128,7 @@ Nützliche vertrauenswürdige Lesezeichen:
 - Rückgabe-, Stornierungs- oder Rückerstattungsbedingungen
 - ggf. Nachweis der Verifizierung, Herkunft oder Zertifizierung
 
-Mithilfe dieser Signale kann ein Agent beurteilen, ob eine Quelle vertrauenswürdig genug ist, um sie zu zitieren, zu empfehlen oder mit ihr Geschäfte zu tätigen. Der Vergleich von [AEO, SEO und GEO](/de/docs/aeo-vs-seo-vs-geo/) erklärt, wie sich das Vertrauen zwischen diesen Ebenen unterscheidet.
+Mithilfe dieser Signale kann ein Agent beurteilen, ob eine Quelle vertrauenswürdig genug ist, um sie zu zitieren, zu empfehlen oder mit ihr Geschäfte zu tätigen. Der Vergleich von [AEO, SEO und GEO](/de/docs/aeo-vs-seo-vs-geo/) erklärt, wie sich das Vertrauen zwischen diesen Ebenen unterscheidet. Siehe [Generative Engine Optimization (GEO)](/de/docs/generative-engine-optimization/).
 
 ##Schritt 8: Testen Sie wie ein Agent, nicht wie ein Vermarkter
 

@@ -124,7 +124,7 @@ Protocols start to matter here. [AP2 vs x402](/docs/ap2-vs-x402/) explains how a
 
 ## Level 4: Policy-governed autonomous commerce
 
-At Level 4, agents manage complex buying tasks within policy. This is more likely to appear first in B2B procurement, subscriptions, replenishment, travel rules, and controlled categories than in emotional consumer purchases.
+At Level 4, agents manage complex buying tasks within policy. This is more likely to appear first in B2B procurement, subscriptions, replenishment, travel rules, and controlled categories than in emotional consumer purchases. See [AEO for travel and booking](/docs/aeo-travel-booking/).
 
 Examples:
 

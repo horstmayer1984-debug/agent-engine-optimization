@@ -1,6 +1,6 @@
 ---
 title: "How to Implement Agent Engine Optimization on Your Website in 2026"
-metaTitle: "How to Implement Agent Engine Optimization"
+metaTitle: "AEO Implementation Guide: Make Your Website Agent-Ready"
 date: 2026-03-18
 weight: 10
 category: "Guide"
@@ -136,7 +136,7 @@ Useful trust markers:
 - return, cancellation, or refund conditions
 - proof of verification, provenance, or certification where relevant
 
-These signals help an agent judge whether a source is reliable enough to cite, recommend, or transact with. The [AEO vs. SEO vs. GEO](/docs/aeo-vs-seo-vs-geo/) comparison explains how trust differs across these layers.
+These signals help an agent judge whether a source is reliable enough to cite, recommend, or transact with. The [AEO vs. SEO vs. GEO](/docs/aeo-vs-seo-vs-geo/) comparison explains how trust differs across these layers. See [Generative Engine Optimization (GEO)](/docs/generative-engine-optimization/).
 
 ## Step 8: Test like an agent, not like a marketer
 

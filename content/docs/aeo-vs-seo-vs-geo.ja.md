@@ -1,6 +1,6 @@
 ---
 title: "AEO vs. SEO vs. GEO：役割の明確な分離"
-metaTitle: "SEO vs GEO vs AEO：検索・生成AI・自律エージェント最適化の違い"
+metaTitle: "SEO・GEO・AEOの違い：検索・生成AI・エージェント最適化"
 description: "SEO、GEO、Answer Engine Optimization、Agent Engine Optimizationを目的・対象・技術レイヤー・指標ごとに比較し、最適なAI検索戦略を整理します。"
 metaDescription: "SEO（検索順位）、GEO（AI引用）、Answer Engine Optimization（直接回答）、Agent Engine Optimization（実行層）の明確な違いを解説。"
 summary: "発見・引用・直接回答・自律実行の各レイヤーに沿って、SEO・GEO・Answer AEO・Agent AEOを体系的に比較します。"

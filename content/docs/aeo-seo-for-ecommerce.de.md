@@ -50,7 +50,7 @@ Lesen Sie die bestehende Seite [AEO eCommerce-Anwendungsfälle](/de/docs/aeo-use
 | Namensnennung | Kampagnenüberwachung | AI-Empfehlungsverfolgung und Agent-Ursprungs-Warenkörbe |
 | Bezahlen | Besucher konvertieren | Unterstützt stabile Transfer- oder Agenten-Warenkorbströme |
 
-Die [Structured Product Data Documentation] (https://developers.google.com/search/docs/appearance/structured-data/product) von Google ist eine nützliche Grundlage für die Produktschicht.
+Die [Structured Product Data Documentation] (https://developers.google.com/search/docs/appearance/structured-data/product) von Google ist eine nützliche Grundlage für die Produktschicht. Siehe [strukturierte Produktdaten für KI-Shopping-Agenten](/de/docs/product-structured-data-ai-shopping/).
 
 ##Checkliste für die Produktseite
 

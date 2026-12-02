@@ -1,12 +1,12 @@
 ---
 title: "AEO für Reisen und Buchungen: KI-Agenten in Hotellerie & Luftfahrt"
-metaTitle: "KI-Agenten für Reisebuchungen: Leitfaden für Hotels und Airlines"
+metaTitle: "AEO für die Reisebranche: Buchbarkeit durch KI-Agenten"
 date: 2026-11-25
 lastmod: 2026-11-28
 weight: 100
 category: "Industry"
 description: "Erfahren Sie, wie Reise- und Buchungswebsites Verfügbarkeiten, Preise, Richtlinien und Buchungsaktionen für autonome KI-Agenten bereitstellen."
-metaDescription: "Erfahren Sie, wie Gast-Checkout, Stornoregeln und Aggregatoren wie Expedia KI-Reisebuchungen prägen – basierend auf a16z- und Stripe-Link-Daten (Nov. 2026)."
+metaDescription: "So werden Hotels, Airlines und Reiseanbieter für KI-Agenten buchbar: Gast-Checkout im Direktbuchungsfluss, klare Richtlinien und Aggregatoren wie Expedia."
 summary: "Reisen ist eines der klarsten AEO-Schlachtfelder. KI-Agenten, die Flüge buchen, Hotels vergleichen und Reiserouten erstellen, benötigen Echtzeit-APIs, strukturierte Verfügbarkeitsdaten und deterministische Zahlungswege."
 keywords:
   - "AEO-Reisebranche"

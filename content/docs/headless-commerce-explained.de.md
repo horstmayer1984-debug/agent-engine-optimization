@@ -1,6 +1,6 @@
 ---
 title: "Headless Trading erklärt: Vorteile, Risiken, SEO."
-metaTitle: "Headless Trading: Vorteile, Risiken und SEO."
+metaTitle: "Headless Commerce erklärt: Vorteile, Risiken und SEO"
 date: 2026-05-13
 weight: 123
 category: "Guide"

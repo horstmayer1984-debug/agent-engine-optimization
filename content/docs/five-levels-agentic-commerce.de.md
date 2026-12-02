@@ -123,7 +123,7 @@ Hier beginnen Protokolle eine Rolle zu spielen. [AP2 vs. x402](/de/docs/ap2-vs-x
 
 ## Ebene 4: Politikgesteuerter autonomer Handel
 
-Auf Level 4 verwalten Agenten komplexe Einkaufsaufgaben innerhalb der Police. Dies tritt bei B2B-Akquisen, Abonnements, Nachschub, Reiseregeln und kontrollierten Kategorien eher zuerst auf als bei emotionalen Verbraucherkäufen.
+Auf Level 4 verwalten Agenten komplexe Einkaufsaufgaben innerhalb der Police. Dies tritt bei B2B-Akquisen, Abonnements, Nachschub, Reiseregeln und kontrollierten Kategorien eher zuerst auf als bei emotionalen Verbraucherkäufen. Siehe [AEO für Reisen und Buchungen](/de/docs/aeo-travel-booking/).
 
 Beispiele:
 

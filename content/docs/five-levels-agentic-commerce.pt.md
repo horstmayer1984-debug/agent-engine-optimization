@@ -123,7 +123,7 @@ Os protocolos começam a importar aqui. [AP2 vs x402](/pt/docs/ap2-vs-x402/) exp
 
 ## Nível 4: Comércio autônomo governado por políticas
 
-No Nível 4, os agentes gerenciam tarefas complexas de compras dentro da política. É mais provável que isto apareça primeiro em aquisições B2B, assinaturas, reabastecimento, regras de viagem e categorias controladas do que em compras emocionais de consumidores.
+No Nível 4, os agentes gerenciam tarefas complexas de compras dentro da política. É mais provável que isto apareça primeiro em aquisições B2B, assinaturas, reabastecimento, regras de viagem e categorias controladas do que em compras emocionais de consumidores. Veja [AEO para viagens e reservas](/pt/docs/aeo-travel-booking/).
 
 Exemplos:
 

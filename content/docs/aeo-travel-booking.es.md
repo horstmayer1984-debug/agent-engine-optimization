@@ -1,12 +1,12 @@
 ---
 title: "AEO para viajes y reservas: cómo se reestructura la industria"
-metaTitle: "Agentes de IA para reservas de viajes: guía para hoteles y aerolíneas"
+metaTitle: "AEO para viajes: reservas con agentes de IA"
 date: 2026-11-25
 lastmod: 2026-11-28
 weight: 100
 category: "Industry"
 description: "Descubra cómo los sitios de viajes y reservas pueden exponer la disponibilidad, los precios, las políticas y las acciones de reserva que los agentes."
-metaDescription: "Cómo el pago como invitado, las políticas de devolución y agregadores como Expedia moldean reservas con IA, según datos de a16z y Stripe Link (nov 2026)."
+metaDescription: "Cómo hoteles, aerolíneas y operadores pasan a ser reservables por agentes de IA: pago como invitado, políticas claras y agregadores como Expedia."
 summary: "Los viajes son uno de los campos de batalla más claros de los AEO. Los agentes de IA que reservan vuelos, comparan hoteles y crean itinerarios necesitan API en tiempo real, datos de disponibilidad estructurados y rutas de pago deterministas."
 keywords:
   - Industria de viajes AEO
