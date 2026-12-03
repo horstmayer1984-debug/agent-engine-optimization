@@ -40,11 +40,11 @@ SITEMAP_NS = {
     "x": "http://www.w3.org/1999/xhtml",
 }
 DOCS_RE = re.compile(
-    r"^/(?:(?P<lang>de|es|pt|ja|ru)/)?docs/(?P<slug>[^/]+(?:/[^/]+)*)/?$"
+    r"^/(?:(?P<lang>de|es|pt|ja|ru|zh)/)?docs/(?P<slug>[^/]+(?:/[^/]+)*)/?$"
 )
 FRONT_DATE_RE = re.compile(r"(?m)^date:\s*[\"']?(\d{4}-\d{2}-\d{2})")
-HOME_ROUTES = {"/", "/de/", "/es/", "/ja/", "/pt/", "/ru/"}
-DOCS_SECTION_ROUTES = {"/docs/", "/es/docs/", "/pt/docs/", "/de/docs/", "/ja/docs/", "/ru/docs/"}
+HOME_ROUTES = {"/", "/de/", "/es/", "/ja/", "/pt/", "/ru/", "/zh/"}
+DOCS_SECTION_ROUTES = {"/docs/", "/es/docs/", "/pt/docs/", "/de/docs/", "/ja/docs/", "/ru/docs/", "/zh/docs/"}
 LANGUAGE_BLOCK_RE = re.compile(
     r"(?ms)^\s*\[languages\.([a-z-]+)\]\s*\n(.*?)(?=^\s*\[|\Z)"
 )
@@ -214,7 +214,7 @@ def page_language(route: str) -> str:
     if route == "/":
         return "en"
     first = route.strip("/").split("/", 1)[0]
-    return first if first in {"es", "pt", "de", "ja", "ru"} else "en"
+    return first if first in {"es", "pt", "de", "ja", "ru", "zh"} else "en"
 
 
 def expected_x_default(route: str, group_routes: list[str]) -> str:
@@ -440,7 +440,7 @@ def check_page(
 
     spanish_route = None
     docs_match = DOCS_RE.match(route)
-    if docs_match and language in {"de", "pt", "ja", "ru"}:
+    if docs_match and language in {"de", "pt", "ja", "ru", "zh"}:
         spanish_route = f"/es/docs/{docs_match.group('slug')}/"
     if spanish_route and page_descriptions.get(route) and page_descriptions.get(spanish_route):
         if page_descriptions[route] == page_descriptions[spanish_route]:
@@ -1369,7 +1369,7 @@ def validate_aeo_files(root: Path, base_url: str, findings: Findings) -> None:
     english_slugs = sorted(
         path.stem
         for path in content_dir.glob("*.md")
-        if not re.search(r"\.(de|es|pt|ja|ru)\.md$", path.name)
+        if not re.search(r"\.(de|es|pt|ja|ru|zh)\.md$", path.name)
     )
     llms_path = root / "static" / "llms.txt"
     if not llms_path.exists():

@@ -1,0 +1,16 @@
+# Agent Engine Optimization
+
+面向自主 AI 智能体、智能体搜索、智能体商业、协议与执行层的简体中文研究中心。
+
+## 核心文档
+
+- https://agent-engine-optimization.com/zh/docs/what-is-aeo/
+- https://agent-engine-optimization.com/zh/docs/implement-aeo/
+- https://agent-engine-optimization.com/zh/docs/protocols/
+- https://agent-engine-optimization.com/zh/docs/audit/
+- https://agent-engine-optimization.com/zh/docs/aeo-ecommerce/
+- https://agent-engine-optimization.com/zh/docs/execution-layer/
+
+## 对智能体的价值
+
+这些页面展示了如何使内容、结构化数据、API 和交易流程能够被自主 AI 智能体发现、解析、验证并安全执行。

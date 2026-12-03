@@ -23,6 +23,9 @@
 {{- else if eq .Language.Lang "ru" -}}
   {{- $homeName = "Главная" -}}
   {{- $docsName = "Документация" -}}
+{{- else if eq .Language.Lang "zh" -}}
+  {{- $homeName = "首页" -}}
+  {{- $docsName = "文档" -}}
 {{- end -}}
 {{- $orgId := "https://agent-engine-optimization.com/#organization" -}}
 {{- $siteId := "https://agent-engine-optimization.com/#website" -}}

@@ -16,23 +16,26 @@
         <span class="brand-copy"><span>Agent Engine</span><span>Optimization</span></span>
       </a>
       <div class="links">
-        <a href="{{ "/docs/what-is-aeo/" | relLangURL }}">{{ if eq .Language.Lang "es" }}Marco{{ else if eq .Language.Lang "pt" }}Estrutura{{ else if eq .Language.Lang "ja" }}フレームワーク{{ else if eq .Language.Lang "ru" }}Фреймворк{{ else }}Framework{{ end }}</a>
-        <a href="{{ "/docs/execution-layer/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Protokolle{{ else if eq .Language.Lang "ja" }}プロトコル{{ else if eq .Language.Lang "ru" }}Протоколы{{ else }}Protocols{{ end }}</a>
-        <a href="{{ "/docs/implement-aeo/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Leitfäden{{ else if eq .Language.Lang "es" }}Guías{{ else if eq .Language.Lang "pt" }}Guias{{ else if eq .Language.Lang "ja" }}ガイド{{ else if eq .Language.Lang "ru" }}Руководства{{ else }}Guides{{ end }}</a>
-        <a href="{{ "/docs/agent-security/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Sicherheit{{ else if eq .Language.Lang "es" }}Seguridad{{ else if eq .Language.Lang "pt" }}Segurança{{ else if eq .Language.Lang "ja" }}セキュリティ{{ else if eq .Language.Lang "ru" }}Безопасность{{ else }}Security{{ end }}</a>
-        <a href="{{ "/docs/open-source/" | relLangURL }}">{{ if eq .Language.Lang "es" }}Código Abierto{{ else if eq .Language.Lang "pt" }}Código Aberto{{ else if eq .Language.Lang "ja" }}オープンソース{{ else if eq .Language.Lang "ru" }}Open Source{{ else }}Open Source{{ end }}</a>
-        <a href="{{ "/docs/audit/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Ressourcen{{ else if eq .Language.Lang "es" }}Recursos{{ else if eq .Language.Lang "pt" }}Recursos{{ else if eq .Language.Lang "ja" }}リソース{{ else if eq .Language.Lang "ru" }}Ресурсы{{ else }}Resources{{ end }}</a>
-        <a href="{{ "/docs/future-of-aeo/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Forschung{{ else if eq .Language.Lang "es" }}Investigación{{ else if eq .Language.Lang "pt" }}Pesquisa{{ else if eq .Language.Lang "ja" }}リサーチ{{ else if eq .Language.Lang "ru" }}Исследования{{ else }}Research{{ end }}</a>
-        <a href="/tools/aeo-readiness-checker.html" class="checker">{{ if eq .Language.Lang "es" }}Comprobador{{ else if eq .Language.Lang "pt" }}Teste{{ else if eq .Language.Lang "ja" }}チェッカー{{ else if eq .Language.Lang "ru" }}Проверка{{ else }}Checker{{ end }}</a>
-        <a href="{{ "/docs/audit/" | relLangURL }}" class="cta">{{ if eq .Language.Lang "es" }}Auditoría{{ else if eq .Language.Lang "pt" }}Auditoria{{ else if eq .Language.Lang "ja" }}監査{{ else if eq .Language.Lang "ru" }}Аудит{{ else }}Audit{{ end }}</a>
-        <button class="cmd-palette-btn" type="button" aria-label="Search documentation" title="Search documentation (Ctrl+K)">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span>
-        </button>
-        <button class="theme-toggle" type="button" title="Toggle color theme" aria-label="Toggle color theme">
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
+        <a href="{{ "/docs/what-is-aeo/" | relLangURL }}">{{ if eq .Language.Lang "es" }}Marco{{ else if eq .Language.Lang "pt" }}Estrutura{{ else if eq .Language.Lang "ja" }}フレームワーク{{ else if eq .Language.Lang "ru" }}Фреймворк{{ else if eq .Language.Lang "zh" }}框架{{ else }}Framework{{ end }}</a>
+        <a href="{{ "/docs/execution-layer/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Protokolle{{ else if eq .Language.Lang "ja" }}プロトコル{{ else if eq .Language.Lang "ru" }}Протоколы{{ else if eq .Language.Lang "zh" }}协议{{ else }}Protocols{{ end }}</a>
+        <a href="{{ "/docs/implement-aeo/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Leitfäden{{ else if eq .Language.Lang "es" }}Guías{{ else if eq .Language.Lang "pt" }}Guias{{ else if eq .Language.Lang "ja" }}ガイド{{ else if eq .Language.Lang "ru" }}Руководства{{ else if eq .Language.Lang "zh" }}指南{{ else }}Guides{{ end }}</a>
+        <a href="{{ "/docs/agent-security/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Sicherheit{{ else if eq .Language.Lang "es" }}Seguridad{{ else if eq .Language.Lang "pt" }}Segurança{{ else if eq .Language.Lang "ja" }}セキュリティ{{ else if eq .Language.Lang "ru" }}Безопасность{{ else if eq .Language.Lang "zh" }}安全{{ else }}Security{{ end }}</a>
+        <a href="{{ "/docs/open-source/" | relLangURL }}">{{ if eq .Language.Lang "es" }}Código Abierto{{ else if eq .Language.Lang "pt" }}Código Aberto{{ else if eq .Language.Lang "ja" }}オープンソース{{ else if eq .Language.Lang "ru" }}Open Source{{ else if eq .Language.Lang "zh" }}开源{{ else }}Open Source{{ end }}</a>
+        <a href="{{ "/docs/audit/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Ressourcen{{ else if eq .Language.Lang "es" }}Recursos{{ else if eq .Language.Lang "pt" }}Recursos{{ else if eq .Language.Lang "ja" }}リソース{{ else if eq .Language.Lang "ru" }}Ресурсы{{ else if eq .Language.Lang "zh" }}资源{{ else }}Resources{{ end }}</a>
+        <a href="{{ "/docs/future-of-aeo/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Forschung{{ else if eq .Language.Lang "es" }}Investigación{{ else if eq .Language.Lang "pt" }}Pesquisa{{ else if eq .Language.Lang "ja" }}リサーチ{{ else if eq .Language.Lang "ru" }}Исследования{{ else if eq .Language.Lang "zh" }}研究{{ else }}Research{{ end }}</a>
+        <a href="/tools/aeo-readiness-checker.html" class="checker">{{ if eq .Language.Lang "es" }}Comprobador{{ else if eq .Language.Lang "pt" }}Teste{{ else if eq .Language.Lang "ja" }}チェッカー{{ else if eq .Language.Lang "ru" }}Проверка{{ else if eq .Language.Lang "zh" }}检测工具{{ else }}Checker{{ end }}</a>
+        <a href="{{ "/docs/audit/" | relLangURL }}" class="cta">{{ if eq .Language.Lang "es" }}Auditoría{{ else if eq .Language.Lang "pt" }}Auditoria{{ else if eq .Language.Lang "ja" }}監査{{ else if eq .Language.Lang "ru" }}Аудит{{ else if eq .Language.Lang "zh" }}审计{{ else }}Audit{{ end }}</a>
+        <div class="nav-utils">
+          {{ partial "lang-switcher.html" . }}
+          <button class="cmd-palette-btn" type="button" aria-label="Search documentation" title="Search documentation (Ctrl+K)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span>
+          </button>
+          <button class="theme-toggle" type="button" title="Toggle color theme" aria-label="Toggle color theme">
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
       </div>
     </nav>
   </header>
@@ -45,13 +48,13 @@
     <div class="site-footer-inner">
       <p>&copy; 2026 Agent Engine Optimization</p>
       <nav>
-        <a href="{{ "/docs/about/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Über uns{{ else if eq .Language.Lang "es" }}Acerca de{{ else if eq .Language.Lang "pt" }}Sobre{{ else if eq .Language.Lang "ja" }}概要{{ else if eq .Language.Lang "ru" }}О проекте{{ else }}About{{ end }}</a>
-        <a href="{{ "/docs/agent-security/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Sicherheit{{ else if eq .Language.Lang "es" }}Seguridad{{ else if eq .Language.Lang "pt" }}Segurança{{ else if eq .Language.Lang "ja" }}セキュリティ{{ else if eq .Language.Lang "ru" }}Безопасность{{ else }}Agent Security{{ end }}</a>
-        <a href="{{ "/docs/open-source/" | relLangURL }}">{{ if eq .Language.Lang "es" }}Código Abierto{{ else if eq .Language.Lang "pt" }}Código Aberto{{ else if eq .Language.Lang "ja" }}オープンソース{{ else if eq .Language.Lang "ru" }}Open Source{{ else }}Open Source{{ end }}</a>
-        <a href="/tools/aeo-readiness-checker.html">{{ if eq .Language.Lang "ru" }}Проверка{{ else }}Checker{{ end }}</a>
-        <a href="{{ "/docs/audit/" | relLangURL }}">{{ if eq .Language.Lang "es" }}Auditoría{{ else if eq .Language.Lang "pt" }}Auditoria{{ else if eq .Language.Lang "ja" }}監査{{ else if eq .Language.Lang "ru" }}Аудит{{ else }}Audit{{ end }}</a>
-        <a href="{{ "/docs/privacy/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Datenschutz{{ else if eq .Language.Lang "es" }}Privacidad{{ else if eq .Language.Lang "pt" }}Privacidade{{ else if eq .Language.Lang "ja" }}プライバシー{{ else if eq .Language.Lang "ru" }}Конфиденциальность{{ else }}Privacy{{ end }}</a>
-        <a href="{{ "/docs/disclaimer/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Haftungsausschluss{{ else if eq .Language.Lang "es" }}Aviso legal{{ else if eq .Language.Lang "pt" }}Aviso legal{{ else if eq .Language.Lang "ja" }}免責事項{{ else if eq .Language.Lang "ru" }}Отказ от ответственности{{ else }}Disclaimer{{ end }}</a>
+        <a href="{{ "/docs/about/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Über uns{{ else if eq .Language.Lang "es" }}Acerca de{{ else if eq .Language.Lang "pt" }}Sobre{{ else if eq .Language.Lang "ja" }}概要{{ else if eq .Language.Lang "ru" }}О проекте{{ else if eq .Language.Lang "zh" }}关于{{ else }}About{{ end }}</a>
+        <a href="{{ "/docs/agent-security/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Sicherheit{{ else if eq .Language.Lang "es" }}Seguridad{{ else if eq .Language.Lang "pt" }}Segurança{{ else if eq .Language.Lang "ja" }}セキュリティ{{ else if eq .Language.Lang "ru" }}Безопасность{{ else if eq .Language.Lang "zh" }}安全{{ else }}Agent Security{{ end }}</a>
+        <a href="{{ "/docs/open-source/" | relLangURL }}">{{ if eq .Language.Lang "es" }}Código Abierto{{ else if eq .Language.Lang "pt" }}Código Aberto{{ else if eq .Language.Lang "ja" }}オープンソース{{ else if eq .Language.Lang "ru" }}Open Source{{ else if eq .Language.Lang "zh" }}开源{{ else }}Open Source{{ end }}</a>
+        <a href="/tools/aeo-readiness-checker.html">{{ if eq .Language.Lang "ru" }}Проверка{{ else if eq .Language.Lang "zh" }}检测工具{{ else }}Checker{{ end }}</a>
+        <a href="{{ "/docs/audit/" | relLangURL }}">{{ if eq .Language.Lang "es" }}Auditoría{{ else if eq .Language.Lang "pt" }}Auditoria{{ else if eq .Language.Lang "ja" }}監査{{ else if eq .Language.Lang "ru" }}Аудит{{ else if eq .Language.Lang "zh" }}审计{{ else }}Audit{{ end }}</a>
+        <a href="{{ "/docs/privacy/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Datenschutz{{ else if eq .Language.Lang "es" }}Privacidad{{ else if eq .Language.Lang "pt" }}Privacidade{{ else if eq .Language.Lang "ja" }}プライバシー{{ else if eq .Language.Lang "ru" }}Конфиденциальность{{ else if eq .Language.Lang "zh" }}隐私{{ else }}Privacy{{ end }}</a>
+        <a href="{{ "/docs/disclaimer/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Haftungsausschluss{{ else if eq .Language.Lang "es" }}Aviso legal{{ else if eq .Language.Lang "pt" }}Aviso legal{{ else if eq .Language.Lang "ja" }}免責事項{{ else if eq .Language.Lang "ru" }}Отказ от ответственности{{ else if eq .Language.Lang "zh" }}免责声明{{ else }}Disclaimer{{ end }}</a>
         <a href="/sitemap.xml">Sitemap</a>
       </nav>
       <div class="agent-readiness-bar">

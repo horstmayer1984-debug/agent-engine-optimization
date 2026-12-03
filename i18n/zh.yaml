@@ -1,0 +1,11 @@
+- id: Search
+  translation: 搜索
+
+- id: Edit this page
+  translation: 编辑此页
+
+- id: Last modified by
+  translation: 最后修改
+
+- id: bookSearchConfig
+  translation: '{ cache: true }'

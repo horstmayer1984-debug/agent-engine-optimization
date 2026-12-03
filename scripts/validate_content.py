@@ -23,8 +23,8 @@ from urllib.parse import unquote, urlsplit
 from validation_common import Findings, compare, load_baseline, print_report, write_baseline
 
 
-LANGUAGES = ("en", "es", "pt", "de", "ja", "ru")
-TRANSLATIONS = ("es", "pt", "de", "ja", "ru")
+LANGUAGES = ("en", "es", "pt", "de", "ja", "ru", "zh")
+TRANSLATIONS = ("es", "pt", "de", "ja", "ru", "zh")
 LANGUAGE_SUFFIXES = {f".{language}.md": language for language in TRANSLATIONS}
 SITE_HOSTS = {"agent-engine-optimization.com", "www.agent-engine-optimization.com"}
 REQUIRED_FIELDS = ("title", "description", "date", "weight", "category")
@@ -435,7 +435,7 @@ def validate(root: Path) -> Findings:
         spanish = translations.get("es", {})
         spanish_meta = " ".join(spanish.get("metaDescription", "").split())
         spanish_description = " ".join(spanish.get("description", "").split())
-        for language in ("de", "pt", "ja", "ru"):
+        for language in ("de", "pt", "ja", "ru", "zh"):
             translation = translations.get(language)
             if not translation:
                 continue

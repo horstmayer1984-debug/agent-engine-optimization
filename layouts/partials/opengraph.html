@@ -21,6 +21,7 @@
 {{- else if eq .Language.Lang "de" -}}{{- $locale = "de_DE" -}}
 {{- else if eq .Language.Lang "ja" -}}{{- $locale = "ja_JP" -}}
 {{- else if eq .Language.Lang "ru" -}}{{- $locale = "ru_RU" -}}
+{{- else if eq .Language.Lang "zh" -}}{{- $locale = "zh_CN" -}}
 {{- end -}}
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
@@ -35,6 +36,7 @@
 {{- else if eq .Language.Lang "de" -}}{{- $altLocale = "de_DE" -}}
 {{- else if eq .Language.Lang "ja" -}}{{- $altLocale = "ja_JP" -}}
 {{- else if eq .Language.Lang "ru" -}}{{- $altLocale = "ru_RU" -}}
+{{- else if eq .Language.Lang "zh" -}}{{- $altLocale = "zh_CN" -}}
 {{- end }}
 <meta property="og:locale:alternate" content="{{ $altLocale }}">
 {{- end }}
