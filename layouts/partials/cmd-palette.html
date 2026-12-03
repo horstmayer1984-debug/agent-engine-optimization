@@ -3,14 +3,14 @@
   <div class="cmd-palette-dialog">
     <div class="cmd-palette-input-wrap">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-      <input id="cmd-input" type="search" placeholder="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen...{{ else if eq .Language.Lang "ja" }}ドキュメントを検索...{{ else if eq .Language.Lang "es" }}Buscar documentación...{{ else if eq .Language.Lang "pt" }}Pesquisar documentação...{{ else if eq .Language.Lang "ru" }}Поиск по документации...{{ else }}Search documentation, guides, protocols...{{ end }}" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="cmd-results">
+      <input id="cmd-input" type="search" placeholder="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen...{{ else if eq .Language.Lang "ja" }}ドキュメントを検索...{{ else if eq .Language.Lang "es" }}Buscar documentación...{{ else if eq .Language.Lang "pt" }}Pesquisar documentação...{{ else if eq .Language.Lang "ru" }}Поиск по документации...{{ else if eq .Language.Lang "zh" }}搜索文档、指南、协议...{{ else }}Search documentation, guides, protocols...{{ end }}" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="cmd-results">
       <kbd class="esc-kbd" id="cmd-close-btn" title="Close">Esc</kbd>
     </div>
     <div id="cmd-results" class="cmd-results" role="listbox"></div>
     <div class="cmd-palette-footer">
-      <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> {{ if eq .Language.Lang "de" }}Navigieren{{ else if eq .Language.Lang "ja" }}移動{{ else if eq .Language.Lang "es" }}Navegar{{ else if eq .Language.Lang "pt" }}Navegar{{ else if eq .Language.Lang "ru" }}навигация{{ else }}navigate{{ end }}</span>
-      <span><kbd>&crarr;</kbd> {{ if eq .Language.Lang "de" }}Öffnen{{ else if eq .Language.Lang "ja" }}開く{{ else if eq .Language.Lang "es" }}Abrir{{ else if eq .Language.Lang "pt" }}Abrir{{ else if eq .Language.Lang "ru" }}открыть{{ else }}open{{ end }}</span>
-      <span><kbd>esc</kbd> {{ if eq .Language.Lang "de" }}Schließen{{ else if eq .Language.Lang "ja" }}閉じる{{ else if eq .Language.Lang "es" }}Cerrar{{ else if eq .Language.Lang "pt" }}Fechar{{ else if eq .Language.Lang "ru" }}закрыть{{ else }}close{{ end }}</span>
+      <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> {{ if eq .Language.Lang "de" }}Navigieren{{ else if eq .Language.Lang "ja" }}移動{{ else if eq .Language.Lang "es" }}Navegar{{ else if eq .Language.Lang "pt" }}Navegar{{ else if eq .Language.Lang "ru" }}навигация{{ else if eq .Language.Lang "zh" }}导航{{ else }}navigate{{ end }}</span>
+      <span><kbd>&crarr;</kbd> {{ if eq .Language.Lang "de" }}Öffnen{{ else if eq .Language.Lang "ja" }}開く{{ else if eq .Language.Lang "es" }}Abrir{{ else if eq .Language.Lang "pt" }}Abrir{{ else if eq .Language.Lang "ru" }}открыть{{ else if eq .Language.Lang "zh" }}打开{{ else }}open{{ end }}</span>
+      <span><kbd>esc</kbd> {{ if eq .Language.Lang "de" }}Schließen{{ else if eq .Language.Lang "ja" }}閉じる{{ else if eq .Language.Lang "es" }}Cerrar{{ else if eq .Language.Lang "pt" }}Fechar{{ else if eq .Language.Lang "ru" }}закрыть{{ else if eq .Language.Lang "zh" }}关闭{{ else }}close{{ end }}</span>
     </div>
   </div>
 </div>
@@ -37,7 +37,8 @@
     { cat: "Languages", title: "Español (Spanish)", desc: "Cambiar idioma a español", url: "/es/docs/what-is-aeo/" },
     { cat: "Languages", title: "Português (Portuguese)", desc: "Mudar idioma para português", url: "/pt/docs/what-is-aeo/" },
     { cat: "Languages", title: "日本語 (Japanese)", desc: "日本語に切り替え", url: "/ja/docs/what-is-aeo/" },
-    { cat: "Languages", title: "Русский (Russian)", desc: "Переключить язык на русский", url: "/ru/docs/what-is-aeo/" }
+    { cat: "Languages", title: "Русский (Russian)", desc: "Переключить язык на русский", url: "/ru/docs/what-is-aeo/" },
+    { cat: "Languages", title: "简体中文 (Simplified Chinese)", desc: "切换语言为简体中文", url: "/zh/docs/what-is-aeo/" }
   ];
 
   var modal = document.getElementById("cmd-palette");

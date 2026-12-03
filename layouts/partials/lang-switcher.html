@@ -1,0 +1,69 @@
+{{- $currentLang := .Language.Lang -}}
+{{- $langMap := dict -}}
+{{- range .AllTranslations -}}
+  {{- $langMap = merge $langMap (dict .Language.Lang .RelPermalink) -}}
+{{- end -}}
+{{- $label := "Language" -}}
+{{- if eq $currentLang "de" -}}{{- $label = "Sprache wählen" -}}
+{{- else if eq $currentLang "es" -}}{{- $label = "Seleccionar idioma" -}}
+{{- else if eq $currentLang "pt" -}}{{- $label = "Selecionar idioma" -}}
+{{- else if eq $currentLang "ja" -}}{{- $label = "言語を選択" -}}
+{{- else if eq $currentLang "ru" -}}{{- $label = "Выбрать язык" -}}
+{{- else if eq $currentLang "zh" -}}{{- $label = "选择语言" -}}
+{{- end -}}
+<div class="lang-dropdown">
+  <button class="lang-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-label="{{ $label }}" title="{{ $label }}">
+    <svg class="lang-globe" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <span class="lang-code">{{ upper $currentLang }}</span>
+    <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+  </button>
+  <div class="lang-menu" role="menu" aria-label="{{ $label }}" hidden>
+    {{- range site.Languages -}}
+      {{- $code := .Lang -}}
+      {{- $fallback := "/" -}}
+      {{- if ne $code "en" -}}{{- $fallback = printf "/%s/" $code -}}{{- end -}}
+      {{- $href := or (index $langMap $code) $fallback -}}
+      {{- $isCurrent := eq $code $currentLang -}}
+      <a class="lang-option{{ if $isCurrent }} is-active{{ end }}" href="{{ $href }}" role="menuitem" hreflang="{{ .LanguageCode | default $code }}"{{ if $isCurrent }} aria-current="page"{{ end }}>
+        <span class="lang-option-code">{{ upper $code }}</span>
+        <span class="lang-option-name">{{ .LanguageName }}</span>
+      </a>
+    {{- end -}}
+  </div>
+</div>
+<script>
+(function(){
+  if(window.__aeoLangDropdownInit)return;
+  window.__aeoLangDropdownInit=true;
+  function closeAll(except){
+    document.querySelectorAll('.lang-dropdown').forEach(function(dd){
+      if(dd===except)return;
+      var btn=dd.querySelector('.lang-trigger'),menu=dd.querySelector('.lang-menu');
+      if(btn)btn.setAttribute('aria-expanded','false');
+      if(menu)menu.setAttribute('hidden','');
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.lang-trigger');
+    if(btn){
+      e.preventDefault();
+      var dd=btn.closest('.lang-dropdown'),menu=dd&&dd.querySelector('.lang-menu');
+      if(!menu)return;
+      var isOpen=!menu.hasAttribute('hidden');
+      closeAll(isOpen?null:dd);
+      if(isOpen){
+        btn.setAttribute('aria-expanded','false');
+        menu.setAttribute('hidden','');
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        menu.removeAttribute('hidden');
+      }
+      return;
+    }
+    if(!e.target.closest('.lang-dropdown'))closeAll(null);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')closeAll(null);
+  });
+})();
+</script>

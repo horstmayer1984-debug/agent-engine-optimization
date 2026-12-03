@@ -62,7 +62,8 @@
     "pt",
     "de",
     "ja",
-    "ru"
+    "ru",
+    "zh"
   ],
   "llms": {
     "summary": "https://agent-engine-optimization.com/llms.txt",
