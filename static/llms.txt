@@ -159,6 +159,10 @@ Spanish-language documentation is available at https://agent-engine-optimization
 - [Paid vs. Cited in ChatGPT: Ads, Organic & Attribution](https://agent-engine-optimization.com/docs/paid-vs-cited-in-chatgpt/)
 - [Product Structured Data for AI Shopping Agents](https://agent-engine-optimization.com/docs/product-structured-data-ai-shopping/)
 - [OpenAEO and the December 2026 AEO Agent-Skill Wave](https://agent-engine-optimization.com/docs/openaeo-agent-skills-ecosystem/)
+- [How to Be Heard Within the AI Search Conversation: Google's December 2026 Guidance](https://agent-engine-optimization.com/docs/ai-search-conversation/)
+- [Nash-GEO: Game-Theoretic Findings on Who Gets Cited in Generative Search](https://agent-engine-optimization.com/docs/nash-geo-who-gets-cited/)
+- [AEO Developments December 2026: Terminology Shift, AI Search Reporting, and Governed Agents](https://agent-engine-optimization.com/docs/aeo-developments-december-2026/)
+- [Google Workspace MCP Servers and CLI for AI Agents: Dates, OAuth, and Governance](https://agent-engine-optimization.com/docs/google-workspace-mcp-cli-ai-agents/)
 
 ## Industry, country, and audience guides
 
@@ -205,4 +209,4 @@ Spanish-language documentation is available at https://agent-engine-optimization
 
 ## Last updated
 
-2026-12-02
+2026-12-03

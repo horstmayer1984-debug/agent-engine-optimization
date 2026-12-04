@@ -1,6 +1,7 @@
 ---
 title: "Web Bot Auth для ИИ-краулеров: практическое руководство по AEO"
 date: 2026-05-23
+lastmod: 2026-12-03
 weight: 257
 category: "Architecture"
 description: "Web Bot Auth использует криптографические HTTP-подписи для верификации автоматизированных ботов и агентов. Узнайте, как он вписывается в доверие к краулерам, ИИ-поиск и AEO."
@@ -62,6 +63,10 @@ Web Bot Auth — это способ для автоматизированных
 5. Принимающая система проверяет подпись и применяет политику.
 
 Документация Cloudflare включает конкретные требования, такие как ключи Ed25519, каталог ключей, HTTPS и подписанные HTTP-заголовки.
+
+### Криптографические алгоритмы и постквантовая готовность
+
+Хотя текущая документация Web Bot Auth от Cloudflare использует ключи **Ed25519** ([документация Web Bot Auth в Cloudflare](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/)), базовый реестр стандарта HTTP Message Signatures уже включает постквантовые алгоритмы. С **23 октября 2026 года** в [реестре IANA HTTP Message Signature](https://www.iana.org/assignments/http-message-signature/http-message-signature.xhtml) наряду с активным **`ed25519`** в статусе **Active** зарегистрированы **`ml-dsa-44`**, **`ml-dsa-65`** и **`ml-dsa-87`** (на базе NIST FIPS 204). В более широком контексте 2 декабря 2026 года Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle выпустили [совместное заявление о переходе на постквантовую криптографию](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) в поддержку рекомендаций правительства США по ускорению миграции на стандарты NIST PQC.
 
 ## Следствия для политик AEO
 

@@ -1,6 +1,7 @@
 ---
 title: "AI クローラーの Webbot 認証: ガイド。"
 date: 2026-05-23
+lastmod: 2026-12-03
 weight: 131
 category: "Architecture"
 description: "Web Bot Auth は、暗号化 HTTP 署名を使用してボットと自動エージェントを検証します。それがトラッカーの信頼とどのように一致するかを調べてください。"
@@ -64,6 +65,10 @@ AI 検索と自律エージェントにより、混乱を招くトラフィッ�
 5. 受信側システムは署名を検証し、ポリシーを適用します。
 
 Cloudflareのドキュメントには、Ed25519キー、キーディレクトリ、HTTPS、署名付きHTTPヘッダーなどの特定の要件が含まれています。
+
+### 暗号アルゴリズムと耐量子暗号への対応
+
+Cloudflareの現行Web Bot Authドキュメント（[Cloudflare Web Bot Auth Docs](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/)）は**Ed25519**鍵を要件としていますが、HTTP Message Signaturesの標準レジストリではすでに耐量子暗号の選択肢が追加されています。**2026年10月23日**以降、[IANA HTTP Message Signature レジストリ](https://www.iana.org/assignments/http-message-signature/http-message-signature.xhtml)には引き続き**Active**な**`ed25519`**と並んで、NIST FIPS 204に基づく**`ml-dsa-44`**、**`ml-dsa-65`**、**`ml-dsa-87`**も**Active**な署名アルゴリズムとして登録されています。また[2026年12月2日の耐量子暗号に関する共同声明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)では、Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社がNIST PQC標準への移行加速を促す米国政府の指針への支持を表明しています。
 
 ## AEO ポリシーの影響
 

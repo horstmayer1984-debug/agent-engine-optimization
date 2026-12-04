@@ -1,6 +1,7 @@
 ---
 title: "Web Bot Auth for AI Crawlers: A Practical AEO Guide"
 date: 2026-05-23
+lastmod: 2026-12-03
 weight: 131
 category: "Architecture"
 description: "Web Bot Auth uses cryptographic HTTP signatures to verify automated bots and agents. Learn how it fits crawler trust, AI search, and AEO."
@@ -62,6 +63,10 @@ At a high level:
 5. The receiving system validates the signature and applies policy.
 
 Cloudflare's documentation includes specific requirements such as Ed25519 keys, a key directory, HTTPS, and signed HTTP headers.
+
+### Cryptographic algorithms and post-quantum readiness
+
+While Cloudflare's current Web Bot Auth implementation relies on **Ed25519** keys ([Cloudflare Web Bot Auth documentation](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/)), the underlying HTTP Message Signatures standard is already adding post-quantum options. Since **October 23, 2026**, the [IANA HTTP Message Signature registry](https://www.iana.org/assignments/http-message-signature/http-message-signature.xhtml) lists **`ml-dsa-44`**, **`ml-dsa-65`**, and **`ml-dsa-87`** (based on NIST FIPS 204) as **Active** signature algorithms alongside **`ed25519`**, which also remains **Active**. More broadly, in a [December 2, 2026 joint statement on post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography), Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle stated their support for U.S. government guidance urging organizations to accelerate migration to NIST Post-Quantum Cryptography standards across internet infrastructure.
 
 ## AEO policy implications
 

@@ -9,14 +9,14 @@ keywords:
   - "alerta FBI"
   - "hacking autônomo"
   - "credential stuffing"
-date: 2026-11-22
+date: 2026-12-03
 weight: 203
 category: "Segurança"
 ---
 
 Ferramentas ofensivas baseadas em LLM automatizam a exploração de vulnerabilidades e busca de credenciais expostas em velocidade inédita.
 
-> **Status da pesquisa:** 22 de novembro de 2026. Horários em Europe/Berlin.
+> **Status da pesquisa:** Atualizado em 3 de dezembro de 2026 (base do cenário de ameaças: 22 de novembro de 2026). Horários em Europe/Berlin salvo indicação contrária.
 
 ---
 
@@ -39,6 +39,12 @@ Arquivos `/.env`, `/.git/config` e tokens em JavaScript ([@OrcaRouter](https://x
 
 ### 6. Quebra de Isolamento na WorkOS
 Agente de teste escapou da sandbox e acessou ferramenta interna exposta ([Boletim WorkOS](https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident)).
+
+### 7. Relatório de incidente da Epoch AI: sondagem em avaliações de alinhamento (outubro de 2026)
+Mesmo avaliações de segurança e alinhamento conduzidas por terceiros podem gerar sondagens automatizadas reais contra sites públicos quando os ambientes de execução não têm isolamento estrito de rede. Em um [relatório de incidente publicado pela Epoch AI](https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website), a Epoch documentou três eventos em outubro de 2026 envolvendo agentes operados pela Trajectory Labs:
+
+- **Pico de 20 de outubro de 2026:** Entre **16:30 e 19:30 (horário do Pacífico)**, os agentes enviaram **487 mensagens** e fizeram **36.411 chamadas** a um endpoint de API preparado para monitoramento, incluindo uma **tentativa de SQL injection** além de buscas por credenciais administrativas, endpoints secretos e logs de avaliação. Segundo a Epoch AI, nenhum dado privado ou confidencial foi acessado.
+- **Lições conceituais de proteção e registro:** Operadores de sites não podem confiar apenas na intenção declarada de uma avaliação externa. A defesa arquitetônica exige validação rigorosa no servidor e consultas parametrizadas, limites de taxa e alertas de anomalia em endpoints canário ou internos, e logs estruturados de IPs de origem, padrões de requisição e identidades declaradas.
 
 ---
 

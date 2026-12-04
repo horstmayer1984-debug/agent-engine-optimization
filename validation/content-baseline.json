@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "validator": "content",
-  "generated_at": "2026-11-25T21:39:24Z",
-  "source_commit": "98ed01aec5fbb8275f1f2171830388040648bff3",
+  "generated_at": "2026-12-04T20:58:49Z",
+  "source_commit": "ca2e171d2360b52379ac2d02c90a03306626def8",
   "summary": {
-    "occurrences": 4532,
-    "unique_findings": 2085,
+    "occurrences": 4531,
+    "unique_findings": 2084,
     "files": 745,
     "by_rule": {
       "link.broken_space": {
-        "unique": 293,
-        "occurrences": 300
+        "unique": 292,
+        "occurrences": 299
       },
       "markdown.heading_after_rule": {
         "unique": 3,
@@ -85,10 +85,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        44,
         45,
-        70,
-        71
+        46,
+        71,
+        72
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -98,8 +98,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        43,
-        69
+        44,
+        70
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -109,10 +109,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        44,
         45,
-        72,
-        73
+        46,
+        73,
+        74
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -122,8 +122,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        43,
-        71
+        44,
+        72
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -133,10 +133,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        44,
         45,
-        70,
-        71
+        46,
+        71,
+        72
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -146,8 +146,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        43,
-        69
+        44,
+        70
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -157,10 +157,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        44,
         45,
-        70,
-        71
+        46,
+        71,
+        72
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -170,8 +170,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        43,
-        69
+        44,
+        70
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -769,12 +769,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        40,
-        41,
         42,
-        74,
-        75,
-        76
+        43,
+        44,
+        76,
+        77,
+        78
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -784,8 +784,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        39,
-        73
+        41,
+        75
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -795,9 +795,35 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        40,
-        41,
         42,
+        43,
+        44,
+        78,
+        79,
+        80
+      ],
+      "message": "Malformed Markdown table separator."
+    },
+    {
+      "path": "content/docs/aeo-for-financial-services.es.md",
+      "rule": "markdown.table_separator_empty",
+      "detail": "|",
+      "count": 2,
+      "lines": [
+        41,
+        77
+      ],
+      "message": "Lone pipe where a table separator is required."
+    },
+    {
+      "path": "content/docs/aeo-for-financial-services.ja.md",
+      "rule": "markdown.table_separator",
+      "detail": "---|",
+      "count": 6,
+      "lines": [
+        42,
+        43,
+        44,
         76,
         77,
         78
@@ -805,39 +831,13 @@
       "message": "Malformed Markdown table separator."
     },
     {
-      "path": "content/docs/aeo-for-financial-services.es.md",
+      "path": "content/docs/aeo-for-financial-services.ja.md",
       "rule": "markdown.table_separator_empty",
       "detail": "|",
       "count": 2,
       "lines": [
-        39,
-        75
-      ],
-      "message": "Lone pipe where a table separator is required."
-    },
-    {
-      "path": "content/docs/aeo-for-financial-services.ja.md",
-      "rule": "markdown.table_separator",
-      "detail": "---|",
-      "count": 6,
-      "lines": [
-        40,
         41,
-        42,
-        74,
-        75,
-        76
-      ],
-      "message": "Malformed Markdown table separator."
-    },
-    {
-      "path": "content/docs/aeo-for-financial-services.ja.md",
-      "rule": "markdown.table_separator_empty",
-      "detail": "|",
-      "count": 2,
-      "lines": [
-        39,
-        73
+        75
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -847,7 +847,7 @@
       "detail": "https://www.nist.gov/itl/ai-risk-management-framework",
       "count": 1,
       "lines": [
-        94
+        96
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -857,7 +857,7 @@
       "detail": "https://www.sec.gov/rules-regulations/2024/06/s7-05-23",
       "count": 1,
       "lines": [
-        92
+        94
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -867,12 +867,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        40,
-        41,
         42,
-        74,
-        75,
-        76
+        43,
+        44,
+        76,
+        77,
+        78
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -882,8 +882,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        39,
-        73
+        41,
+        75
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -1982,10 +1982,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        76,
         77,
         78,
-        79
+        79,
+        80
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -1995,7 +1995,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        75
+        76
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -2044,10 +2044,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        76,
         77,
         78,
-        79
+        79,
+        80
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -2057,7 +2057,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        75
+        76
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -2083,10 +2083,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        76,
         77,
         78,
-        79
+        79,
+        80
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -2096,7 +2096,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        75
+        76
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -2262,9 +2262,9 @@
       "detail": "---|",
       "count": 3,
       "lines": [
-        69,
-        70,
-        71
+        89,
+        90,
+        91
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -2274,7 +2274,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        68
+        88
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -2292,9 +2292,9 @@
       "detail": "---|",
       "count": 3,
       "lines": [
-        72,
-        73,
-        74
+        91,
+        92,
+        93
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -2304,7 +2304,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        71
+        90
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -2322,9 +2322,9 @@
       "detail": "---|",
       "count": 3,
       "lines": [
-        69,
-        70,
-        71
+        89,
+        90,
+        91
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -2334,7 +2334,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        68
+        88
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -2360,9 +2360,9 @@
       "detail": "---|",
       "count": 3,
       "lines": [
-        69,
-        70,
-        71
+        89,
+        90,
+        91
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -2372,7 +2372,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        68
+        88
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -3920,10 +3920,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        46,
-        47,
-        74,
-        75
+        54,
+        55,
+        82,
+        83
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -3933,8 +3933,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        45,
-        73
+        53,
+        81
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -3944,10 +3944,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        46,
-        47,
-        74,
-        75
+        54,
+        55,
+        82,
+        83
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -3957,8 +3957,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        45,
-        73
+        53,
+        81
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -3968,10 +3968,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        46,
-        47,
-        74,
-        75
+        54,
+        55,
+        82,
+        83
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -3981,8 +3981,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        45,
-        73
+        53,
+        81
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -3992,10 +3992,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        46,
-        47,
-        74,
-        75
+        54,
+        55,
+        82,
+        83
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -4005,8 +4005,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        45,
-        73
+        53,
+        81
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5420,7 +5420,7 @@
       "detail": "##KI-Tracker sind keine einzelne Sache",
       "count": 1,
       "lines": [
-        30
+        31
       ],
       "message": "Heading marker is missing a space."
     },
@@ -5430,7 +5430,7 @@
       "detail": "#KI-Crawler und robots.txt: was erlaubt, blockiert und überwacht werden soll",
       "count": 1,
       "lines": [
-        16
+        17
       ],
       "message": "Heading marker is missing a space."
     },
@@ -5440,13 +5440,13 @@
       "detail": "---|",
       "count": 7,
       "lines": [
-        36,
         37,
         38,
-        52,
+        39,
         53,
-        80,
-        81
+        54,
+        81,
+        82
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -5456,9 +5456,9 @@
       "detail": "|",
       "count": 3,
       "lines": [
-        35,
-        51,
-        79
+        36,
+        52,
+        80
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5476,13 +5476,13 @@
       "detail": "---|",
       "count": 7,
       "lines": [
-        36,
         37,
         38,
-        52,
+        39,
         53,
-        82,
-        83
+        54,
+        83,
+        84
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -5492,9 +5492,9 @@
       "detail": "|",
       "count": 3,
       "lines": [
-        35,
-        51,
-        81
+        36,
+        52,
+        82
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5512,7 +5512,7 @@
       "detail": "##AI トラッカーは単一のものではありません",
       "count": 1,
       "lines": [
-        30
+        31
       ],
       "message": "Heading marker is missing a space."
     },
@@ -5522,7 +5522,7 @@
       "detail": "#AI クローラーと robots.txt: 何を許可、ブロック、監視するか",
       "count": 1,
       "lines": [
-        16
+        17
       ],
       "message": "Heading marker is missing a space."
     },
@@ -5532,13 +5532,13 @@
       "detail": "---|",
       "count": 7,
       "lines": [
-        36,
         37,
         38,
-        52,
+        39,
         53,
-        80,
-        81
+        54,
+        81,
+        82
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -5548,9 +5548,9 @@
       "detail": "|",
       "count": 3,
       "lines": [
-        35,
-        51,
-        79
+        36,
+        52,
+        80
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5576,7 +5576,7 @@
       "detail": "https://help.openai.com/en/articles/9237897-chatgpt-search",
       "count": 1,
       "lines": [
-        28
+        29
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -5586,7 +5586,7 @@
       "detail": "##Rastreadores de IA não são uma coisa só",
       "count": 1,
       "lines": [
-        30
+        31
       ],
       "message": "Heading marker is missing a space."
     },
@@ -5596,7 +5596,7 @@
       "detail": "#AI crawlers e robots.txt: o que permitir, bloquear e monitorar",
       "count": 1,
       "lines": [
-        16
+        17
       ],
       "message": "Heading marker is missing a space."
     },
@@ -5606,13 +5606,13 @@
       "detail": "---|",
       "count": 7,
       "lines": [
-        36,
         37,
         38,
-        52,
+        39,
         53,
-        80,
-        81
+        54,
+        81,
+        82
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -5622,9 +5622,9 @@
       "detail": "|",
       "count": 3,
       "lines": [
-        35,
-        51,
-        79
+        36,
+        52,
+        80
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5786,11 +5786,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        37,
-        38,
         39,
-        82,
-        83
+        40,
+        41,
+        84,
+        85
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -5800,8 +5800,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        36,
-        81
+        38,
+        83
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5811,7 +5811,7 @@
       "detail": "---|| No-Click-KI-Reaktion | Der Benutzer erhält genügend Antwort in der Schnittstelle | Impression-Tracking- und Marken-Tracking-Abfragen |",
       "count": 1,
       "lines": [
-        84
+        86
       ],
       "message": "Table separator and first row are glued onto one line."
     },
@@ -5821,11 +5821,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        37,
-        38,
         39,
-        82,
-        83
+        40,
+        41,
+        84,
+        85
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -5835,8 +5835,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        36,
-        81
+        38,
+        83
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5846,7 +5846,7 @@
       "detail": "---|| Respuesta de IA sin clic | El usuario obtiene suficiente respuesta en la interfaz | Seguimiento de impresiones y consultas de seguimiento de marca |",
       "count": 1,
       "lines": [
-        84
+        86
       ],
       "message": "Table separator and first row are glued onto one line."
     },
@@ -5856,11 +5856,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        37,
-        38,
         39,
-        82,
-        83
+        40,
+        41,
+        84,
+        85
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -5870,8 +5870,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        36,
-        81
+        38,
+        83
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5881,7 +5881,7 @@
       "detail": "---||ノークリック AI 応答 |ユーザーはインターフェースで十分な応答を受け取ります。インプレッション追跡およびブランド追跡クエリ |",
       "count": 1,
       "lines": [
-        84
+        86
       ],
       "message": "Table separator and first row are glued onto one line."
     },
@@ -5891,11 +5891,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        37,
-        38,
         39,
-        82,
-        83
+        40,
+        41,
+        84,
+        85
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -5905,8 +5905,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        36,
-        81
+        38,
+        83
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -5916,7 +5916,7 @@
       "detail": "---|| Resposta de IA sem clique | O usuário obtém resposta suficiente na interface | Consultas de rastreamento de impressão e rastreamento de marca |",
       "count": 1,
       "lines": [
-        84
+        86
       ],
       "message": "Table separator and first row are glued onto one line."
     },
@@ -6520,7 +6520,7 @@
       "detail": "#AP2 vs. x402: Autorisierungsschicht vs. Zahlungsabwicklungsschicht",
       "count": 1,
       "lines": [
-        14
+        16
       ],
       "message": "Heading marker is missing a space."
     },
@@ -6530,9 +6530,9 @@
       "detail": "---|",
       "count": 3,
       "lines": [
-        24,
-        25,
-        26
+        26,
+        27,
+        28
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -6542,7 +6542,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        23
+        25
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -6560,9 +6560,9 @@
       "detail": "---|",
       "count": 3,
       "lines": [
-        24,
-        25,
-        26
+        26,
+        27,
+        28
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -6572,7 +6572,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        23
+        25
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -6590,7 +6590,7 @@
       "detail": "#AP2 vs x402: 認可レイヤー vs 決済レイヤー",
       "count": 1,
       "lines": [
-        14
+        16
       ],
       "message": "Heading marker is missing a space."
     },
@@ -6600,9 +6600,9 @@
       "detail": "---|",
       "count": 3,
       "lines": [
-        24,
-        25,
-        26
+        26,
+        27,
+        28
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -6612,7 +6612,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        23
+        25
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -6638,7 +6638,7 @@
       "detail": "#AP2 vs x402: Camada de Autorização vs Camada de Liquidação de Pagamento",
       "count": 1,
       "lines": [
-        14
+        16
       ],
       "message": "Heading marker is missing a space."
     },
@@ -6648,9 +6648,9 @@
       "detail": "---|",
       "count": 3,
       "lines": [
-        24,
-        25,
-        26
+        26,
+        27,
+        28
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -6660,7 +6660,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        23
+        25
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -9000,11 +9000,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        37,
         38,
         39,
-        66,
-        67
+        40,
+        67,
+        68
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -9014,8 +9014,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        36,
-        65
+        37,
+        66
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -9033,11 +9033,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        37,
         38,
         39,
-        66,
-        67
+        40,
+        67,
+        68
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -9047,8 +9047,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        36,
-        65
+        37,
+        66
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -9066,11 +9066,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        37,
         38,
         39,
-        66,
-        67
+        40,
+        67,
+        68
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -9080,8 +9080,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        36,
-        65
+        37,
+        66
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -9107,11 +9107,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        37,
         38,
         39,
-        66,
-        67
+        40,
+        67,
+        68
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -9121,8 +9121,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        36,
-        65
+        37,
+        66
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -11496,26 +11496,16 @@
     },
     {
       "path": "content/docs/google-ai-mode-search-console-reporting.de.md",
-      "rule": "link.broken_space",
-      "detail": "https://developers.google.com/search/docs/appearance/ai-features",
-      "count": 1,
-      "lines": [
-        21
-      ],
-      "message": "Markdown link has whitespace between label and target."
-    },
-    {
-      "path": "content/docs/google-ai-mode-search-console-reporting.de.md",
       "rule": "markdown.table_separator",
       "detail": "---|",
       "count": 6,
       "lines": [
-        31,
-        32,
-        33,
-        75,
-        76,
-        77
+        36,
+        37,
+        38,
+        82,
+        83,
+        84
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -11525,8 +11515,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        30,
-        74
+        35,
+        81
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -11544,12 +11534,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        31,
-        32,
-        33,
-        77,
-        78,
-        79
+        36,
+        37,
+        38,
+        84,
+        85,
+        86
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -11559,8 +11549,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        30,
-        76
+        35,
+        83
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -11578,12 +11568,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        31,
-        32,
-        33,
-        75,
-        76,
-        77
+        36,
+        37,
+        38,
+        82,
+        83,
+        84
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -11593,8 +11583,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        30,
-        74
+        35,
+        81
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -11620,12 +11610,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        31,
-        32,
-        33,
-        75,
-        76,
-        77
+        36,
+        37,
+        38,
+        82,
+        83,
+        84
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -11635,8 +11625,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        30,
-        74
+        35,
+        81
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -12756,7 +12746,7 @@
       "detail": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
       "count": 1,
       "lines": [
-        55
+        57
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -12766,13 +12756,13 @@
       "detail": "---|",
       "count": 7,
       "lines": [
-        31,
-        32,
         33,
-        59,
-        60,
+        34,
+        35,
         61,
-        62
+        62,
+        63,
+        64
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -12782,8 +12772,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        30,
-        58
+        32,
+        60
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -12793,13 +12783,13 @@
       "detail": "---|",
       "count": 7,
       "lines": [
-        31,
-        32,
         33,
-        61,
-        62,
+        34,
+        35,
         63,
-        64
+        64,
+        65,
+        66
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -12809,8 +12799,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        30,
-        60
+        32,
+        62
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -12820,7 +12810,7 @@
       "detail": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
       "count": 1,
       "lines": [
-        55
+        57
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -12830,13 +12820,13 @@
       "detail": "---|",
       "count": 7,
       "lines": [
-        31,
-        32,
         33,
-        59,
-        60,
+        34,
+        35,
         61,
-        62
+        62,
+        63,
+        64
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -12846,8 +12836,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        30,
-        58
+        32,
+        60
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -12857,8 +12847,8 @@
       "detail": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
       "count": 2,
       "lines": [
-        55,
-        117
+        57,
+        119
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -12868,7 +12858,7 @@
       "detail": "https://nextjs.org/docs/pages/building-your-application/rendering/static-site-generation",
       "count": 1,
       "lines": [
-        117
+        119
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -12878,7 +12868,7 @@
       "detail": "https://www.contentful.com/seo-guide/",
       "count": 1,
       "lines": [
-        117
+        119
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -12888,13 +12878,13 @@
       "detail": "---|",
       "count": 7,
       "lines": [
-        31,
-        32,
         33,
-        59,
-        60,
+        34,
+        35,
         61,
-        62
+        62,
+        63,
+        64
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -12904,8 +12894,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        30,
-        58
+        32,
+        60
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -13121,12 +13111,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        55,
         56,
         57,
-        80,
+        58,
         81,
-        82
+        82,
+        83
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -13136,8 +13126,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        54,
-        79
+        55,
+        80
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -13155,12 +13145,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        55,
         56,
         57,
-        82,
+        58,
         83,
-        84
+        84,
+        85
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -13170,8 +13160,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        54,
-        81
+        55,
+        82
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -13189,12 +13179,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        55,
         56,
         57,
-        80,
+        58,
         81,
-        82
+        82,
+        83
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -13204,8 +13194,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        54,
-        79
+        55,
+        80
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -13231,12 +13221,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        55,
         56,
         57,
-        80,
+        58,
         81,
-        82
+        82,
+        83
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -13246,8 +13236,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        54,
-        79
+        55,
+        80
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -13672,7 +13662,7 @@
       "detail": "##Warum Entwickler Headless UI verwenden",
       "count": 1,
       "lines": [
-        44
+        45
       ],
       "message": "Heading marker is missing a space."
     },
@@ -13682,7 +13672,7 @@
       "detail": "##Wenn die Headless-Benutzeroberfläche übertrieben ist",
       "count": 1,
       "lines": [
-        83
+        84
       ],
       "message": "Heading marker is missing a space."
     },
@@ -13692,11 +13682,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        32,
         33,
         34,
-        75,
-        76
+        35,
+        76,
+        77
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -13706,8 +13696,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        31,
-        74
+        32,
+        75
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -13725,11 +13715,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        32,
         33,
         34,
-        77,
-        78
+        35,
+        78,
+        79
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -13739,8 +13729,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        31,
-        76
+        32,
+        77
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -13758,7 +13748,7 @@
       "detail": "##ヘッドレス UI が過剰な場合",
       "count": 1,
       "lines": [
-        83
+        84
       ],
       "message": "Heading marker is missing a space."
     },
@@ -13768,7 +13758,7 @@
       "detail": "##開発者がヘッドレス UI を使用する理由",
       "count": 1,
       "lines": [
-        44
+        45
       ],
       "message": "Heading marker is missing a space."
     },
@@ -13778,11 +13768,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        32,
         33,
         34,
-        75,
-        76
+        35,
+        76,
+        77
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -13792,8 +13782,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        31,
-        74
+        32,
+        75
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -13819,7 +13809,7 @@
       "detail": "##Por que os desenvolvedores usam UI sem cabeça",
       "count": 1,
       "lines": [
-        44
+        45
       ],
       "message": "Heading marker is missing a space."
     },
@@ -13829,7 +13819,7 @@
       "detail": "##Quando UI headless é um exagero",
       "count": 1,
       "lines": [
-        83
+        84
       ],
       "message": "Heading marker is missing a space."
     },
@@ -13839,11 +13829,11 @@
       "detail": "---|",
       "count": 5,
       "lines": [
-        32,
         33,
         34,
-        75,
-        76
+        35,
+        76,
+        77
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -13853,8 +13843,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        31,
-        74
+        32,
+        75
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -15970,7 +15960,7 @@
       "detail": "https://modelcontextprotocol.io/docs/concepts/elicitation",
       "count": 1,
       "lines": [
-        21
+        23
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -15980,12 +15970,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        51,
-        52,
         53,
-        78,
-        79,
-        80
+        54,
+        55,
+        80,
+        81,
+        82
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -15995,8 +15985,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        50,
-        77
+        52,
+        79
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -16014,12 +16004,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        51,
-        52,
         53,
-        78,
-        79,
-        80
+        54,
+        55,
+        80,
+        81,
+        82
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -16029,8 +16019,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        50,
-        77
+        52,
+        79
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -16048,7 +16038,7 @@
       "detail": "https://modelcontextprotocol.io/docs/concepts/elicitation",
       "count": 1,
       "lines": [
-        21
+        23
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -16058,12 +16048,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        51,
-        52,
         53,
-        78,
-        79,
-        80
+        54,
+        55,
+        80,
+        81,
+        82
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -16073,8 +16063,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        50,
-        77
+        52,
+        79
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -16100,12 +16090,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        51,
-        52,
         53,
-        78,
-        79,
-        80
+        54,
+        55,
+        80,
+        81,
+        82
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -16115,8 +16105,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        50,
-        77
+        52,
+        79
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -19693,65 +19683,12 @@
       "detail": "/docs/agentic-commerce-execution/",
       "count": 1,
       "lines": [
-        39
+        42
       ],
       "message": "Markdown link has whitespace between label and target."
     },
     {
       "path": "content/docs/ucp-vs-acp-vs-mcp.de.md",
-      "rule": "link.broken_space",
-      "detail": "/docs/mcp-vs-api-for-agents/",
-      "count": 1,
-      "lines": [
-        29
-      ],
-      "message": "Markdown link has whitespace between label and target."
-    },
-    {
-      "path": "content/docs/ucp-vs-acp-vs-mcp.de.md",
-      "rule": "link.broken_space",
-      "detail": "/docs/x402-agent-payments/",
-      "count": 1,
-      "lines": [
-        85
-      ],
-      "message": "Markdown link has whitespace between label and target."
-    },
-    {
-      "path": "content/docs/ucp-vs-acp-vs-mcp.de.md",
-      "rule": "markdown.table_separator",
-      "detail": "---|",
-      "count": 4,
-      "lines": [
-        63,
-        64,
-        65,
-        66
-      ],
-      "message": "Malformed Markdown table separator."
-    },
-    {
-      "path": "content/docs/ucp-vs-acp-vs-mcp.de.md",
-      "rule": "markdown.table_separator_empty",
-      "detail": "|",
-      "count": 1,
-      "lines": [
-        62
-      ],
-      "message": "Lone pipe where a table separator is required."
-    },
-    {
-      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
-      "rule": "link.broken_space",
-      "detail": "/docs/agentic-commerce-execution/",
-      "count": 1,
-      "lines": [
-        40
-      ],
-      "message": "Markdown link has whitespace between label and target."
-    },
-    {
-      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
       "rule": "link.broken_space",
       "detail": "/docs/mcp-vs-api-for-agents/",
       "count": 1,
@@ -19761,7 +19698,7 @@
       "message": "Markdown link has whitespace between label and target."
     },
     {
-      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
+      "path": "content/docs/ucp-vs-acp-vs-mcp.de.md",
       "rule": "link.broken_space",
       "detail": "/docs/x402-agent-payments/",
       "count": 1,
@@ -19771,7 +19708,7 @@
       "message": "Markdown link has whitespace between label and target."
     },
     {
-      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
+      "path": "content/docs/ucp-vs-acp-vs-mcp.de.md",
       "rule": "markdown.table_separator",
       "detail": "---|",
       "count": 4,
@@ -19784,7 +19721,7 @@
       "message": "Malformed Markdown table separator."
     },
     {
-      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
+      "path": "content/docs/ucp-vs-acp-vs-mcp.de.md",
       "rule": "markdown.table_separator_empty",
       "detail": "|",
       "count": 1,
@@ -19794,12 +19731,65 @@
       "message": "Lone pipe where a table separator is required."
     },
     {
+      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
+      "rule": "link.broken_space",
+      "detail": "/docs/agentic-commerce-execution/",
+      "count": 1,
+      "lines": [
+        43
+      ],
+      "message": "Markdown link has whitespace between label and target."
+    },
+    {
+      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
+      "rule": "link.broken_space",
+      "detail": "/docs/mcp-vs-api-for-agents/",
+      "count": 1,
+      "lines": [
+        31
+      ],
+      "message": "Markdown link has whitespace between label and target."
+    },
+    {
+      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
+      "rule": "link.broken_space",
+      "detail": "/docs/x402-agent-payments/",
+      "count": 1,
+      "lines": [
+        91
+      ],
+      "message": "Markdown link has whitespace between label and target."
+    },
+    {
+      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
+      "rule": "markdown.table_separator",
+      "detail": "---|",
+      "count": 4,
+      "lines": [
+        69,
+        70,
+        71,
+        72
+      ],
+      "message": "Malformed Markdown table separator."
+    },
+    {
+      "path": "content/docs/ucp-vs-acp-vs-mcp.es.md",
+      "rule": "markdown.table_separator_empty",
+      "detail": "|",
+      "count": 1,
+      "lines": [
+        68
+      ],
+      "message": "Lone pipe where a table separator is required."
+    },
+    {
       "path": "content/docs/ucp-vs-acp-vs-mcp.ja.md",
       "rule": "link.broken_space",
       "detail": "/docs/agentic-commerce-execution/",
       "count": 1,
       "lines": [
-        39
+        42
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -19809,7 +19799,7 @@
       "detail": "/docs/mcp-vs-api-for-agents/",
       "count": 1,
       "lines": [
-        29
+        30
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -19819,7 +19809,7 @@
       "detail": "/docs/x402-agent-payments/",
       "count": 1,
       "lines": [
-        85
+        88
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -19829,10 +19819,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        63,
-        64,
-        65,
-        66
+        66,
+        67,
+        68,
+        69
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -19842,7 +19832,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        62
+        65
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -19852,7 +19842,7 @@
       "detail": "/docs/agentic-commerce-execution/",
       "count": 1,
       "lines": [
-        39
+        42
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -19862,7 +19852,7 @@
       "detail": "/docs/mcp-vs-api-for-agents/",
       "count": 1,
       "lines": [
-        29
+        30
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -19872,7 +19862,7 @@
       "detail": "/docs/x402-agent-payments/",
       "count": 1,
       "lines": [
-        85
+        88
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -19882,10 +19872,10 @@
       "detail": "---|",
       "count": 4,
       "lines": [
-        63,
-        64,
-        65,
-        66
+        66,
+        67,
+        68,
+        69
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -19895,7 +19885,7 @@
       "detail": "|",
       "count": 1,
       "lines": [
-        62
+        65
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -21369,7 +21359,7 @@
       "detail": "#Webbot-Authentifizierung für KI-Crawler: Ein praktischer Leitfaden von AEO",
       "count": 1,
       "lines": [
-        15
+        16
       ],
       "message": "Heading marker is missing a space."
     },
@@ -21379,12 +21369,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        45,
         46,
         47,
         48,
-        84,
-        85
+        49,
+        89,
+        90
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -21394,8 +21384,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        44,
-        83
+        45,
+        88
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -21413,7 +21403,7 @@
       "detail": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/",
       "count": 1,
       "lines": [
-        21
+        22
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21423,12 +21413,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        45,
         46,
         47,
         48,
-        86,
-        87
+        49,
+        91,
+        92
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -21438,8 +21428,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        44,
-        85
+        45,
+        90
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -21457,7 +21447,7 @@
       "detail": "#AI クローラーのための Webbot 認証: AEO の実践ガイド",
       "count": 1,
       "lines": [
-        15
+        16
       ],
       "message": "Heading marker is missing a space."
     },
@@ -21467,12 +21457,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        45,
         46,
         47,
         48,
-        84,
-        85
+        49,
+        89,
+        90
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -21482,8 +21472,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        44,
-        83
+        45,
+        88
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -21509,12 +21499,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        45,
         46,
         47,
         48,
-        84,
-        85
+        49,
+        89,
+        90
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -21524,8 +21514,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        44,
-        83
+        45,
+        88
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -21543,7 +21533,7 @@
       "detail": "/docs/agent-buttons-action-schema/",
       "count": 1,
       "lines": [
-        84
+        108
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21553,7 +21543,7 @@
       "detail": "/docs/mcp-vs-api-for-agents/",
       "count": 1,
       "lines": [
-        43
+        45
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21563,12 +21553,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        34,
-        35,
         36,
-        59,
-        60,
-        61
+        37,
+        38,
+        61,
+        62,
+        63
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -21578,8 +21568,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        33,
-        58
+        35,
+        60
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -21589,7 +21579,7 @@
       "detail": "/docs/agent-buttons-action-schema/",
       "count": 1,
       "lines": [
-        86
+        108
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21599,7 +21589,7 @@
       "detail": "/docs/mcp-vs-api-for-agents/",
       "count": 1,
       "lines": [
-        43
+        45
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21609,12 +21599,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        34,
-        35,
         36,
-        59,
-        60,
-        61
+        37,
+        38,
+        61,
+        62,
+        63
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -21624,8 +21614,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        33,
-        58
+        35,
+        60
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -21635,7 +21625,7 @@
       "detail": "/docs/agent-buttons-action-schema/",
       "count": 1,
       "lines": [
-        84
+        108
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21645,7 +21635,7 @@
       "detail": "/docs/mcp-vs-api-for-agents/",
       "count": 1,
       "lines": [
-        43
+        45
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21655,12 +21645,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        34,
-        35,
         36,
-        59,
-        60,
-        61
+        37,
+        38,
+        61,
+        62,
+        63
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -21670,8 +21660,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        33,
-        58
+        35,
+        60
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -21681,7 +21671,7 @@
       "detail": "/docs/agent-buttons-action-schema/",
       "count": 1,
       "lines": [
-        84
+        108
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21691,7 +21681,7 @@
       "detail": "/docs/mcp-vs-api-for-agents/",
       "count": 1,
       "lines": [
-        43
+        45
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21701,7 +21691,7 @@
       "detail": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/registered-webmcp-tools",
       "count": 1,
       "lines": [
-        27
+        29
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21711,7 +21701,7 @@
       "detail": "https://pptr.dev/guides/webmcp",
       "count": 1,
       "lines": [
-        28
+        30
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -21721,12 +21711,12 @@
       "detail": "---|",
       "count": 6,
       "lines": [
-        34,
-        35,
         36,
-        59,
-        60,
-        61
+        37,
+        38,
+        61,
+        62,
+        63
       ],
       "message": "Malformed Markdown table separator."
     },
@@ -21736,8 +21726,8 @@
       "detail": "|",
       "count": 2,
       "lines": [
-        33,
-        58
+        35,
+        60
       ],
       "message": "Lone pipe where a table separator is required."
     },
@@ -22291,7 +22281,7 @@
       "detail": "/docs/agent-native-business-models/",
       "count": 1,
       "lines": [
-        58
+        76
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -22301,7 +22291,7 @@
       "detail": "/docs/agent-native-business-models/",
       "count": 1,
       "lines": [
-        61
+        78
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -22311,7 +22301,7 @@
       "detail": "/docs/agent-native-business-models/",
       "count": 1,
       "lines": [
-        58
+        76
       ],
       "message": "Markdown link has whitespace between label and target."
     },
@@ -22321,7 +22311,7 @@
       "detail": "/docs/agent-native-business-models/",
       "count": 1,
       "lines": [
-        58
+        76
       ],
       "message": "Markdown link has whitespace between label and target."
     },

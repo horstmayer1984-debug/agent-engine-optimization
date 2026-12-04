@@ -1,10 +1,10 @@
 ---
 title: "Modo Google AI no Search Console: o que eles podem medir."
-date: 2026-05-23
+date: 2026-12-03
 weight: 129
 category: "Guide"
-description: "Descubra como o modo de IA do Google e as visões gerais de IA aparecem no Search Console, o que ainda está faltando e como medir o impacto da pesquisa de IA."
-summary: "Um guia prático para relatórios no Search Console para Google AI Mode, incluindo o que o Google conta, o que não separa e quais métricas AEO rastrear."
+description: "Descubra como o Google AI Mode e as AI Overviews aparecem no Search Console após as atualizações de dezembro de 2026: cliques, CTR, grupos de consultas, participação de impressões e propriedades de plataforma."
+summary: "Guia atualizado de relatórios no Search Console para Google AI Mode e AI Overviews: cliques, CTR, grupos de consultas com participação de impressões em 5 faixas, propriedades de plataforma e grupos de propriedades."
 keywords:
   - "Console de pesquisa do modo IA do Google"
   - "Relatórios no modo AI"
@@ -14,30 +14,37 @@ keywords:
 ---
 # Modo Google AI no Search Console: o que as equipes de SEO podem medir
 
-O tráfego do Google AI Mode não é um relatório público separado no Search Console. O Google afirma que links para recursos de IA, como visões gerais de IA e modo de IA, estão incluídos no relatório de desempenho normal no tipo de pesquisa na web. Isso significa que as equipes de SEO devem medir o impacto da pesquisa de IA por meio de padrões de consulta, páginas de destino, alterações de CTR e conversões assistidas, em vez de esperar por uma guia dedicada ao Modo IA.
+O Search Console não limita mais a visibilidade na pesquisa com IA generativa a médias web sem separação. No início de 2026 (quando este guia foi publicado originalmente em maio de 2026), os links de recursos de IA como AI Overviews e AI Mode apareciam apenas no relatório geral de Desempenho sob o tipo de pesquisa Web, sem relatórios dedicados de cliques ou grupos de consultas. Após as atualizações do Search Console em 2026 — especialmente a [expansão de 1º de dezembro de 2026 sobre Search Generative AI e grupos de propriedades](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) — os proprietários de sites agora podem acompanhar relatórios dedicados de desempenho em IA generativa com cliques e CTR médio junto às impressões, além de grupos de consultas e participação de impressões no Search Console Insights conforme a liberação avança.
 
 ## O que o Google informa oficialmente
 
-A documentação do Google [AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features) diz que os sites que aparecem nos AI Features são incluídos no tráfego geral do Search Console. Diz também que essas ocorrências são relatadas no relatório de desempenho no tipo de pesquisa na web.
+Em maio de 2026, a documentação do Google [AI Features and Your Website](https://developers.google.com/search/docs/appearance/ai-features) indicava que o tráfego de AI Overviews e AI Mode era incluído no tipo de pesquisa Web do Search Console sem uma aba pública isolada para o AI Mode. Posteriormente, o Google introduziu **relatórios de desempenho em IA generativa na Pesquisa** focados inicialmente em impressões e, em 1º de dezembro de 2026, ampliou esses recursos em quatro frentes ([Google Search Central Blog, 1º de dezembro de 2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)):
 
-Isso é importante porque muitas equipes estão procurando um filtro limpo de “impressões no modo IA”. A partir desta atualização, a resposta prática é mais limitada: você pode ver o desempenho agregado da Pesquisa Google, mas não pode isolar de forma confiável cada exposição do Modo AI apenas no Search Console.
+- **Cliques e CTR médio nos relatórios de desempenho em IA generativa:** A partir de 1º de dezembro de 2026, os relatórios de IA generativa na **Pesquisa Google** (cobrindo AI Overviews e AI Mode juntos) e no **Discover** passam a exibir **cliques** e **CTR médio** junto às impressões, com lançamento global ([Google Search Blog, 1º de dezembro de 2026](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)).
+- **Grupos de consultas de IA generativa e participação de impressões:** No relatório *Search Console Insights*, um novo cartão de *Recursos de IA generativa* dentro das consultas que levam ao seu site agrupa consultas semanticamente semelhantes (principais, em alta e em queda). Para grupos com **mais de 100 impressões**, o Search Console exibe a **participação de impressões** (*impression share*) em cinco faixas (**0–20%**, **20–40%**, **40–60%**, **60–80%** e **80–100%**).
+- **Lançamento gradual para grupos de consultas do Insights e grupos de propriedades:** O Google informa que o cartão de grupos de consultas de IA generativa no Insights e os *grupos de propriedades* estão sendo liberados gradualmente para um subconjunto inicial global de propriedades e usuários, enquanto cliques e CTR nos relatórios de desempenho em IA generativa chegam globalmente a partir de 1º de dezembro de 2026.
+- **Propriedades de plataforma e grupos de propriedades:** **Propriedades de plataforma** verificadas no **YouTube, Instagram, TikTok e X** passam a contar com relatórios de desempenho em recursos de IA generativa (cliques, impressões e CTR na Pesquisa e no Discover, além de grupos de consultas e participação de impressões conforme o Insights é liberado). Quando uma conta reúne ao menos duas propriedades verificadas relacionadas (incluindo pelo menos uma propriedade de plataforma), o Search Console pode organizá-las automaticamente em **grupos de propriedades** com totais unificados de Pesquisa, Discover e Google Notícias e detalhamento para recursos de IA generativa.
 
-Para obter um guia de otimização mais extenso, leia o guia existente sobre [Google AI Mode SEO](/pt/docs/google-ai-mode-seo/), [AEO KPI Framework](/pt/docs/aeo-kpis-measurement/) e [AI Search Optimization Framework](/pt/docs/ai-search-optimization/).
+O Google afirma ainda que, entre os sites com impressões diárias nos recursos de IA na Pesquisa, **50% observam um CTR mais alto** nesses recursos do que na Pesquisa geral (declaração do Google em [New Google Search updates for audience and AI insights, 1º de dezembro de 2026](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)). Vale notar que o Search Console continua reunindo AI Overviews e AI Mode no mesmo relatório de IA generativa, sem separar o AI Mode em uma subaba isolada.
+
+Para orientações mais amplas de otimização, consulte [Google AI Mode SEO](/pt/docs/google-ai-mode-seo/), [Como ser ouvido na conversa de busca com IA](/pt/docs/ai-search-conversation/), o [AEO KPI Framework](/pt/docs/aeo-kpis-measurement/) e o [AI Search Optimization Framework](/pt/docs/ai-search-optimization/).
 
 ## O que você pode e não pode medir
 
-| Pergunta de medição | Resposta do Search Console | Solução prática |
+| Pergunta de medição | Resposta do Search Console (dezembro de 2026) | Solução prática |
 |
 ---|
 ---|
 ---|
-| O tráfego da Pesquisa Google mudou? | Sim, através de dados de desempenho web | Compare grupos de consulta e páginas de destino ao longo do tempo |
-| Foi um clique específico do modo AI? | Não é como um filtro público limpo | Segmentar consultas e páginas com provável intenção de IA |
-| Uma função de IA citou minha página? | Parcialmente refletido em impressões/cliques | Combine o Search Console com verificações manuais de SERP e análise de referência |
-| Os visitantes da pesquisa de IA foram convertidos? | Não diretamente no Search Console | Use análise e atribuição de CRM |
-| Uma página se tornou mais útil para distribuir consultas? | Indiretamente | Rastreie impressões de cauda longa e apoie o crescimento da página |
+| O tráfego da Pesquisa Google mudou? | Sim, pelos dados de desempenho web e grupos de propriedades | Compare grupos de consulta e páginas de destino ao longo do tempo |
+| Quantos cliques e qual CTR vieram de recursos de IA na Pesquisa? | Disponível globalmente nos relatórios de desempenho em IA generativa (AI Overviews e AI Mode juntos) e no Discover | Filtre páginas e cruze com conversões analíticas; o AI Mode não é separado do AI Overviews |
+| Quais tópicos de consultas de IA geram visibilidade? | Liberação gradual via grupos de consultas do Insights e participação de impressões em 5 faixas (>100 impressões) | Monitore tendências por grupo após a liberação na propriedade e combine com análise de páginas long-tail |
+| Como canais sociais e de vídeo aparecem nos recursos de IA? | Suportado por propriedades de plataforma verificadas de YouTube, Instagram, TikTok e X | Vincule propriedades de plataforma para medir visibilidade cruzada e grupos de propriedades |
+| Um recurso de IA citou minha página? | Parcialmente refletido em impressões, cliques e CTR de IA generativa | Combine o Search Console com verificações manuais de SERP e análise de referência |
+| Os visitantes da pesquisa de IA converteram? | Não diretamente no Search Console | Use analítica web e atribuição de CRM |
+| Uma página se tornou mais útil para *query fan-out*? | Indiretamente, via páginas long-tail e grupos de consultas | Rastreie impressões de cauda longa e crescimento de páginas de apoio |
 
-A lacuna de relatórios não é motivo para ignorar o modo IA. É um motivo para parar de tratar as classificações como o único sinal.
+Use os novos relatórios de IA generativa em conjunto com a análise de páginas de destino e conversões, em vez de tratar rankings clássicos como o único sinal.
 
 ## Crie uma visualização de relatórios de pesquisa de IA
 
@@ -101,11 +108,13 @@ O terceiro erro é esquecer a renda. Os relatórios AEO devem mostrar se o conte
 
 ## Perguntas frequentes
 
-### O Search Console tem um filtro de modo AI dedicado?
+### O Search Console tem um relatório dedicado de IA generativa?
 
-Não é como uma superfície limpa de informações públicas para cada site. O Google afirma que o tráfego de recursos de IA está incluído no tipo de pesquisa na web do relatório de desempenho.
+Desde 1º de dezembro de 2026, o Search Console oferece relatórios de desempenho em IA generativa com impressões, cliques e CTR médio para recursos de IA na Pesquisa (AI Overviews e AI Mode em conjunto) e no Discover, além da liberação gradual de grupos de consultas e participação de impressões em 5 faixas no Search Console Insights. O AI Mode continua agrupado com as AI Overviews e não possui um filtro isolado à parte.
 
-### Posso separar o tráfego de visão geral da IA ​​do tráfego de pesquisa clássico?Não perfeitamente apenas no Search Console. Você pode inferir padrões por meio de grupos de consulta, páginas iniciais, alterações de CTR e verificações manuais de SERP, mas essas são aproximações.
+### Posso separar o tráfego dos recursos de IA do tráfego de pesquisa clássico?
+
+Sim, no nível do relatório agregado de IA generativa (AI Overviews e AI Mode juntos) e Discover, embora consultas individuais únicas permaneçam filtradas por privacidade e agrupadas por tema no Insights (liberação gradual). Separar apenas o AI Mode das AI Overviews ainda depende de análise de páginas de destino e comportamento.
 
 ### Devo criar uma marcação especial para o modo AI?
 

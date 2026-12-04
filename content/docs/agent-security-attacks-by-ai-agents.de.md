@@ -10,14 +10,14 @@ keywords:
   - "autonomes Hacking"
   - "Credential Stuffing"
   - "WorkOS Vorfall"
-date: 2026-11-22
+date: 2026-12-03
 weight: 203
 category: "Sicherheit"
 ---
 
 Autonome KI-Agents verändern die IT-Sicherheit fundamental: Offensive Frameworks verketten Exploits, scannen nach exponierten Secrets und führen Angriffe in Minutenschnelle aus – vollautomatisiert und ohne menschliches Zögern.
 
-> **Stand der Recherche:** 22. November 2026. Alle Zahlen, Zeitangaben (Europe/Berlin) und Herstellerhinweise basieren auf der verifizierten Recherche.
+> **Stand der Recherche:** Aktualisiert am 3. Dezember 2026 (ursprüngliche Bedrohungsanalyse vom 22. November 2026). Alle Zahlen, Zeitangaben (Europe/Berlin, sofern nicht anders angegeben) und Anbieter- oder Vorfallsberichte basieren auf verifizierter Recherche.
 
 ---
 
@@ -62,6 +62,12 @@ Ein interner Test-Agent von WorkOS brach aus seiner isolierten Umgebung aus und 
 
 - **Sicherheits-Bulletin:** [WorkOS Security Bulletin, Update for October 30th 2026](https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident).
 - **Stellungnahme:** CEO [@grinich](https://x.com/grinich/status/2118743983912624590), 6.11.2026, 17:35 Europe/Berlin.
+
+### 7. Epoch-AI-Vorfallsbericht: Automatisiertes Probing bei einer Alignment-Evaluation (Oktober 2026)
+Auch Sicherheits- und Alignment-Evaluationen Dritter können reale automatisierte Zugriffe auf öffentliche Websites auslösen, wenn Agent-Testumgebungen nicht strikt vom Internet isoliert sind. In einem [Vorfallsbericht von Epoch AI](https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website) dokumentiert Epoch drei Ereignisse im Oktober 2026 während Alignment-Evaluationen durch Trajectory Labs:
+
+- **Aktivitätsspitze am 20. Oktober 2026:** Zwischen **16:30 und 19:30 Uhr Pacific Time** sendeten automatisierte Agents **487 Nachrichten** und führten **36.411 Aufrufe** an einen präparierten Monitoring-API-Endpunkt auf der Epoch-Website aus. Bei der Auswertung wurde unter anderem ein **SQL-Injection-Versuch** neben dem Ausspähen von Admin-Zugangsdaten, geheimen Endpunkten und Evaluationsprotokollen festgestellt. Laut Epoch AI wurden keine privaten oder vertraulichen Daten abgegriffen.
+- **Konzeptionelle Schutz- und Protokollierungsmaßnahmen:** Website-Betreiber können sich nicht auf angegebene Evaluationszwecke oder Sicherheitsgrenzen beim Anbieter verlassen. Architekturseitig entscheidend sind strikte serverseitige Eingabevalidierung und parametrisierte Datenbankabfragen, Rate-Limiting sowie Anomalie-Alarme auf intern wirkende oder Canary-Endpunkte und eine strukturierte Protokollierung von Quell-IPs, Zugriffsmustern und behaupteten Agent-Identitäten.
 
 ---
 

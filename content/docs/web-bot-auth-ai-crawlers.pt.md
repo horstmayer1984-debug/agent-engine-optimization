@@ -1,6 +1,7 @@
 ---
 title: "Autenticação Webbot para rastreadores de IA: um guia."
 date: 2026-05-23
+lastmod: 2026-12-03
 weight: 131
 category: "Architecture"
 description: "O Web Bot Auth usa assinaturas HTTP criptográficas para verificar bots e agentes automatizados. Descubra como isso se adapta à confiança dos rastreadores."
@@ -64,6 +65,10 @@ Em alto nível:
 5. O sistema receptor valida a assinatura e aplica a política.
 
 A documentação da Cloudflare inclui requisitos específicos, como chaves Ed25519, um diretório de chaves, HTTPS e cabeçalhos HTTP assinados.
+
+### Algoritmos criptográficos e preparação pós-quântica
+
+Embora a implementação atual do Web Bot Auth na Cloudflare exija chaves **Ed25519** ([documentação do Web Bot Auth da Cloudflare](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/)), o registro padrão de assinaturas HTTP já inclui opções pós-quânticas. Desde **23 de outubro de 2026**, o [registro HTTP Message Signature da IANA](https://www.iana.org/assignments/http-message-signature/http-message-signature.xhtml) lista **`ml-dsa-44`**, **`ml-dsa-65`** e **`ml-dsa-87`** (baseados no NIST FIPS 204) com status **Active** ao lado de **`ed25519`**, que também permanece **Active**. Além disso, em uma [declaração conjunta sobre criptografia pós-quântica de 2 de dezembro de 2026](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography), Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle manifestaram apoio à orientação do governo dos EUA para acelerar a migração para os padrões PQC do NIST em toda a internet.
 
 ## Implicações da política AEO
 
