@@ -10,6 +10,7 @@
 {{- else if eq $currentLang "ja" -}}{{- $label = "言語を選択" -}}
 {{- else if eq $currentLang "ru" -}}{{- $label = "Выбрать язык" -}}
 {{- else if eq $currentLang "zh" -}}{{- $label = "选择语言" -}}
+{{- else if eq $currentLang "pl" -}}{{- $label = "Wybierz język" -}}
 {{- end -}}
 <div class="lang-dropdown">
   <button class="lang-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-label="{{ $label }}" title="{{ $label }}">

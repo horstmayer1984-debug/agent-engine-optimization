@@ -44,6 +44,11 @@ disableKinds = ["taxonomy", "term"]
     languageCode = "zh-CN"
     title = "Agent Engine Optimization"
     weight = 7
+  [languages.pl]
+    languageName = "Polski"
+    languageCode = "pl"
+    title = "Agent Engine Optimization"
+    weight = 8
 
 [params]
   BookTheme = "light"

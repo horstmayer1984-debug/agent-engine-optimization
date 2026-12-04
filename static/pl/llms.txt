@@ -1,0 +1,16 @@
+# Agent Engine Optimization
+
+Polskie centrum badawcze poświęcone Agent Engine Optimization, stronom gotowym na obsługę agentów, wyszukiwaniu AI, handlowi agentowemu, protokołom i warstwie wykonania.
+
+## Kluczowa dokumentacja
+
+- https://agent-engine-optimization.com/pl/docs/what-is-aeo/
+- https://agent-engine-optimization.com/pl/docs/implement-aeo/
+- https://agent-engine-optimization.com/pl/docs/protocols/
+- https://agent-engine-optimization.com/pl/docs/audit/
+- https://agent-engine-optimization.com/pl/docs/aeo-ecommerce/
+- https://agent-engine-optimization.com/pl/docs/execution-layer/
+
+## Znaczenie dla agentów
+
+Strony pokazują, jak sprawić, aby treści, dane strukturalne, interfejsy API i procesy transakcyjne były łatwe do wykrycia, interpretacji, weryfikacji i użycia przez autonomiczne agenty AI.
