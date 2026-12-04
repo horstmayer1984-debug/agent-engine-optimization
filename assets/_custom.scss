@@ -1770,3 +1770,86 @@ details p {
     transform: none !important;
   }
 }
+
+/* =========================================================================
+ * Apple Design Skill review of https://agent-engine-optimization.com.
+ * Appended at the end of assets/_custom.scss so these selectors override
+ * earlier Hugo Book and custom rules via !important or higher specificity.
+ * Each rule names the skill rule it comes from.
+ * ========================================================================= */
+
+/* --- P0.1 Kontrast der Buttons / CTAs (accessibility.md › Strive to meet color contrast;
+        dark-mode.md › Aim for sufficient color contrast in all appearances; min 4.5:1) --- */
+:root { --on-accent: #ffffff; }                       /* #fff auf #2563eb = 5.17:1 */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --on-accent: #07090e; }  /* #07090e auf #38bdf8 ≈ 9:1 */
+}
+[data-theme="dark"] { --on-accent: #07090e; }
+
+/* Header-CTA "Audit": wird aktuell von ".site-nav .links a { color: var(--text-muted) !important }"
+   überschrieben (Spezifität 0,2,1 > 0,2,0) → grauer Text auf Blau (1.47:1 hell / 1.20:1 dunkel). */
+.site-nav .links a.cta,
+.site-nav .links a.cta:hover { color: var(--on-accent) !important; }
+
+/* Primär-Buttons (Hero/CTA-Band): weißer Text auf #38bdf8 im Dark Mode = 2.14:1 */
+.text-link.primary,
+.text-link.primary span,
+.text-link.primary:hover { color: var(--on-accent) !important; }
+
+/* Sekundär-Buttons: nehmen auf der Live-Seite Hugo Books --color-link (#0055bb) an;
+   im Dark Mode auf #0d121f nur 2.69:1 */
+.text-link:not(.primary) { color: var(--text) !important; }
+.text-link:not(.primary):hover { color: var(--accent-deep) !important; }
+
+/* --- P0.2 Docs-Überschriften: Hugo Book setzt ".markdown h2 { font-weight: inherit; line-height: 1 }"
+        (Spezifität schlägt das eigene "h2 { font-weight: 500 }") → H2/H3 laufen auf 400 und Zeilenhöhe 1.0
+        (typography.md › Conveying hierarchy: Gewicht/Größe/Farbe für Hierarchie; avoid light weights) --- */
+.markdown h1 { font-weight: 500; line-height: 1.15; }
+.markdown h2 { font-weight: 600; line-height: 1.25; }
+.markdown h3 { font-weight: 600; line-height: 1.3; }
+.markdown h4 { font-weight: 600; line-height: 1.35; }
+
+/* --- P1.1 Docs-Header bei 1440 px: 9 Links + CTA + Tools brechen in zwei Zeilen um, Logo sitzt
+        mittig zwischen den Zeilen (layout.md › Align elements; Group related items) --- */
+/* Getestet (Headless Chrome, 1440 px): Zeilenabstand 18 -> 14 px reicht, damit der Header in EN/DE/ES/RU/JA
+   einrastet bei 81-85 px Höhe (statt 97 px mit Umbruch). --nav-width NICHT verbreitern: sonst fluchtet
+   der Header nicht mehr mit dem Artikel (content-wrap max 1120 px). Zwischen ~1100-1300 px Breite nicht geprüft. */
+.site-nav .links { gap: 6px 14px; }
+
+/* --- P1.2 Mobil: Header ist ~320 px hoch UND sticky (nimmt ~38 % von 844 px dauerhaft weg).
+        layout.md › Design a layout that adapts gracefully; sidebars.md › Consider letting people hide;
+        branding.md › defers to content --- */
+@media (max-width: 760px) {
+  .site-nav, .site-header { position: static; }       /* schnelle Variante; besser: <details>-Menü im Template */
+}
+
+/* --- P1.3 Touch-/Klickziele (accessibility.md › Controls: Mobil Default 44, Minimum 28 pt;
+        Desktop Default 28, Minimum 20 pt) --- */
+.site-nav .links a:not(.cta) { display: inline-flex; align-items: center; min-height: 28px; }
+@media (max-width: 760px) {
+  .site-nav .links a { min-height: 44px; }
+  .topic-grid a, .foundation-item a, .markdown ul li a { display: inline-block; padding-block: 8px; }
+}
+
+/* --- P1.4 Kleinste Schriften auf 12 px anheben (typography.md › Ensuring legibility:
+        iOS min 11 pt, macOS min 10 pt; Urteil: Web-Mono-Großbuchstaben + Tracking lesen sich kleiner) --- */
+/* Hugo 0.147 LibSass treats max() as Sass and rejects mixed rem/px. Interpolation emits the CSS max() from the proposal unchanged. */
+.brand-copy span, .page-meta, .copy-code-btn, .cmd-k-kbd kbd { font-size: #{"max(0.75rem, 12px)"}; }
+
+/* --- P2.1 Transparenz: Blur nur auf der Funktionsebene (Header, Modal), nicht in Inhalts-Karten
+        (liquid-glass.md › Don't use Liquid Glass in the content layer; Reduce Transparency respektieren) --- */
+.protocol-row { -webkit-backdrop-filter: none; backdrop-filter: none; }
+@media (prefers-reduced-transparency: reduce) {
+  .site-nav, .site-header { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg) !important; }
+}
+
+/* --- P2.2 Increase Contrast (accessibility.md: "provide a higher contrast color scheme when Increase Contrast is on") --- */
+@media (prefers-contrast: more) {
+  :root { --border: #94a3b8; --border-strong: #64748b; --text-muted: #1e293b; --text-dim: #1e293b; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --border: rgba(255,255,255,.4); --border-strong: rgba(255,255,255,.6); --text-muted: #e2e8f0; --text-dim: #e2e8f0; }
+  }
+}
+
+/* --- P2.3 Hover-Bewegung auf häufigen Elementen entfernen (motion.md › avoid motion on frequent interactions) --- */
+.text-link:hover, .site-nav .cta:hover, .subpage-nav a:hover { transform: none; }
