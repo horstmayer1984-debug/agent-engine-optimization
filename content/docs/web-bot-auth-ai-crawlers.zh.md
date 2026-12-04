@@ -1,6 +1,7 @@
 ---
 title: "面向 AI 爬虫的 Web Bot Auth：实用 AEO 指南"
 date: 2026-05-23
+lastmod: 2026-12-03
 weight: 257
 category: "Architecture"
 description: "Web Bot Auth 使用加密 HTTP 签名来验证自动化机器人和智能体。了解它如何融入爬虫信任、AI 搜索与 AEO。"
@@ -62,6 +63,10 @@ AI 搜索和自主智能体造成了混杂的流量构成：
 5. 接收系统校验签名并应用策略。
 
 Cloudflare 的文档包含具体要求，例如 Ed25519 密钥、密钥目录、HTTPS 以及签名的 HTTP 标头。
+
+### 加密算法与后量子密码就绪度
+
+尽管 Cloudflare 当前的 Web Bot Auth 文档（[Cloudflare Web Bot Auth 文档](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/)）要求使用 **Ed25519** 密钥，但底层 HTTP Message Signatures 标准注册表已加入后量子算法选项。自 **2026 年 10 月 23 日**起，[IANA HTTP Message Signature 注册表](https://www.iana.org/assignments/http-message-signature/http-message-signature.xhtml)在保持 **`ed25519`** 为 **Active** 状态的同时，也将基于 NIST FIPS 204 的 **`ml-dsa-44`**、**`ml-dsa-65`** 和 **`ml-dsa-87`** 列为 **Active** 签名算法。此外，在 [2026 年 12 月 2 日关于后量子密码的联合声明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)中，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 表态支持美国政府加速向 NIST 后量子密码（PQC）标准迁移的指导意见。
 
 ## AEO 策略启示
 

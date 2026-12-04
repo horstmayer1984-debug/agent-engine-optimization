@@ -1,10 +1,10 @@
 ---
 title: "Google AI Mode in Search Console: What SEO Teams Can Measure"
-date: 2026-05-23
+date: 2026-12-03
 weight: 129
 category: "Guide"
-description: "Learn how Google AI Mode and AI Overviews appear in Search Console, what is still missing, and how to measure AI search impact without guessing."
-summary: "A practical guide to Search Console reporting for Google AI Mode, including what Google counts, what it does not separate, and which AEO metrics to track."
+description: "Learn how Google AI Mode and AI Overviews appear in Search Console after the December 2026 updates: clicks, CTR, query groups, impression share, and platform properties."
+summary: "Updated guide to Search Console reporting for Google AI Mode and AI Overviews, covering clicks, CTR, 5-tier impression share query groups, platform properties, and property groups."
 keywords:
   - Google AI Mode Search Console
   - AI Mode reporting
@@ -15,27 +15,34 @@ keywords:
 
 # Google AI Mode in Search Console: What SEO Teams Can Measure
 
-Google AI Mode traffic is not a separate public report in Search Console. Google says links from AI features such as AI Overviews and AI Mode are included in the normal Performance report under the Web search type. That means SEO teams should measure AI search impact through query patterns, landing pages, CTR changes, and assisted conversions rather than waiting for a dedicated AI Mode tab.
+Search Console no longer limits generative AI visibility to unseparated Web averages. Earlier in 2026 (when this guide was first published in May 2026), links from AI features such as AI Overviews and AI Mode appeared only inside the general Performance report under the Web search type, with no dedicated generative AI clicks or query insights. Following Google's 2026 Search Console updates—most notably the [December 1, 2026 Search generative AI insights expansion](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)—site owners can now review dedicated Search generative AI performance reports with clicks and average CTR alongside impressions, plus query groups and impression share in Search Console Insights as those cards roll out.
 
 ## What Google officially reports
 
-Google's [AI features and your website](https://developers.google.com/search/docs/appearance/ai-features) documentation says sites appearing in AI features are included in overall Search Console traffic. It also says those appearances are reported in the Performance report under the Web search type.
+In May 2026, Google's [AI features and your website](https://developers.google.com/search/docs/appearance/ai-features) documentation established that traffic from AI Overviews and AI Mode was included under the Web search type in Search Console without a standalone public AI Mode tab. Google subsequently introduced dedicated **Search generative AI performance reports** initially focused on impressions, and on December 1, 2026 expanded those capabilities across four areas ([Google Search Central Blog, December 1, 2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)):
 
-That matters because many teams are looking for a clean "AI Mode impressions" filter. As of this update, the practical answer is more limited: you can see aggregate Google Search performance, but you cannot reliably isolate every AI Mode exposure inside Search Console alone.
+- **Clicks and average CTR in generative AI performance reports:** Starting December 1, 2026, the generative AI performance reports for **Google Search** (covering AI Overviews and AI Mode together) and **Discover** add **clicks** and **average CTR** alongside impressions, rolling out globally ([Google Search Blog, December 1, 2026](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)).
+- **Search generative AI query groups and impression share:** In the Search Console Insights report, a new *Generative AI features* card under *Queries leading to your site* clusters semantically similar AI queries into top, trending up, and trending down groups. For query groups with **more than 100 impressions**, Search Console displays **impression share** in five ranges (**0–20%**, **20–40%**, **40–60%**, **60–80%**, and **80–100%**).
+- **Gradual rollout for Insights query groups and property groups:** Google notes that the Insights *Generative AI features* query-groups card and cross-property *property groups* are rolling out gradually to an initial global subset of properties and users first, whereas clicks and CTR in the generative AI performance reports roll out globally from December 1, 2026.
+- **Platform properties and property groups:** Verified **platform properties** for **YouTube, Instagram, TikTok, and X** now receive generative AI features performance reporting (clicks, impressions, CTR across Search and Discover, plus query groups and impression share as Insights rolls out). When an account includes at least two related verified properties (including at least one platform property), Search Console can automatically organize them into **property groups** showing unified Search, Discover, and Google News totals alongside a Search generative AI breakdown.
 
-For broader optimization guidance, read the existing guide to [Google AI Mode SEO](/docs/google-ai-mode-seo/), the [AEO KPI framework](/docs/aeo-kpis-measurement/), and the [AI search optimization framework](/docs/ai-search-optimization/).
+Google also states that among sites receiving daily impressions in its Search AI features, **50% see a higher CTR** from those features than from Google Search overall (Google statement in [New Google Search updates for audience and AI insights, December 1, 2026](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)). Note that Search Console still groups AI Overviews and AI Mode inside the shared Search generative AI reporting rather than isolating AI Mode into a separate sub-tab.
+
+For broader optimization guidance, read the existing guide to [Google AI Mode SEO](/docs/google-ai-mode-seo/), [How to Be Heard in the AI Search Conversation](/docs/ai-search-conversation/), the [AEO KPI framework](/docs/aeo-kpis-measurement/), and the [AI search optimization framework](/docs/ai-search-optimization/).
 
 ## What you can and cannot measure
 
-| Measurement question | Search Console answer | Practical workaround |
+| Measurement question | Search Console answer (December 2026) | Practical workaround |
 |---|---|---|
-| Did Google Search traffic change? | Yes, through Web performance data | Compare query groups and landing pages over time |
-| Was a click specifically from AI Mode? | Not as a clean public filter | Segment likely AI-intent queries and pages |
-| Did an AI feature cite my page? | Partly reflected in impressions/clicks | Combine Search Console with manual SERP checks and referral analysis |
+| Did Google Search traffic change? | Yes, through Web performance data and property groups | Compare query groups and landing pages over time |
+| How many clicks and what CTR came from Search AI features? | Available globally in generative AI performance reports (covering AI Overviews and AI Mode together) and Discover | Filter pages and combine with analytics conversions; note AI Mode is not split separately from AI Overviews |
+| Which AI query topics drive visibility? | Rolling out via Insights *Generative AI features* query groups and 5-tier impression share (>100 impressions) | Monitor query-group trends once available on your property and pair with longtail page tracking |
+| How do social and video channels appear in AI features? | Supported via verified YouTube, Instagram, TikTok, and X platform properties | Link platform properties to track cross-channel AI visibility and property groups |
+| Did a page get cited by an AI feature? | Partly reflected in generative AI impressions, clicks, and CTR | Combine Search Console with manual SERP checks and referral analysis |
 | Did AI search visitors convert? | Not directly in Search Console | Use analytics and CRM attribution |
-| Did a page become more useful for query fan-out? | Indirectly | Track longtail impressions and supporting-page growth |
+| Did a page become more useful for query fan-out? | Indirectly, via longtail pages and query groups | Track longtail impressions and supporting-page growth |
 
-The reporting gap is not a reason to ignore AI Mode. It is a reason to stop treating rankings as the only signal.
+Use the new generative AI reports together with landing-page and conversion analysis rather than treating classic rankings as the only signal.
 
 ## Build an AI search reporting view
 
@@ -102,13 +109,13 @@ The third mistake is forgetting revenue. AEO reporting should show whether AI-fa
 
 ## FAQ
 
-### Does Search Console have a dedicated AI Mode filter?
+### Does Search Console have a dedicated AI Mode report?
 
-Not as a clean public reporting surface for every site. Google says AI feature traffic is included in the Web search type in the Performance report.
+Since December 1, 2026, Search Console provides generative AI performance reports with impressions, clicks, and average CTR for Search AI features (covering AI Overviews and AI Mode together) and Discover, alongside a gradual rollout of generative AI query groups and 5-tier impression share in Search Console Insights. AI Mode is still reported together with AI Overviews rather than as a separate standalone filter.
 
-### Can I separate AI Overview traffic from classic search traffic?
+### Can I separate AI feature traffic from classic search traffic?
 
-Not perfectly in Search Console alone. You can infer patterns through query groups, landing pages, CTR shifts, and manual SERP checks, but those are approximations.
+Yes, at the Search generative AI report level for Search AI features combined (AI Overviews and AI Mode) and Discover, though individual one-of-a-kind queries remain privacy-filtered and aggregated into semantic query groups in Insights (gradual rollout). Separating AI Mode alone from AI Overviews still relies on landing-page and behavioral inference.
 
 ### Should I create special markup for AI Mode?
 

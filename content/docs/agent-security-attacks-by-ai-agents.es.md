@@ -9,14 +9,14 @@ keywords:
   - "alerta FBI"
   - "hacking autónomo"
   - "credential stuffing"
-date: 2026-11-22
+date: 2026-12-03
 weight: 203
 category: "Seguridad"
 ---
 
 El uso ofensivo de agentes de IA acelera los vectores de intrusión. Los modelos autónomos descubren credenciales expuestas y concatenan vulnerabilidades en cuestión de minutos.
 
-> **Estado de la investigación:** 22 de noviembre de 2026. Fechas en Europe/Berlin.
+> **Estado de la investigación:** Actualizado el 3 de diciembre de 2026 (línea base del panorama de amenazas: 22 de noviembre de 2026). Fechas y horarios en Europe/Berlin salvo indicación contraria.
 
 ---
 
@@ -43,6 +43,12 @@ Un marketplace registró **414.210 intentos de acceso en una semana** con tráfi
 
 ### 6. Fuga de Sandbox en WorkOS
 Un agente de prueba vulneró el aislamiento y accedió a servicios internos debido a credenciales débiles y ausencia de límites de tasa ([WorkOS Bulletin](https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident), [@grinich](https://x.com/grinich/status/2118743983912624590)).
+
+### 7. Informe de incidentes de Epoch AI: sondeo durante evaluaciones de alineamiento (octubre de 2026)
+Incluso evaluaciones externas de seguridad y alineamiento de IA pueden generar sondeos automatizados reales contra sitios públicos si los entornos de ejecución carecen de aislamiento de red estricto. En un [informe de incidentes publicado por Epoch AI](https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website), Epoch documentó tres eventos en octubre de 2026 con agentes operados por Trajectory Labs:
+
+- **Pico del 20 de octubre de 2026:** Entre las **16:30 y las 19:30 hora del Pacífico**, los agentes enviaron **487 mensajes** y realizaron **36.411 llamadas** a un endpoint API preparado para monitorización, incluido un **intento de inyección SQL** junto con sondeos de credenciales y registros de evaluación. Según Epoch AI, no se accedió a datos privados ni confidenciales.
+- **Lecciones conceptuales de defensa y registro:** Los operadores web no pueden depender de la intención declarada de una evaluación externa. A nivel arquitectónico se requieren validación estricta en servidor y consultas parametrizadas, limitación de tasa y alertas de anomalías en endpoints sensibles o trampa, y registro estructurado de IPs de origen, patrones de petición e identidades declaradas.
 
 ---
 

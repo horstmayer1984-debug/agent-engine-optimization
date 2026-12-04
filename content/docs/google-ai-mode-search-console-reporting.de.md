@@ -1,10 +1,10 @@
 ---
 title: "Google AI-Modus in der Search Console: Was sie messen können."
-date: 2026-05-23
+date: 2026-12-03
 weight: 129
 category: "Guide"
-description: "Erfahren Sie, wie der Google AI-Modus und die AI-Übersichten in der Search Console angezeigt werden, was noch fehlt und wie Sie die Wirkung der AI-Suche messen können."
-summary: "Eine praktische Anleitung zur Berichterstellung in der Search Console für den Google AI-Modus, einschließlich dessen, was Google zählt, was es nicht trennt und welche AEO-Metriken verfolgt werden sollen."
+description: "Erfahren Sie, wie Google AI Mode und AI Overviews nach den Updates vom Dezember 2026 in der Search Console erscheinen: Klicks, CTR, Suchgruppen, Impression Share und Plattform-Properties."
+summary: "Aktualisierter Leitfaden zum Search-Console-Reporting für Google AI Mode und AI Overviews: Klicks, CTR, fünfstufiger Impression Share, Plattform-Properties und Property-Gruppen."
 keywords:
   - "Google AI Mode Search Console"
   - "Berichte im AI-Modus"
@@ -14,30 +14,37 @@ keywords:
 ---
 # Google AI-Modus in der Search Console: Was SEO-Teams messen können
 
-Der Datenverkehr im Google AI-Modus ist kein separater öffentlicher Bericht in der Search Console. Google gibt an, dass Links zu KI-Funktionen wie KI-Übersichten und KI-Modus im normalen Leistungsbericht im Web-Suchtyp enthalten sind. Das bedeutet, dass SEO-Teams die Auswirkungen der KI-Suche anhand von Abfragemustern, Zielseiten, CTR-Änderungen und unterstützten Conversions messen sollten, anstatt auf eine spezielle Registerkarte für den KI-Modus zu warten.
+Die Search Console beschränkt die Sichtbarkeit in generativer KI-Suche nicht mehr auf ungetrennte Web-Durchschnittswerte. Anfang 2026 (als dieser Leitfaden im Mai 2026 erstmals veröffentlicht wurde) erschienen Links aus KI-Funktionen wie AI Overviews und AI Mode lediglich innerhalb des regulären Leistungsberichts unter dem Suchtyp „Web“, ohne eigene Klick- oder Abfragegruppen-Berichte. Mit den Google-Search-Console-Updates 2026 – insbesondere der [Erweiterung vom 1. Dezember 2026 zu Search Generative AI und Property-Gruppen](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) – stehen Website-Betreibern nun dedizierte Leistungsberichte für generative KI mit Klicks und durchschnittlicher CTR neben Impressionen sowie schrittweise ausgerollte Suchgruppen mit Impression Share in den Search Console Insights zur Verfügung.
 
 ## Was Google offiziell meldet
 
-In der Google-Dokumentation [KI-Funktionen und Ihre Website] (https://developers.google.com/search/docs/appearance/ai-features) heißt es, dass Websites, die in KI-Funktionen angezeigt werden, im Gesamtverkehr der Search Console enthalten sind. Außerdem heißt es, dass diese Vorkommnisse im Leistungsbericht unter dem Typ „Websuche“ gemeldet werden.
+Im Mai 2026 hieß es in der Google-Dokumentation [KI-Funktionen und Ihre Website](https://developers.google.com/search/docs/appearance/ai-features), dass Websites in KI-Funktionen im Web-Suchtyp des Leistungsberichts ohne eigenen öffentlichen AI-Mode-Tab enthalten sind. Später führte Google zunächst auf Impressionen fokussierte **Berichte zur Leistung in der generativen KI-Suche** ein und baute diese am 1. Dezember 2026 in vier Bereichen aus ([Google Search Central Blog, 1. Dezember 2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)):
 
-Das ist wichtig, da viele Teams nach einem sauberen Filter für „Impressionen im KI-Modus“ suchen. Ab diesem Update ist die praktische Antwort eingeschränkter: Sie können die aggregierte Leistung der Google-Suche sehen, aber Sie können nicht jede AI-Modus-Präsenz innerhalb der Search Console allein zuverlässig isolieren.
+- **Klicks und durchschnittliche CTR in KI-Leistungsberichten:** Ab dem 1. Dezember 2026 ergänzen die Leistungsberichte für generative KI in der **Google-Suche** (gemeinsam für AI Overviews und AI Mode) sowie in **Discover** neben Impressionen auch **Klicks** und **durchschnittliche CTR** im globalen Rollout ([Google Search Blog, 1. Dezember 2026](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)).
+- **KI-Suchgruppen und Impression Share:** Im Bericht *Search Console Insights* gruppiert eine neue Karte für generative KI-Funktionen unter „Anfragen, die auf Ihre Website führen“ semantisch ähnliche Suchanfragen in Top-, Aufwärts- und Abwärtsgruppen. Für Suchgruppen mit **über 100 Impressionen** zeigt die Search Console den **Impression Share** in fünf Stufen an (**0–20 %**, **20–40 %**, **40–60 %**, **60–80 %** und **80–100 %**).
+- **Schrittweiser Rollout für Insights-Suchgruppen und Property-Gruppen:** Laut Google werden die Karte mit KI-Suchgruppen in Search Console Insights sowie Property-Gruppen zunächst nur für einen Teil der Properties bzw. Nutzer schrittweise ausgerollt, während Klicks und CTR in den KI-Leistungsberichten ab dem 1. Dezember 2026 weltweit verfügbar gemacht werden.
+- **Plattform-Properties und Property-Gruppen:** Verifizierte **Plattform-Properties** für **YouTube, Instagram, TikTok und X** erhalten nun ebenfalls Berichte zur Leistung in generativen KI-Funktionen (Klicks, Impressionen, CTR in Suche und Discover sowie Suchgruppen und Impression Share im Zuge des Insights-Rollouts). Besitzt ein Konto mindestens zwei zusammengehörige verifizierte Properties (darunter mindestens eine Plattform-Property), kann die Search Console automatisch **Property-Gruppen** mit konsolidierten Gesamtwerten über Suche, Discover und Google News sowie einer Aufschlüsselung nach generativen KI-Funktionen erstellen.
 
-Eine ausführlichere Optimierungsanleitung finden Sie in der vorhandenen Anleitung zu [Google AI Mode SEO](/de/docs/google-ai-mode-seo/), [AEO KPI Framework](/de/docs/aeo-kpis-measurement/) und [AI Search Optimization Framework](/de/docs/ai-search-optimization/).
+Google gibt zudem an, dass **50 % der Websites** mit täglichen Impressionen in den KI-Funktionen der Suche dort eine höhere CTR erzielen als in der Suche insgesamt (Google-Aussage in [New Google Search updates for audience and AI insights, 1. Dezember 2026](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/)). Beachten Sie, dass AI Overviews und AI Mode in den Search-Console-Berichten weiterhin gemeinsam als generative KI-Funktionen ausgewiesen werden und nicht in einen isolierten AI-Mode-Einzelfilter getrennt sind.
+
+Eine ausführlichere Optimierungsanleitung finden Sie in den Leitfäden zu [Google AI Mode SEO](/de/docs/google-ai-mode-seo/), [Im KI-Suchgespräch sichtbar bleiben](/de/docs/ai-search-conversation/), dem [AEO KPI Framework](/de/docs/aeo-kpis-measurement/) und dem [AI Search Optimization Framework](/de/docs/ai-search-optimization/).
 
 ## Was Sie messen können und was nicht
 
-| Messfrage | Antwort der Search Console | Praktische Lösung |
+| Messfrage | Antwort der Search Console (Dezember 2026) | Praktische Lösung |
 |
 ---|
 ---|
 ---|
-| Hat sich der Google-Suchverkehr geändert? | Ja, durch Web-Performance-Daten | Vergleichen Sie Abfragegruppen und Zielseiten im Zeitverlauf |
-| War es ein Klick speziell im KI-Modus? | Nicht wie ein sauberer öffentlicher Filter | Segmentieren Sie Abfragen und Seiten mit wahrscheinlicher KI-Absicht |
-| Hat eine KI-Funktion meine Seite zitiert? | Teilweise in Impressionen/Klicks widergespiegelt | Kombinieren Sie die Search Console mit manuellen SERP-Prüfungen und Referenzanalysen |
-| Konvertierten Besucher der KI-Suche? | Nicht direkt in der Search Console | Nutzen Sie CRM-Analysen und -Attribution |
-| Ist eine Seite für die Verteilung von Anfragen nützlicher geworden? | Indirekt | Verfolgen Sie Long-Tail-Impressionen und unterstützen Sie das Seitenwachstum |
+| Hat sich der Google-Suchverkehr geändert? | Ja, durch Web-Performance-Daten und Property-Gruppen | Vergleichen Sie Suchgruppen und Zielseiten im Zeitverlauf |
+| Wie viele Klicks und welche CTR kamen aus KI-Funktionen der Suche? | Weltweit im Bericht für generative KI-Funktionen verfügbar (AI Overviews und AI Mode gemeinsam) sowie für Discover | Seiten filtern und mit Analytics-Conversions verknüpfen; AI Mode bleibt mit AI Overviews gebündelt |
+| Welche KI-Suchthemen bringen Sichtbarkeit? | Über die schrittweise ausgerollte Insights-Karte mit KI-Suchgruppen und 5-stufigem Impression Share (>100 Impressionen) | Suchgruppentrends nach Freischaltung beobachten und mit Long-Tail-Seitenanalyse kombinieren |
+| Wie schneiden Social- und Video-Kanäle in KI-Funktionen ab? | Unterstützt über verifizierte YouTube-, Instagram-, TikTok- und X-Plattform-Properties | Plattform-Properties verknüpfen, um kanalübergreifende KI-Sichtbarkeit und Property-Gruppen zu prüfen |
+| Hat eine KI-Funktion meine Seite zitiert? | Teilweise in KI-Impressionen, Klicks und CTR sichtbar | Search Console mit manuellen SERP-Prüfungen und Referral-Analyse kombinieren |
+| Konvertierten Besucher der KI-Suche? | Nicht direkt in der Search Console | Web-Analyse und CRM-Attribution nutzen |
+| Ist eine Seite für die Verteilung von Anfragen nützlicher geworden? | Indirekt über Long-Tail-Seiten und Suchgruppen | Long-Tail-Impressionen und Wachstum unterstützender Seiten verfolgen |
 
-Die Meldelücke ist kein Grund, den KI-Modus zu ignorieren. Es ist ein Grund, Rankings nicht mehr als einziges Signal zu betrachten.
+Nutzen Sie die neuen KI-Berichte gemeinsam mit Landingpage- und Conversion-Analysen, statt klassische Rankings als einziges Signal zu werten.
 
 ## Erstellen Sie eine AI Search-Berichtsansicht
 
@@ -101,11 +108,13 @@ Der dritte Fehler besteht darin, das Einkommen zu vergessen. AEO-Berichte sollte
 
 ## Häufig gestellte Fragen
 
-### Verfügt die Search Console über einen speziellen KI-Modusfilter?
+### Verfügt die Search Console über einen eigenen KI-Bericht?
 
-Nicht wie eine saubere öffentliche Informationsoberfläche für jede Site. Laut Google ist der Traffic über KI-Funktionen im Websuchtyp des Leistungsberichts enthalten.
+Seit dem 1. Dezember 2026 bietet die Search Console Leistungsberichte für generative KI mit Impressionen, Klicks und durchschnittlicher CTR für KI-Funktionen in der Suche (AI Overviews und AI Mode gemeinsam) und Discover sowie schrittweise Suchgruppen mit fünfstufigem Impression Share in Search Console Insights. Der AI Mode wird dabei weiterhin zusammen mit AI Overviews ausgewiesen und nicht als komplett separater Einzelfilter.
 
-### Kann ich den AI-Übersichtsverkehr vom klassischen Suchverkehr trennen?Nicht perfekt nur in der Search Console. Sie können Muster durch Abfragegruppen, Landingpages, CTR-Änderungen und manuelle SERP-Prüfungen ableiten, aber das sind Näherungswerte.
+### Kann ich den Traffic aus KI-Funktionen vom klassischen Suchverkehr trennen?
+
+Ja, auf Ebene des Berichts für generative KI-Funktionen insgesamt (AI Overviews und AI Mode gemeinsam) sowie für Discover. Einzelne einzigartige Suchanfragen bleiben aus Datenschutzgründen gefiltert und werden in Insights schrittweise zu semantischen Suchgruppen gebündelt; die Trennung zwischen AI Mode und AI Overviews erfordert weiterhin Landingpage- und Verhaltensanalysen.
 
 ### Sollte ich ein spezielles Markup für den KI-Modus erstellen?
 

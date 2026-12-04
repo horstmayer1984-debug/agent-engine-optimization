@@ -1,6 +1,7 @@
 ---
 title: "Webbot-Authentifizierung für KI-Crawler: Ein Leitfaden."
 date: 2026-05-23
+lastmod: 2026-12-03
 weight: 131
 category: "Architecture"
 description: "Web Bot Auth verwendet kryptografische HTTP-Signaturen, um Bots und automatisierte Agenten zu überprüfen. Finden Sie heraus, wie es mit dem Vertrauen der Tracker zusammenpasst."
@@ -64,6 +65,10 @@ Auf hohem Niveau:
 5. Das empfangende System validiert die Signatur und wendet die Richtlinie an.
 
 Die Cloudflare-Dokumentation enthält spezifische Anforderungen wie Ed25519-Schlüssel, ein Schlüsselverzeichnis, HTTPS und signierte HTTP-Header.
+
+### Kryptografische Algorithmen und Post-Quanten-Fähigkeit
+
+Während Cloudflares aktuelle Web-Bot-Auth-Dokumentation ([Cloudflare Web Bot Auth Docs](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/)) auf **Ed25519**-Schlüssel setzt, ergänzt das zugrunde liegende Standardregister bereits Post-Quanten-Verfahren. Seit dem **23. Oktober 2026** führt das [IANA-Register für HTTP Message Signatures](https://www.iana.org/assignments/http-message-signature/http-message-signature.xhtml) neben **`ed25519`** (weiterhin **Active**) auch **`ml-dsa-44`**, **`ml-dsa-65`** und **`ml-dsa-87`** (nach NIST FIPS 204) als aktive Signaturalgorithmen. Als weitergehende Einordnung unterstützten Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle am [2. Dezember 2026 in einer gemeinsamen Erklärung zu Post-Quanten-Kryptografie](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) die US-Empfehlung, die Migration auf NIST-PQC-Standards im Internet zu beschleunigen.
 
 ## Auswirkungen der AEO-Richtlinie
 
