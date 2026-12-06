@@ -13,9 +13,14 @@ keywords:
 date: 2026-11-25
 weight: 260
 category: "Framework"
+sitemap:
+  priority: 0.9
+  changefreq: weekly
 ---
 
 Agent Engine Optimization（AEO，智能体引擎优化）是指对网站、API、数据和数字服务进行结构化设计的实践，使自主 AI 智能体能够发现它们、验证其信任边界、理解其能力，并通过它们执行操作——例如预订、购买、数据检索、比较以及多步骤工作流。
+
+![Agent Engine Optimization 的四层：阅读层、执行层、信任层与治理](/images/diagrams/aeo-four-layer.svg)
 
 AEO 基于这样一个前提：数字基础设施的下一代主要用户不是浏览网站的人类，而是代表人类行动的 AI 智能体。
 

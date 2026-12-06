@@ -1,9 +1,11 @@
 ---
-title: "Tarjetas de agente y protocolo A2A para sitios listos."
+title: "Tarjetas de agente y protocolo A2A para sitios listos"
+metaTitle: "Tarjetas de agente y protocolo A2A para sitios listos"
 date: 2026-04-12
 weight: 63
 category: "Architecture"
 description: "Cómo las tarjetas de agente y A2A ayudan a los agentes autónomos a descubrir capacidades, colaborar de forma segura e interactuar con sitios web listos."
+metaDescription: "Cómo las tarjetas de agente y A2A ayudan a los agentes autónomos a descubrir capacidades, colaborar de forma segura e interactuar con sitios web listos."
 summary: "Las Tarjetas de agente les dicen a otros agentes lo que su sitio puede hacer. El protocolo A2A permite el intercambio directo de tareas de agente a agente. Juntos hacen que su sitio sea reconocible y colaborativo en flujos de trabajo de múltiples agentes."
 keywords:
   - tarjeta de agente json

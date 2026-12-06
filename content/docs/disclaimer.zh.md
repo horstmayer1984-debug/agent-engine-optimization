@@ -5,6 +5,7 @@ date: 2026-03-08
 weight: 231
 category: "Guide"
 description: "涵盖 agent-engine-optimization.com 上加密货币、金融信息和支付相关内容的法律免责声明。"
+metaDescription: "涵盖 agent-engine-optimization.com 上加密货币、金融信息和支付相关内容的法律免责声明。"
 summary: "Agent Engine Optimization 的免责声明，包括编辑范围、信息用途以及协议与市场分析的局限性。"
 keywords:
   - AEO 免责声明

@@ -1,9 +1,11 @@
 ---
-title: "AEO para PYMES: Preparación de agentes de IA para pequeñas."
+title: "AEO para PYMES: Preparación de agentes de IA para pequeñas"
+metaTitle: "AEO para PYMES: Preparación de agentes de IA para pequeñas"
 date: 2026-05-13
 weight: 107
 category: "Guide"
 description: "A Lista de verificación práctica de AEO para pequeñas empresas que desean agentes de IA y motores de respuesta para comprender los servicios, precios."
+metaDescription: "A Lista de verificación práctica de AEO para pequeñas empresas que desean agentes de IA y motores de respuesta para comprender los servicios, precios."
 summary: "A de AEO para pequeñas empresas que cubre páginas de servicios estructuradas, señales de confianza locales, llms.txt, esquema, preguntas frecuentes, rutas de reserva y pasos de automatización realistas."
 keywords:
   - AEO para Pymes
@@ -12,7 +14,7 @@ keywords:
   - agente de empresas locales listo
   - lista de verificación de AEO para pequeñas empresas
 ---
-# AEO para PYMES: preparación de agentes de IA para pequeñas empresas
+# AEO para PYMES: Preparación de agentes de IA para pequeñas
 
 Las pequeñas empresas no necesitan una plataforma de agentes empresariales para beneficiarse de AEO. Necesitan páginas claras, información local consistente, servicios estructurados, contexto de precios honesto, preguntas frecuentes sólidas y rutas de acción simples como reservas, solicitudes de cotizaciones, llamadas o formularios de contacto. El primer objetivo es simple: facilitar que un asistente de IA comprenda qué hace la empresa y qué puede hacer el cliente a continuación.
 

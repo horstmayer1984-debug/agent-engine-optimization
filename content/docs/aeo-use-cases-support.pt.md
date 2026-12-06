@@ -1,10 +1,11 @@
 ---
-title: "Casos de uso de otimização do Agent Engine para atendimento ao cliente."
-metaTitle: "Casos de uso de AEO para equipes de suporte."
+title: "Casos de uso de otimização do Agent Engine para atendimento ao cliente"
+metaTitle: "Casos de uso de AEO para equipes de suporte"
 date: 2026-03-19
 weight: 22
 category: "Guide"
 description: "Como o AEO melhora o atendimento ao cliente com tecnologia de IA: resolução autônoma de tickets, prevenção proativa de problemas, coordenação entre canais."
+metaDescription: "Como o AEO melhora o atendimento ao cliente com tecnologia de IA: resolução autônoma de tickets, prevenção proativa de problemas, coordenação entre canais."
 summary: "O atendimento ao cliente é onde o AEO passa da teoria à operação diária. Os agentes de IA resolvem tickets, evitam problemas e coordenam canais quando a infraestrutura de suporte é otimizada para interação com máquinas."
 keywords:
   - "Atendimento ao Cliente AEO"

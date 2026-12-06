@@ -2,6 +2,7 @@
 title: "智能体安全：在自主 AI 时代保护网站"
 metaTitle: "智能体安全概览：为 AI 智能体防御 Web 端点"
 description: "Agent Engine Optimization 中的智能体安全概览。了解如何验证合法智能体、防范攻击以及保护 API 和商业流程。"
+metaDescription: "Agent Engine Optimization 中的智能体安全概览。了解如何验证合法智能体、防范攻击以及保护 API 和商业流程。"
 summary: "智能体安全全面介绍：验证优质机器人、威胁态势、提示词注入、安全接口与欺诈预防。"
 keywords:
   - "智能体安全"

@@ -1,6 +1,6 @@
 ---
-title: "Árboles de decisión deterministas: cómo los agentes de IA."
-metaTitle: "Árboles de decisión para agentes de IA: Guía de evaluación."
+title: "Árboles de decisión deterministas: cómo los agentes de IA"
+metaTitle: "Árboles de decisión para agentes de IA: Guía de evaluación"
 date: 2026-04-14
 weight: 92
 category: "Architecture"

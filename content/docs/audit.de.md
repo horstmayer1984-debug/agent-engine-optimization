@@ -2,6 +2,7 @@
 title: "AEO Readiness Audit"
 metaTitle: "AEO Readiness Audit: Website-, API- & Protokoll-Prüfung"
 description: "Prüfen Sie Ihre Website, API, strukturierte Daten, llms.txt und die Bereitschaft der Ausführungsschicht für KI-Agenten, Antwort-Engines und Handel."
+metaDescription: "Prüfen Sie Ihre Website, API, strukturierte Daten, llms.txt und die Bereitschaft der Ausführungsschicht für KI-Agenten, Antwort-Engines und Handel."
 summary: "Ein praktischer AEO-Prüfungsrahmen, der KI-Auffindbarkeit, strukturierte Inhalte, Protokollbereitschaft, Datendeterminismus und Umsetzbarkeit abdeckt."
 keywords:
   - "AEO-Prüfung"
@@ -11,6 +12,9 @@ keywords:
 date: 2026-11-25
 weight: 10
 category: "Tool"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Eine systematische Bewertung Ihrer digitalen Infrastruktur in zwei Ebenen:
 

@@ -1,9 +1,11 @@
 ---
 title: "MCP Registry: jak działa odkrywanie serwerów"
+metaTitle: "MCP Registry: jak działa odkrywanie serwerów"
 date: 2026-05-17
 weight: 136
 category: "Architecture"
 description: "Dowiedz się, czym jest oficjalny MCP Registry, jak działają metadane serwerów i dlaczego gotowość do rejestru ma znaczenie dla odkrywalnych narzędzi agentów."
+metaDescription: "Dowiedz się, czym jest oficjalny MCP Registry, jak działają metadane serwerów i dlaczego gotowość do rejestru ma znaczenie dla odkrywalnych narzędzi agentów."
 summary: "Praktyczny przewodnik po MCP Registry obejmujący status wersji zapoznawczej, metadane serwerów, pola odkrywania oraz miejsce rejestru w infrastrukturze gotowej na agenty."
 keywords:
   - MCP Registry

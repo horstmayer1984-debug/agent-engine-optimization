@@ -1,6 +1,6 @@
 ---
-title: "Observabilidad, barreras de seguridad y seguridad de la IA."
-metaTitle: "Observabilidad de agentes y barandillas para AEO."
+title: "Observabilidad, barreras de seguridad y seguridad de la IA"
+metaTitle: "Observabilidad de agentes y barandillas para AEO"
 date: 2026-04-12
 weight: 82
 category: "Architecture"

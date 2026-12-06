@@ -2,6 +2,7 @@
 title: "AEO準備状況監査"
 metaTitle: "AEO準備状況監査：Webサイト・API・実行層の評価ガイド"
 description: "Web サイト、API、構造化データ、llms.txt、AI エージェント、応答エンジン、コマースの実行層の準備状況を監査します。"
+metaDescription: "Web サイト、API、構造化データ、llms.txt、AI エージェント、応答エンジン、コマースの実行層の準備状況を監査します。"
 summary: "AI の発見可能性、構造化されたコンテンツ、プロトコルの準備状況、データの決定性、実行可能性をカバーする実用的な AEO 監査フレームワーク。"
 keywords:
   - "AEO監査"
@@ -11,6 +12,9 @@ keywords:
 date: 2026-11-25
 weight: 10
 category: "Tool"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 デジタル インフラストラクチャを 2 つの層で体系的に評価します。
 

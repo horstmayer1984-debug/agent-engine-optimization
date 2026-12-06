@@ -13,9 +13,14 @@ date: 2026-11-25
 lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 
 When an AI system cites your content in a generated answer, that is the read layer working. Useful, but passive.
+
+![Read layer compared with the execution layer: citations versus completed agent actions](/images/diagrams/read-vs-execution.svg)
 
 When an AI agent uses your API to check real-time inventory, matches it against a user's budget constraints, and completes a purchase — that is the execution layer. Active, transactional, and fundamentally different in what it requires from your infrastructure.
 

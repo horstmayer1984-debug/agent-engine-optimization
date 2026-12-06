@@ -17,6 +17,8 @@ category: "Analysis"
 
 Im Bereich KI-Suche und digitaler Sichtbarkeit kursieren Ende 2026 zahlreiche Abkürzungen: SEO, AEO, GEO, LLMO und Answer AEO. Werden GEO und AEO unsauber vermischt, entstehen doppelte Inhalte und falsche Prioritäten in Content und Technik.
 
+![SEO, GEO und AEO im Vergleich: Rankings, Zitate und abgeschlossene Agentenaufgaben](/images/diagrams/aeo-seo-geo.svg)
+
 Dieser Leitfaden trennt die vier Disziplinen sauber entlang der **Leseebene** und der **Ausführungsebene**.
 
 ---

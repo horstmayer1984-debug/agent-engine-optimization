@@ -1,10 +1,11 @@
 ---
-title: "Criação de plataformas nativas de marketing para agentes."
-metaTitle: "Pilha de marketing de agente nativo para agentes e pesquisa."
+title: "Criação de plataformas nativas de marketing para agentes"
+metaTitle: "Pilha de marketing de agente nativo para agentes e pesquisa"
 date: 2026-03-22
 weight: 43
 category: "Architecture"
 description: "Mapeie a pilha de marketing nativa do agente, incluindo orquestração, memória, integrações de ferramentas, atribuição e sistemas."
+metaDescription: "Mapeie a pilha de marketing nativa do agente, incluindo orquestração, memória, integrações de ferramentas, atribuição e sistemas."
 summary: "O marketing de agente nativo substitui campanhas manuais por equipes autônomas de vários agentes. Este guia aborda a pilha de tecnologia exata: modelos, orquestração, memória, ferramentas e implementação."
 keywords:
   - "plataforma de marketing nativa para agentes"

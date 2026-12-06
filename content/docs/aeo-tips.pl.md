@@ -1,9 +1,11 @@
 ---
 title: "12 praktycznych wskazówek AEO dla witryn gotowych na agentów"
+metaTitle: "12 praktycznych wskazówek AEO dla witryn gotowych na agentów"
 date: 2026-05-08
 weight: 116
 category: "Guide"
 description: "Skorzystaj z 12 praktycznych wskazówek AEO, aby ułatwić agentom AI odkrywanie, rozumienie, weryfikację, zaufanie i działanie na Twojej witrynie poprzez jasne kolejne kroki."
+metaDescription: "Skorzystaj z 12 praktycznych wskazówek AEO, aby ułatwić agentom AI odkrywanie, rozumienie, weryfikację, zaufanie i działanie na Twojej witrynie poprzez jasne"
 summary: "Praktyczna lista kontrolna wskazówek Agent Engine Optimization poprawiających odkrywanie, ekstrakcję, wykonanie i zaufanie."
 keywords:
   - wskazówki AEO

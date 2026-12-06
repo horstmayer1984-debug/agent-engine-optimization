@@ -1,9 +1,11 @@
 ---
 title: "德国企业 AEO：欧盟 AI 就绪度指南"
+metaTitle: "德国企业 AEO：欧盟 AI 就绪度指南"
 date: 2026-05-13
 weight: 106
 category: "Guide"
 description: "面向德国企业的实用 AEO 指南，帮助其在欧盟合规预期下为 AI 代理准备网站、数据、API 与信任信号。"
+metaDescription: "面向德国企业的实用 AEO 指南，帮助其在欧盟合规预期下为 AI 代理准备网站、数据、API 与信任信号。"
 summary: "德国企业如何为 AI 搜索和代理准备代理可读的网站、结构化数据、llms.txt 以及受控的执行层工作流。"
 keywords:
   - 德国 AEO

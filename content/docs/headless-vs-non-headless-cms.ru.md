@@ -1,9 +1,11 @@
 ---
 title: "Headless против Non-Headless CMS: что выбрать?"
+metaTitle: "Headless против Non-Headless CMS: что выбрать?"
 date: 2026-05-23
 weight: 144
 category: "Guide"
 description: "Сравнение headless и non-headless CMS по критериям SEO, редактирования, производительности, AI-оптимизации, стоимости и долгосрочной поддержки."
+metaDescription: "Сравнение headless и non-headless CMS по критериям SEO, редактирования, производительности, AI-оптимизации, стоимости и долгосрочной поддержки."
 summary: "Практическое руководство по выбору между headless и non-headless CMS: когда лучше использовать связанную CMS, а когда оправдана разделённая архитектура."
 keywords:
   - headless против non-headless CMS

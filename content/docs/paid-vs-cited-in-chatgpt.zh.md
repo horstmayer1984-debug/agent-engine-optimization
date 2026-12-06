@@ -17,7 +17,7 @@ keywords:
   - ChatGPT 广告声量份额
 ---
 
-# ChatGPT 中的付费广告 vs 自然引用：广告、自然提及与归因的实际运作方式
+# ChatGPT 中的付费广告 vs 自然引用：广告、自然流量与归因
 
 在 ChatGPT 回答中获得自然引用与购买 ChatGPT 广告面向不同的受众，遵循不同的机制，却共享同一个盲区：标准 Web 分析会隐藏它们所产生的大部分访问量。根据 [Similarweb 2026 年 11 月 15 日的报告](https://aisearch.similarweb.com/blog/where-is-my-customer/)，2026 年 10 月 26 日至 11 月 8 日期间，全球约有三分之一符合条件的 ChatGPT Free 和 Go 用户至少看到过一次广告；然而在 Similarweb 的美国漏斗研究中，在获得 ChatGPT 自然推荐后的访问中，只有 8.8% 是通过 AI 引荐渠道到达的。
 

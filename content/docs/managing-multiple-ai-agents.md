@@ -1,9 +1,11 @@
 ---
 title: "How to Manage Multiple AI Agents Without Losing Control"
+metaTitle: "How to Manage Multiple AI Agents Without Losing Control"
 date: 2026-04-12
 weight: 53
 category: "Guide"
 description: "A practical framework for managing 5 to 20 AI agents in parallel. Covers role definition, monitoring dashboards, scaling roadmaps, and operational boundaries."
+metaDescription: "A practical framework for managing 5 to 20 AI agents in parallel. Covers role definition, monitoring dashboards, scaling roadmaps, and operational boundaries."
 summary: "Running multiple agents in parallel requires clear role definitions, centralized monitoring, and hard operational boundaries. This guide covers the management framework that keeps everything productive."
 keywords:
   - managing multiple AI agents

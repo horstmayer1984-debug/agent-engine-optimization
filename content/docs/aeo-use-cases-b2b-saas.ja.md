@@ -1,9 +1,11 @@
 ---
 title: "B2B SaaS のエージェント エンジン最適化の使用例。"
+metaTitle: "B2B SaaS のエージェント エンジン最適化の使用例。"
 date: 2026-03-19
 weight: 21
 category: "Guide"
 description: "B2B SaaS 企業が AEO からどのように恩恵を受けるか: AI エージェントはベンダーを調査し、機能を比較し、コンプライアンスを検証し、立ち上げます。"
+metaDescription: "B2B SaaS 企業が AEO からどのように恩恵を受けるか: AI エージェントはベンダーを調査し、機能を比較し、コンプライアンスを検証し、立ち上げます。"
 summary: "B2B SaaS は、AEO が長い販売サイクルを満たす場所です。 AI エージェントは現在、人間が会話に入る前にベンダーを調査し、機能を比較し、コンプライアンスをチェックし、デモを予約します。"
 keywords:
   - "AEO B2B SaaS"

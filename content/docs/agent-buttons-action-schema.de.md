@@ -1,9 +1,11 @@
 ---
-title: "Agentenschaltflächen, API und Aktionsschema für AEO."
+title: "Agentenschaltflächen, API und Aktionsschema für AEO"
+metaTitle: "Agentenschaltflächen, API und Aktionsschema für AEO"
 date: 2026-04-12
 weight: 57
 category: "Architecture"
 description: "Erfahren Sie, wie Agentenschaltflächen, APIs und Aktionsschemata sichere nächste Schritte für KI-Agenten bereitstellen."
+metaDescription: "Erfahren Sie, wie Agentenschaltflächen, APIs und Aktionsschemata sichere nächste Schritte für KI-Agenten bereitstellen."
 summary: "Agentenschaltflächen, Aktionsschemata und API-Endpunkte verwandeln statische Inhaltsseiten in Oberflächen, auf denen KI-Agenten echte Geschäftstransaktionen ausführen können. Hier finden Sie den vollständigen Implementierungsleitfaden."
 keywords:
   - "Implementierung der Agent-Schaltfläche"

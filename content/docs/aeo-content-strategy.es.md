@@ -1,5 +1,5 @@
 ---
-title: "Estrategia de contenido AEO: cómo los equipos de marketing crean."
+title: "Estrategia de contenido AEO: cómo los equipos de marketing crean"
 metaTitle: "Estrategia de contenido AEO para equipos de marketing"
 date: 2026-03-22
 weight: 23

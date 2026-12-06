@@ -2,6 +2,7 @@
 title: "Sichere Schnittstellen: APIs, MCP und WebMCP widerstandsfähig härten"
 metaTitle: "Sichere Schnittstellen für Agents: MCP und DNS-Rebinding"
 description: "MCP ist ein Integrationsweg, keine Sicherheitsgrenze. Erfahren Sie alles zu DNS-Rebinding, Origin-Prüfung, Token-Passthrough und echten Freigaben."
+metaDescription: "MCP ist ein Integrationsweg, keine Sicherheitsgrenze. Erfahren Sie alles zu DNS-Rebinding, Origin-Prüfung, Token-Passthrough und echten Freigaben."
 summary: "Härtung von Agent-Schnittstellen: CVE-2026-77359, CVE-2026-76807, I-HITL-Studie zur Ausgabenlimiterhöhung und MCP-Sicherheitsstandards."
 keywords:
   - "Sichere Schnittstellen"

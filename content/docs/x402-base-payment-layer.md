@@ -1,9 +1,11 @@
 ---
 title: "x402 on Base: The Payment Layer Every AEO Site Needs in 2026"
+metaTitle: "x402 on Base: The Payment Layer Every AEO Site Needs in 2026"
 date: 2026-04-12
 weight: 72
 category: "Architecture"
 description: "Base handles 75% of x402 volume with sub-second finality and near-zero fees. Why it is the default chain for agent micropayments and how to integrate it."
+metaDescription: "Base handles 75% of x402 volume with sub-second finality and near-zero fees. Why it is the default chain for agent micropayments and how to integrate it."
 summary: "Base is the dominant chain for x402 agent payments. Sub-second finality, fees below 0.001 dollars, and built-in Coinbase infrastructure make it the default choice for AEO micropayments."
 keywords:
   - x402 Base

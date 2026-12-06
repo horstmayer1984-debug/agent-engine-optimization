@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 119
 category: "Architecture"
 description: "AWS MCP Server GA daje agentom kodującym AI kontrolowany dostęp do AWS przez MCP, bariery IAM, metryki CloudWatch, logi CloudTrail oraz umiejętności na żądanie."
+metaDescription: "AWS MCP Server GA daje agentom kodującym AI kontrolowany dostęp do AWS przez MCP, bariery IAM, metryki CloudWatch, logi CloudTrail oraz umiejętności na"
 summary: "Praktyczna analiza AEO ogólnej dostępności AWS MCP Server i tego, co zmienia ona dla bezpiecznego wykonywania zadań przez agentów na AWS."
 keywords:
   - AWS MCP Server

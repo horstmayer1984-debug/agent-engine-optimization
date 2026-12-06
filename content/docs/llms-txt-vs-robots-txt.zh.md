@@ -1,9 +1,11 @@
 ---
 title: "llms.txt 与 robots.txt：AEO 中的实际差异"
+metaTitle: "llms.txt 与 robots.txt：AEO 中的实际差异"
 date: 2026-05-17
 weight: 242
 category: "Guide"
 description: "对比 llms.txt 与 robots.txt 的作用、差异，以及网站所有者如何在不混淆两者角色的前提下同时使用它们。"
+metaDescription: "对比 llms.txt 与 robots.txt 的作用、差异，以及网站所有者如何在不混淆两者角色的前提下同时使用它们。"
 summary: "面向 AEO 的 llms.txt 与 robots.txt 实用对比，涵盖抓取控制、内容引导、标准状态以及实施方法。"
 keywords:
   - llms.txt vs robots.txt

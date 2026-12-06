@@ -1,9 +1,11 @@
 ---
 title: "中小企业 AEO：小微企业 AI 代理就绪度指南"
+metaTitle: "中小企业 AEO：小微企业 AI 代理就绪度指南"
 date: 2026-05-13
 weight: 107
 category: "Guide"
 description: "面向小微企业的实用 AEO 检查清单，帮助 AI 代理和答案引擎理解服务、价格、位置与可执行操作。"
+metaDescription: "面向小微企业的实用 AEO 检查清单，帮助 AI 代理和答案引擎理解服务、价格、位置与可执行操作。"
 summary: "面向小微企业的 AEO 指南，涵盖结构化服务页面、本地信任信号、llms.txt、Schema、FAQ、预约路径以及切实可行的自动化步骤。"
 keywords:
   - 中小企业 AEO

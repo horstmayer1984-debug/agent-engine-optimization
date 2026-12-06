@@ -1,9 +1,11 @@
 ---
-title: "SEO de imágenes en un CMS headless: texto alternativo, URL."
+title: "SEO de imágenes en un CMS headless: texto alternativo, URL"
+metaTitle: "SEO de imágenes en un CMS headless: texto alternativo, URL"
 date: 2026-05-23
 weight: 146
 category: "Guide"
 description: "Aprenda a manejar el SEO de imágenes en un CMS sin cabeza, incluido texto alternativo, nombres de archivos, subtítulos, imágenes responsivas, datos."
+metaDescription: "Aprenda a manejar el SEO de imágenes en un CMS sin cabeza, incluido texto alternativo, nombres de archivos, subtítulos, imágenes responsivas, datos."
 summary: "Una guía práctica de SEO de imágenes para proyectos de CMS sin cabeza, que cubre el modelado de activos, la representación, el rendimiento, la accesibilidad y la preparación de Google Imágenes."
 keywords:
   - imagen SEO CMS sin cabeza
@@ -12,7 +14,7 @@ keywords:
   - imágenes responsivas CMS sin cabeza
   - CMS sin cabeza para imágenes SEO
 ---
-# SEO de imágenes en un CMS headless
+# SEO de imágenes en un CMS headless: texto alternativo, URL
 
 El SEO de imágenes en un CMS headless depende del modelado de activos y la representación frontal. El CMS debe almacenar texto alternativo, subtítulos, créditos, puntos focales, dimensiones y contexto de uso. La interfaz debe mostrar nombres de archivos descriptivos, imágenes responsivas, carga diferida cuando corresponda, URL estables y referencias de imágenes rastreables. Véase [impacto del headless CMS en el SEO](/es/docs/headless-cms-impact-on-seo/).
 

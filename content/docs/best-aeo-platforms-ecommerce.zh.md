@@ -1,5 +1,6 @@
 ---
 title: "2026 年电商品牌最佳 AEO 平台与工具"
+metaTitle: "2026 年电商品牌最佳 AEO 平台与工具"
 date: 2026-04-19
 weight: 111
 category: "Guide"

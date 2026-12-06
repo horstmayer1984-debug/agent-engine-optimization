@@ -2,6 +2,7 @@
 title: "Narzędzia Schema.org i JSON-LD dla Agent Engine Optimization"
 metaTitle: "Narzędzia Schema.org i JSON-LD dla agentów AI (2026)"
 description: "Rankingi narzędzi do walidacji, modelowania i parsowania Schema.org oraz JSON-LD: schemaorg, schema-dts, extruct i jsonld.js."
+metaDescription: "Rankingi narzędzi do walidacji, modelowania i parsowania Schema.org oraz JSON-LD: schemaorg, schema-dts, extruct i jsonld.js."
 summary: "Porównawczy przewodnik po danych strukturalnych w AEO: typowane definicje schematów, audyty parsowania i modelowanie głównych encji (Organization, Article, Product)."
 keywords:
   - "Schema.org"

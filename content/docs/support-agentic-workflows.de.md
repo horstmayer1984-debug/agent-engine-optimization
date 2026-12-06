@@ -1,9 +1,11 @@
 ---
-title: "Den Kundenservice durch Workflows verändern."
+title: "Den Kundenservice durch Workflows verändern"
+metaTitle: "Den Kundenservice durch Workflows verändern"
 date: 2026-03-22
 weight: 24
 category: "Industry"
 description: "So strukturieren Sie Wissensdatenbanken, Lösungsendpunkte, Eskalationspfade und kanalübergreifenden Support, damit KI-Agenten dies tun können."
+metaDescription: "So strukturieren Sie Wissensdatenbanken, Lösungsendpunkte, Eskalationspfade und kanalübergreifenden Support, damit KI-Agenten dies tun können."
 summary: "Der Kundensupport wird unsichtbar, wenn KI-Agenten auf strukturierte Wissensdatenbanken zugreifen, Lösungsmaßnahmen auslösen und mit vollem Kontext eskalieren können. Hier erfahren Sie, wie Sie dieses System aufbauen."
 keywords:
   - "Kundendienstmitarbeiter"
@@ -13,7 +15,7 @@ keywords:
   - "Kletter-API"
   - "Mehrkanal-KI-Unterstützung"
 ---
-# Den Kundenservice mit Agenten-Workflows verändern
+# Den Kundenservice durch Workflows verändern
 
 Die meisten Interaktionen mit dem Kundendienst wiederholen sich: Passwort-Zurücksetzungen, Prüfungen des Lieferstatus, Rückerstattungsanfragen, Funktionserklärungen. Ein menschlicher Agent erledigt sie in 5 bis 15 Minuten. Ein KI-Agent könnte sie in Sekundenschnelle lösen, wenn die unterstützende Infrastruktur auf die Interaktion mit Maschinen ausgelegt ist.
 

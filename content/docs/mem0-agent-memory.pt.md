@@ -1,10 +1,11 @@
 ---
-title: "mem0 Memória do agente: por que o contexto é persistente."
-metaTitle: "mem0 Memória do agente: AEO, consentimento e personalização."
+title: "mem0 Memória do agente: por que o contexto é persistente"
+metaTitle: "mem0 Memória do agente: AEO, consentimento e personalização"
 date: 2026-06-28
 weight: 181
 category: "Architecture"
 description: "mem0 é uma camada de memória popular para agentes de IA. Aprenda como a memória persistente altera o AEO, a personalização e o consentimento."
+metaDescription: "mem0 é uma camada de memória popular para agentes de IA. Aprenda como a memória persistente altera o AEO, a personalização e o consentimento."
 summary: "Um guia prático para memória de agente estilo mem0 para AEO, abrangendo contexto persistente, consentimento do usuário, personalização de agente, políticas e registro em log."
 keywords:
   - "memória do agente mem0"
@@ -13,7 +14,7 @@ keywords:
   - "personalização do agente"
   - "camada de memória para agentes de IA"
 ---
-#mem0 Memória do agente
+# mem0 Memória do agente: por que o contexto é persistente
 
 mem0 é importante para o AEO porque os agentes estão migrando de respostas sem estado para um contexto persistente. Se os agentes se lembrarem de preferências, limitações, ações passadas e decisões políticas, os sites precisarão de regras mais claras de consentimento, identidade, personalização e verificação.
 

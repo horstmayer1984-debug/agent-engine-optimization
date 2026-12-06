@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 151
 category: "Guide"
 description: "Dowiedz się, jak handel agentowy zmienia atrybucję, dlaczego polecenia AI są trudniejsze do zmierzenia i co sprzedawcy powinni rejestrować na etapie odkrywania, koszyka i kasy."
+metaDescription: "Dowiedz się, jak handel agentowy zmienia atrybucję, dlaczego polecenia AI są trudniejsze do zmierzenia i co sprzedawcy powinni rejestrować na etapie"
 summary: "Praktyczny przewodnik po atrybucji w handlu agentowym, obejmujący polecenia AI, kontekst UCP, sesje pochodzące od agentów, dane o intencjach, luki analityczne i metryki AEO."
 keywords:
   - atrybucja w handlu agentowym

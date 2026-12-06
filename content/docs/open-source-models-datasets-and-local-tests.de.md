@@ -2,6 +2,7 @@
 title: "Modelle, Datensätze und lokale Testumgebungen für AEO"
 metaTitle: "Open-Source-Modelle, Datensätze & lokale AEO-Tests (2026)"
 description: "Übersicht von Open-Source-Embeddings, Rerankern, lokalen LLMs (Qwen3, MLX, llama.cpp) und akademischen Benchmarks (GEO-bench, Mind2Web) für AEO."
+metaDescription: "Übersicht von Open-Source-Embeddings, Rerankern, lokalen LLMs (Qwen3, MLX, llama.cpp) und akademischen Benchmarks (GEO-bench, Mind2Web) für AEO."
 summary: "Aufbau lokaler Testumgebungen für AEO: mehrsprachige Embeddings, Reranker, quantisierte Modelle auf Apple Silicon und Evaluations-Datensätze."
 keywords:
   - "AEO Modelle"

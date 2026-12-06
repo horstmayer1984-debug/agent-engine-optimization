@@ -1,5 +1,6 @@
 ---
 title: "Najlepsze platformy i narzędzia AEO dla marek e-commerce w 2026 roku"
+metaTitle: "Najlepsze platformy i narzędzia AEO dla marek e-commerce w"
 date: 2026-04-19
 weight: 111
 category: "Guide"

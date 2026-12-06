@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 138
 category: "Analysis"
 description: "Google Search Live wprowadza głosowe interakcje AI Mode do wyszukiwarki. Dowiedz się, co to oznacza dla AEO, struktury treści, intencji lokalnych i stron przyjaznych odpowiedziom."
+metaDescription: "Google Search Live wprowadza głosowe interakcje AI Mode do wyszukiwarki. Dowiedz się, co to oznacza dla AEO, struktury treści, intencji lokalnych i stron"
 summary: "Przewodnik AEO po Google Search Live, zachowaniach wyszukiwania AI w czasie rzeczywistym, query fan-out, interakcjach głosowych i sposobach przygotowania treści przez witryny."
 keywords:
   - Google Search Live

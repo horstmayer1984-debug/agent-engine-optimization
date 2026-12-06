@@ -1,9 +1,11 @@
 ---
-title: "OEA para prestadores de cuidados de saúde: preparação."
+title: "OEA para prestadores de cuidados de saúde: preparação"
+metaTitle: "OEA para prestadores de cuidados de saúde: preparação"
 date: 2026-05-13
 weight: 104
 category: "Industry"
 description: "Como os prestadores de cuidados de saúde podem tornar os serviços, a elegibilidade, os fluxos de consultas e o conteúdo orientados para o paciente."
+metaDescription: "Como os prestadores de cuidados de saúde podem tornar os serviços, a elegibilidade, os fluxos de consultas e o conteúdo orientados para o paciente."
 summary: "Um guia prático de AEO para clínicas, hospitais, plataformas de telessaúde e redes de atendimento que precisam de conteúdo e fluxos de trabalho de saúde legíveis pelos agentes."
 keywords:
   - "Assistência médica AEO"
@@ -12,7 +14,7 @@ keywords:
   - "Site de saúde pronto para agente"
   - "API de consultas médicas"
 ---
-# AEO para prestadores de cuidados de saúde: preparação de agentes
+# OEA para prestadores de cuidados de saúde: preparação
 
 Os prestadores de cuidados de saúde precisam do AEO porque os pacientes pedirão cada vez mais aos assistentes de IA que pesquisem opções de cuidados, comparem serviços, verifiquem a elegibilidade, preparem perguntas e agendem consultas. Um site de provedor que usa apenas páginas humanas, PDFs e formulários telefônicos é difícil de usar pelos agentes. O objetivo prático não é expor dados privados de saúde. Seu objetivo é tornar os serviços públicos, locais, políticas e ações permitidas legíveis por máquina.
 

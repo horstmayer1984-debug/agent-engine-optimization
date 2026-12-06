@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 198
 category: "Analysis"
 description: "Key AEO developments in November 2026: visual computer-using agents, EU AI Act crawler governance, and the shift from zero-click search to agent conversion."
+metaDescription: "Key AEO developments in November 2026: visual computer-using agents, EU AI Act crawler governance, and the shift from zero-click search to agent conversion."
 summary: "An analysis of late 2026 AEO milestones: autonomous browser agents (CUA), post-enforcement EU AI Act crawler rules, machine-readable TDM opt-outs, and new agent conversion metrics."
 keywords:
   - AEO developments November 2026

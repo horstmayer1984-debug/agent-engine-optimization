@@ -1,6 +1,6 @@
 ---
-title: "Cómo implementar la optimización de Agent Engine en su sitio web."
-metaTitle: "Cómo implementar la optimización del motor de agentes."
+title: "Cómo implementar la optimización de Agent Engine en su sitio web"
+metaTitle: "Cómo implementar la optimización del motor de agentes"
 date: 2026-03-18
 weight: 10
 category: "Guide"
@@ -15,8 +15,13 @@ keywords:
   - capa de ejecución
   - servidor MCP
   - datos estructurados para agentes
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Agent Engine Optimization es la capa práctica de visibilidad para una web formada por sistemas autónomos. La optimización de motores de búsqueda ayudó a clasificar las páginas. La optimización generativa del motor ayudó a que las páginas fueran citadas en respuestas sintetizadas. AEO va un paso más allá. Ayuda a los agentes de IA a comprender lo que puede hacer su sitio, decidir si es seguro y útil y completar una tarea sin fricciones.
+
+![Secuencia de implementación de Agent Engine Optimization: lectura, ejecución, confianza y gobernanza](/images/diagrams/aeo-four-layer.svg)
 
 Ese cambio es importante porque los agentes no navegan como personas. Un ser humano tolera el desorden, la navegación vaga y los flujos inconsistentes. Un agente no puede. Necesita una estructura clara, puntos finales estables, capacidades explícitas, contenido legible por máquina y resultados predecibles. Si su sitio es difícil de analizar o de actuar en él, es posible que aún reciba tráfico de humanos, pero será invisible en los flujos de trabajo impulsados ​​por agentes.
 

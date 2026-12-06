@@ -1,9 +1,11 @@
 ---
-title: "Google AI Mode SEO: o que os proprietários devem fazer."
+title: "Google AI Mode SEO: o que os proprietários devem fazer"
+metaTitle: "Google AI Mode SEO: o que os proprietários devem fazer"
 date: 2026-05-17
 weight: 128
 category: "Guide"
 description: "Descubra como funciona o Modo IA do Google, quais mudanças na distribuição de consultas e quais práticas de SEO ajudam a manter as páginas qualificadas."
+metaDescription: "Descubra como funciona o Modo IA do Google, quais mudanças na distribuição de consultas e quais práticas de SEO ajudam a manter as páginas qualificadas."
 summary: "Um guia prático para SEO no modo Google AI, cobrindo distribuição de consultas, relatórios do Search Console, estrutura de conteúdo e o que os proprietários de sites realmente deveriam mudar."
 keywords:
   - "SEO no modo Google AI"
@@ -12,7 +14,7 @@ keywords:
   - "Recursos de IA do Google"
   - "Otimização de pesquisa de IA"
 ---
-#Google AI Mode SEO: o que os proprietários de sites devem fazer
+# Google AI Mode SEO: o que os proprietários devem fazer
 
 O modo Google AI não requer um sistema de classificação secreto separado. O Google diz que os mesmos fundamentos de SEO ainda se aplicam: as páginas devem ser rastreáveis, indexáveis, úteis e qualificadas para aparecer na Pesquisa com um snippet. O que muda é a forma do resultado: o modo IA pode usar a distribuição de consultas para explorar um tópico em várias pesquisas relacionadas, de modo que as páginas que respondem bem a um ângulo específico possam aparecer dentro de uma resposta mais ampla da IA.
 

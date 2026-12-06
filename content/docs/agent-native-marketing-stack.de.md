@@ -1,10 +1,11 @@
 ---
-title: "Erstellung nativer Marketingplattformen für Agenten."
-metaTitle: "Nativer Agent-Marketing-Stack für Agenten und Suche."
+title: "Erstellung nativer Marketingplattformen für Agenten"
+metaTitle: "Nativer Agent-Marketing-Stack für Agenten und Suche"
 date: 2026-03-22
 weight: 43
 category: "Architecture"
 description: "Ordnen Sie den nativen Marketing-Stack des Agenten zu, einschließlich Orchestrierung, Speicher, Tool-Integrationen, Attribution und Systeme."
+metaDescription: "Ordnen Sie den nativen Marketing-Stack des Agenten zu, einschließlich Orchestrierung, Speicher, Tool-Integrationen, Attribution und Systeme."
 summary: "Native Agent-Marketing ersetzt manuelle Kampagnen durch autonome Multi-Agent-Teams. Dieser Leitfaden behandelt den genauen Technologie-Stack: Modelle, Orchestrierung, Speicher, Tools und Implementierung."
 keywords:
   - "Native Marketingplattform für Agenten"

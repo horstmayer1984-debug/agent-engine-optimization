@@ -1,9 +1,11 @@
 ---
 title: "AEO dla MŚP: gotowość małych firm na agentów AI"
+metaTitle: "AEO dla MŚP: gotowość małych firm na agentów AI"
 date: 2026-05-13
 weight: 107
 category: "Guide"
 description: "Praktyczna lista kontrolna AEO dla małych firm, które chcą, aby agenci AI i silniki odpowiedzi rozumiały ich usługi, ceny, lokalizacje i działania."
+metaDescription: "Praktyczna lista kontrolna AEO dla małych firm, które chcą, aby agenci AI i silniki odpowiedzi rozumiały ich usługi, ceny, lokalizacje i działania."
 summary: "Przewodnik AEO dla małych firm obejmujący ustrukturyzowane strony usług, lokalne sygnały zaufania, llms.txt, Schema, FAQ, ścieżki rezerwacji i realistyczne kroki automatyzacji."
 keywords:
   - AEO dla MŚP

@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 185
 category: "Analysis"
 description: "BrowserGym 和 AutomationBench 展示了如何评估 Web 与 API 智能体。了解如何将这些经验转化为实用的 AEO 测试。"
+metaDescription: "BrowserGym 和 AutomationBench 展示了如何评估 Web 与 API 智能体。了解如何将这些经验转化为实用的 AEO 测试。"
 summary: "从 AEO 视角出发的 BrowserGym 与 AutomationBench 实用指南，涵盖 Web 智能体任务、API 工作流、政策检查与任务成功。"
 keywords:
   - BrowserGym AutomationBench
@@ -14,7 +15,7 @@ keywords:
   - 浏览器智能体评估
 ---
 
-# BrowserGym 与 AutomationBench
+# BrowserGym 与 AutomationBench：面向 AEO 的 Web 智能体基准测试
 
 BrowserGym 和 AutomationBench 对 AEO 至关重要，因为它们展示了智能体是如何被评估的：不是通过页面浏览量，而是通过它们是否完成了任务。希望与智能体协同工作的网站应该测试真实的工作流，包括浏览、API 发现、政策合规以及最终状态验证。
 

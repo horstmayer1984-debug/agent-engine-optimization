@@ -1,10 +1,11 @@
 ---
-title: "Carrinho Universal e Comércio Agente: Guia de Preparação."
-metaTitle: "Carrinho Universal e Comércio Agente."
+title: "Carrinho Universal e Comércio Agente: Guia de Preparação"
+metaTitle: "Carrinho Universal e Comércio Agente"
 date: 2026-05-25
 weight: 150
 category: "Guide"
 description: "Descubra como o Universal Cart muda o comércio dos agentes, o que os comerciantes devem preparar e por que a portabilidade do carrinho afeta o processo de checkout."
+metaDescription: "Descubra como o Universal Cart muda o comércio dos agentes, o que os comerciantes devem preparar e por que a portabilidade do carrinho afeta o processo de"
 summary: "Um guia do comerciante para o carrinho universal no comércio de agentes, abrangendo carrinhos de varejo cruzado, pagamento UCP, dados de produtos, atribuição, política e etapas de preparação."
 keywords:
   - "Carrinho Universal do Agente Comercial"
@@ -13,7 +14,7 @@ keywords:
   - "Pagamento UCP"
   - "preparação de negócios"
 ---
-# Carrinho universal e comércio de agente: guia de preparação para comerciantes
+# Carrinho Universal e Comércio Agente: Guia de Preparação
 
 O Carrinho Universal move o carrinho de compras de uma sessão de propriedade do comerciante para uma camada de compras cruzadas assistida por um agente. Para os comerciantes, o risco não é apenas perder a visualização da página de pagamento. A maior mudança é que os dados do produto, as regras do carrinho, a identidade, as políticas e o checkout agora influenciam se um agente pode adicionar, comparar e encaminhar itens para compra com segurança.
 

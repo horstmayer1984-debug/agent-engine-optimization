@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 225
 category: "Architecture"
 description: "Превью Amazon Bedrock AgentCore Payments добавляет управляемую обработку x402, подключение кошельков, лимиты расходов и наблюдаемость для автономных транзакций агентов."
+metaDescription: "Превью Amazon Bedrock AgentCore Payments добавляет управляемую обработку x402, подключение кошельков, лимиты расходов и наблюдаемость для автономных"
 summary: "Практическое руководство по AgentCore Payments, роли x402 и выводам для AEO применительно к сервисам с машинной оплатой."
 keywords:
   - Amazon Bedrock AgentCore Payments

@@ -1,10 +1,11 @@
 ---
-title: "HubSpot und Webflow führen AEO-Tools ein: was sie bedeuten."
-metaTitle: "HubSpot- und Webflow-AEO-Tools erklärt."
+title: "HubSpot und Webflow führen AEO-Tools ein: was sie bedeuten"
+metaTitle: "HubSpot- und Webflow-AEO-Tools erklärt"
 date: 2026-04-14
 weight: 103
 category: "Analysis"
 description: "Informieren Sie sich über die AEO-Funktionen von HubSpot und Webflow, ihre Grenzen und darüber, was Teams noch für KI-Sichtbarkeit und Agentenzugriff benötigen."
+metaDescription: "Informieren Sie sich über die AEO-Funktionen von HubSpot und Webflow, ihre Grenzen und darüber, was Teams noch für KI-Sichtbarkeit und Agentenzugriff"
 summary: "Am 14. April 2026 führte HubSpot AEO mit CRM-basierter Rapid Intelligence und Webflow AEO mit Agentenoptimierung im CMS ein. Beide stellen fest, dass sich die Agentenoptimierung von der Theorie zur Plattformfunktion verlagert."
 keywords:
   - "HubSpot AEO-Start"

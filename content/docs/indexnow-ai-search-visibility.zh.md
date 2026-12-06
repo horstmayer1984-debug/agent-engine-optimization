@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 239
 category: "Guide"
 description: "IndexNow 能帮助搜索引擎更快发现内容更新。了解为什么时效性对 AI 回答、GEO 与 AEO 内容工作流至关重要。"
+metaDescription: "IndexNow 能帮助搜索引擎更快发现内容更新。了解为什么时效性对 AI 回答、GEO 与 AEO 内容工作流至关重要。"
 summary: "面向 AI 搜索可见性的 IndexNow 实用指南，涵盖时效性、AI 引用、Bing 站长工具、内容更新以及 AEO 工作流。"
 keywords:
   - IndexNow AI 搜索

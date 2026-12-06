@@ -1,10 +1,11 @@
 ---
-title: "Vertikale Agentenplattformen im Jahr 2026: Wie sich KI verändert."
-metaTitle: "Vertikale Agentenplattformen im Jahr 2026: AEO-Marktführer."
+title: "Vertikale Agentenplattformen 2026: KI in Immobilien, Finanzen, Marketing, Reise und Sport"
+metaTitle: "Vertikale Agentenplattformen 2026"
 date: 2026-03-22
 weight: 41
 category: "Industry"
 description: "Vertikale Agentenplattformen kodifizieren Branchenregeln, Compliance und proprietäre Daten in der Edge-Automatisierung."
+metaDescription: "Vertikale Agentenplattformen kodifizieren Branchenregeln, Compliance und proprietäre Daten in der Edge-Automatisierung."
 summary: "Horizontale KI-Tools übernehmen generische Aufgaben. Vertikale Agentenplattformen automatisieren die Arbeitsabläufe ganzer Branchen durch die Kodifizierung von Domänenregeln, Compliance und proprietären Datenschleifen. Fünf Branchen machen es vor."
 keywords:
   - "Vertikale Agentenplattformen 2026"

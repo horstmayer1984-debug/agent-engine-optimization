@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 176
 category: "Architecture"
 description: "Dowiedz się, co OpenAI Agents SDK sygnalizuje dla AEO, stron gotowych na agenty, projektowania narzędzi, barier ochronnych, śledzenia oraz SEO warstwy wykonawczej."
+metaDescription: "Dowiedz się, co OpenAI Agents SDK sygnalizuje dla AEO, stron gotowych na agenty, projektowania narzędzi, barier ochronnych, śledzenia oraz SEO warstwy"
 summary: "Praktyczny przewodnik po OpenAI Agents SDK z perspektywy AEO, skupiony na schematach narzędzi, przekazaniach (handoffs), barierach ochronnych, śledzeniu i gotowości witryny."
 keywords:
   - OpenAI Agents SDK AEO
@@ -14,7 +15,7 @@ keywords:
   - agenty warstwy wykonawczej
 ---
 
-# OpenAI Agents SDK i AEO
+# OpenAI Agents SDK i AEO: czego zespoły webowe powinny się nauczyć
 
 OpenAI Agents SDK ma znaczenie dla AEO, ponieważ pokazuje, jak agenty są budowane w praktyce: narzędzia, przekazania (handoffs), bariery ochronne, śledzenie (tracing) i przepływy wieloagentowe. Zespoły webowe nie powinny kopiować tego SDK do każdego projektu. Powinny nauczyć się wzorca interfejsu, jakiego agenty oczekują, gdy działają na usługach cyfrowych.
 

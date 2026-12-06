@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 227
 category: "Guide"
 description: "Bing Webmaster Tools AI Performance pokazuje cytowania AI, zapytania uziemiające (grounding queries) i cytowane strony. Dowiedz się, jak używać go w GEO i AEO."
+metaDescription: "Bing Webmaster Tools AI Performance pokazuje cytowania AI, zapytania uziemiające (grounding queries) i cytowane strony. Dowiedz się, jak używać go w GEO i"
 summary: "Praktyczny przewodnik po Bing AI Performance w Webmaster Tools, obejmujący cytowania AI, zapytania uziemiające, cytowane strony, świeżość i działania na treściach."
 keywords:
   - Bing AI Performance

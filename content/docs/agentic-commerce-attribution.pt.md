@@ -1,10 +1,11 @@
 ---
-title: "Atribuição de negociação do agente: Medindo referências."
-metaTitle: "Guia de atribuição de negociação de agentes."
+title: "Atribuição de negociação do agente: Medindo referências"
+metaTitle: "Guia de atribuição de negociação de agentes"
 date: 2026-05-25
 weight: 151
 category: "Guide"
 description: "Descubra como a negociação de agentes muda a atribuição, por que os benchmarks de IA são mais difíceis de medir e o que os traders devem registrar."
+metaDescription: "Descubra como a negociação de agentes muda a atribuição, por que os benchmarks de IA são mais difíceis de medir e o que os traders devem registrar."
 summary: "Um guia prático para atribuição de comércio de agentes, abrangendo benchmarks de IA, contexto UCP, sessões de origem de agentes, dados de intenção, lacunas analíticas e métricas AEO."
 keywords:
   - "atribuição de negociação de agente"
@@ -13,7 +14,7 @@ keywords:
   - "análise de negociação de agentes"
   - "Atribuição de compra de IA"
 ---
-# Atribuição de comércio do agente: medindo referências e intenção de IA
+# Atribuição de negociação do agente: Medindo referências
 
 A atribuição de comércio do agente é a prática de conectar uma recomendação, um carrinho ou uma sessão de checkout assistida por IA ao agente, à superfície, à intenção do usuário e ao resultado do comerciante. É mais difícil do que o rastreamento de referências clássico porque a decisão do usuário pode ser formada dentro de um sistema de inteligência artificial antes de haver uma visita normal ao site.
 

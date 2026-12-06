@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 119
 category: "Architecture"
 description: "AWS MCP Server GA даёт ИИ-агентам для кода контролируемый доступ к AWS через MCP, ограничения IAM, метрики CloudWatch, логи CloudTrail и навыки по запросу."
+metaDescription: "AWS MCP Server GA даёт ИИ-агентам для кода контролируемый доступ к AWS через MCP, ограничения IAM, метрики CloudWatch, логи CloudTrail и навыки по запросу."
 summary: "Практический разбор общедоступной версии AWS MCP Server с точки зрения AEO и того, что она меняет для безопасного выполнения действий агентами в AWS."
 keywords:
   - AWS MCP Server

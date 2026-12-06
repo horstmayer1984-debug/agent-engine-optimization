@@ -1,5 +1,6 @@
 ---
 title: "酒店业 AEO：让客房可被 AI 助手直接预订"
+metaTitle: "酒店业 AEO：让客房可被 AI 助手直接预订"
 date: 2026-04-14
 weight: 101
 category: "Industry"

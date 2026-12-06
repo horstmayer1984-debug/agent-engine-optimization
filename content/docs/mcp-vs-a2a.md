@@ -1,9 +1,11 @@
 ---
 title: "MCP vs A2A: Which Agent Protocol Do You Need?"
+metaTitle: "MCP vs A2A: Which Agent Protocol Do You Need?"
 date: 2026-05-17
 weight: 131
 category: "Architecture"
 description: "Compare MCP and A2A, how they differ, when to use each protocol, and why agent-ready systems often need both tool access and agent coordination."
+metaDescription: "Compare MCP and A2A, how they differ, when to use each protocol, and why agent-ready systems often need both tool access and agent coordination."
 summary: "A practical MCP vs A2A comparison for developers, covering tools, task exchange, discovery, transport, and multi-agent architecture."
 keywords:
   - MCP vs A2A

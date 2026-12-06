@@ -1,9 +1,11 @@
 ---
 title: "Was ist Kontext-Engineering in der Motoroptimierung?"
+metaTitle: "Was ist Kontext-Engineering in der Motoroptimierung?"
 date: 2026-04-12
 weight: 80
 category: "Architecture"
 description: "Context Engineering wählt, komprimiert und strukturiert Informationen dynamisch, sodass KI-Agenten schnellere und genauere Entscheidungen treffen können."
+metaDescription: "Context Engineering wählt, komprimiert und strukturiert Informationen dynamisch, sodass KI-Agenten schnellere und genauere Entscheidungen treffen können."
 summary: "Agenten scheitern bei 70 % der mehrstufigen Aufgaben aufgrund von Kontextverschmutzung. Context Engineering reduziert die Token-Nutzung um 40 % bis 60 % und erhöht gleichzeitig die Erfolgsquote auf über 95 %. So funktioniert es."
 keywords:
   - "AEO-Kontext-Engineering"

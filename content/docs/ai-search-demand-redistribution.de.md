@@ -1,10 +1,11 @@
 ---
-title: "Umverteilung der Suchnachfrage mit KI: Warum."
-metaTitle: "Umverteilung der KI- und AEO-Suchnachfrage."
+title: "Umverteilung der KI-Suchnachfrage: Der Traffic verschiebt sich, er verschwindet nicht"
+metaTitle: "KI-Suchnachfrage: Traffic verschiebt sich"
 date: 2026-07-02
 weight: 196
 category: "Analysis"
 description: "Die KI-Suche verteilt die Nachfrage auf verschiedene Abfragetypen und Branchen neu. Finden Sie heraus, was SEO- und AEO-Teams weiter messen sollten."
+metaDescription: "Die KI-Suche verteilt die Nachfrage auf verschiedene Abfragetypen und Branchen neu. Finden Sie heraus, was SEO- und AEO-Teams weiter messen sollten."
 summary: "Eine praktische Analyse der Umverteilung der KI-Suchnachfrage, des Rückgangs und des Wachstums von Abfragepools und was AEO-Teams als nächstes verfolgen sollten."
 keywords:
   - "Umverteilung der KI-Suchnachfrage"
@@ -13,7 +14,7 @@ keywords:
   - "Änderung der Suchnachfrage"
   - "AEO-Messung"
 ---
-# Umverteilung der KI-Suchnachfrage
+# Umverteilung der KI-Suchnachfrage: Der Traffic verschiebt sich, er verschwindet nicht
 
 KI-Suche reduziert nicht nur Klicks. Es führt zu einer Umverteilung der Nachfrage zwischen Beratungsarten, Flächen und Branchen. Für AEO-Teams besteht die praktische Antwort darin, „Verkehrsrückgang“ nicht mehr als Problem zu betrachten und stattdessen zu messen, wohin sich die Nachfrage verlagert hat, welche Abfragen sich geändert haben und welche Antworten nun Klicks ersetzen.
 

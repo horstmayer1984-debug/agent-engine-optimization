@@ -1,5 +1,6 @@
 ---
 title: "MCP Elicitation: ввод от человека для более безопасных процессов агентов"
+metaTitle: "MCP Elicitation: ввод от человека для более безопасных"
 date: 2026-05-23
 lastmod: 2026-11-28
 weight: 134

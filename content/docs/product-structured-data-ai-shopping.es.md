@@ -1,9 +1,11 @@
 ---
-title: "Datos estructurados de productos para agentes de compras con IA."
+title: "Datos estructurados de productos para agentes de compras con IA"
+metaTitle: "Datos estructurados de productos para agentes de compras con IA"
 date: 2026-05-17
 weight: 137
 category: "Guide"
 description: "Descubra qué datos estructurados de productos son importantes para las compras con IA, en qué se diferencian las listas de comerciantes de los fragmentos."
+metaDescription: "Descubra qué datos estructurados de productos son importantes para las compras con IA, en qué se diferencian las listas de comerciantes de los fragmentos."
 summary: "Una guía práctica de datos estructurados de productos para agentes de compras de IA, que cubre listados de comerciantes, fragmentos de productos, disponibilidad, variantes y alineación de feeds."
 keywords:
   - compras de IA de datos estructurados de productos

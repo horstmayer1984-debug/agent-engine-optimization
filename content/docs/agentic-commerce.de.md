@@ -1,10 +1,11 @@
 ---
-title: "Der Aufstieg des Agentenhandels: Warum AEO unerlässlich ist."
-metaTitle: "Agentic Commerce AEO: Wie KI-Agenten den Einkauf verändern."
+title: "Der Aufstieg des Agentenhandels: Warum AEO unerlässlich ist"
+metaTitle: "Agentic Commerce AEO: Wie KI-Agenten den Einkauf verändern"
 date: 2026-03-18
 weight: 12
 category: "Analysis"
 description: "Entdecken Sie, wie Agent Commerce die Erkennung, den Warenkorbaufbau, den Checkout, die Auftragsabwicklung und die Handelsbereitschaft für Agenten verändert."
+metaDescription: "Entdecken Sie, wie Agent Commerce die Erkennung, den Warenkorbaufbau, den Checkout, die Auftragsabwicklung und die Handelsbereitschaft für Agenten verändert."
 summary: "Der Handel betritt eine neue Schnittstellenebene. Der Agentenhandel verlagert den Wettbewerb von der Überzeugung hin zur Handelbarkeit. AEO ist die Disziplin, die Marken mit dieser Realität in Einklang bringt."
 keywords:
   - "Handelsvertreter"

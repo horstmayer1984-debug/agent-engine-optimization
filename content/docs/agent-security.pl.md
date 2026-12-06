@@ -2,6 +2,7 @@
 title: "Bezpieczeństwo agentów: ochrona stron internetowych w erze autonomicznego AI"
 metaTitle: "Przegląd bezpieczeństwa agentów: obrona punktów końcowych dla agentów AI"
 description: "Przegląd bezpieczeństwa agentów dla Agent Engine Optimization. Dowiedz się, jak weryfikować legalne agenty, zapobiegać atakom oraz zabezpieczać API i przepływy handlowe."
+metaDescription: "Przegląd bezpieczeństwa agentów dla Agent Engine Optimization. Dowiedz się, jak weryfikować legalne agenty, zapobiegać atakom oraz zabezpieczać API i"
 summary: "Kompleksowe wprowadzenie do bezpieczeństwa agentów: weryfikacja dobrych botów, krajobraz zagrożeń, prompt injection, bezpieczne interfejsy i zapobieganie oszustwom."
 keywords:
   - "Bezpieczeństwo agentów"

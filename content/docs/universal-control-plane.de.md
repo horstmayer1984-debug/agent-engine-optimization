@@ -1,9 +1,11 @@
 ---
-title: "Universelle Kontrollebene: Governance für die Ausführungsebene."
+title: "Universelle Kontrollebene: Governance für die Ausführungsebene"
+metaTitle: "Universelle Kontrollebene: Governance für die Ausführungsebene"
 date: 2026-03-22
 weight: 24
 category: "Architecture"
 description: "Ohne Governance wird die Ausführungsschicht gefährlich. So erstellen Sie eine Steuerungsebene, die das Lesen von der Ausführung trennt, Richtlinien durchsetzt und Handles durchführt."
+metaDescription: "Ohne Governance wird die Ausführungsschicht gefährlich. So erstellen Sie eine Steuerungsebene, die das Lesen von der Ausführung trennt, Richtlinien"
 summary: "Sobald autonome Systeme mit internen Diensten interagieren, wird eine Website zu einem Grenzsystem. Die Universal Control Plane regelt, was inspiziert werden kann, was ausgeführt werden kann und unter welcher Autorität."
 keywords:
   - "Universelle Steuerungsebenenarchitektur"

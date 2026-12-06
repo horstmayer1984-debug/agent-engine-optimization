@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 199
 category: "Analysis"
 description: "Agentic SEOの実践的運用：The Prompting CompanyによるNVIDIA事例、Addy OsmaniのAEOフレームワーク、売上帰属に関する業界の議論を分析。"
+metaDescription: "Agentic SEOの実践的運用：The Prompting CompanyによるNVIDIA事例、Addy OsmaniのAEOフレームワーク、売上帰属に関する業界の議論を分析。"
 summary: "2026年後半におけるAgent Engine Optimization（AEO）の実務分析：NVIDIAの成功事例、Addy Osmaniの運用フレームワーク、収益帰属の現実的課題。"
 keywords:
   - Agentic SEO

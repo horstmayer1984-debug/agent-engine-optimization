@@ -1,10 +1,11 @@
 ---
-title: "Como criar ciclos de feedback para agentes de IA."
-metaTitle: "Ciclos de feedback para agentes de IA: Guia AEO."
+title: "Como criar ciclos de feedback para agentes de IA e tornar a implementação de AEO autoaperfeiçoável"
+metaTitle: "Ciclos de feedback para agentes de IA"
 date: 2026-04-12
 weight: 52
 category: "Architecture"
 description: "Saiba como os ciclos de feedback dos agentes capturam correções, melhoram a precisão e convertem interações de IA com falha."
+metaDescription: "Saiba como os ciclos de feedback dos agentes capturam correções, melhoram a precisão e convertem interações de IA com falha."
 summary: "Sem ciclos de feedback, um agente que comete um erro o repete para sempre. Este guia aborda a arquitetura de loop de quatro etapas, padrões de implementação e técnicas avançadas, como cadeias de reflexão."
 keywords:
   - "Ciclos de feedback do agente de IA"

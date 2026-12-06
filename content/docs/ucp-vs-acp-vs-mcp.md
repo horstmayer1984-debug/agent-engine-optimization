@@ -19,6 +19,8 @@ keywords:
 
 Three protocols dominate the infrastructure layer of Agent Engine Optimization in 2026. Each solves a different problem. Choosing the wrong one wastes development time. Choosing the right combination gives agents a complete path from data access through transaction completion.
 
+![MCP, UCP, and ACP compared: tools and context, commerce lifecycle, and agentic checkout](/images/diagrams/protocol-comparison.svg)
+
 MCP (Model Context Protocol) connects agents to your data. UCP (Universal Commerce Protocol) handles the full commerce lifecycle. ACP (Agentic Commerce Protocol) enables direct checkout inside ChatGPT without the buyer ever visiting your site.
 
 ## MCP: giving agents access to your data and tools

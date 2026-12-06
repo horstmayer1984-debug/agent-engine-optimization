@@ -1,5 +1,6 @@
 ---
 title: "AEO dla usług finansowych: gotowość na agentów"
+metaTitle: "AEO dla usług finansowych: gotowość na agentów"
 date: 2026-05-13
 lastmod: 2026-11-28
 weight: 105

@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 153
 category: "Architecture"
 description: "Dowiedz się, jak portfele agentowe, limity wydatków, tokenizacja, ścieżki audytu i kontrole polityk czynią płatności agentów AI bezpieczniejszymi dla sprzedawców i użytkowników."
+metaDescription: "Dowiedz się, jak portfele agentowe, limity wydatków, tokenizacja, ścieżki audytu i kontrole polityk czynią płatności agentów AI bezpieczniejszymi dla"
 summary: "Praktyczny przewodnik po portfelach agentowych i zarządzaniu wydatkami, obejmujący Fireblocks, AP2, Mastercard Agent Pay, delegowane uprawnienia, stablecoiny i kontrole audytu."
 keywords:
   - portfele agentowe
@@ -14,7 +15,7 @@ keywords:
   - kontrole płatności agentowych
 ---
 
-# Portfele agentowe i zarządzanie wydatkami
+# Portfele agentowe i zarządzanie wydatkami: jak agenty AI płacą bezpiecznie
 
 Portfele agentowe pozwalają agentom AI płacić w ramach reguł ustalonych przez użytkownika lub organizację. Zarządzanie wydatkami (spend governance) to warstwa kontrolna: budżety, limity sprzedawców, zakresy tokenów, logi audytu, kontrole zgodności oraz cofanie uprawnień. Bez tych kontroli płatności agentowe są zbyt ryzykowne dla rutynowego handlu.
 

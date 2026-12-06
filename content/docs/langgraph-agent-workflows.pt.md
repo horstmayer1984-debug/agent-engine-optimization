@@ -1,10 +1,11 @@
 ---
-title: "Fluxos de trabalho do agente LangGraph: o que eles significam para o AEO."
-metaTitle: "Fluxos de trabalho dos agentes LangGraph e AEO."
+title: "Fluxos de trabalho do agente LangGraph: o que eles significam para o AEO"
+metaTitle: "Fluxos de trabalho dos agentes LangGraph e AEO"
 date: 2026-06-28
 weight: 178
 category: "Architecture"
 description: "LangGraph é popular para fluxos de trabalho robustos de agentes. Descubra como os agentes baseados em gráficos alteram o AEO e o roteamento."
+metaDescription: "LangGraph é popular para fluxos de trabalho robustos de agentes. Descubra como os agentes baseados em gráficos alteram o AEO e o roteamento."
 summary: "Uma análise prática de AEO de fluxos de trabalho de agentes no estilo LangGraph, incluindo estados de gráficos, roteamento, aprovações, persistência e layout da camada de execução."
 keywords:
   - "Fluxos de trabalho do agente LangGraph"
@@ -13,7 +14,7 @@ keywords:
   - "orquestração do fluxo de trabalho do agente"
   - "fluxos de trabalho da camada de execução"
 ---
-# Fluxos de trabalho do agente LangGraph
+# Fluxos de trabalho do agente LangGraph: o que eles significam para o AEO
 
 O LangGraph é importante para o AEO porque o trabalho do agente está se tornando estável, roteado e recuperável. Um site otimizado apenas como um conjunto de páginas perderá como os agentes realmente trabalham: eles planejam, chamam ferramentas, ramificam, tentam novamente, solicitam aprovação e verificam resultados. AEO precisa de uma arquitetura de fluxo de trabalho.
 

@@ -2,6 +2,7 @@
 title: "隐私政策"
 metaTitle: "AEO 网站访客隐私政策"
 description: "了解 Agent Engine Optimization 如何处理访客和商务咨询的隐私、分析、联系请求及网站数据。"
+metaDescription: "了解 Agent Engine Optimization 如何处理访客和商务咨询的隐私、分析、联系请求及网站数据。"
 summary: "Agent Engine Optimization 的隐私政策，涵盖基本网站数据、分析背景和用户隐私预期。"
 keywords:
   - 隐私政策

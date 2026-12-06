@@ -1,9 +1,11 @@
 ---
 title: "面向 AI 优化的 Headless CMS：传统 vs 无头"
+metaTitle: "面向 AI 优化的 Headless CMS：传统 vs 无头"
 date: 2026-05-23
 weight: 143
 category: "Analysis"
 description: "了解 Headless CMS 和传统 CMS 架构在 AI 优化、AI 搜索、结构化内容和智能体可读网站方面的差异。"
+metaDescription: "了解 Headless CMS 和传统 CMS 架构在 AI 优化、AI 搜索、结构化内容和智能体可读网站方面的差异。"
 summary: "面向 AI 优化和 AEO 的 Headless CMS 架构与传统 CMS 架构差异实用指南。"
 keywords:
   - headless CMS 和传统 CMS 在 AI 优化方面的区别

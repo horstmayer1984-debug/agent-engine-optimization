@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 190
 category: "Guide"
 description: "AI 抓取与引荐比率显示了爬虫是否带来了回报。了解如何在拦截或货币化之前衡量 AI 爬虫流量。"
+metaDescription: "AI 抓取与引荐比率显示了爬虫是否带来了回报。了解如何在拦截或货币化之前衡量 AI 爬虫流量。"
 summary: "关于 AI 抓取与引荐比率、爬虫价值、AI 引荐流量以及访问控制决策的测量指南。"
 keywords:
   - AI 抓取与引荐比率
@@ -14,7 +15,7 @@ keywords:
   - AEO 测量
 ---
 
-# AI 抓取与引荐比率
+# AI 抓取与引荐比率：如何衡量爬虫价值
 
 AI 抓取与引荐比率（AI crawl-to-referral ratio）用于比较 AI 爬虫请求您内容的频率与该 AI 系统将用户引导回您网站的频率。它是非常有用的 AEO 指标之一，因为它将爬虫之争从主观意见转化为客观证据。
 

@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 188
 category: "Analysis"
 description: "Cloudflare 现已将 AI 流量划分为搜索、智能体和训练爬虫。了解这对 AEO、robots.txt 和爬虫访问控制意味着什么。"
+metaDescription: "Cloudflare 现已将 AI 流量划分为搜索、智能体和训练爬虫。了解这对 AEO、robots.txt 和爬虫访问控制意味着什么。"
 summary: "关于 Cloudflare 2026 年 7 月推出的搜索、智能体和训练爬虫 AI 流量分类法的实用 AEO 指南。"
 keywords:
   - Cloudflare 搜索 智能体 训练爬虫
@@ -14,7 +15,7 @@ keywords:
   - AEO 爬虫策略
 ---
 
-# Cloudflare 搜索、智能体与训练爬虫
+# Cloudflare 搜索、智能体与训练爬虫：AEO 团队应对指南
 
 Cloudflare 2026 年 7 月的 AI 流量控制将自动化 AI 流量划分为三个实用类别：搜索（Search）、智能体（Agent）和训练（Training）。对于 AEO 团队而言，重要的变化在于爬虫策略不能再是简单的“允许 AI”或“屏蔽 AI”二选一。搜索可见性、智能体任务执行和模型训练现在需要分别制定规则。
 

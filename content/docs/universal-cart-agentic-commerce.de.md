@@ -1,10 +1,11 @@
 ---
-title: "Universal Cart und Agent Commerce: Vorbereitungshandbuch."
-metaTitle: "Universal Cart und Agent Commerce."
+title: "Universal Cart und Agent Commerce: Vorbereitungshandbuch"
+metaTitle: "Universal Cart und Agent Commerce"
 date: 2026-05-25
 weight: 150
 category: "Guide"
 description: "Entdecken Sie, wie Universal Cart den Agentenhandel verändert, worauf Händler vorbereitet sein sollten und warum sich die Portabilität des Warenkorbs auf den Checkout-Prozess auswirkt."
+metaDescription: "Entdecken Sie, wie Universal Cart den Agentenhandel verändert, worauf Händler vorbereitet sein sollten und warum sich die Portabilität des Warenkorbs auf den"
 summary: "Ein Leitfaden für Händler zu Universal Cart im Agentenhandel, der einzelhandelsübergreifende Warenkörbe, UCP-Zahlung, Produktdaten, Zuordnung, Richtlinien und Vorbereitungsschritte abdeckt."
 keywords:
   - "Universalwagen für Handelsagenten"
@@ -13,7 +14,7 @@ keywords:
   - "UCP-Zahlung"
   - "Geschäftsvorbereitung"
 ---
-# Universal Cart and Agent Commerce: Vorbereitungsleitfaden für Händler
+# Universal Cart und Agent Commerce: Vorbereitungshandbuch
 
 Universal Cart verschiebt den Warenkorb von einer händlereigenen Sitzung auf eine vom Agenten unterstützte Cross-Shopping-Ebene. Für Händler besteht das Risiko nicht nur darin, den Überblick über die Zahlungsseite zu verlieren. Die größte Änderung besteht darin, dass Produktdaten, Warenkorbregeln, Identität, Richtlinien und Checkout jetzt Einfluss darauf haben, ob ein Agent Artikel zum Kauf sicher hinzufügen, vergleichen und weiterleiten kann.
 

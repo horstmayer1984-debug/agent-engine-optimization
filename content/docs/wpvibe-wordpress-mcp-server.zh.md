@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 197
 category: "Tool"
 description: "WPVibe 将 WordPress 连接到兼容 MCP 的 AI 客户端。了解它对智能体就绪型 CMS 运营、审批和 AEO 意味着什么。"
+metaDescription: "WPVibe 将 WordPress 连接到兼容 MCP 的 AI 客户端。了解它对智能体就绪型 CMS 运营、审批和 AEO 意味着什么。"
 summary: "关于 WPVibe、Vibe AI WordPress 插件、MCP 访问、AI 审批、WordPress REST API 操作以及安全 CMS 工作流的实用 AEO 指南。"
 keywords:
   - WPVibe WordPress MCP
@@ -14,7 +15,7 @@ keywords:
   - 智能体就绪 CMS
 ---
 
-# WPVibe WordPress MCP 服务器
+# WPVibe WordPress MCP 服务器：对智能体就绪型 CMS 工作流意味着什么
 
 WPVibe 是一个 WordPress MCP 服务器，可将自托管的 WordPress 网站连接到兼容 MCP 的 AI 客户端，例如 Claude、ChatGPT、Cursor 和 Claude Code。对于 AEO 而言，重点不在于工具本身，而在于更广泛的转变：从人类编辑 CMS 页面，转向智能体在审批机制下操作 CMS 工作流。
 

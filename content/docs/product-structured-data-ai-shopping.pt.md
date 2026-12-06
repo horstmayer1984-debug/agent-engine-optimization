@@ -1,9 +1,11 @@
 ---
-title: "Dados estruturados de produtos para agentes de compras de IA."
+title: "Dados estruturados de produtos para agentes de compras de IA"
+metaTitle: "Dados estruturados de produtos para agentes de compras de IA"
 date: 2026-05-17
 weight: 137
 category: "Guide"
 description: "Descubra quais dados estruturados de produtos são importantes para compras com IA e como as listas de comerciantes diferem dos snippets."
+metaDescription: "Descubra quais dados estruturados de produtos são importantes para compras com IA e como as listas de comerciantes diferem dos snippets."
 summary: "Um guia prático para dados estruturados de produtos para agentes de compras de IA, abrangendo listagens de comerciantes, snippets de produtos, disponibilidade, variantes e alinhamento de feed."
 keywords:
   - "Compra de dados estruturados de produtos por IA"

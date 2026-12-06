@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 189
 category: "Guide"
 description: "Content-Signal は、AI コンテンツの使用設定を表現する機械可読な方法を Web サイトに提供します。それがどのように適合するかを調べてください。"
+metaDescription: "Content-Signal は、AI コンテンツの使用設定を表現する機械可読な方法を Web サイトに提供します。それがどのように適合するかを調べてください。"
 summary: "Content-Signal、2026 年 7 月の Cloudflare 使用パラメーター、および Web サイトが AI クローラー設定を表現する方法に関するガイド。"
 keywords:
   - "コンテンツシグナルAIトラッカー"
@@ -13,7 +14,7 @@ keywords:
   - "リファレンス AI トラッカーを使用する"
   - "AEOトラック標識"
 ---
-#AI トラッカー ポリシーのコンテンツ シグナル
+# AI トラッカー ポリシーのコンテンツ シグナル: ガイド。
 
 Content-Signal は、Web サイトが自動システムにコンテンツをどのように使用してほしいかを表現する機械可読な方法です。 2026 年 7 月、Cloudflare は robots.txt 内のコンテンツ信号の「use」拡張機能のテストを開始し、信号を AEO、AI 検索、およびエージェントのアクセス ポリシーとより関連性の高いものにしました。
 

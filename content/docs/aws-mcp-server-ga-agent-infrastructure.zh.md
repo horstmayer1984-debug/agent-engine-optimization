@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 119
 category: "Architecture"
 description: "AWS MCP Server 正式发布，通过 MCP、IAM 护栏、CloudWatch 指标、CloudTrail 日志和按需技能为 AI 编程智能体提供受控的 AWS 访问权限。"
+metaDescription: "AWS MCP Server 正式发布，通过 MCP、IAM 护栏、CloudWatch 指标、CloudTrail 日志和按需技能为 AI 编程智能体提供受控的 AWS 访问权限。"
 summary: "关于 AWS MCP Server 正式发布（GA）的实用 AEO 分析，及其对 AWS 上安全智能体执行的改变。"
 keywords:
   - AWS MCP Server

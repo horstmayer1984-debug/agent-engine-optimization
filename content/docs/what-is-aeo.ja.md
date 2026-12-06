@@ -13,9 +13,14 @@ keywords:
 date: 2026-11-25
 weight: 1
 category: "Framework"
+sitemap:
+  priority: 0.9
+  changefreq: weekly
 ---
 
 Agent Engine Optimization（AEO）とは、自律型AIエージェントがWebサイト、API、データ、デジタルサービスを発見し、信頼境界を検証し、機能を理解した上で予約・購入・データ取得・比較・ワークフローなどのアクションを実行できるように構造化する実践手法です。
+
+![Agent Engine Optimizationの4層：読み取り層、実行層、信頼層、ガバナンス](/images/diagrams/aeo-four-layer.svg)
 
 AEOは、デジタルインフラの次の主要な利用者が「ブラウザを閲覧する人間」だけでなく「人間の代理として行動する自律型AIエージェント」であるという前提に立っています。
 

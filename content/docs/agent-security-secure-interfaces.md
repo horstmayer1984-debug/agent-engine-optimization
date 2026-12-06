@@ -2,6 +2,7 @@
 title: "Secure Interfaces for Agents: Hardening APIs, MCP, and WebMCP"
 metaTitle: "Secure Agent Interfaces: MCP Security and Origin Verification"
 description: "MCP is an integration mechanism, not a security boundary. Learn about DNS rebinding risks, origin checks, token passthrough, and human-in-the-loop controls."
+metaDescription: "MCP is an integration mechanism, not a security boundary. Learn about DNS rebinding risks, origin checks, token passthrough, and human-in-the-loop controls."
 summary: "Hardening agent interfaces: CVE-2026-77359, CVE-2026-76807, the I-HITL spending study, Claude Code token leaks, and MCP security specifications."
 keywords:
   - "secure interfaces"

@@ -1,10 +1,11 @@
 ---
-title: "Google Genkit Agent API: Was sie lernen müssen."
-metaTitle: "Google und AEO Genkit Agent API."
+title: "Google Genkit Agents API: Was Teams für agentenfähige Websites lernen sollten"
+metaTitle: "Google Genkit Agents API für AEO"
 date: 2026-07-02
 weight: 193
 category: "Architecture"
 description: "Die Genkit Agents API von Google zeigt, wie Agent-Apps Tools, Status, Streaming und Genehmigungen verwalten. Kennen Sie die Auswirkungen."
+metaDescription: "Die Genkit Agents API von Google zeigt, wie Agent-Apps Tools, Status, Streaming und Genehmigungen verwalten. Kennen Sie die Auswirkungen."
 summary: "Ein praktischer AEO-Leitfaden zu Googles Genkit Agents API, Tool-Loops, menschlicher Genehmigung, Status, Streaming und agentenbereiten Websites."
 keywords:
   - "Google Genkit Agent API"
@@ -13,7 +14,7 @@ keywords:
   - "Agentenfähige Websites"
   - "AEO-Entwicklerhandbuch"
 ---
-# Google Genkit Agent API
+# Google Genkit Agents API: Was Teams für agentenfähige Websites lernen sollten
 
 Die Genkit Agents API von Google ist für AEO wichtig, da sie zeigt, wie Produktionsagentenanwendungen strukturiert sind: Toolaufrufe, Status, Streaming, Persistenz, Schnittstellenprotokolle und menschliche Genehmigung. Website-Teams sollten dies als Signal betrachten, dass Agenten explizite Aufgabenoberflächen und nicht nur lesbare Seiten benötigen.
 

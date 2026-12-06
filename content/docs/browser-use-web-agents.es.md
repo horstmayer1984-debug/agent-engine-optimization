@@ -1,10 +1,11 @@
 ---
-title: "Uso del navegador para agentes web: lecciones de AEO para sitios."
-metaTitle: "uso del navegador para agentes web y AEO."
+title: "Uso del navegador para agentes web: lecciones de AEO para sitios"
+metaTitle: "uso del navegador para agentes web y AEO"
 date: 2026-06-28
 weight: 177
 category: "Guide"
 description: "El uso del navegador muestra cómo los agentes operan sitios web reales. Conozca las implicaciones de AEO para formularios, etiquetas, pago, flujos de soporte."
+metaDescription: "El uso del navegador muestra cómo los agentes operan sitios web reales. Conozca las implicaciones de AEO para formularios, etiquetas, pago, flujos de soporte."
 summary: "Una guía práctica de AEO para el uso de navegadores y agentes de navegador, enfocada en hacer que los sitios web sean más fáciles de inspeccionar, navegar y usar para los agentes."
 keywords:
   - agentes web de uso del navegador
@@ -13,7 +14,7 @@ keywords:
   - Sitios web de automatización de navegadores con IA
   - sitios web amigables para agentes
 ---
-# uso del navegador para agentes web
+# Uso del navegador para agentes web: lecciones de AEO para sitios
 
 El uso del navegador es importante para AEO porque representa un patrón de rápido crecimiento: agentes que utilizan navegadores reales para completar tareas web. Si un agente de navegador no puede comprender etiquetas, formularios, errores, políticas o confirmaciones, fallará o elegirá otra ruta. Por lo tanto, AEO debe cubrir el comportamiento real de la interfaz, no sólo el contenido de texto.
 

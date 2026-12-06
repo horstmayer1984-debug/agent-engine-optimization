@@ -1,10 +1,11 @@
 ---
-title: "Otimização do mecanismo do agente versus otimização do mecanismo."
-metaTitle: "Otimização de agente versus mecanismo de resposta para comércio."
+title: "Otimização do mecanismo do agente versus otimização do mecanismo"
+metaTitle: "Otimização de agente versus mecanismo de resposta para comércio"
 date: 2026-03-22
 weight: 34
 category: "Framework"
 description: "O Answer Engine Optimization faz com que sua loja seja citada. Agent Engine Optimization permite que você faça transações em sua loja. A distinção é."
+metaDescription: "O Answer Engine Optimization faz com que sua loja seja citada. Agent Engine Optimization permite que você faça transações em sua loja. A distinção é."
 summary: "AEO tem dois significados em 2026. O Answer Engine Optimization visa citações. O Agent Engine Optimization visa transações autônomas. As marcas de comércio eletrônico precisam de ambos, na sequência certa."
 keywords:
   - "Otimização do mecanismo de agente versus otimização do mecanismo de resposta"

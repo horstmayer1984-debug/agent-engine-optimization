@@ -5,6 +5,7 @@ date: 2026-03-08
 weight: 232
 category: "Guide"
 description: "Nota prawna obejmująca kryptowaluty, informacje finansowe oraz treści związane z płatnościami w serwisie agent-engine-optimization.com."
+metaDescription: "Nota prawna obejmująca kryptowaluty, informacje finansowe oraz treści związane z płatnościami w serwisie agent-engine-optimization.com."
 summary: "Nota prawna dla Agent Engine Optimization, obejmująca zakres redakcyjny, charakter informacyjny oraz ograniczenia analiz protokołów i rynku."
 keywords:
   - nota prawna AEO

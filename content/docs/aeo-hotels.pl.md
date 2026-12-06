@@ -1,5 +1,6 @@
 ---
 title: "AEO dla hoteli: jak sprawić, by pokoje były rezerwowane przez asystentów AI"
+metaTitle: "AEO dla hoteli: jak sprawić, by pokoje były rezerwowane"
 date: 2026-04-14
 weight: 101
 category: "Industry"

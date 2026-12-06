@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 229
 category: "Guide"
 description: "Cloudflare AI Crawl Control pomaga zarządzać dostępem crawlerów AI, płatnością za indeksowanie (pay per crawl) i sygnałami treści. Poznaj kompromisy AEO dla wydawców."
+metaDescription: "Cloudflare AI Crawl Control pomaga zarządzać dostępem crawlerów AI, płatnością za indeksowanie (pay per crawl) i sygnałami treści. Poznaj kompromisy AEO dla"
 summary: "Przewodnik po Cloudflare AI Crawl Control, Content Signals Policy, Pay Per Crawl, widoczności crawlerów oraz tym, jak wybory dostępu wpływają na AEO."
 keywords:
   - Cloudflare AI Crawl Control

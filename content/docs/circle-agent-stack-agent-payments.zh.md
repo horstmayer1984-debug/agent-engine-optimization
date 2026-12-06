@@ -1,9 +1,11 @@
 ---
 title: "Circle Agent Stack：对 AEO 意味着什么"
+metaTitle: "Circle Agent Stack：对 AEO 意味着什么"
 date: 2026-05-17
 weight: 108
 category: "Analysis"
 description: "Circle Agent Stack 为 AI 智能体提供了钱包、x402 支付、CLI 工具和交易市场。了解它对 AEO 和智能体商业的改变。"
+metaDescription: "Circle Agent Stack 为 AI 智能体提供了钱包、x402 支付、CLI 工具和交易市场。了解它对 AEO 和智能体商业的改变。"
 summary: "对 Circle Agent Stack、Agent Wallets、Circle CLI、Agent Marketplace、Nanopayments、x402 及其对智能体商业的 AEO 启示的实用分析。"
 keywords:
   - Circle Agent Stack

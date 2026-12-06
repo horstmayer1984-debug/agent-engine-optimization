@@ -1,6 +1,6 @@
 ---
-title: "Adquisición B2B SaaS: cómo hacer que los agentes de compras."
-metaTitle: "Adquisición B2B SaaS para agentes de compras de IA."
+title: "Adquisición B2B SaaS: cómo hacer que los agentes de compras"
+metaTitle: "Adquisición B2B SaaS para agentes de compras de IA"
 date: 2026-03-22
 weight: 21
 category: "Industry"

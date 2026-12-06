@@ -1,9 +1,11 @@
 ---
 title: "Google AI Mode SEO: Co powinni zrobić właściciele witryn"
+metaTitle: "Google AI Mode SEO: Co powinni zrobić właściciele witryn"
 date: 2026-05-17
 weight: 235
 category: "Guide"
 description: "Dowiedz się, jak działa Google AI Mode, co zmienia query fan-out oraz które praktyki SEO pomagają stronom pozostać kwalifikowanymi, użytecznymi i łatwymi do zacytowania."
+metaDescription: "Dowiedz się, jak działa Google AI Mode, co zmienia query fan-out oraz które praktyki SEO pomagają stronom pozostać kwalifikowanymi, użytecznymi i łatwymi do"
 summary: "Praktyczny przewodnik po Google AI Mode SEO, obejmujący query fan-out, raportowanie Search Console, strukturę treści i to, co właściciele witryn powinni faktycznie zmienić."
 keywords:
   - Google AI Mode SEO

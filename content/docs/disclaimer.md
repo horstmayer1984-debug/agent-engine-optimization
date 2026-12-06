@@ -5,6 +5,7 @@ date: 2026-03-08
 weight: 101
 category: "Guide"
 description: "Legal disclaimer covering cryptocurrency, financial information, and payment-related content on agent-engine-optimization.com."
+metaDescription: "Legal disclaimer covering cryptocurrency, financial information, and payment-related content on agent-engine-optimization.com."
 summary: "Disclaimer for Agent Engine Optimization, including editorial scope, informational use, and limits of protocol and market analysis."
 keywords:
   - AEO disclaimer

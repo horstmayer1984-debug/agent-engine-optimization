@@ -1,9 +1,11 @@
 ---
-title: "Cómo gestionar varios agentes de IA sin perder el control."
+title: "Cómo gestionar varios agentes de IA sin perder el control"
+metaTitle: "Cómo gestionar varios agentes de IA sin perder el control"
 date: 2026-04-12
 weight: 53
 category: "Guide"
 description: "Un marco práctico para gestionar de 5 a 20 agentes de IA en paralelo. Cubre la definición de roles, paneles de control, hojas de ruta de escalado y límites."
+metaDescription: "Un marco práctico para gestionar de 5 a 20 agentes de IA en paralelo. Cubre la definición de roles, paneles de control, hojas de ruta de escalado y límites."
 summary: "La ejecución de varios agentes en paralelo requiere definiciones claras de roles, monitoreo centralizado y límites operativos estrictos. Esta guía cubre el marco de gestión que mantiene todo productivo."
 keywords:
   - gestionar múltiples agentes de IA

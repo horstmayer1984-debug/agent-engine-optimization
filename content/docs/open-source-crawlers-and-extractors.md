@@ -2,6 +2,7 @@
 title: "Seeing What Agents See: The Best Open Source Web Crawlers Ranked"
 metaTitle: "Best Open Source Crawlers for AI Agents (2026)"
 description: "Rankings of open-source crawlers converting HTML into agent-ready Markdown: Firecrawl, Crawl4AI, Jina Reader, Trafilatura, and Readability."
+metaDescription: "Rankings of open-source crawlers converting HTML into agent-ready Markdown: Firecrawl, Crawl4AI, Jina Reader, Trafilatura, and Readability."
 summary: "Comparative benchmark of web extractors and scrapers for AEO pipelines: licensing implications (AGPL-3.0 vs Apache), speed, and token retention."
 keywords:
   - "open source crawlers"

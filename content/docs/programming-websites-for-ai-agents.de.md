@@ -1,10 +1,11 @@
 ---
-title: "So programmieren Sie Websites für KI-Agenten: 5 Elemente."
-metaTitle: "So programmieren Sie Websites für KI-Agenten."
+title: "So programmieren Sie Websites für KI-Agenten: 5 Elemente"
+metaTitle: "So programmieren Sie Websites für KI-Agenten"
 date: 2026-04-12
 weight: 60
 category: "Architecture"
 description: "Bereiten Sie Ihre Website für Agenten mit llms.txt, OpenAPI-Spezifikationen, MCP-Endpunkten, semantischem HTML und Agentenkarten vor. Inklusive Sandboxing."
+metaDescription: "Bereiten Sie Ihre Website für Agenten mit llms.txt, OpenAPI-Spezifikationen, MCP-Endpunkten, semantischem HTML und Agentenkarten vor. Inklusive Sandboxing."
 summary: "Websites sind agentenbereit, indem sie llms.txt für die Erkennung, OpenAPI-Spezifikationen mit agentenfreundlichen Beschreibungen, MCP-Server für dynamischen Toolzugriff, semantisches HTML für die Extraktion und Agentenkarten für die A2A-Zusammenarbeit hinzufügen."
 keywords:
   - "Website-Programmierung für KI-Agenten."

@@ -1,5 +1,6 @@
 ---
 title: "金融服务 AEO：代理就绪度指南"
+metaTitle: "金融服务 AEO：代理就绪度指南"
 date: 2026-05-13
 lastmod: 2026-11-28
 weight: 105

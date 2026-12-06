@@ -1,10 +1,11 @@
 ---
-title: "AEO SEO für E-Commerce: aus Rankings."
-metaTitle: "AEO SEO für E-Commerce – Produktseiten bereit."
+title: "AEO-SEO für E-Commerce: von Rankings zu agentenfähigen Verkäufen"
+metaTitle: "AEO-SEO für E-Commerce"
 date: 2026-06-16
 weight: 162
 category: "Guide"
 description: "Erfahren Sie, wie E-Commerce-Teams SEO und AEO kombinieren können, um die Produkterkennung und Einkaufssichtbarkeit mit KI zu verbessern."
+metaDescription: "Erfahren Sie, wie E-Commerce-Teams SEO und AEO kombinieren können, um die Produkterkennung und Einkaufssichtbarkeit mit KI zu verbessern."
 summary: "Ein praktischer E-Commerce-AEO-SEO-Leitfaden für Produktseiten, strukturierte Daten, KI-Käufer, Handelsrichtlinien, Namensnennung und Handelsbereitschaft der Agenten."
 keywords:
   - "AEO SEO E-Commerce"
@@ -13,7 +14,7 @@ keywords:
   - "KI-Shopping-SEO"
   - "Agentenbereite Produktseiten"
 ---
-# AEO SEO für E-Commerce: Von Produktrankings bis hin zu verkaufsfertigen Verkäufen
+# AEO-SEO für E-Commerce: von Rankings zu agentenfähigen Verkäufen
 
 AEO SEO für E-Commerce bedeutet, dass Produktseiten bei Suchanfragen einen Rang einnehmen, in KI-Antworten klar angezeigt werden und ausreichend strukturierte Daten bereitstellen müssen, damit Einkäufer die Ergebnisse vergleichen, filtern, in den Warenkorb legen und überprüfen können. Es beginnt mit der Produkt-SEO, erstreckt sich aber auch auf Katalogdaten, Richtlinien, Zuordnung und Checkout-Bereitschaft.
 

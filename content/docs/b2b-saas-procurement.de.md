@@ -1,10 +1,11 @@
 ---
-title: "B2B-SaaS-Beschaffung: Wie man Einkäufer zu Agenten macht."
-metaTitle: "B2B-SaaS-Beschaffung für KI-Einkäufer."
+title: "B2B-SaaS-Beschaffung: Wie man Einkäufer zu Agenten macht"
+metaTitle: "B2B-SaaS-Beschaffung für KI-Einkäufer"
 date: 2026-03-22
 weight: 21
 category: "Industry"
 description: "SaaS-Websites, die für menschliche Einkaufsausschüsse erstellt wurden, scheitern an KI-Beschaffungsagenten. So stellen Sie maschinenlesbare Funktionen bereit."
+metaDescription: "SaaS-Websites, die für menschliche Einkaufsausschüsse erstellt wurden, scheitern an KI-Beschaffungsagenten. So stellen Sie maschinenlesbare Funktionen bereit."
 summary: "KI-Beschaffungsagenten vergleichen Funktionsabdeckung, Preislogik, Compliance-Status und Ausführungspfade. SaaS-Anbieter, die dies klar angeben, kommen in die engere Auswahl. Der Rest wird eliminiert, bevor Verkäufe ins Gespräch kommen."
 keywords:
   - "AEO B2B SaaS-Akquisition"

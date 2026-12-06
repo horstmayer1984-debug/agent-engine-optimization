@@ -1,9 +1,11 @@
 ---
-title: "Perplexity SEO: cómo crear contenido que valga la pena citar."
+title: "Perplexity SEO: cómo crear contenido que valga la pena citar"
+metaTitle: "Perplexity SEO: cómo crear contenido que valga la pena citar"
 date: 2026-04-29
 weight: 126
 category: "Guide"
 description: "Perplexity SEO recompensa el contenido estructurado, claro y respaldado por fuentes. Cómo crear páginas a las que los sistemas de búsqueda de IA orientados."
+metaDescription: "Perplexity SEO recompensa el contenido estructurado, claro y respaldado por fuentes. Cómo crear páginas a las que los sistemas de búsqueda de IA orientados."
 summary: "La búsqueda por IA orientada a citas premia las páginas que son directas, confiables y fáciles de verificar. A continuación se explica cómo crear contenido que valga la pena citar en Perplexity y sistemas similares."
 keywords:
   - Perplejidad SEO

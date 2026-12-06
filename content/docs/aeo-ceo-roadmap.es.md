@@ -1,6 +1,6 @@
 ---
-title: "AEO para directores ejecutivos: hoja de ruta ejecutiva de 90."
-metaTitle: "AEO para directores ejecutivos: hoja de ruta de 90 días."
+title: "AEO para CEOs: la hoja de ruta ejecutiva de 90 días hacia una infraestructura lista para agentes"
+metaTitle: "AEO para CEOs: hoja de ruta de 90 días"
 date: 2026-04-14
 weight: 96
 category: "Guide"
@@ -15,6 +15,8 @@ keywords:
   - AEOEstrategia de liderazgo
 ---
 Agent Engine Optimization no es una iniciativa técnica que usted delega al equipo de SEO. Es una decisión estratégica que determina si su empresa se convierte en el backend predeterminado para miles de agentes autónomos o queda silenciosamente excluida del canal de distribución de más rápido crecimiento en una década.
+
+![Hoja de ruta ejecutiva de 90 días: capa de lectura, capa de ejecución y después medición y gobernanza](/images/diagrams/executive-roadmap.svg)
 
 Esta hoja de ruta de 90 días es para ejecutivos que toman esa decisión. Véase [guía de implementación de AEO](/es/docs/implement-aeo/).
 

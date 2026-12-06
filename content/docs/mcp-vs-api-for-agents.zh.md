@@ -1,5 +1,6 @@
 ---
 title: "MCP vs API：如何构建 AI 智能体真正能用的系统"
+metaTitle: "MCP vs API：如何构建 AI 智能体真正能用的系统"
 date: 2026-04-12
 weight: 61
 category: "Architecture"

@@ -1,41 +1,44 @@
 ---
 title: "关于 Agent Engine Optimization"
 metaTitle: "关于 Agent Engine Optimization：研究与范围"
+description: "这个研究站覆盖什么、方法如何运作，以及 SEO、GEO 与 AEO 指南背后超过 15 年的效果营销实践。"
+metaDescription: "这个研究站覆盖什么、方法如何运作，以及 SEO、GEO 与 AEO 指南背后超过 15 年的效果营销实践。"
+summary: "关于面向智能体的研究站，以及背后的 SEO、GEO 与 AEO 实践。"
+keywords:
+  - "Agent Engine Optimization"
+  - "AEO 研究"
+  - "效果营销"
+  - "SEO GEO AEO"
 date: 2026-03-08
 weight: 99
 category: "Guide"
-description: "了解 agent-engine-optimization.com 背后的团队、研究枢纽涵盖的内容、方法论如何运作，以及 Agent Engine Optimization 为何重要。"
-summary: "关于 Agent Engine Optimization——专注于代理友好型网站、AI 搜索可见性与自主代理基础设施的研究枢纽。"
-keywords:
-  - Agent Engine Optimization
-  - AEO 研究枢纽
-  - 代理友好型网站
-  - AI 搜索
 ---
 
-本网站是 Agent Engine Optimization（代理引擎优化）的研究枢纽与策略资源中心，致力于让网站、API 和数字基础设施对自主 AI 代理而言更可读、更可信且可执行。
+# 关于 Agent Engine Optimization
 
-## 本站涵盖的内容
+本站是关于 Agent Engine Optimization 的研究与策略资源：让网站、API 和数字基础设施能被自主 AI 智能体阅读、核验并用于实际操作。
 
-核心聚焦在于区分读取层（AI 系统可发现并引用的内容）与[执行层](/zh/docs/execution-layer/)（AI 代理可通过其执行操作的基础设施）。如今市场上所谓的 AEO 大多仅涉及读取层，而本站同时涵盖这两层，并深入解析大多数资源所忽视的执行层。
+这些建议来自 15 年以上的效果营销实践，并应用到 SEO、GEO 与 AEO。
 
-主题包括 AEO 框架与方法论、协议分析（UCP、MCP、A2A、AP2）、面向电商、B2B SaaS、客服支持和营销的行业专属 AEO 策略、技术实施指南，以及代理网络（Agentic Web）的市场分析。
+## 本站覆盖的内容
 
-## 适用人群
+核心是阅读层（AI 系统能够发现并引用的内容）与[执行层](/zh/docs/execution-layer/)（智能体能够借以行动的基础设施）之间的区别。市场上称为 AEO 的内容大多停在阅读层。本站同时覆盖两层，并对执行层做更深入的说明。
 
-需要理解 AI 代理如何与网站交互的技术 SEO 专家和内容策略师；正在评估数字基础设施代理就绪度的 CTO 和产品经理；以及为自主采购和购买代理做准备的电商和 SaaS 负责人。
+主题包括 AEO 框架与方法、协议分析（UCP、MCP、A2A、AP2）、面向电商、B2B SaaS、支持与营销的行业策略、技术实施指南，以及代理式网络的市场分析。
 
-## 方法论
+## 适合谁
 
-本站所有内容均遵循“操作具体性优于概念抽象性”的原则。建议均基于已发布的协议规范、真实平台公告和可观察到的市场行为，而非主观猜测。
+需要理解 AI 智能体如何与网站交互的技术 SEO 与内容策略人员。正在评估基础设施是否适合智能体的 CTO 与产品负责人。为自主采购智能体做准备的电商与 SaaS 负责人。
 
-对于存在不确定性或前瞻性的信息，均会明确标注。所有假设也会清晰列出。
+## 方法
 
-## 联系方式
+建议基于已发布的协议规范、平台公告和可观察的市场行为。不确定或前瞻性的内容会标明。假设会明确写出。
 
-如有审计咨询、合作意向或问题，请通过本站列出的渠道联系我们。
+## 接下来看哪里
+
+用[就绪审计](/zh/docs/audit/)评估网站，或用[免费检测](/zh/tools/aeo-readiness-checker.html)做第一遍检查。本站发布的是研究与实用指南，不提供个人联系渠道。
 
 ## 相关指南
 
-* [代理商务架构](/zh/docs/agentic-commerce/)
-* [代理支付协议对比](/zh/docs/agent-payment-protocols-compared/)
+* [代理式商务架构](/zh/docs/agentic-commerce/)
+* [智能体支付协议](/zh/docs/agent-payment-protocols-compared/)

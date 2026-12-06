@@ -1,10 +1,11 @@
 ---
-title: "ChatGPT SEO: So erleichtern Sie die Referenzierung."
-metaTitle: "ChatGPT SEO: So erhalten Sie KI-Empfehlungen."
+title: "ChatGPT SEO: So erleichtern Sie die Referenzierung"
+metaTitle: "ChatGPT SEO: So erhalten Sie KI-Empfehlungen"
 date: 2026-04-29
 weight: 125
 category: "Guide"
 description: "ChatGPT SEO macht Ihre Marke und Ihre Inhalte in KI-gestützten Gesprächen leichter verständlich und referenzierbar. Klarheit des Inhalts."
+metaDescription: "ChatGPT SEO macht Ihre Marke und Ihre Inhalte in KI-gestützten Gesprächen leichter verständlich und referenzierbar. Klarheit des Inhalts."
 summary: "ChatGPT SEO zielt darauf ab, eine bessere Quelle für KI-gestützte Gespräche zu werden. Klare Erklärungen, vergleichende Inhalte und strukturierte nächste Schritte machen Ihre Inhalte nützlicher."
 keywords:
   - "ChatGPT-SEO"

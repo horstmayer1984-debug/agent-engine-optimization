@@ -1,9 +1,11 @@
 ---
 title: "Headless SEO: Jak optymalizować rozdzielone witryny"
+metaTitle: "Headless SEO: Jak optymalizować rozdzielone witryny"
 date: 2026-05-23
 weight: 141
 category: "Guide"
 description: "Headless SEO wyjaśnia, jak optymalizować rozdzielone architektury CMS, commerce i aplikacji webowych pod kątem indeksowalności, metadanych, wydajności, obrazów i wyszukiwania AI."
+metaDescription: "Headless SEO wyjaśnia, jak optymalizować rozdzielone architektury CMS, commerce i aplikacji webowych pod kątem indeksowalności, metadanych, wydajności"
 summary: "Praktyczny przewodnik po headless SEO dla CMS, commerce i aplikacji webowych, z wyborami renderowania, kontrolami indeksowalności, regułami metadanych i konsekwencjami AEO."
 keywords:
   - headless SEO

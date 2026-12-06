@@ -1,10 +1,11 @@
 ---
-title: "AEO para companhias aéreas: otimização de dados de voo."
-metaTitle: "AEO para companhias aéreas: guia de preparação de reservas com IA."
+title: "AEO para companhias aéreas: otimização de dados de voo"
+metaTitle: "AEO para companhias aéreas: guia de preparação de reservas com IA"
 date: 2026-04-14
 weight: 102
 category: "Industry"
 description: "Saiba como as companhias aéreas podem preparar fluxos de reserva, regras tarifárias, dados de bagagem e APIs para agentes de IA que comparam e reservam voos."
+metaDescription: "Saiba como as companhias aéreas podem preparar fluxos de reserva, regras tarifárias, dados de bagagem e APIs para agentes de IA que comparam e reservam voos."
 summary: "As IAs reservam voos comparando preços em tempo real, verificando custos acessórios e emitindo passagens em segundos. As companhias aéreas que oferecem dados estruturados com tempos de resposta inferiores a um segundo capturam as reservas dos agentes."
 keywords:
   - "Companhias aéreas AEO"

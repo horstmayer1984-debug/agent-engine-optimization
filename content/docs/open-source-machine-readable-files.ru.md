@@ -2,6 +2,7 @@
 title: "Лучшие open-source инструменты для llms.txt: рейтинг и сравнение"
 metaTitle: "Рейтинг лучших open-source инструментов для llms.txt (2026)"
 description: "Курируемый рейтинг open-source инструментов для генерации, тестирования и индексации файлов llms.txt. Оценка по пользе для AEO, активности и звёздам GitHub."
+metaDescription: "Курируемый рейтинг open-source инструментов для генерации, тестирования и индексации файлов llms.txt. Оценка по пользе для AEO, активности и звёздам GitHub."
 summary: "Сравнительный бенчмарк ведущих open-source инструментов для llms.txt: claude-seo, OpenGSO, официальная спецификация, плагины VitePress/Starlight и llms-txt-hub."
 keywords:
   - "llms.txt"

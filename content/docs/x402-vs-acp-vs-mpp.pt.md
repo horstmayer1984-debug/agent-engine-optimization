@@ -1,10 +1,11 @@
 ---
-title: "x402 vs ACP vs MPP: camada de pagamento, camada de pagamento, camada de pagamento."
-metaTitle: "x402 vs ACP vs MPP: Comparação de protocolos."
+title: "x402 vs ACP vs MPP: camada de pagamento, camada de pagamento, camada de pagamento"
+metaTitle: "x402 vs ACP vs MPP: Comparação de protocolos"
 date: 2026-05-08
 weight: 119
 category: "Architecture"
 description: "Compare x402, ACP e MPP para pagamentos de agentes de IA, incluindo micropagamentos HTTP, pagamentos de agentes, sessões, streaming, moedas fiduciárias e stablecoins."
+metaDescription: "Compare x402, ACP e MPP para pagamentos de agentes de IA, incluindo micropagamentos HTTP, pagamentos de agentes, sessões, streaming, moedas fiduciárias e"
 summary: "Um guia prático sobre as diferenças entre x402, ACP e MPP para comércio de agentes e pagamentos automáticos."
 keywords:
   - "x402 x ACP x MPP"
@@ -12,7 +13,7 @@ keywords:
   - "Protocolo de Negociação de Agente"
   - "Micropagamentos de agente de IA"
 ---
-#x402 vs ACP vs MPP: camada de pagamento, camada paga, camada de pagamento automático
+# x402 vs ACP vs MPP: camada de pagamento, camada de pagamento, camada de pagamento
 
 x402, ACP e MPP são frequentemente considerados concorrentes, mas resolvem diversos problemas de pagamento. x402 é um padrão de liquidação leve para recursos HTTP. ACP é um protocolo de pagamento comercial para compras iniciadas por agentes. MPP é um padrão de pagamento automático para sessões, uso medido e atividade contínua do agente.
 

@@ -2,8 +2,10 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 
 <!-- Favicon -->
-<link rel="apple-touch-icon" href="/images/og-default.svg">
-<link rel="icon" type="image/svg+xml" href="/images/og-default.svg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 
 {{- $lang := or .Language.LanguageCode .Language.Lang -}}
 {{- $homeName := "Home" -}}
@@ -32,8 +34,38 @@
 {{- end -}}
 {{- $orgId := "https://agent-engine-optimization.com/#organization" -}}
 {{- $siteId := "https://agent-engine-optimization.com/#website" -}}
-{{- $orgNode := dict "@type" "Organization" "@id" $orgId "name" "Agent Engine Optimization" "url" "https://agent-engine-optimization.com/" "description" "Research hub and strategy consultancy for optimizing digital presence for autonomous AI agents." "foundingDate" "2026" -}}
-{{- $siteNode := dict "@type" "WebSite" "@id" $siteId "url" ("/" | absLangURL) "name" "Agent Engine Optimization" "description" "Research hub and strategy consultancy for optimizing digital presence for autonomous AI agents. Framework, audits, and guides for the execution layer." "inLanguage" $lang "publisher" (dict "@id" $orgId) -}}
+{{- $orgDesc := "Research hub and strategy practice for making websites, APIs, and digital infrastructure readable and actionable for autonomous AI agents. The guidance draws on more than 15 years of performance marketing practice across SEO, GEO, and AEO." -}}
+{{- $siteDesc := "Research hub for Agent Engine Optimization: frameworks, audits, and guides for the read layer and the execution layer." -}}
+{{- if eq .Language.Lang "de" -}}
+  {{- $orgDesc = "Forschungszentrum und Strategieberatung, die Websites, APIs und digitale Infrastruktur für autonome KI-Agenten lesbar und nutzbar macht. Die Leitfäden stützen sich auf mehr als 15 Jahre Performance-Marketing in SEO, GEO und AEO." -}}
+  {{- $siteDesc = "Forschungszentrum für Agent Engine Optimization: Frameworks, Audits und Leitfäden für Lese- und Ausführungsschicht." -}}
+{{- else if eq .Language.Lang "es" -}}
+  {{- $orgDesc = "Centro de investigación y práctica de estrategia que prepara sitios web, API e infraestructura digital para agentes de IA autónomos. La orientación sale de más de 15 años de marketing de resultados en SEO, GEO y AEO." -}}
+  {{- $siteDesc = "Centro de investigación de Agent Engine Optimization: marcos, auditorías y guías para la capa de lectura y la capa de ejecución." -}}
+{{- else if eq .Language.Lang "pt" -}}
+  {{- $orgDesc = "Centro de pesquisa e prática de estratégia que prepara sites, APIs e infraestrutura digital para agentes de IA autónomos. A orientação vem de mais de 15 anos de marketing de performance em SEO, GEO e AEO." -}}
+  {{- $siteDesc = "Centro de pesquisa de Agent Engine Optimization: frameworks, auditorias e guias para a camada de leitura e a camada de execução." -}}
+{{- else if eq .Language.Lang "ja" -}}
+  {{- $orgDesc = "自律型AIエージェントが読めて操作できるよう、ウェブサイト、API、デジタル基盤を整える調査と戦略の拠点。指針は15年以上のパフォーマンスマーケティングを SEO、GEO、AEO に適用したものです。" -}}
+  {{- $siteDesc = "Agent Engine Optimization の調査拠点。読み取り層と実行層の枠組み、監査、ガイド。" -}}
+{{- else if eq .Language.Lang "ru" -}}
+  {{- $orgDesc = "Исследовательский центр и стратегическая практика: сайты, API и цифровая инфраструктура, которые автономные ИИ-агенты могут читать и использовать. Рекомендации опираются на более чем 15 лет performance-маркетинга в SEO, GEO и AEO." -}}
+  {{- $siteDesc = "Исследовательский центр Agent Engine Optimization: рамки, аудиты и руководства для слоя чтения и слоя исполнения." -}}
+{{- else if eq .Language.Lang "zh" -}}
+  {{- $orgDesc = "研究与策略实践：让网站、API 和数字基础设施能被自主 AI 智能体阅读并用于操作。建议来自 15 年以上应用于 SEO、GEO 与 AEO 的效果营销实践。" -}}
+  {{- $siteDesc = "Agent Engine Optimization 研究站：阅读层与执行层的框架、审计和指南。" -}}
+{{- else if eq .Language.Lang "pl" -}}
+  {{- $orgDesc = "Ośrodek badawczy i praktyka strategii: strony, API i infrastruktura cyfrowa, które autonomiczni agenci AI mogą czytać i używać. Zalecenia wynikają z ponad 15 lat performance marketingu w SEO, GEO i AEO." -}}
+  {{- $siteDesc = "Ośrodek badawczy Agent Engine Optimization: ramy, audyty i przewodniki warstwy odczytu i warstwy wykonania." -}}
+{{- end -}}
+{{- $cleanTitle := .Title | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
+{{- $cleanMeta := or .Params.metaTitle .Title | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
+{{- $logo := dict "@type" "ImageObject" "@id" "https://agent-engine-optimization.com/#logo" "url" "https://agent-engine-optimization.com/images/logo-512.png" "width" 512 "height" 512 "caption" "Agent Engine Optimization" -}}
+{{- $orgNode := dict "@type" "Organization" "@id" $orgId "name" "Agent Engine Optimization" "url" "https://agent-engine-optimization.com/" "description" $orgDesc "foundingDate" "2026" "logo" $logo -}}
+{{- with .Site.Params.sameAs -}}
+  {{- $orgNode = merge $orgNode (dict "sameAs" .) -}}
+{{- end -}}
+{{- $siteNode := dict "@type" "WebSite" "@id" $siteId "url" ("/" | absLangURL) "name" "Agent Engine Optimization" "description" $siteDesc "inLanguage" $lang "publisher" (dict "@id" $orgId) -}}
 
 <!-- Schema: @graph for homepage -->
 {{ if .IsHome }}
@@ -50,9 +82,9 @@
 {{- $breadcrumbId := printf "%s#breadcrumb" .Permalink -}}
 {{- $docsUrl := "/docs/" | absLangURL -}}
 {{- $homeUrl := "/" | absLangURL -}}
-{{- $breadcrumbNode := dict "@type" "BreadcrumbList" "@id" $breadcrumbId "name" (printf "%s Breadcrumb" .Title) "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" $homeName "item" $homeUrl) (dict "@type" "ListItem" "position" 2 "name" $docsName "item" $docsUrl) (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)) -}}
-{{- $webPageNode := dict "@type" "WebPage" "@id" $pageId "url" .Permalink "name" (or .Params.metaTitle .Title) "description" (or .Params.metaDescription .Description .Params.summary "") "inLanguage" $lang "isPartOf" (dict "@id" $siteId) "breadcrumb" (dict "@id" $breadcrumbId) -}}
-{{- $articleNode := dict "@type" "Article" "@id" (printf "%s#article" .Permalink) "headline" .Title "description" (or .Params.metaDescription .Description .Params.summary "") "inLanguage" $lang "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" (dict "@id" $orgId) "publisher" (dict "@id" $orgId) "mainEntityOfPage" (dict "@id" $pageId) "isPartOf" (dict "@id" $pageId) -}}
+{{- $breadcrumbNode := dict "@type" "BreadcrumbList" "@id" $breadcrumbId "name" (printf "%s Breadcrumb" $cleanTitle) "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" $homeName "item" $homeUrl) (dict "@type" "ListItem" "position" 2 "name" $docsName "item" $docsUrl) (dict "@type" "ListItem" "position" 3 "name" $cleanTitle "item" .Permalink)) -}}
+{{- $webPageNode := dict "@type" "WebPage" "@id" $pageId "url" .Permalink "name" $cleanMeta "description" (or .Params.metaDescription .Description .Params.summary "") "inLanguage" $lang "isPartOf" (dict "@id" $siteId) "breadcrumb" (dict "@id" $breadcrumbId) "author" (dict "@id" $orgId) -}}
+{{- $articleNode := dict "@type" "Article" "@id" (printf "%s#article" .Permalink) "headline" $cleanTitle "description" (or .Params.metaDescription .Description .Params.summary "") "inLanguage" $lang "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" (dict "@id" $orgId) "publisher" (dict "@id" $orgId) "mainEntityOfPage" (dict "@id" $pageId) "isPartOf" (dict "@id" $pageId) -}}
 {{- $graph := slice $orgNode $siteNode $webPageNode $articleNode $breadcrumbNode -}}
 {{- $faqItems := partial "faq-schema.html" . -}}
 {{- if gt (len $faqItems) 0 -}}

@@ -1,10 +1,11 @@
 ---
-title: "ChatGPT SEO: Como facilitar a referência."
-metaTitle: "ChatGPT SEO: Como obter referências de IA."
+title: "SEO para ChatGPT: como tornar-se mais fácil de citar em conversas de IA"
+metaTitle: "SEO para ChatGPT"
 date: 2026-04-29
 weight: 125
 category: "Guide"
 description: "ChatGPT SEO torna sua marca e conteúdo mais fáceis de entender e referenciar em conversas assistidas por IA. Clareza de conteúdo."
+metaDescription: "ChatGPT SEO torna sua marca e conteúdo mais fáceis de entender e referenciar em conversas assistidas por IA. Clareza de conteúdo."
 summary: "ChatGPT SEO pretende se tornar uma fonte melhor de conversas assistidas por IA. Explicações claras, conteúdo comparativo e próximas etapas estruturadas tornam seu conteúdo mais útil."
 keywords:
   - "ChatGPT SEO"

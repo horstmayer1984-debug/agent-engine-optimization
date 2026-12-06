@@ -1,9 +1,11 @@
 ---
 title: "The 5 Levels of Agentic Commerce: A Lifecycle Model"
+metaTitle: "The 5 Levels of Agentic Commerce: A Lifecycle Model"
 date: 2026-05-23
 weight: 149
 category: "Framework"
 description: "Understand the five levels of agentic commerce across discovery, intent, delegation, cart, payment, policy, fulfillment, and loyalty."
+metaDescription: "Understand the five levels of agentic commerce across discovery, intent, delegation, cart, payment, policy, fulfillment, and loyalty."
 summary: "A lifecycle model for agentic commerce autonomy, showing why payments are only one stage and how UCP, AP2, identity, policy, cart, and fulfillment fit together."
 keywords:
   - 5 levels of agentic commerce
@@ -14,7 +16,7 @@ keywords:
   - agentic commerce lifecycle
 ---
 
-# The 5 Levels of Agentic Commerce
+# The 5 Levels of Agentic Commerce: A Lifecycle Model
 
 The five levels of agentic commerce describe how shopping moves from human-controlled checkout to autonomous buying. But the important point is that each stage of the commerce lifecycle matures at a different speed. Discovery may already be semi-agentic, while payment, policy, fulfillment, and dispute handling still need stronger identity, authorization, and audit trails.
 

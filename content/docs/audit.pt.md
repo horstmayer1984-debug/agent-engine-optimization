@@ -2,6 +2,7 @@
 title: "Auditoria de prontidão AEO"
 metaTitle: "Auditoria de prontidão AEO: avaliação de sites e APIs"
 description: "Audite seu site, API, dados estruturados, llms.txt e prontidão da camada de execução para agentes de IA, mecanismos de resposta e comércio."
+metaDescription: "Audite seu site, API, dados estruturados, llms.txt e prontidão da camada de execução para agentes de IA, mecanismos de resposta e comércio."
 summary: "Uma estrutura prática de auditoria AEO que abrange a descoberta de IA, conteúdo estruturado, prontidão de protocolo, determinismo de dados e capacidade de ação."
 keywords:
   - "Auditoria AEO"
@@ -11,6 +12,9 @@ keywords:
 date: 2026-11-25
 weight: 10
 category: "Tool"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Uma avaliação sistemática da sua infraestrutura digital em duas camadas:
 

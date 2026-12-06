@@ -5,6 +5,7 @@ weight: 117
 category: "Industry"
 metaTitle: "Best AEO Tools for Insurance Companies"
 description: "Compare AEO tools for insurance carriers, brokers, and insurtech teams preparing policy data, quote flows, claims workflows, and AI-agent discovery."
+metaDescription: "Compare AEO tools for insurance carriers, brokers, and insurtech teams preparing policy data, quote flows, claims workflows, and AI-agent discovery."
 summary: "AEO tools for insurance, covering schema, policy data, quote APIs, claims workflows, compliance, and agent-readiness testing."
 keywords:
   - best AEO tools for insurance

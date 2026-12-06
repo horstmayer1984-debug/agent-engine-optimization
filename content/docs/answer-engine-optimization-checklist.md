@@ -5,6 +5,7 @@ date: 2026-04-29
 weight: 130
 category: "Guide"
 description: "Use this Answer Engine Optimization checklist to make your content clearer, more extractable and more useful for AI-powered answer systems."
+metaDescription: "Use this Answer Engine Optimization checklist to make your content clearer, more extractable and more useful for AI-powered answer systems."
 summary: "10 practical steps to make your content easier for AI answer systems to understand, summarize and cite. From answer-first structure to internal linking."
 keywords:
   - answer engine optimization checklist

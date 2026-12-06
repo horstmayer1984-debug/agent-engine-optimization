@@ -1,0 +1,64 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{ range .Data.Pages }}
+    {{- if .Permalink -}}
+  <url>
+    <loc>{{ .Permalink }}</loc>{{ if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}{{ with .Sitemap.ChangeFreq }}
+    <changefreq>{{ . }}</changefreq>{{ end }}{{ if ge .Sitemap.Priority 0.0 }}
+    <priority>{{ .Sitemap.Priority }}</priority>{{ end }}{{ if .IsTranslated }}{{ range .Translations }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Language.LanguageCode }}"
+                href="{{ .Permalink }}"
+                />{{ end }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Language.LanguageCode }}"
+                href="{{ .Permalink }}"
+                />{{ end }}
+  </url>
+    {{- end -}}
+  {{ end }}
+  {{- $lang := .Language.Lang -}}
+  {{- $code := .Language.LanguageCode -}}
+  {{- $langs := slice "en" "es" "pt" "de" "ja" "ru" "zh" "pl" -}}
+  {{- $codes := dict "en" "en" "es" "es" "pt" "pt-BR" "de" "de" "ja" "ja" "ru" "ru" "zh" "zh-CN" "pl" "pl" -}}
+  {{- $toolPath := "/tools/aeo-readiness-checker.html" -}}
+  {{- if ne $lang "en" -}}
+    {{- $toolPath = printf "/%s/tools/aeo-readiness-checker.html" $lang -}}
+  {{- end -}}
+  <url>
+    <loc>https://agent-engine-optimization.com{{ $toolPath }}</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    {{- range $langs }}
+    <xhtml:link rel="alternate" hreflang="{{ index $codes . }}" href="https://agent-engine-optimization.com{{ if eq . "en" }}/tools/aeo-readiness-checker.html{{ else }}/{{ . }}/tools/aeo-readiness-checker.html{{ end }}"/>
+    {{- end }}
+  </url>
+  {{- $llmsPath := "/llms.txt" -}}
+  {{- $fullPath := "/llms-full.txt" -}}
+  {{- if ne $lang "en" -}}
+    {{- $llmsPath = printf "/%s/llms.txt" $lang -}}
+    {{- $fullPath = printf "/%s/llms-full.txt" $lang -}}
+  {{- end -}}
+  <url>
+    <loc>https://agent-engine-optimization.com{{ $llmsPath }}</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://agent-engine-optimization.com{{ $fullPath }}</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  {{- if eq $lang "en" }}
+  <url>
+    <loc>https://agent-engine-optimization.com/.well-known/agent-manifest.json</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  {{- end }}
+</urlset>

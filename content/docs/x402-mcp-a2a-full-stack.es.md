@@ -1,6 +1,6 @@
 ---
-title: "x402 + MCP + A2A: la pila completa de optimización de Agent."
-metaTitle: "x402 + MCP + A2A: arquitectura AEO de pila completa."
+title: "x402 + MCP + A2A: la pila completa de optimización de Agent"
+metaTitle: "x402 + MCP + A2A: arquitectura AEO de pila completa"
 date: 2026-04-12
 weight: 74
 category: "Framework"

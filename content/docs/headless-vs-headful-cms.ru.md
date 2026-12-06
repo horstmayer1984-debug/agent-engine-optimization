@@ -1,9 +1,11 @@
 ---
 title: "Headless против Headful CMS: значение, SEO и гибридные варианты"
+metaTitle: "Headless против Headful CMS: значение, SEO и гибридные варианты"
 date: 2026-05-23
 weight: 145
 category: "Guide"
 description: "Разберитесь в архитектурах headless и headful CMS, как каждая влияет на SEO и ИИ-оптимизацию, и когда гибридная модель CMS является лучшим выбором."
+metaDescription: "Разберитесь в архитектурах headless и headful CMS, как каждая влияет на SEO и ИИ-оптимизацию, и когда гибридная модель CMS является лучшим выбором."
 summary: "Практическое объяснение моделей headless, headful и гибридных CMS для SEO, контент-команд, разработчиков и издательских систем, готовых к ИИ."
 keywords:
   - headless против headful CMS

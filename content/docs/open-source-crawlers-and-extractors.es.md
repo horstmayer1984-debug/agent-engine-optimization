@@ -2,6 +2,7 @@
 title: "Ver lo que ven los agentes: Los mejores crawlers open source evaluados"
 metaTitle: "Mejores crawlers de código abierto para agentes (2026)"
 description: "Evaluación de crawlers que transforman HTML en Markdown legible por agentes: Firecrawl, Crawl4AI, Jina Reader, Trafilatura y Readability."
+metaDescription: "Evaluación de crawlers que transforman HTML en Markdown legible por agentes: Firecrawl, Crawl4AI, Jina Reader, Trafilatura y Readability."
 summary: "Benchmark de extractores web para AEO: implicaciones de licencias (AGPL-3.0 frente a Apache) y fidelidad en Markdown."
 keywords:
   - "crawlers open source"

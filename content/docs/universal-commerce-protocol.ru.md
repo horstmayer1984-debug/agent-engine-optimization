@@ -1,9 +1,11 @@
 ---
 title: "Universal Commerce Protocol (UCP): практическое руководство"
+metaTitle: "Universal Commerce Protocol (UCP): практическое руководство"
 date: 2026-05-17
 weight: 253
 category: "Architecture"
 description: "Узнайте, что такое Universal Commerce Protocol, как UCP управляет рабочими процессами агентной коммерции и что продавцы должны подготовить до внедрения."
+metaDescription: "Узнайте, что такое Universal Commerce Protocol, как UCP управляет рабочими процессами агентной коммерции и что продавцы должны подготовить до внедрения."
 summary: "Практическое руководство по UCP для продавцов и разработчиков: согласование возможностей, оформление заказа, исполнение заказов, гибкость транспорта и последствия для AEO."
 keywords:
   - Universal Commerce Protocol

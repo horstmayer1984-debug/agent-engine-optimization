@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 182
 category: "Guide"
 description: "FastMCP 帮助开发者构建 MCP 服务器和客户端。了解它对 AEO、API 就绪度、工具 Schema 和智能体工作流的意义。"
+metaDescription: "FastMCP 帮助开发者构建 MCP 服务器和客户端。了解它对 AEO、API 就绪度、工具 Schema 和智能体工作流的意义。"
 summary: "面向 FastMCP 的实用 AEO 指南，专注于将 API 和业务操作转化为智能体可发现和使用的结构化工具。"
 keywords:
   - FastMCP 智能体工具
@@ -14,7 +15,7 @@ keywords:
   - MCP 工具 Schema
 ---
 
-# FastMCP 智能体工具
+# FastMCP 智能体工具：智能体就绪 API 实用指南
 
 FastMCP 对 AEO 很重要，因为它降低了将 API 和业务操作转化为 MCP 工具的摩擦。如果智能体能够调用结构化工具，而不是抓取页面或猜测表单，网站和应用就能成为更可靠的执行目标。
 

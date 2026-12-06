@@ -1,9 +1,11 @@
 ---
 title: "Google AI Mode w Search Console: Co mogą mierzyć zespoły SEO"
+metaTitle: "Google AI Mode w Search Console: Co mogą mierzyć zespoły SEO"
 date: 2026-12-03
 weight: 234
 category: "Guide"
 description: "Dowiedz się, jak Google AI Mode i AI Overviews pojawiają się w Search Console po aktualizacjach z grudnia 2026 r.: kliknięcia, CTR, grupy zapytań, udział w wyświetleniach i usługi platformowe."
+metaDescription: "Dowiedz się, jak Google AI Mode i AI Overviews pojawiają się w Search Console po aktualizacjach z grudnia 2026 r.: kliknięcia, CTR, grupy zapytań, udział w"
 summary: "Zaktualizowany przewodnik po raportowaniu w Search Console dla Google AI Mode i AI Overviews, obejmujący kliknięcia, CTR, 5-poziomowy udział w wyświetleniach grup zapytań, usługi platformowe i grupy usług."
 keywords:
   - Google AI Mode Search Console

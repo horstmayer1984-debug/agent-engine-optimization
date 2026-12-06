@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 164
 category: "Guide"
 description: "了解智能体 UX 如何影响 AEO SEO，包括语义化 HTML、审批流程、结构化反馈、无障碍界面以及机器可读操作。"
+metaDescription: "了解智能体 UX 如何影响 AEO SEO，包括语义化 HTML、审批流程、结构化反馈、无障碍界面以及机器可读操作。"
 summary: "面向 AEO SEO 的智能体 UX 实用指南，解释页面设计如何同时服务于人类、搜索爬虫、AI 答案系统和自主智能体。"
 keywords:
   - 智能体 UX AEO SEO
@@ -14,7 +15,7 @@ keywords:
   - AEO 用户体验
 ---
 
-# 智能体 UX 与 AEO SEO
+# 智能体 UX 与 AEO SEO：为人类、搜索引擎和智能体设计页面
 
 智能体 UX 会影响 AEO SEO，因为现代页面服务于三类受众：人类、搜索爬虫和 AI 智能体。如果操作、政策、表单或确认状态模糊不清，页面即使排名靠前，仍会在智能体那里失败。优秀的智能体 UX 使用语义化 HTML、结构化数据、清晰的状态以及针对高风险操作的人工审批。
 

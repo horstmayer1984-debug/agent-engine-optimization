@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 137
 category: "Guide"
 description: "GitHub Copilot 编程智能体将异步智能体工作引入 GitHub 工作流。了解如何组织仓库、Issue、测试和文档。"
+metaDescription: "GitHub Copilot 编程智能体将异步智能体工作引入 GitHub 工作流。了解如何组织仓库、Issue、测试和文档。"
 summary: "GitHub Copilot 编程智能体就绪度实用指南，涵盖仓库卫生、Issue 设计、CI、权限以及对智能体可读系统的启示。"
 keywords:
   - GitHub Copilot 编程智能体

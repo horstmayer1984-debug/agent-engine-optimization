@@ -1,9 +1,11 @@
 ---
 title: "MCP vs A2A：你需要哪种智能体协议？"
+metaTitle: "MCP vs A2A：你需要哪种智能体协议？"
 date: 2026-05-17
 weight: 246
 category: "Architecture"
 description: "对比 MCP 与 A2A 的差异、各自适用场景，以及为什么智能体就绪系统往往同时需要工具访问与智能体协作能力。"
+metaDescription: "对比 MCP 与 A2A 的差异、各自适用场景，以及为什么智能体就绪系统往往同时需要工具访问与智能体协作能力。"
 summary: "面向开发者的 MCP 与 A2A 实用对比，涵盖工具调用、任务交换、发现机制、传输层以及多智能体架构。"
 keywords:
   - MCP vs A2A

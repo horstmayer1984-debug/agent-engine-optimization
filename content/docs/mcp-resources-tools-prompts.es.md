@@ -1,9 +1,11 @@
 ---
-title: "Recursos de MCP frente a herramientas frente a indicaciones."
+title: "Recursos de MCP frente a herramientas frente a indicaciones"
+metaTitle: "Recursos de MCP frente a herramientas frente a indicaciones"
 date: 2026-05-23
 weight: 135
 category: "Guide"
 description: "Compare recursos, herramientas e indicaciones de MCP. Descubra qué hace cada función, cuándo usarla y cómo diseñar integraciones de agentes más claras."
+metaDescription: "Compare recursos, herramientas e indicaciones de MCP. Descubra qué hace cada función, cuándo usarla y cómo diseñar integraciones de agentes más claras."
 summary: "Una comparación práctica de recursos, herramientas e indicaciones de MCP para desarrolladores que crean sistemas legibles por agentes e integraciones de protocolo de contexto modelo."
 keywords:
   - Recursos del PCM
@@ -12,7 +14,7 @@ keywords:
   - Características del protocolo de contexto del modelo
   - integraciones de agentes
 ---
-# Recursos de MCP frente a herramientas frente a indicaciones: la diferencia práctica
+# Recursos de MCP frente a herramientas frente a indicaciones
 
 Los recursos de MCP brindan contexto, las herramientas realizan acciones y las indicaciones brindan instrucciones reutilizables. La diferencia es importante porque un diseño deficiente de MCP hace que los agentes no sean confiables: los datos no deben exponerse como una acción, las acciones no deben ocultarse en indicaciones y las indicaciones no deben reemplazar definiciones de capacidades estructuradas.
 

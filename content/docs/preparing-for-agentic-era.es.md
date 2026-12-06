@@ -1,6 +1,6 @@
 ---
-title: "Preparándose para la era de la IA agente: una hoja de ruta."
-metaTitle: "Preparándose para la era de la IA agente: hoja de ruta AEO."
+title: "Preparándose para la era de la IA agente: una hoja de ruta"
+metaTitle: "Preparándose para la era de la IA agente: hoja de ruta AEO"
 date: 2026-03-22
 weight: 42
 category: "Guide"

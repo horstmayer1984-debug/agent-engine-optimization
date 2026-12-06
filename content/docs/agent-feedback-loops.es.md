@@ -1,6 +1,6 @@
 ---
-title: "Cómo crear bucles de retroalimentación para los agentes de IA."
-metaTitle: "Bucles de retroalimentación para agentes de IA: Guía AEO."
+title: "Cómo crear bucles de retroalimentación para agentes de IA y mejorar la implementación de AEO"
+metaTitle: "Bucles de retroalimentación para agentes de IA"
 date: 2026-04-12
 weight: 52
 category: "Architecture"

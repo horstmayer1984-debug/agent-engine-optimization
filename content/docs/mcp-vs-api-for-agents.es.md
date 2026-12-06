@@ -1,5 +1,6 @@
 ---
-title: "MCP vs API: cómo construir sistemas que los agentes de IA."
+title: "MCP vs API: cómo construir sistemas que los agentes de IA"
+metaTitle: "MCP vs API: cómo construir sistemas que los agentes de IA"
 date: 2026-04-12
 weight: 61
 category: "Architecture"

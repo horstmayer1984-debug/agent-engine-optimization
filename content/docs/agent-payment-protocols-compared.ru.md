@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 118
 category: "Architecture"
 description: "Практическое сравнение x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP и Nevermined для платежей ИИ-агентов."
+metaDescription: "Практическое сравнение x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP и Nevermined для платежей ИИ-агентов."
 summary: "Сравнительное руководство по протоколам оплаты для агентов в 2026 году: расчеты, оформление заказа, авторизация, карты, сессии и инфраструктура."
 keywords:
   - протоколы оплаты для агентов

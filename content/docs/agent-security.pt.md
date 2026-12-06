@@ -2,6 +2,7 @@
 title: "Segurança de Agentes: Protegendo sites na era da IA autônoma"
 metaTitle: "Segurança de Agentes: Proteção web para agentes de IA"
 description: "Visão geral da segurança de agentes para AEO. Saiba como verificar agentes legítimos, prevenir ataques e proteger APIs e fluxos de comércio."
+metaDescription: "Visão geral da segurança de agentes para AEO. Saiba como verificar agentes legítimos, prevenir ataques e proteger APIs e fluxos de comércio."
 summary: "Introdução abrangente à segurança de agentes: verificação de bots legítimos, panorama de ameaças, prompt injection e interfaces seguras."
 keywords:
   - "Segurança de agentes"

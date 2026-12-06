@@ -1,10 +1,11 @@
 ---
-title: "Lista de verificação AEO SEO: 25 verificações."
-metaTitle: "Lista de verificação AEO SEO: 25 verificações prontas."
+title: "Lista de verificação AEO SEO: 25 verificações"
+metaTitle: "Lista de verificação AEO SEO: 25 verificações prontas"
 date: 2026-06-16
 weight: 161
 category: "Guide"
 description: "Use esta lista de verificação AEO SEO para melhorar a rastreabilidade, citações de IA, conteúdo estruturado e links internos."
+metaDescription: "Use esta lista de verificação AEO SEO para melhorar a rastreabilidade, citações de IA, conteúdo estruturado e links internos."
 summary: "Uma lista de verificação prática de SEO AEO de 25 pontos para equipes que convertem a visibilidade de SEO em pesquisa de IA e melhorias na preparação do agente."
 keywords:
   - "Lista de verificação de SEO AEO"
@@ -13,7 +14,7 @@ keywords:
   - "Lista de verificação de SEO de pesquisa de IA"
   - "Lista de verificação de auditoria AEO"
 ---
-# Lista de verificação de SEO AEO: 25 verificações de visibilidade de pesquisa pronta para agente
+# Lista de verificação AEO SEO: 25 verificações
 
 Uma lista de verificação de SEO AEO deve cobrir três camadas: SEO clássico, legibilidade de resposta de IA e execução pronta para agente. Comece com páginas rastreáveis ​​e conteúdo útil e, em seguida, adicione respostas pullable, dados estruturados, links internos, llms.txt, políticas e caminhos de ação que os agentes autônomos possam entender.
 

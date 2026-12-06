@@ -1,9 +1,11 @@
 ---
-title: "La guía de comercio electrónico para la optimización y la compra."
+title: "La guía de comercio electrónico para la optimización y la compra"
+metaTitle: "La guía de comercio electrónico para la optimización y la compra"
 date: 2026-03-22
 weight: 21
 category: "Industry"
 description: "Cómo las tiendas en línea deben reestructurar los datos de productos, los sistemas de inventario, los flujos de pago y las políticas para vender directamente."
+metaDescription: "Cómo las tiendas en línea deben reestructurar los datos de productos, los sistemas de inventario, los flujos de pago y las políticas para vender directamente."
 summary: "Los agentes de IA comprarán en nombre de los usuarios. Las tiendas en línea que exponen datos limpios de productos, inventario en tiempo real, pago sin cabeza y políticas legibles por máquina capturarán estas ventas."
 keywords:
   - compra agente
@@ -13,7 +15,7 @@ keywords:
   - API de inventario
   - comercio legible por máquina
 ---
-# La guía de comercio electrónico para la compra y optimización de agentes
+# La guía de comercio electrónico para la optimización y la compra
 
 Un cliente le dice a su asistente de IA: "Cómprame una camisa de algodón azul de menos de 40 euros con devolución gratuita". El agente escanea cincuenta tiendas en segundos. Comprueba los datos del producto, verifica el stock, lee las políticas de devoluciones, compara precios y completa la compra. Todo el proceso lleva menos tiempo del que un humano necesita para abrir un navegador.
 

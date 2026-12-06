@@ -17,6 +17,8 @@ category: "Analysis"
 
 El panorama de optimización en 2026 está lleno de siglas solapadas: SEO, AEO, GEO, LLMO y Answer AEO. Mezclar GEO y AEO genera páginas redundantes y prioridades técnicas confusas.
 
+![SEO, GEO y AEO comparados: posiciones, citas y tareas completadas por agentes](/images/diagrams/aeo-seo-geo.svg)
+
 Esta guía separa las cuatro disciplinas en **capa de lectura** y **capa de ejecución**.
 
 ---

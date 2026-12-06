@@ -2,6 +2,7 @@
 title: "エージェントコマースと不正防止：正規エージェントによる購買の安全な承認"
 metaTitle: "エージェントコマースセキュリティ：ChatGPT Walletと不正防止"
 description: "正規エージェントによる購買が不正検知に引っかかる理由、Know Your Human（KYH）の役割、誤購入時の責任の所在。"
+metaDescription: "正規エージェントによる購買が不正検知に引っかかる理由、Know Your Human（KYH）の役割、誤購入時の責任の所在。"
 summary: "エージェントコマースの不正防止分析：ChatGPT Wallet、Sardine KYH、Forter発表データ、Visa/Mastercardの決済基盤。"
 keywords:
   - "エージェントコマース"

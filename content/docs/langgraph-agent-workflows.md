@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 178
 category: "Architecture"
 description: "LangGraph is popular for resilient agent workflows. Learn how graph-based agents change AEO, task routing, memory, approvals, and measurement."
+metaDescription: "LangGraph is popular for resilient agent workflows. Learn how graph-based agents change AEO, task routing, memory, approvals, and measurement."
 summary: "A practical AEO analysis of LangGraph-style agent workflows, including graph states, routing, approvals, persistence, and execution-layer design."
 keywords:
   - LangGraph agent workflows
@@ -14,7 +15,7 @@ keywords:
   - execution layer workflows
 ---
 
-# LangGraph Agent Workflows
+# LangGraph Agent Workflows: What They Mean for AEO
 
 LangGraph matters for AEO because agent work is becoming stateful, routed, and recoverable. A website optimized only as a set of pages will miss how agents actually work: they plan, call tools, branch, retry, ask for approval, and verify outcomes. AEO needs workflow architecture.
 

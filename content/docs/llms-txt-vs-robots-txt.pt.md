@@ -1,9 +1,11 @@
 ---
-title: "llms.txt vs robots.txt: a diferença prática para AEO."
+title: "llms.txt vs robots.txt: a diferença prática para AEO"
+metaTitle: "llms.txt vs robots.txt: a diferença prática para AEO"
 date: 2026-05-17
 weight: 130
 category: "Guide"
 description: "Compare llms.txt e robots.txt, o que cada arquivo faz, como eles são diferentes e como os proprietários de sites devem usar ambos sem confundi-los."
+metaDescription: "Compare llms.txt e robots.txt, o que cada arquivo faz, como eles são diferentes e como os proprietários de sites devem usar ambos sem confundi-los."
 summary: "Uma comparação prática entre llms.txt e robots.txt para AEO, abrangendo controle de rastreamento, orientação de conteúdo, status de padrões e implementação."
 keywords:
   - "llms.txt x robots.txt"
@@ -12,7 +14,7 @@ keywords:
   - "Sites legíveis por IA"
   - "Arquivos AEO"
 ---
-#llms.txt vs robots.txt: a diferença prática para AEO
+# llms.txt vs robots.txt: a diferença prática para AEO
 
 `robots.txt` controla o acesso de rastreamento. `llms.txt` fornece um mapa curado e legível por máquina de conteúdo importante. Eles não são substitutos um do outro. Um diz aos rastreadores o que eles podem recuperar; o outro ajuda os agentes ou ferramentas LLM a entender o que o site considera confiável e que vale a pena ler primeiro.
 

@@ -1,10 +1,11 @@
 ---
-title: "Atribución de comercio agente: medición de las referencias."
-metaTitle: "Guía de atribución de comercio agente."
+title: "Atribución de comercio agente: medición de las referencias"
+metaTitle: "Guía de atribución de comercio agente"
 date: 2026-05-25
 weight: 151
 category: "Guide"
 description: "Descubra cómo el comercio agente cambia la atribución, por qué las referencias de IA son más difíciles de medir y qué deben registrar los comerciantes."
+metaDescription: "Descubra cómo el comercio agente cambia la atribución, por qué las referencias de IA son más difíciles de medir y qué deben registrar los comerciantes."
 summary: "Una guía práctica para la atribución del comercio de agentes, que cubre referencias de IA, contexto de UCP, sesiones de origen del agente, datos de intención, lagunas analíticas y métricas de AEO."
 keywords:
   - atribución de comercio agente
@@ -13,7 +14,7 @@ keywords:
   - análisis de comercio agente
   - Atribución de compras por IA
 ---
-# Atribución de comercio agente: medición de las referencias y la intención de la IA
+# Atribución de comercio agente: medición de las referencias
 
 La atribución de comercio agente es la práctica de conectar una recomendación, un carrito o una sesión de pago asistida por IA con el agente, la superficie, la intención del usuario y el resultado del comerciante. Es más difícil que el seguimiento de referencias clásico porque la decisión del usuario puede formarse dentro de un sistema de inteligencia artificial antes de que exista una visita normal al sitio web.
 

@@ -1,9 +1,11 @@
 ---
 title: "Przewodnik e-commerce po zakupach agentowych i optymalizacji"
+metaTitle: "Przewodnik e-commerce po zakupach agentowych i optymalizacji"
 date: 2026-03-22
 weight: 233
 category: "Industry"
 description: "Jak sklepy internetowe muszą przebudować dane produktowe, systemy magazynowe, przepływy checkoutu i polityki, aby sprzedawać bezpośrednio autonomicznym agentom AI."
+metaDescription: "Jak sklepy internetowe muszą przebudować dane produktowe, systemy magazynowe, przepływy checkoutu i polityki, aby sprzedawać bezpośrednio autonomicznym"
 summary: "Agenci AI będą robić zakupy w imieniu użytkowników. Sklepy internetowe udostępniające czyste dane produktowe, stany magazynowe w czasie rzeczywistym, headless checkout i czytelne maszynowo polityki przejmą tę sprzedaż."
 keywords:
   - zakupy agentowe

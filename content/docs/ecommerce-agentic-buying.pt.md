@@ -1,9 +1,11 @@
 ---
-title: "O guia de comércio eletrônico para otimização e compras."
+title: "O guia de comércio eletrônico para otimização e compras"
+metaTitle: "O guia de comércio eletrônico para otimização e compras"
 date: 2026-03-22
 weight: 21
 category: "Industry"
 description: "Como as lojas online devem reestruturar dados de produtos, sistemas de estoque, fluxos de pagamento e políticas para vender diretamente."
+metaDescription: "Como as lojas online devem reestruturar dados de produtos, sistemas de estoque, fluxos de pagamento e políticas para vender diretamente."
 summary: "Os agentes de IA comprarão em nome dos usuários. Lojas online que expõem dados limpos de produtos, estoque em tempo real, checkout sem cabeça e políticas legíveis por máquina capturarão essas vendas."
 keywords:
   - "agente de compras"
@@ -13,7 +15,7 @@ keywords:
   - "API de inventário"
   - "comércio legível por máquina"
 ---
-# O guia de comércio eletrônico para compra e otimização de agentes
+# O guia de comércio eletrônico para otimização e compras
 
 Um cliente diz ao seu assistente de IA: “Compre-me uma camisa de algodão azul por menos de 40 euros com devolução gratuita”. O agente examina cinquenta lojas em segundos. Consulte os dados do produto, verifique o estoque, leia as políticas de devolução, compare preços e finalize a compra. Todo o processo leva menos tempo do que um ser humano precisa para abrir um navegador.
 

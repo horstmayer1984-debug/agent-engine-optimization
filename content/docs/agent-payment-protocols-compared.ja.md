@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 118
 category: "Architecture"
 description: "AI エージェント支払いにおける x402、ACP、MPP、AP2、Visa TAP、Mastercard Agent Pay、UCP、Nevermined の実際的な比較。"
+metaDescription: "AI エージェント支払いにおける x402、ACP、MPP、AP2、Visa TAP、Mastercard Agent Pay、UCP、Nevermined の実際的な比較。"
 summary: "2026 年のエージェント支払いプロトコルの比較ガイド。決済、支払い、承認、カード、セッション、エージェント インフラストラクチャをカバーします。"
 keywords:
   - "エージェント支払いプロトコル"
@@ -13,7 +14,7 @@ keywords:
   - "AI エージェントの支払い"
   - "エージェント取引プロトコル"
 ---
-# 比較したエージェント支払いプロトコル: x402、ACP、MPP、AP2、TAP、エージェント支払い
+# エージェント支払いプロトコルの比較: x402、ACP、MPP、AP2。
 
 エージェントの支払いプロトコルは、2026 年に決済、取引オーケストレーション、信頼の 3 つのレイヤーに分割されます。 x402 は、軽い HTTP 決済やステーブルコイン決済ではより強力です。 ACP と UCP はショッピング ジャーニーをカバーします。 MPP は自動継続支払いを目指しています。 AP2、Visa TAP、Mastercard Agent Pay は、カード ネットワークにおける認証、アイデンティティ、信頼に重点を置いています。
 

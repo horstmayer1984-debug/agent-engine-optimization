@@ -1,9 +1,11 @@
 ---
-title: "So verwalten Sie mehrere KI-Agenten, ohne die Kontrolle zu verlieren."
+title: "So verwalten Sie mehrere KI-Agenten, ohne die Kontrolle zu verlieren"
+metaTitle: "So verwalten Sie mehrere KI-Agenten, ohne die Kontrolle zu"
 date: 2026-04-12
 weight: 53
 category: "Guide"
 description: "Ein praktischer Rahmen für die parallele Verwaltung von 5 bis 20 KI-Agenten. Behandelt die Definition von Rollen, Dashboards, Skalierungs-Roadmaps und Grenzwerten."
+metaDescription: "Ein praktischer Rahmen für die parallele Verwaltung von 5 bis 20 KI-Agenten. Behandelt die Definition von Rollen, Dashboards, Skalierungs-Roadmaps und"
 summary: "Der parallele Betrieb mehrerer Agenten erfordert klare Rollendefinitionen, zentralisierte Überwachung und strenge Betriebsgrenzen. Dieser Leitfaden behandelt das Management-Framework, das alles produktiv hält."
 keywords:
   - "Verwalten Sie mehrere KI-Agenten"

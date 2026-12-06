@@ -1,9 +1,11 @@
 ---
-title: "x402 na base: a camada de pagamento que todo site AEO precisa."
+title: "x402 na base: a camada de pagamento que todo site AEO precisa"
+metaTitle: "x402 na base: a camada de pagamento que todo site AEO precisa"
 date: 2026-04-12
 weight: 72
 category: "Architecture"
 description: "Base lida com 75% do volume x402 com finalidade inferior a um segundo e taxas quase zero. Por que é a cadeia padrão para micropagamentos."
+metaDescription: "Base lida com 75% do volume x402 com finalidade inferior a um segundo e taxas quase zero. Por que é a cadeia padrão para micropagamentos."
 summary: "Base é a cadeia dominante para pagamentos de agentes x402. A finalidade inferior a um segundo da Coinbase, as taxas inferiores a US$ 0,001 e a infraestrutura integrada tornam-na a escolha padrão para micropagamentos AEO."
 keywords:
   - "base x402"

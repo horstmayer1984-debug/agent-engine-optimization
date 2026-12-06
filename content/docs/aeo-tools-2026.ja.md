@@ -5,6 +5,7 @@ date: 2026-12-05
 weight: 266
 category: "Guide"
 description: "Agent Engine Optimization（AEO）で実際に役立つツール、根拠のある施策、GitHub Pages上のHugoサイト向け実践手順を解説（2026年12月時点）。"
+metaDescription: "Agent Engine Optimization（AEO）で実際に役立つツール、根拠のある施策、GitHub Pages上のHugoサイト向け実践手順を解説（2026年12月時点）。"
 summary: "Agent Engine Optimization（AEO）で実際に役立つツール、根拠のある施策、GitHub Pages上のHugoサイト向け実践手順を解説（2026年12月時点）。"
 keywords:
   - "AEOツール 2026"

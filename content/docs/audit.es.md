@@ -2,6 +2,7 @@
 title: "Auditoría de preparación AEO"
 metaTitle: "Auditoría de preparación AEO: evaluación de sitios web y API"
 description: "Audite su sitio web, API, datos estructurados, llms.txt y la preparación de la capa de ejecución para agentes de IA, motores de respuesta y comercio."
+metaDescription: "Audite su sitio web, API, datos estructurados, llms.txt y la preparación de la capa de ejecución para agentes de IA, motores de respuesta y comercio."
 summary: "Un marco práctico de auditoría AEO que cubre la capacidad de descubrimiento de la IA, el contenido estructurado, la preparación del protocolo, el determinismo de los datos y la capacidad de acción."
 keywords:
   - auditoría AEO
@@ -11,6 +12,9 @@ keywords:
 date: 2026-11-25
 weight: 10
 category: "Tool"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Una evaluación sistemática de su infraestructura digital en dos capas:
 

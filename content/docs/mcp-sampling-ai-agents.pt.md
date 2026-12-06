@@ -1,9 +1,11 @@
 ---
-title: "Amostragem MCP explicada: como os servidores solicitam."
+title: "Amostragem MCP explicada: como os servidores solicitam"
+metaTitle: "Amostragem MCP explicada: como os servidores solicitam"
 date: 2026-05-23
 weight: 133
 category: "Architecture"
 description: "A amostragem MCP permite que os servidores solicitem gerações de modelos por meio de um cliente. Descubra como funciona, onde ajuda e por que é importante."
+metaDescription: "A amostragem MCP permite que os servidores solicitem gerações de modelos por meio de um cliente. Descubra como funciona, onde ajuda e por que é importante."
 summary: "Uma explicação prática para amostragem MCP, cobrindo gerações de LLM solicitadas pelo servidor, controle de cliente, preferências de modelo, segurança e implicações de AEO."
 keywords:
   - "Amostragem MCP"
@@ -12,7 +14,7 @@ keywords:
   - "Arquitetura do agente de IA"
   - "Servidores MCP"
 ---
-# Amostragem MCP explicada: como os servidores solicitam a saída do modelo de IA
+# Amostragem MCP explicada: como os servidores solicitam
 
 A amostragem MCP permite que um servidor MCP solicite ao cliente a geração de resultados de modelo durante um fluxo de trabalho. O servidor não precisa de sua própria chave de API de modelo. O cliente mantém controle sobre o acesso ao modelo, permissões, revisão e entrega final. Isso torna a amostragem útil para fluxos de trabalho de agente, mas arriscada se os prompts e resultados gerados não forem exibidos claramente ao usuário.
 

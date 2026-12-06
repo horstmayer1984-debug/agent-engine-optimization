@@ -1,9 +1,11 @@
 ---
-title: "llms.txt vs. robots.txt: der praktische Unterschied für AEO."
+title: "llms.txt vs. robots.txt: der praktische Unterschied für AEO"
+metaTitle: "llms.txt vs. robots.txt: der praktische Unterschied für AEO"
 date: 2026-05-17
 weight: 130
 category: "Guide"
 description: "Vergleichen Sie llms.txt und robots.txt, was die einzelnen Dateien bewirken, wie sie sich unterscheiden und wie Websitebesitzer beide verwenden sollten, ohne sie zu verwechseln."
+metaDescription: "Vergleichen Sie llms.txt und robots.txt, was die einzelnen Dateien bewirken, wie sie sich unterscheiden und wie Websitebesitzer beide verwenden sollten, ohne"
 summary: "Ein praktischer Vergleich von llms.txt und robots.txt für AEO, der Crawling-Kontrolle, Inhaltsanleitung, Standardstatus und Implementierung abdeckt."
 keywords:
   - "llms.txt vs. robots.txt"
@@ -12,7 +14,7 @@ keywords:
   - "KI-lesbare Websites"
   - "AEO-Dateien"
 ---
-#llms.txt vs. robots.txt: der praktische Unterschied für AEO
+# llms.txt vs. robots.txt: der praktische Unterschied für AEO
 
 „robots.txt“ steuert den Crawl-Zugriff. „llms.txt“ bietet eine kuratierte, maschinenlesbare Karte wichtiger Inhalte. Sie ersetzen einander nicht. Man sagt den Trackern, was sie bergen können; Die andere hilft Agenten oder LLM-Tools zu verstehen, was die Website zunächst als maßgeblich und lesenswert erachtet.
 

@@ -1,5 +1,6 @@
 ---
-title: "Las mejores agencias y empresas AEO para el comercio electrónico."
+title: "Las mejores agencias y empresas AEO para el comercio electrónico"
+metaTitle: "Las mejores agencias y empresas AEO para el comercio electrónico"
 date: 2026-04-19
 weight: 110
 category: "Guide"

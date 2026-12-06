@@ -1,9 +1,11 @@
 ---
 title: "AEO dla towarzystw ubezpieczeniowych: gotowość na agentów AI"
+metaTitle: "AEO dla towarzystw ubezpieczeniowych: gotowość na agentów AI"
 date: 2026-04-14
 weight: 93
 category: "Industry"
 description: "Jak towarzystwa ubezpieczeniowe mogą optymalizować interfejsy API oceny ryzyka (underwriting), dane polisowe, procesy szkodowe oraz sygnały zaufania dla autonomicznych agentów AI."
+metaDescription: "Jak towarzystwa ubezpieczeniowe mogą optymalizować interfejsy API oceny ryzyka (underwriting), dane polisowe, procesy szkodowe oraz sygnały zaufania dla"
 summary: "Towarzystwa ubezpieczeniowe wdrażające AEO odnotowują 2–3 razy wyższe konwersje polis inicjowane przez agentów. Ubezpieczyciele bez ustrukturyzowanej dokumentacji są po cichu wykluczani z procesów rekomendacji agentów."
 keywords:
   - AEO ubezpieczenia

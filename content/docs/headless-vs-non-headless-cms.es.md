@@ -1,9 +1,11 @@
 ---
 title: "CMS sin cabeza o sin cabeza: ¿cuál debería elegir?"
+metaTitle: "CMS sin cabeza o sin cabeza: ¿cuál debería elegir?"
 date: 2026-05-23
 weight: 144
 category: "Guide"
 description: "Compare opciones de CMS sin cabeza y sin cabeza para SEO, edición, rendimiento, optimización de IA, costos y mantenimiento a largo plazo."
+metaDescription: "Compare opciones de CMS sin cabeza y sin cabeza para SEO, edición, rendimiento, optimización de IA, costos y mantenimiento a largo plazo."
 summary: "Una guía práctica para tomar decisiones sobre CMS sin cabeza o sin cabeza, que explica cuándo es mejor un CMS acoplado y cuándo vale la pena una arquitectura desacoplada."
 keywords:
   - CMS sin cabeza o sin cabeza

@@ -1,10 +1,11 @@
 ---
-title: "Agentenportfolios und Ausgabensteuerung: Wie KI-Agenten."
-metaTitle: "Agentenportfolios und Ausgabensteuerung."
+title: "Agentenportfolios und Ausgabensteuerung: Wie KI-Agenten"
+metaTitle: "Agentenportfolios und Ausgabensteuerung"
 date: 2026-05-25
 weight: 153
 category: "Architecture"
 description: "Erfahren Sie, wie Agent-Wallets, Ausgabenlimits, Tokenisierung, Prüfprotokolle und Richtlinienkontrollen Zahlungen ermöglichen."
+metaDescription: "Erfahren Sie, wie Agent-Wallets, Ausgabenlimits, Tokenisierung, Prüfprotokolle und Richtlinienkontrollen Zahlungen ermöglichen."
 summary: "Ein praktischer Leitfaden für Agenten-Wallets und Kostenmanagement, einschließlich Fireblocks, AP2, Mastercard Agent Pay, delegierte Autorität, Stablecoins und Prüfungskontrollen."
 keywords:
   - "Agentenportfolios"
@@ -13,7 +14,7 @@ keywords:
   - "delegierte Geldbörsen"
   - "Zahlungskontrollen für Agenten"
 ---
-# Agentenportfolios und Ausgabensteuerung
+# Agentenportfolios und Ausgabensteuerung: Wie KI-Agenten
 
 Mit Agent Wallets können KI-Agenten innerhalb der von einem Benutzer oder einer Organisation festgelegten Regeln bezahlen. Die Ausgabenverwaltung ist die Kontrollebene: Budgets, Handelslimits, Token-Umfänge, Prüfprotokolle, Compliance-Prüfungen und Widerruf. Ohne diese Kontrollen sind Agentenzahlungen für den routinemäßigen Handel zu riskant.
 

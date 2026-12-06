@@ -1,10 +1,11 @@
 ---
-title: "Agente AI nos esportes: como plataformas verticais."
-metaTitle: "Agente AI em Esportes: Guia da Plataforma."
+title: "IA agêntica no desporto: como as plataformas verticais transformam operações, adeptos e desempenho"
+metaTitle: "IA agêntica no desporto"
 date: 2026-03-22
 weight: 44
 category: "Industry"
 description: "As organizações esportivas usam IA de agente para preços dinâmicos, envolvimento de fãs, observação e operações. Como as plataformas."
+metaDescription: "As organizações esportivas usam IA de agente para preços dinâmicos, envolvimento de fãs, observação e operações. Como as plataformas."
 summary: "A IA do agente nos esportes vai além dos painéis analíticos. As plataformas verticais incorporam agentes autônomos em fluxos de trabalho de precificação, marketing, exploração e operações para tomada de decisões em tempo real."
 keywords:
   - "Agentes esportivos de IA"

@@ -1,9 +1,11 @@
 ---
 title: "MCP vs. A2A: Welches Agentenprotokoll benötigen Sie?"
+metaTitle: "MCP vs. A2A: Welches Agentenprotokoll benötigen Sie?"
 date: 2026-05-17
 weight: 131
 category: "Architecture"
 description: "Vergleichen Sie MCP und A2A, wie sie sich unterscheiden, wann die einzelnen Protokolle verwendet werden sollten und warum agentenbereite Systeme oft so viel Zugriff benötigen."
+metaDescription: "Vergleichen Sie MCP und A2A, wie sie sich unterscheiden, wann die einzelnen Protokolle verwendet werden sollten und warum agentenbereite Systeme oft so viel"
 summary: "Ein praktischer Vergleich zwischen MCP und A2A für Entwickler, der Tools, Aufgabenteilung, Erkennung, Transport und Multiagentenarchitektur abdeckt."
 keywords:
   - "MCP vs. A2A"
@@ -12,7 +14,7 @@ keywords:
   - "A2A-Protokoll"
   - "MCP-Protokoll"
 ---
-#MCP vs. A2A: Welches Agentenprotokoll benötigen Sie?
+# MCP vs. A2A: Welches Agentenprotokoll benötigen Sie?
 
 MCP und A2A lösen unterschiedliche Probleme. MCP verbindet einen KI-Agenten mit Tools, Daten und Ressourcen. A2A verbindet einen Agenten mit einem anderen, sodass diese Aufgaben und Ergebnisse austauschen können. Wenn Ihr System nur Zugriff auf Tools benötigt, kann MCP ausreichend sein. Wenn mehrere Agenten die Arbeit zwischen Anbietern oder Diensten koordinieren müssen, wird auch A2A relevant.
 

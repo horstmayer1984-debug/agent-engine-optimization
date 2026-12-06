@@ -1,6 +1,6 @@
 ---
-title: "La economía de los agentes en cifras: 480.000 agentes activos."
-metaTitle: "Descubrimiento de la economía de los agentes: cómo AEO ayuda."
+title: "La economía de los agentes en cifras: 480.000 agentes activos y el problema de descubrimiento"
+metaTitle: "Economía de los agentes: 480.000 agentes"
 date: 2026-04-19
 weight: 115
 category: "Analysis"

@@ -1,9 +1,11 @@
 ---
 title: "Kiedy użyć Headless CMS: lista kontrolna SEO i biznesowa"
+metaTitle: "Kiedy użyć Headless CMS: lista kontrolna SEO i biznesowa"
 date: 2026-05-23
 weight: 148
 category: "Guide"
 description: "Dowiedz się, kiedy używać headless CMS, kiedy go unikać oraz jak SEO, optymalizacja AI, redaktorzy, programiści, koszty i potrzeby wielokanałowe powinny kierować decyzją."
+metaDescription: "Dowiedz się, kiedy używać headless CMS, kiedy go unikać oraz jak SEO, optymalizacja AI, redaktorzy, programiści, koszty i potrzeby wielokanałowe powinny"
 summary: "Przewodnik decyzyjny, kiedy użyć headless CMS, z kryteriami SEO, AEO, przepływu pracy redakcyjnej, zasobów programistycznych, wydajności i utrzymania."
 keywords:
   - kiedy użyć headless CMS
@@ -13,7 +15,7 @@ keywords:
   - headless vs tradycyjny CMS
 ---
 
-# Kiedy użyć Headless CMS
+# Kiedy użyć Headless CMS: lista kontrolna SEO i biznesowa
 
 Użyj headless CMS, gdy ustrukturyzowana treść, publikowanie wielokanałowe, niestandardowa kontrola frontendu lub dostarczanie treści czytelnych dla AI tworzą wyraźną wartość biznesową. Unikaj go, gdy prosta strona, standardowy przepływ edycji i niskie koszty utrzymania są ważniejsze niż elastyczność architektoniczna.
 

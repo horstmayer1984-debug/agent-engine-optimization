@@ -2,6 +2,7 @@
 title: "AEO 就绪度审计"
 metaTitle: "AEO 就绪度审计：网站、API 与执行层评估"
 description: "审计您的网站、API、结构化数据、llms.txt 以及面向 AI 智能体、回答引擎和智能体商业的执行层就绪度。"
+metaDescription: "审计您的网站、API、结构化数据、llms.txt 以及面向 AI 智能体、回答引擎和智能体商业的执行层就绪度。"
 summary: "一套实用的 AEO 审计框架，涵盖 AI 可发现性、结构化内容、协议就绪度、数据确定性以及行动能力。"
 keywords:
   - AEO 审计
@@ -11,6 +12,9 @@ keywords:
 date: 2026-11-25
 weight: 10
 category: "Tool"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 
 跨两个层级对您的数字基础设施进行系统性评估：

@@ -1,9 +1,11 @@
 ---
 title: "Search Console 中的 Google AI Mode：SEO 团队可以衡量什么"
+metaTitle: "Search Console 中的 Google AI Mode：SEO 团队可以衡量什么"
 date: 2026-12-03
 weight: 233
 category: "Guide"
 description: "了解 2026 年 12 月更新后 Google AI Mode 和 AI Overviews 在 Search Console 中的呈现方式：点击次数、CTR、查询组、展示份额及平台媒体资源。"
+metaDescription: "了解 2026 年 12 月更新后 Google AI Mode 和 AI Overviews 在 Search Console 中的呈现方式：点击次数、CTR、查询组、展示份额及平台媒体资源。"
 summary: "关于 Google AI Mode 与 AI Overviews 在 Search Console 中报告功能的更新指南：涵盖点击次数、CTR、5 档展示份额查询组、平台媒体资源与媒体资源组。"
 keywords:
   - Google AI Mode Search Console

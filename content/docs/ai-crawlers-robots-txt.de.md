@@ -1,5 +1,5 @@
 ---
-title: "KI-Crawler und robots.txt: Was zulassen, blockieren."
+title: "KI-Crawler und robots.txt: Was zulassen, blockieren"
 metaTitle: "KI-Crawler und robots.txt: zulassen, blockieren, überwachen"
 date: 2026-05-17
 weight: 129
@@ -14,7 +14,7 @@ keywords:
   - "ChatGPT-Such-Tracker"
   - "txt Roboter KI-Roboter"
 ---
-#KI-Crawler und robots.txt: was erlaubt, blockiert und überwacht werden soll
+# KI-Crawler und robots.txt: Was zulassen, blockieren
 
 „robots.txt“ ist im Zeitalter der KI immer noch wichtig, da es der erste Ort ist, an dem viele automatisierte Crawler nach Berechtigungsregeln suchen. Wenn Sie möchten, dass Inhalte in der ChatGPT-Suche auffindbar sind, muss „OAI-SearchBot“ laut OpenAI berechtigt sein, die Website zu crawlen. Wenn Sie den Zugriff einschränken möchten, kann „robots.txt“ diese Wahl zum Ausdruck bringen, aber Probleme mit der Zuordnung, der Zahlung oder der Inhaltsqualität können nicht allein gelöst werden.
 

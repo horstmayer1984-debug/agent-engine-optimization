@@ -2,6 +2,7 @@
 title: "llms.txt向けオープンソースツールランキングと徹底比較"
 metaTitle: "オープンソースllms.txtツールランキング（2026年）"
 description: "llms.txtの生成・監査・カタログ化を担うオープンソースツールの厳選ランキング。AEO適合性、開発頻度、スター数で評価。"
+metaDescription: "llms.txtの生成・監査・カタログ化を担うオープンソースツールの厳選ランキング。AEO適合性、開発頻度、スター数で評価。"
 summary: "llms.txt向け主要ツールの比較：claude-seo、OpenGSO、公式仕様、VitePress/Starlight用プラグイン、llms-txt-hub。"
 keywords:
   - "llms.txt"

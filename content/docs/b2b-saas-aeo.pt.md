@@ -1,10 +1,11 @@
 ---
-title: "Otimizando plataformas SaaS B2B para descoberta."
-metaTitle: "B2B SaaS AEO para descoberta de agentes de IA."
+title: "Otimizando plataformas SaaS B2B para descoberta"
+metaTitle: "B2B SaaS AEO para descoberta de agentes de IA"
 date: 2026-03-22
 weight: 22
 category: "Industry"
 description: "Como as empresas de SaaS B2B podem estruturar preços, recursos, dados de atendimento e fluxos de reserva para avaliação pelos agentes de IA."
+metaDescription: "Como as empresas de SaaS B2B podem estruturar preços, recursos, dados de atendimento e fluxos de reserva para avaliação pelos agentes de IA."
 summary: "Os agentes de IA avaliarão o software antes que os humanos vejam uma demonstração. As empresas de SaaS que expõem dados de recursos estruturados, preços transparentes e fluxos de reservas acessíveis por máquina vencem a lista restrita."
 keywords:
   - "AEO SaaS B2B"
@@ -14,7 +15,7 @@ keywords:
   - "Descoberta de agente SaaS"
   - "otimização de matriz de recursos"
 ---
-# Otimização de plataformas SaaS B2B para descoberta e seleção de agentes de IA
+# Otimizando plataformas SaaS B2B para descoberta
 
 Comprar software é lento. Um avaliador humano lê páginas de marketing, assiste a vídeos de demonstração, baixa PDFs de comparação, atende ligações de vendas e negocia preços. Esse processo leva semanas, às vezes meses.
 

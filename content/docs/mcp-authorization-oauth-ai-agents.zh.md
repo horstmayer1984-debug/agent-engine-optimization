@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 114
 category: "Architecture"
 description: "MCP 授权定义了 AI 智能体如何通过 HTTP 访问受限工具。了解 OAuth、受保护资源元数据以及对 AEO 的影响。"
+metaDescription: "MCP 授权定义了 AI 智能体如何通过 HTTP 访问受限工具。了解 OAuth、受保护资源元数据以及对 AEO 的影响。"
 summary: "面向 AI 智能体的 MCP 授权实用指南，涵盖 OAuth 流程、受保护资源元数据、客户端注册、权限范围（scopes）以及 AEO 就绪度。"
 keywords:
   - MCP 授权

@@ -16,7 +16,7 @@ keywords:
   - Search Console AEO
 ---
 
-# Atrybucja odesłań AI dla AEO SEO
+# Atrybucja odesłań AI dla AEO SEO: Pomiar wyszukiwania, odpowiedzi i agentów
 
 Atrybucja odesłań AI dla AEO SEO łączy trzy sygnały: wyświetlenia w wyszukiwarce, odkrywanie wspomagane przez AI oraz akcje inicjowane przez agentów. Search Console pokazuje popyt na zapytania i wydajność stron. Analityka może pokazywać odesłania AI. Logi warstwy wykonania pokazują, czy agenci faktycznie ukończyli zadania.
 

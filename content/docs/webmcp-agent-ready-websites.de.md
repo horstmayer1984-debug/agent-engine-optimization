@@ -1,6 +1,6 @@
 ---
-title: "WebMCP für agentenbereite Websites."
-metaTitle: "WebMCP für agentenbereite Websites: Leitfaden."
+title: "WebMCP für agentenbereite Websites"
+metaTitle: "WebMCP für agentenbereite Websites: Leitfaden"
 date: 2026-05-17
 lastmod: 2026-11-28
 weight: 109

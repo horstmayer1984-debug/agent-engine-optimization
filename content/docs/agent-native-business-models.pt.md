@@ -1,10 +1,11 @@
 ---
-title: "Modelos de negócios de agentes nativos: como funciona a economia."
-metaTitle: "Modelos de negócios dos agentes nativos para a economia."
+title: "Modelos de negócio nativos para agentes: quando a economia máquina a máquina substitui o clique"
+metaTitle: "Modelos de negócio nativos para agentes"
 date: 2026-03-22
 weight: 40
 category: "Analysis"
 description: "Explore modelos de negócios de agentes nativos, desde infraestrutura de protocolo e mercados de ferramentas até serviços baseados em agentes."
+metaDescription: "Explore modelos de negócios de agentes nativos, desde infraestrutura de protocolo e mercados de ferramentas até serviços baseados em agentes."
 summary: "A economia da Internet está a ser reestruturada em torno das interações entre máquinas. Os modelos de agentes nativos vendem resultados e tarefas, não assentos ou painéis. Cinco modelos já estão sendo formados."
 keywords:
   - "modelos de negócios de agentes nativos"

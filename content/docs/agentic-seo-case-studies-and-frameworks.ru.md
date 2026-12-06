@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 199
 category: "Analysis"
 description: "Как Agentic SEO работает на практике: разбор кейса NVIDIA от The Prompting Company, операционного фреймворка Эдди Османи и споров об атрибуции."
+metaDescription: "Как Agentic SEO работает на практике: разбор кейса NVIDIA от The Prompting Company, операционного фреймворка Эдди Османи и споров об атрибуции."
 summary: "Анализ реального применения Agent Engine Optimization (AEO) в конце 2026 года: вирусный кейс NVIDIA, операционный фреймворк Эдди Османи и проверка реальностью в вопросах атрибуции."
 keywords:
   - Agentic SEO

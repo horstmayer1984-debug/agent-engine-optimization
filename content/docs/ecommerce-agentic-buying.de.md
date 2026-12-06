@@ -1,9 +1,11 @@
 ---
-title: "Der E-Commerce-Leitfaden zur Optimierung und zum Einkauf."
+title: "Der E-Commerce-Leitfaden zur Optimierung und zum Einkauf"
+metaTitle: "Der E-Commerce-Leitfaden zur Optimierung und zum Einkauf"
 date: 2026-03-22
 weight: 21
 category: "Industry"
 description: "Wie Online-Shops Produktdaten, Bestandssysteme, Zahlungsflüsse und Richtlinien neu strukturieren müssen, um direkt verkaufen zu können."
+metaDescription: "Wie Online-Shops Produktdaten, Bestandssysteme, Zahlungsflüsse und Richtlinien neu strukturieren müssen, um direkt verkaufen zu können."
 summary: "KI-Agenten kaufen im Namen der Benutzer ein. Online-Shops, die saubere Produktdaten, Echtzeit-Bestände, Headless Checkout und maschinenlesbare Richtlinien bereitstellen, werden diese Verkäufe erfassen."
 keywords:
   - "Einkäufer"
@@ -13,7 +15,7 @@ keywords:
   - "Inventar-API"
   - "maschinenlesbarer Handel"
 ---
-# Der E-Commerce-Leitfaden zum Kauf und zur Optimierung von Agenten
+# Der E-Commerce-Leitfaden zur Optimierung und zum Einkauf
 
 Ein Kunde sagt zu seinem KI-Assistenten: „Kauf mir ein blaues Baumwollshirt für weniger als 40 Euro mit kostenloser Rücksendung.“ Der Agent scannt in Sekundenschnelle fünfzig Geschäfte. Überprüfen Sie Produktdaten, überprüfen Sie den Lagerbestand, lesen Sie die Rückgabebedingungen, vergleichen Sie Preise und schließen Sie den Kauf ab. Der gesamte Vorgang nimmt weniger Zeit in Anspruch, als ein Mensch zum Öffnen eines Browsers benötigt.
 

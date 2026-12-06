@@ -1,5 +1,5 @@
 ---
-title: "Controle de rastreamento AI da Cloudflare para AEO."
+title: "Controle de rastreamento AI da Cloudflare para AEO"
 metaTitle: "Cloudflare AI Crawl Control: guia para publishers"
 date: 2026-05-17
 weight: 113
@@ -14,7 +14,7 @@ keywords:
   - "Política de sinalização de conteúdo"
   - "Acesso ao rastreador AEO"
 ---
-# Controle de rastreamento Cloudflare AI para AEO
+# Controle de rastreamento AI da Cloudflare para AEO
 
 O controle de rastreamento de IA da Cloudflare é importante para o AEO porque o acesso ao rastreador é agora uma escolha estratégica, não apenas uma configuração de segurança. Se os serviços de IA não conseguirem acessar seu conteúdo, eles não poderão citá-lo. Se cada bot conseguir alcançar tudo, você poderá perder o controle sobre o treinamento, a reutilização, a largura de banda e a monetização.
 

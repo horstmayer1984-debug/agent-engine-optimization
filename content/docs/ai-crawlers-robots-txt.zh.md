@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 129
 category: "Guide"
 description: "了解 robots.txt 如何影响 AI 爬虫、为何 OAI-SearchBot 对 ChatGPT Search 至关重要，以及出版商如何选择实用的抓取策略。"
+metaDescription: "了解 robots.txt 如何影响 AI 爬虫、为何 OAI-SearchBot 对 ChatGPT Search 至关重要，以及出版商如何选择实用的抓取策略。"
 summary: "AI 爬虫与 robots.txt 实用指南，涵盖抓取访问、OAI-SearchBot、搜索可见性、CDN 检查及出版商的权衡取舍。"
 keywords:
   - AI 爬虫 robots.txt

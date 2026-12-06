@@ -1,9 +1,11 @@
 ---
-title: "Protocolo de Comércio Universal (UCP): um guia prático."
+title: "Protocolo de Comércio Universal (UCP): um guia prático"
+metaTitle: "Protocolo de Comércio Universal (UCP): um guia prático"
 date: 2026-05-17
 weight: 132
 category: "Architecture"
 description: "Aprenda o que é o Protocolo de Negociação Universal, como o UCP lida com os fluxos de trabalho de negociação dos agentes e o que os comerciantes devem se preparar antes do seu."
+metaDescription: "Aprenda o que é o Protocolo de Negociação Universal, como o UCP lida com os fluxos de trabalho de negociação dos agentes e o que os comerciantes devem se"
 summary: "Um guia prático sobre UCP para comerciantes e desenvolvedores, abrangendo negociação de capacidade, pagamento, conformidade, flexibilidade de transporte e implicações de AEO."
 keywords:
   - "Protocolo de Negociação Universal"

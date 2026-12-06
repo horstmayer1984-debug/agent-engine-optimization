@@ -1,9 +1,11 @@
 ---
 title: "MCP Resources vs Tools vs Prompts: The Practical Difference"
+metaTitle: "MCP Resources vs Tools vs Prompts: The Practical Difference"
 date: 2026-05-23
 weight: 135
 category: "Guide"
 description: "Compare MCP resources, tools, and prompts. Learn what each feature does, when to use it, and how to design clearer agent integrations."
+metaDescription: "Compare MCP resources, tools, and prompts. Learn what each feature does, when to use it, and how to design clearer agent integrations."
 summary: "A practical comparison of MCP resources, tools, and prompts for developers building agent-readable systems and Model Context Protocol integrations."
 keywords:
   - MCP resources

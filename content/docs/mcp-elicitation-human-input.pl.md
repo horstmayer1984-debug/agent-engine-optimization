@@ -1,5 +1,6 @@
 ---
 title: "MCP Elicitation: dane od człowieka dla bezpieczniejszych przepływów pracy agentów"
+metaTitle: "MCP Elicitation: dane od człowieka dla bezpieczniejszych"
 date: 2026-05-23
 lastmod: 2026-11-28
 weight: 134

@@ -1,10 +1,11 @@
 ---
-title: "Comércio de agentes: criando uma camada de execução cruzada."
-metaTitle: "Guia de camadas de execução comercial do agente."
+title: "Comércio de agentes: criando uma camada de execução cruzada"
+metaTitle: "Guia de camadas de execução comercial do agente"
 date: 2026-03-22
 weight: 20
 category: "Analysis"
 description: "Por que os dados estruturados do produto por si só não preparam um agente de loja. Como criar pagamentos determinísticos, bloqueios de estoque."
+metaDescription: "Por que os dados estruturados do produto por si só não preparam um agente de loja. Como criar pagamentos determinísticos, bloqueios de estoque."
 summary: "O comércio de agentes não é a descoberta de produtos com melhores metadados. É uma execução com estado. Este artigo explica como deve ser a camada de execução para a compra de agentes de IA."
 keywords:
   - "camada de execução de negociação de agente"

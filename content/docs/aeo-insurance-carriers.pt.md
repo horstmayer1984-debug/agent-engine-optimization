@@ -1,9 +1,11 @@
 ---
-title: "AEO para Companhias de Seguros: Preparação de Agente AI."
+title: "AEO para Companhias de Seguros: Preparação de Agente AI"
+metaTitle: "AEO para Companhias de Seguros: Preparação de Agente AI"
 date: 2026-04-14
 weight: 93
 category: "Industry"
 description: "Como as seguradoras podem otimizar APIs de subscrição, dados de apólices, fluxos de trabalho de sinistros e sinais de confiança."
+metaDescription: "Como as seguradoras podem otimizar APIs de subscrição, dados de apólices, fluxos de trabalho de sinistros e sinais de confiança."
 summary: "As seguradoras que implementam o AEO observam 2 a 3 vezes mais conversões de apólices iniciadas pelos agentes. Operadoras sem documentação estruturada são silenciosamente excluídas dos fluxos de indicação de agentes."
 keywords:
   - "Seguro AEO"

@@ -1,10 +1,11 @@
 ---
-title: "O modelo de maturidade de otimização de IA: SEO."
-metaTitle: "Modelo de maturidade de otimização de IA."
+title: "O modelo de maturidade de otimização de IA: SEO"
+metaTitle: "Modelo de maturidade de otimização de IA"
 date: 2026-04-29
 weight: 129
 category: "Framework"
 description: "Sete níveis, do rastreável ao verificável. Use este modelo de maturidade para avaliar o progresso do seu site."
+metaDescription: "Sete níveis, do rastreável ao verificável. Use este modelo de maturidade para avaliar o progresso do seu site."
 summary: "A otimização de IA é uma progressão, não uma tática única para todos. Sete níveis, do rastreável ao verificável, mostram onde está o seu site e o que construir em seguida."
 keywords:
   - "Modelo de maturidade de otimização de IA"

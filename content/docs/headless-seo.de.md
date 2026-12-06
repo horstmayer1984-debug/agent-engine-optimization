@@ -1,9 +1,11 @@
 ---
-title: "Headless SEO: So optimieren Sie entkoppelte Websites."
+title: "Headless SEO: So optimieren Sie entkoppelte Websites"
+metaTitle: "Headless SEO: So optimieren Sie entkoppelte Websites"
 date: 2026-05-23
 weight: 141
 category: "Guide"
 description: "Headless SEO erklärt, wie man CMS-, Commerce- und entkoppelte Webanwendungsarchitekturen im Hinblick auf Rückverfolgbarkeit, Metadaten und Leistung optimiert."
+metaDescription: "Headless SEO erklärt, wie man CMS-, Commerce- und entkoppelte Webanwendungsarchitekturen im Hinblick auf Rückverfolgbarkeit, Metadaten und Leistung optimiert."
 summary: "Ein praktischer Leitfaden für Headless SEO in CMS, Handel und Webanwendungen, mit Rendering-Optionen, Rückverfolgbarkeitsprüfungen, Metadatenregeln und AEO-Auswirkungen."
 keywords:
   - "Headless SEO"

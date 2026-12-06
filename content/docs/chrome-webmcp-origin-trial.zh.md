@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 174
 category: "Guide"
 description: "Chrome WebMCP 正在进入源试用（origin-trial）阶段。使用此就绪度检查清单检查表单、工具、权限、分析和智能体安全 UX。"
+metaDescription: "Chrome WebMCP 正在进入源试用（origin-trial）阶段。使用此就绪度检查清单检查表单、工具、权限、分析和智能体安全 UX。"
 summary: "面向团队的实用 Chrome WebMCP 源试用检查清单，帮助为基于浏览器的智能体和结构化工具暴露做好网站准备。"
 keywords:
   - Chrome WebMCP 源试用
@@ -14,7 +15,7 @@ keywords:
   - WebMCP 工具
 ---
 
-# Chrome WebMCP 源试用检查清单
+# Chrome WebMCP 源试用：网站就绪度检查清单
 
 Chrome 的 WebMCP 工作为网站提供了一种向基于浏览器的智能体暴露结构化工具的方式。实际的机遇并不在于作为流行词的“AI 浏览”，而在于让表单、设置、诊断、购物车和工作流足够易于理解，使智能体能够以更少脆弱的点击来执行操作。
 

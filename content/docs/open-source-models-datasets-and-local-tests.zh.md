@@ -2,6 +2,7 @@
 title: "面向 AEO 的模型、数据集与本地测试环境"
 metaTitle: "2026 年开源模型、数据集与本地 AEO 测试"
 description: "精选用于 AEO 测试的开源嵌入模型、重排序模型、本地 LLM（Qwen3、MLX、llama.cpp）以及学术基准数据集（GEO-bench、Mind2Web）指南。"
+metaDescription: "精选用于 AEO 测试的开源嵌入模型、重排序模型、本地 LLM（Qwen3、MLX、llama.cpp）以及学术基准数据集（GEO-bench、Mind2Web）指南。"
 summary: "搭建本地 AEO 测试台指南：多语言嵌入模型、神经重排序器、Apple Silicon 量化本地模型以及评估数据集。"
 keywords:
   - AEO 模型

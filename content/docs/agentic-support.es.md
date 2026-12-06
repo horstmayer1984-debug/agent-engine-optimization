@@ -1,6 +1,6 @@
 ---
-title: "Atención al cliente agente: de la recuperación de conocimientos."
-metaTitle: "Atención al cliente de Agentic: Guía de ejecución."
+title: "Atención al cliente agente: de la recuperación de conocimientos"
+metaTitle: "Atención al cliente de Agentic: Guía de ejecución"
 date: 2026-03-22
 weight: 22
 category: "Analysis"

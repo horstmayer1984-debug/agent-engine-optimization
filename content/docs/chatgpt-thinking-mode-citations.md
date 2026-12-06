@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 195
 category: "Analysis"
 description: "ChatGPT Thinking mode may cite different sources than lighter modes. Learn how SEO and AEO teams should test reasoning-mode visibility."
+metaDescription: "ChatGPT Thinking mode may cite different sources than lighter modes. Learn how SEO and AEO teams should test reasoning-mode visibility."
 summary: "A practical guide to reasoning-mode citation testing, based on July 2026 analysis of ChatGPT source overlap and citation behavior."
 keywords:
   - ChatGPT Thinking mode citations
@@ -14,7 +15,7 @@ keywords:
   - AEO citations
 ---
 
-# ChatGPT Thinking Mode Citations
+# ChatGPT Thinking Mode Citations: What SEO and AEO Teams Should Track
 
 ChatGPT Thinking mode can behave like a different discovery surface from lighter answer modes. A July 2026 Search Engine Land summary of Semrush and Kevin Indig analysis found low source overlap between minimal and high-reasoning responses. SEO and AEO teams should test reasoning-mode visibility separately.
 

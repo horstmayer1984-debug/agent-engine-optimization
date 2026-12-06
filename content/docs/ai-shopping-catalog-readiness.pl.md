@@ -1,9 +1,11 @@
 ---
 title: "Gotowość katalogu na zakupy AI: Dane produktowe dla agentów"
+metaTitle: "Gotowość katalogu na zakupy AI: Dane produktowe dla agentów"
 date: 2026-05-25
 weight: 155
 category: "Guide"
 description: "Dowiedz się, jak przygotować katalogi produktów dla agentów zakupowych AI za pomocą danych strukturalnych, feedów, wariantów, dostępności, polityk i sygnałów handlowych w czasie rzeczywistym."
+metaDescription: "Dowiedz się, jak przygotować katalogi produktów dla agentów zakupowych AI za pomocą danych strukturalnych, feedów, wariantów, dostępności, polityk i sygnałów"
 summary: "Przewodnik gotowości katalogu dla agentów zakupowych AI, obejmujący feedy produktowe, schemę, możliwości katalogowe UCP, warianty, ceny, stany magazynowe, polityki oraz AEO."
 keywords:
   - gotowość katalogu na zakupy AI

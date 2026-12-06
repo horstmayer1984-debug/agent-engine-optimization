@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 154
 category: "Guide"
 description: "Dowiedz się, dlaczego sprzedawcy potrzebują silników polityk dla agentów AI, jakie reguły zdefiniować i jak polityka agentów łączy się z koszykiem, płatnością, realizacją i AEO."
+metaDescription: "Dowiedz się, dlaczego sprzedawcy potrzebują silników polityk dla agentów AI, jakie reguły zdefiniować i jak polityka agentów łączy się z koszykiem"
 summary: "Praktyczny przewodnik po silnikach polityk sprzedawców dla handlu agentowego, obejmujący kwalifikowalność produktów, reguły ryzyka, limity wydatków, tożsamość i obsługę sporów."
 keywords:
   - silnik polityk agentów handlowych

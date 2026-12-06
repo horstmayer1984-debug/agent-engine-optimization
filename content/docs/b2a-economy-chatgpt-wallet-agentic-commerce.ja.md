@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 200
 category: "Analysis"
 description: "B2A（Business-to-Agent）経済の戦略的分析：OpenAIのChatGPT Wallet、GoogleのUCPチェックアウト、VisaおよびMastercardのエージェント決済基盤。"
+metaDescription: "B2A（Business-to-Agent）経済の戦略的分析：OpenAIのChatGPT Wallet、GoogleのUCPチェックアウト、VisaおよびMastercardのエージェント決済基盤。"
 summary: "2026年後半のB2A経済の台頭を読み解く詳細レポート：ChatGPT Wallet、Web Bot Auth、Google Universal Cart、エージェントトラフィックの実態。"
 keywords:
   - B2A経済

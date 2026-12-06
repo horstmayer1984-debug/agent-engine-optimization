@@ -1,5 +1,5 @@
 ---
-title: "Estrategia AEO para comercio electrónico, marcas DTC y empresas."
+title: "Estrategia AEO para comercio electrónico, marcas DTC y empresas"
 metaTitle: "Estrategia AEO para ecommerce, marcas DTC y empresas"
 date: 2026-04-19
 weight: 112

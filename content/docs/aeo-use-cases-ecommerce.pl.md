@@ -1,5 +1,6 @@
 ---
 title: "Przypadki użycia Agent Engine Optimization dla e-commerce w 2026 roku"
+metaTitle: "Przypadki użycia Agent Engine Optimization dla e-commerce w"
 date: 2026-03-19
 weight: 20
 category: "Guide"

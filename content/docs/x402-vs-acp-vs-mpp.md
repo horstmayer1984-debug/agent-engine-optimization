@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 119
 category: "Architecture"
 description: "Compare x402, ACP, and MPP for AI agent payments, including HTTP micropayments, agent checkout, sessions, streaming, fiat, and stablecoins."
+metaDescription: "Compare x402, ACP, and MPP for AI agent payments, including HTTP micropayments, agent checkout, sessions, streaming, fiat, and stablecoins."
 summary: "A practical guide to the differences between x402, ACP, and MPP for agentic commerce and machine payments."
 keywords:
   - x402 vs ACP vs MPP

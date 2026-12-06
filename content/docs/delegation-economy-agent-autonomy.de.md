@@ -1,10 +1,11 @@
 ---
-title: "Die Ökonomie der Delegation: fünf Ebenen der Autonomie."
-metaTitle: "Ökonomie der Delegation und Agentenautonomie."
+title: "Die Ökonomie der Delegation: fünf Ebenen der Autonomie"
+metaTitle: "Ökonomie der Delegation und Agentenautonomie"
 date: 2026-04-14
 weight: 91
 category: "Framework"
 description: "Entdecken Sie fünf Ebenen der Agentenautonomie im Handel, von der unterstützten Recherche bis zum richtliniengesteuerten delegierten Einkauf."
+metaDescription: "Entdecken Sie fünf Ebenen der Agentenautonomie im Handel, von der unterstützten Recherche bis zum richtliniengesteuerten delegierten Einkauf."
 summary: "Der Handel wandelt sich vom Suchen zum Delegieren. Fünf Ebenen der Agentenautonomie definieren, wie viel Kontrolle der Mensch behält, von der unterstützten Navigation bis zum völlig autonomen Einkaufen."
 keywords:
   - "Delegationsökonomie"

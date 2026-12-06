@@ -1,9 +1,11 @@
 ---
-title: "OWASP Agentic AI Top 10 e segurança AEO."
+title: "OWASP Agentic AI Top 10 e segurança AEO"
+metaTitle: "OWASP Agentic AI Top 10 e segurança AEO"
 date: 2026-05-17
 weight: 117
 category: "Guide"
 description: "OWASP Agentic AI Top 10 explica os riscos dos agentes autônomos. Descubra como as equipes AEO devem lidar com agência, ferramentas e memória."
+metaDescription: "OWASP Agentic AI Top 10 explica os riscos dos agentes autônomos. Descubra como as equipes AEO devem lidar com agência, ferramentas e memória."
 summary: "Um guia prático de segurança AEO baseado no OWASP Top 10 for Agentic Applications, com controles para ferramentas, memória, identidade, permissões e monitoramento."
 keywords:
   - "Os 10 principais agentes de IA da OWASP"
@@ -12,7 +14,7 @@ keywords:
   - "Riscos dos agentes de IA"
   - "governança de agente autônomo"
 ---
-#OWASP Agentic AI Top 10 e Segurança AEO
+# OWASP Agentic AI Top 10 e segurança AEO
 
 OWASP Agentic AI Top 10 é importante para o AEO porque os sites prontos para agentes expõem ações, ferramentas, APIs, memória e pagamentos. Estas capacidades só criam valor se forem controladas. Um site que permite que os agentes atuem sem autorização, limites, supervisão e caminhos de recuperação não está pronto para o agente. Está apenas exposto.
 

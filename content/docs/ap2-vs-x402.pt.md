@@ -1,5 +1,6 @@
 ---
-title: "AP2 vs x402: camada de autorização versus camada de liquidação."
+title: "AP2 vs x402: camada de autorização versus camada de liquidação"
+metaTitle: "AP2 vs x402: camada de autorização versus camada de liquidação"
 date: 2026-05-08
 lastmod: 2026-11-28
 weight: 120
@@ -13,7 +14,7 @@ keywords:
   - "protocolo de pagamento x402"
   - "Autorização do agente de IA"
 ---
-#AP2 vs x402: Camada de Autorização vs Camada de Liquidação de Pagamento
+# AP2 vs x402: camada de autorização versus camada de liquidação
 
 AP2 e x402 são mais complementares que substitutos diretos. AP2 responde se um agente foi autorizado a efetuar um pagamento. O x402 responde como um recurso HTTP protegido pode solicitar e verificar o pagamento. Uma pilha de negociação de agentes séria pode precisar de ambos.
 

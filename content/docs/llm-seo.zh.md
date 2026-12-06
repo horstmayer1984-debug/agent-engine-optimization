@@ -5,6 +5,7 @@ date: 2026-04-29
 weight: 241
 category: "Guide"
 description: "LLM SEO 通过精确的定义、一致的实体、描述性标题、具体示例以及清晰的局限性说明，帮助语言模型准确理解你的内容。"
+metaDescription: "LLM SEO 通过精确的定义、一致的实体、描述性标题、具体示例以及清晰的局限性说明，帮助语言模型准确理解你的内容。"
 summary: "LLM SEO 能够减少语言模型的猜测。精确的定义、一致的实体、描述性标题与具体示例会让你的内容更容易被总结并准确呈现。"
 keywords:
   - LLM SEO

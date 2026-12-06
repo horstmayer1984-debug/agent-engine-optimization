@@ -1,10 +1,11 @@
 ---
-title: "Las mejores herramientas AEO para compañías de seguros."
+title: "Las mejores herramientas AEO para compañías de seguros"
 date: 2026-05-08
 weight: 117
 category: "Industry"
-metaTitle: "Las mejores herramientas AEO para compañías de seguros."
+metaTitle: "Las mejores herramientas AEO para compañías de seguros"
 description: "Compare las herramientas AEO para compañías de seguros, corredores y equipos de insurtech que preparan datos de pólizas, flujos de cotizaciones, flujos."
+metaDescription: "Compare las herramientas AEO para compañías de seguros, corredores y equipos de insurtech que preparan datos de pólizas, flujos de cotizaciones, flujos."
 summary: "Herramientas AEO para seguros, esquemas de cobertura, datos de pólizas, API de cotizaciones, flujos de trabajo de reclamos, cumplimiento y pruebas de preparación de agentes."
 keywords:
   - Las mejores herramientas AEO para seguros.

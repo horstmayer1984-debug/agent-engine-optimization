@@ -1,10 +1,11 @@
 ---
-title: "Como os desenvolvedores podem criar sites."
-metaTitle: "Guia do desenvolvedor para sites prontos para agentes e AEO."
+title: "Como programadores constroem sites para Agent Engine Optimization"
+metaTitle: "Sites para Agent Engine Optimization"
 date: 2026-03-22
 weight: 20
 category: "Guide"
 description: "Um guia técnico para desenvolvedores que criam sites prontos para agentes. Abrange dados estruturados, design de API e testes de sandbox."
+metaDescription: "Um guia técnico para desenvolvedores que criam sites prontos para agentes. Abrange dados estruturados, design de API e testes de sandbox."
 summary: "Os desenvolvedores devem ir além do web design centrado no ser humano. Este guia aborda os requisitos técnicos para que sites possam ser operados por agentes autônomos de IA na camada de tempo de execução."
 keywords:
   - "AEO para desenvolvedores"
@@ -14,7 +15,7 @@ keywords:
   - "Design de API para agentes."
   - "Desenvolvimento de servidor MCP"
 ---
-# Como os desenvolvedores podem criar sites para Agent Engine Optimization
+# Como programadores constroem sites para Agent Engine Optimization
 
 A maioria dos sites é projetada para humanos. Uma pessoa lê uma manchete, escaneia um parágrafo, clica em um botão, preenche um formulário. Esse modelo funcionou por duas décadas. Não funciona para agentes autônomos de IA.
 

@@ -1,9 +1,11 @@
 ---
-title: "12 dicas práticas de AEO para lojas de rua."
+title: "12 dicas práticas de AEO para lojas de comércio eletrónico em 2026"
+metaTitle: "12 dicas de AEO para lojas online"
 date: 2026-03-22
 weight: 31
 category: "Guide"
 description: "Doze dicas práticas de AEO para lojas de comércio eletrônico. Desde estruturas de dados atômicas e formatação de resposta inicial até KPIs específicos."
+metaDescription: "Doze dicas práticas de AEO para lojas de comércio eletrônico. Desde estruturas de dados atômicas e formatação de resposta inicial até KPIs específicos."
 summary: "Doze dicas práticas que ajudam as lojas de comércio eletrônico a serem citadas nas respostas de IA e a se prepararem para agentes de compras autônomos. Cada dica é imediatamente acionável."
 keywords:
   - "Dicas de comércio eletrônico AEO"

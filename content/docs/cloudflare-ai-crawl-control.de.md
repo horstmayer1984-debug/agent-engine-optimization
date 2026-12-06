@@ -1,5 +1,5 @@
 ---
-title: "Cloudflare AI Crawl Control für AEO."
+title: "Cloudflare AI Crawl Control für AEO"
 metaTitle: "Cloudflare AI Crawl Control: Leitfaden für Publisher"
 date: 2026-05-17
 weight: 113

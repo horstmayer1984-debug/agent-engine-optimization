@@ -1,9 +1,11 @@
 ---
-title: "SEO-Checkliste für Produktempfehlungen."
+title: "SEO-Checkliste für Produktempfehlungen"
+metaTitle: "SEO-Checkliste für Produktempfehlungen"
 date: 2026-05-17
 weight: 116
 category: "Guide"
 description: "ChatGPT kann Produktempfehlungen in der Suche anzeigen. Erfahren Sie, wie E-Commerce-Teams Daten, Tracking und Schemata vorbereiten können."
+metaDescription: "ChatGPT kann Produktempfehlungen in der Suche anzeigen. Erfahren Sie, wie E-Commerce-Teams Daten, Tracking und Schemata vorbereiten können."
 summary: "Eine praktische Checkliste für ChatGPT-Produktempfehlungen, die OAI-SearchBot, Produktmetadaten, strukturierte Daten, Bewertungen, Feeds und AEO-Vorbereitung umfasst."
 keywords:
   - "ChatGPT-Produktempfehlungen"
@@ -12,7 +14,7 @@ keywords:
   - "E-Commerce-AEO"
   - "KI-Produkterkennung"
 ---
-#ChatGPT Produktempfehlungen SEO-Checkliste
+# SEO-Checkliste für Produktempfehlungen
 
 ChatGPT-Produktempfehlungen sind wichtig, da sich die E-Commerce-Erkennung auf KI-Gespräche verlagert. Laut OpenAI kann ChatGPT Produkte anzeigen, wenn eine Abfrage eine Kaufabsicht impliziert. Geschäfte, die berücksichtigt werden möchten, benötigen crawlbare Seiten, genaue Produktmetadaten, strukturierte Daten und Produktinformationen, die auf die Anforderungen der Käufer eingehen.
 

@@ -1,10 +1,11 @@
 ---
-title: "Visa TAP vs Mastercard Agent Pay: pagos con red de tarjetas."
-metaTitle: "Visa TAP vs Mastercard Agent Pay: Guía de protocolo."
+title: "Visa TAP vs Mastercard Agent Pay: pagos con red de tarjetas"
+metaTitle: "Visa TAP vs Mastercard Agent Pay: Guía de protocolo"
 date: 2026-05-08
 weight: 121
 category: "Architecture"
 description: "Compare Visa Trusted Agent Protocol y Mastercard Agent Pay para el comercio de agentes de IA, la tokenización, las credenciales, la confianza."
+metaDescription: "Compare Visa Trusted Agent Protocol y Mastercard Agent Pay para el comercio de agentes de IA, la tokenización, las credenciales, la confianza."
 summary: "Una comparación práctica de Visa TAP y Mastercard Agent Pay como enfoques de red de tarjetas para pagos agentes."
 keywords:
   - Protocolo de agente de confianza de Visa
@@ -12,7 +13,7 @@ keywords:
   - pagos de agentes basados ​​en tarjeta
   - Comercio de agentes de IA
 ---
-# Visa TAP vs Mastercard Agent Pay: pagos de red con tarjeta para agentes de IA
+# Visa TAP vs Mastercard Agent Pay: pagos con red de tarjetas
 
 Visa TAP y Mastercard Agent Pay incorporan pagos agentes a la infraestructura de red de tarjetas existente. Su función es diferente a la de x402. Se centran menos en acuerdos cripto nativos y más en agentes confiables, credenciales tokenizadas, confianza de los comerciantes y controles de fraude dentro de vías de pago familiares.
 

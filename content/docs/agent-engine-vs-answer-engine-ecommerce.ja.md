@@ -5,6 +5,7 @@ date: 2026-03-22
 weight: 34
 category: "Framework"
 description: "Answer Engine Optimization により、ストアが引用されるようになります。エージェント エンジンの最適化により、ストア内でトランザクションを行うことができます。区別は。"
+metaDescription: "Answer Engine Optimization により、ストアが引用されるようになります。エージェント エンジンの最適化により、ストア内でトランザクションを行うことができます。区別は。"
 summary: "2026 年における AEO には 2 つの意味があります。Answer Engine Optimization は引用を対象としています。エージェント エンジンの最適化は、自律型トランザクションをターゲットとしています。 e コマース ブランドには、正しい順序で両方が必要です。"
 keywords:
   - "エージェント エンジンの最適化と応答エンジンの最適化"

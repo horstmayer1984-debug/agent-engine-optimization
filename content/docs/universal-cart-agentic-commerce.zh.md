@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 150
 category: "Guide"
 description: "了解 Universal Cart 如何改变智能体商务、商家应准备什么，以及为什么购物车可移植性会影响结账、归因和 AEO。"
+metaDescription: "了解 Universal Cart 如何改变智能体商务、商家应准备什么，以及为什么购物车可移植性会影响结账、归因和 AEO。"
 summary: "面向商家的智能体商务 Universal Cart 指南，涵盖跨零售商购物车、UCP 结账、产品数据、归因、政策与就绪步骤。"
 keywords:
   - Universal Cart 智能体商务

@@ -1,41 +1,44 @@
 ---
 title: "O Agent Engine Optimization"
 metaTitle: "O Agent Engine Optimization: badania i zakres"
+description: "Co obejmuje ten serwis badawczy, jak działa metodyka i jaka praktyka performance marketingu stoi za materiałami SEO, GEO i AEO."
+metaDescription: "Co obejmuje ten serwis badawczy, jak działa metodyka i jaka praktyka performance marketingu stoi za materiałami SEO, GEO i AEO."
+summary: "O serwisie badawczym dla stron gotowych na agentów oraz o praktyce SEO, GEO i AEO."
+keywords:
+  - "Agent Engine Optimization"
+  - "badania AEO"
+  - "performance marketing"
+  - "SEO GEO AEO"
 date: 2026-03-08
 weight: 99
 category: "Guide"
-description: "Dowiedz się, kto stoi za agent-engine-optimization.com, co obejmuje centrum badawcze, jak działa metodologia i dlaczego Agent Engine Optimization ma znaczenie."
-summary: "O Agent Engine Optimization – centrum badawczym poświęconym witrynom gotowym na agentów, widoczności w wyszukiwaniu AI oraz infrastrukturze dla autonomicznych agentów."
-keywords:
-  - Agent Engine Optimization
-  - centrum badawcze AEO
-  - witryny gotowe na agentów
-  - wyszukiwanie AI
 ---
 
-Ta witryna jest centrum badawczym i zasobem strategicznym dla Agent Engine Optimization – dyscypliny polegającej na czynieniu witryn internetowych, interfejsów API i infrastruktury cyfrowej czytelnymi, wiarygodnymi i wykonalnymi dla autonomicznych agentów AI.
+# O Agent Engine Optimization
 
-## Co obejmuje ta witryna
+Ten serwis jest ośrodkiem badawczym i źródłem strategii Agent Engine Optimization: przygotowania stron, API i infrastruktury cyfrowej tak, aby autonomiczni agenci AI mogli je czytać, oceniać i wykonywać przez nie działania.
 
-Główny nacisk położono na rozróżnienie między warstwą odczytu (treściami, które systemy AI mogą znaleźć i cytować) a [warstwą wykonawczą](/pl/docs/execution-layer/) (infrastrukturą, za pośrednictwem której agenci AI mogą działać). Większość tego, co rynek nazywa dziś AEO, dotyczy warstwy odczytu. Ta witryna obejmuje obie warstwy, ze szczególnym uwzględnieniem warstwy wykonawczej, którą większość zasobów pomija.
+Rekomendacje wynikają z ponad 15 lat praktyki performance marketingu i są stosowane do SEO, GEO oraz AEO.
 
-Tematy obejmują frameworki i metodologię AEO, analizę protokołów (UCP, MCP, A2A, AP2), strategie AEO specyficzne dla branż takich jak e-commerce, B2B SaaS, wsparcie i marketing, techniczne przewodniki wdrożeniowe oraz analizy rynku sieci agentowej.
+## Co obejmuje ten serwis
 
-## Dla kogo jest ta witryna
+Osią jest różnica między warstwą odczytu (treści, które systemy AI znajdują i cytują) a [warstwą wykonania](/pl/docs/execution-layer/) (infrastrukturą, przez którą agenci działają). Większość tego, co rynek nazywa AEO, zostaje przy warstwie odczytu. Ten serwis opisuje obie i głębiej zajmuje się warstwą wykonania.
 
-Techniczni specjaliści SEO i stratedzy treści, którzy muszą zrozumieć, jak agenci AI wchodzą w interakcję z witrynami. Dyrektorzy techniczni (CTO) i menedżerowie produktu oceniający gotowość swojej infrastruktury cyfrowej na agentów. Liderzy e-commerce i SaaS przygotowujący się na autonomicznych agentów zakupowych i zaopatrzeniowych.
+Tematy obejmują ramy i metodykę AEO, analizę protokołów (UCP, MCP, A2A, AP2), strategie branżowe dla e-commerce, B2B SaaS, wsparcia i marketingu, przewodniki wdrożeniowe oraz analizę rynku sieci agentowej.
 
-## Metodologia
+## Dla kogo
 
-Wszystkie treści w tej witrynie opierają się na zasadzie operacyjnej konkretności zamiast pojęciowej abstrakcji. Rekomendacje bazują na opublikowanych specyfikacjach protokołów, rzeczywistych ogłoszeniach platform oraz obserwowalnych zachowaniach rynkowych, a nie na spekulacjach.
+Dla technicznego SEO i strategów treści, którzy muszą rozumieć, jak agenci AI korzystają ze strony. Dla CTO i osób odpowiedzialnych za produkt, które oceniają gotowość infrastruktury. Dla liderów e-commerce i SaaS przygotowujących się na autonomicznych agentów zakupowych.
 
-Tam, gdzie informacje są niepewne lub wybiegają w przyszłość, jest to wyraźnie oznaczone. Założenia są opisane wprost.
+## Metodyka
 
-## Kontakt
+Rekomendacje opierają się na opublikowanych specyfikacjach protokołów, zapowiedziach platform i obserwowalnym zachowaniu rynku. Treści niepewne lub wybiegające w przyszłość są tak oznaczone. Założenia są nazwane wprost.
 
-W sprawie zapytań o audyt, współpracy lub pytań skontaktuj się za pośrednictwem kanałów podanych w tej witrynie.
+## Co dalej
+
+[Audyt gotowości](/pl/docs/audit/) ocenia stronę, a [darmowy test](/pl/tools/aeo-readiness-checker.html) daje pierwsze przejście. Serwis publikuje badania i praktyczne przewodniki. Nie udostępnia osobistego kanału kontaktu.
 
 ## Powiązane przewodniki
 
-* [architektura handlu agentowego](/pl/docs/agentic-commerce/)
-* [protokoły płatności agentowych](/pl/docs/agent-payment-protocols-compared/)
+* [Architektura handlu agentowego](/pl/docs/agentic-commerce/)
+* [Protokoły płatności agentów](/pl/docs/agent-payment-protocols-compared/)

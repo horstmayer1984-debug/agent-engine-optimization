@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 177
 category: "Guide"
 description: "browser-use pokazuje, jak agenci obsługują prawdziwe strony internetowe. Poznaj konsekwencje AEO dla formularzy, etykiet, kasy, przepływów wsparcia i analityki."
+metaDescription: "browser-use pokazuje, jak agenci obsługują prawdziwe strony internetowe. Poznaj konsekwencje AEO dla formularzy, etykiet, kasy, przepływów wsparcia i"
 summary: "Praktyczny przewodnik AEO po browser-use i agentach przeglądarkowych, skupiony na ułatwianiu agentom inspekcji, nawigacji i korzystania ze stron internetowych."
 keywords:
   - browser-use agenci sieciowi
@@ -14,7 +15,7 @@ keywords:
   - strony przyjazne dla agentów
 ---
 
-# browser-use dla agentów sieciowych
+# browser-use dla agentów sieciowych: Lekcje AEO dla prawdziwych stron
 
 browser-use ma znaczenie dla AEO, ponieważ reprezentuje szybko rosnący wzorzec: agentów używających prawdziwych przeglądarek do wykonywania zadań w sieci. Jeśli agent przeglądarkowy nie rozumie etykiet, formularzy, błędów, polityk ani potwierdzeń, zawiedzie lub wybierze inną ścieżkę. Dlatego AEO musi obejmować rzeczywiste zachowanie interfejsu, a nie tylko treść tekstową.
 

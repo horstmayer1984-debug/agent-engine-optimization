@@ -1,9 +1,11 @@
 ---
 title: "MCP と API: AI エージェントを作成するシステムを構築する方法。"
+metaTitle: "MCP と API: AI エージェントを作成するシステムを構築する方法。"
 date: 2026-04-12
 weight: 61
 category: "Architecture"
 description: "ツール検出、構造化コンテキスト、認証、ワークフローなど、AI エージェントの MCP と API を比較します。"
+metaDescription: "ツール検出、構造化コンテキスト、認証、ワークフローなど、AI エージェントの MCP と API を比較します。"
 summary: "API にはハードコーディングされた統合が必要です。 MCP を使用すると、エージェントはツールを動的に検出して呼び出すことができます。このガイドでは、違い、それぞれが適用される場合、および既存の API に MCP を追加する方法について説明します。"
 keywords:
   - "MCP と API"

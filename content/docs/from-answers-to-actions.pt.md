@@ -1,9 +1,11 @@
 ---
-title: "Das respostas às ações: a próxima mudança."
+title: "Das respostas às ações: a próxima mudança"
+metaTitle: "Das respostas às ações: a próxima mudança"
 date: 2026-04-29
 weight: 128
 category: "Analysis"
 description: "A pesquisa de IA está passando da resposta a perguntas para a conclusão de tarefas. Por que o Agent Engine Optimization é a próxima camada depois do SEO, responda."
+metaDescription: "A pesquisa de IA está passando da resposta a perguntas para a conclusão de tarefas. Por que o Agent Engine Optimization é a próxima camada depois do SEO"
 summary: "Os usuários não pedirão apenas que a IA se explique. Eles pedirão que você compare, reserve, compre e gerencie. Isso muda o que os sites deveriam ser. É assim que a mudança se desenvolve."
 keywords:
   - "de respostas a ações"

@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 119
 category: "Architecture"
 description: "AWS MCP サーバー GA は、MCP、IAM ファイアウォール、CloudWatch メトリクスを介して、AI 暗号化エージェントに AWS への制御されたアクセスを提供します。"
+metaDescription: "AWS MCP サーバー GA は、MCP、IAM ファイアウォール、CloudWatch メトリクスを介して、AI 暗号化エージェントに AWS への制御されたアクセスを提供します。"
 summary: "AWS MCP サーバーの一般提供と、AWS での安全なエージェント実行のためのその変更に関する実践的な AEO 分析。"
 keywords:
   - "AWS MCP サーバー"
@@ -13,7 +14,7 @@ keywords:
   - "AWS AI コーディング エージェント"
   - "AWS 用エージェント ツールキット"
 ---
-# AWS MCP サーバーの一般提供: エージェントが読み取り可能なクラウド インフラストラクチャの変更点
+# AWS MCP Server GA: クラウド インフラストラクチャの変化。
 
 AWS は、2026 年 5 月 6 日に AWS MCP サーバーを一般提供しました。このリリースは、AWS Access を、多数の 1 回限りの統合ではなく、AI エンコード エージェント用の管理された監査可能な実行レイヤーに変えるため、エージェント エンジンの最適化にとって重要です。チームは、IAM ガードレール、CloudWatch の可視性、CloudTrail の監査可能性を維持しながら、MCP を通じて AWS の機能を公開できます。
 

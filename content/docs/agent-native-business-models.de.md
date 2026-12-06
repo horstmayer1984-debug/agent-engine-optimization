@@ -1,10 +1,11 @@
 ---
-title: "Native-Agent-Geschäftsmodelle: Wie die Ökonomie."
-metaTitle: "Geschäftsmodelle einheimischer Agenten für die Wirtschaft."
+title: "Agentenfähige Geschäftsmodelle: wenn Maschine-zu-Maschine den Klick ersetzt"
+metaTitle: "Agentenfähige Geschäftsmodelle"
 date: 2026-03-22
 weight: 40
 category: "Analysis"
 description: "Entdecken Sie native Agent-Geschäftsmodelle, von Protokollinfrastruktur und Tool-Märkten bis hin zu agentenbasierten Diensten."
+metaDescription: "Entdecken Sie native Agent-Geschäftsmodelle, von Protokollinfrastruktur und Tool-Märkten bis hin zu agentenbasierten Diensten."
 summary: "Die Internetwirtschaft wird rund um die Interaktion zwischen Maschinen neu strukturiert. Native Agent-Modelle verkaufen Ergebnisse und Aufgaben, keine Plätze oder Dashboards. Fünf Modelle befinden sich bereits in der Bildung."
 keywords:
   - "Native-Agent-Geschäftsmodelle"

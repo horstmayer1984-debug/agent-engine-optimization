@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 252
 category: "Architecture"
 description: "Porównaj MCP, A2A, x402, UCP, OpenAPI oraz API gotowe na agenty, aby zrozumieć, jakie protokoły napędzają infrastrukturę Agent Engine Optimization."
+metaDescription: "Porównaj MCP, A2A, x402, UCP, OpenAPI oraz API gotowe na agenty, aby zrozumieć, jakie protokoły napędzają infrastrukturę Agent Engine Optimization."
 summary: "Centrum protokołów dla Agent Engine Optimization, obejmujące MCP, A2A, x402, UCP, OpenAPI oraz odkrywanie czytelne dla maszyn."
 keywords:
   - protokoły agentów AI

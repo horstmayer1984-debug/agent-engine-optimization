@@ -1,10 +1,11 @@
 ---
-title: "So implementieren Sie AEO für E-Commerce-Websites."
-metaTitle: "AEO für E-Commerce: Implementierungsleitfaden."
+title: "AEO für E-Commerce-Websites umsetzen: Einsteigerleitfaden 2026"
+metaTitle: "AEO für E-Commerce: Einsteigerleitfaden"
 date: 2026-03-22
 weight: 30
 category: "Guide"
 description: "Ein praktischer Leitfaden für Einsteiger zur Implementierung einer responsiven Suchmaschinenoptimierung für den E-Commerce. Deckt Inhaltsprüfungen ab."
+metaDescription: "Ein praktischer Leitfaden für Einsteiger zur Implementierung einer responsiven Suchmaschinenoptimierung für den E-Commerce. Deckt Inhaltsprüfungen ab."
 summary: "AEO macht E-Commerce-Websites in KI-generierten Antworten sichtbar. Dieser Leitfaden führt jeden Schritt durch, von der Inhaltsprüfung bis zur Zitierverfolgung, mit konkreten Beispielen für Online-Shops."
 keywords:
   - "AEO E-Commerce-Einsteigerleitfaden"

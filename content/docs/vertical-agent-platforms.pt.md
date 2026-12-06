@@ -1,10 +1,11 @@
 ---
-title: "Plataformas verticais de agentes em 2026: como a IA se transforma."
-metaTitle: "Plataformas verticais de agentes em 2026: Guia de mercado AEO."
+title: "Plataformas verticais de agentes em 2026: como a IA transforma imobiliário, finanças, marketing, viagens e desporto"
+metaTitle: "Plataformas verticais de agentes em 2026"
 date: 2026-03-22
 weight: 41
 category: "Industry"
 description: "Plataformas verticais de agentes codificam regras do setor, conformidade e dados proprietários em automação de borda."
+metaDescription: "Plataformas verticais de agentes codificam regras do setor, conformidade e dados proprietários em automação de borda."
 summary: "As ferramentas horizontais de IA lidam com tarefas genéricas. As plataformas verticais de agentes automatizam fluxos de trabalho inteiros do setor, codificando regras de domínio, conformidade e loops de dados proprietários. Cinco indústrias estão liderando o caminho."
 keywords:
   - "plataformas verticais de agentes 2026"

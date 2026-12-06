@@ -1,9 +1,11 @@
 ---
-title: "Lista de verificação de SEO para recomendações de produtos."
+title: "Lista de verificação de SEO para recomendações de produtos"
+metaTitle: "Lista de verificação de SEO para recomendações de produtos"
 date: 2026-05-17
 weight: 116
 category: "Guide"
 description: "ChatGPT pode mostrar recomendações de produtos na pesquisa. Aprenda como as equipes de comércio eletrônico podem preparar dados, rastreamento e esquemas."
+metaDescription: "ChatGPT pode mostrar recomendações de produtos na pesquisa. Aprenda como as equipes de comércio eletrônico podem preparar dados, rastreamento e esquemas."
 summary: "Uma lista de verificação prática para recomendações de produtos ChatGPT, abrangendo OAI-SearchBot, metadados de produtos, dados estruturados, análises, feeds e preparação de AEO."
 keywords:
   - "Recomendações de produtos ChatGPT"

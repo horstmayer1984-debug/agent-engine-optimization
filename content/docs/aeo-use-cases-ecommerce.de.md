@@ -1,9 +1,11 @@
 ---
-title: "Anwendungsfälle zur Agent Engine-Optimierung für den Handel."
+title: "Anwendungsfälle zur Agent Engine-Optimierung für den Handel"
+metaTitle: "Anwendungsfälle zur Agent Engine-Optimierung für den Handel"
 date: 2026-03-19
 weight: 20
 category: "Guide"
 description: "Praktische AEO-Anwendungsfälle für den E-Commerce: Wie autonome KI-Agenten Produkte entdecken, Angebote vergleichen und Preise aushandeln."
+metaDescription: "Praktische AEO-Anwendungsfälle für den E-Commerce: Wie autonome KI-Agenten Produkte entdecken, Angebote vergleichen und Preise aushandeln."
 summary: "Im E-Commerce wird AEO konkret. Diese Anwendungsfälle zeigen, wie KI-Agenten mit Online-Shops interagieren, wenn Produktdaten, Kaufpfade und Richtlinien für die automatische Ausführung optimiert werden."
 keywords:
   - "AEO-E-Commerce-Anwendungsfälle"

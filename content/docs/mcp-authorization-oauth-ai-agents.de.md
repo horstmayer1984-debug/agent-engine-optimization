@@ -1,10 +1,11 @@
 ---
-title: "MCP-Autorisierung: OAuth für KI-Agenten."
-metaTitle: "MCP-Autorisierung für KI-Agenten: OAuth-Leitfaden."
+title: "MCP-Autorisierung: OAuth für KI-Agenten"
+metaTitle: "MCP-Autorisierung für KI-Agenten: OAuth-Leitfaden"
 date: 2026-05-17
 weight: 114
 category: "Architecture"
 description: "Die MCP-Autorisierung definiert, wie KI-Agenten über HTTP auf eingeschränkte Tools zugreifen. Erfahren Sie mehr über OAuth, geschützte Ressourcenmetadaten."
+metaDescription: "Die MCP-Autorisierung definiert, wie KI-Agenten über HTTP auf eingeschränkte Tools zugreifen. Erfahren Sie mehr über OAuth, geschützte Ressourcenmetadaten."
 summary: "Ein praktischer Leitfaden zur MCP-Autorisierung für KI-Agenten, der OAuth-Flows, Metadaten geschützter Ressourcen, Client-Registrierung, Bereiche und OAO-Vorbereitung abdeckt."
 keywords:
   - "MCP-Autorisierung"
@@ -13,7 +14,7 @@ keywords:
   - "Geschützte Ressourcenmetadaten"
   - "Agentenzugriffskontrolle"
 ---
-#MCP-Autorisierung: OAuth für KI-Agenten
+# MCP-Autorisierung: OAuth für KI-Agenten
 
 Die MCP-Autorisierung ist wichtig, da Agent-Tools häufig eingeschränkten Zugriff benötigen. Öffentliche Tools sind frei auffindbar, tatsächliche Arbeitsabläufe benötigen jedoch Identität, Einwilligung, Bereiche und Prüfpfade. In der MCP-Autorisierungsspezifikation wird erläutert, wie HTTP-basierte MCP-Transporte die Autorisierung im OAuth-Stil für eingeschränkte MCP-Server verwenden können.
 

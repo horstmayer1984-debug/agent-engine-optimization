@@ -1,10 +1,11 @@
 ---
-title: "Motores de políticas de agentes comerciales: reglas para vender."
-metaTitle: "Motores de políticas de agentes comerciales: reglas y controles."
+title: "Motores de políticas de agentes comerciales: reglas para vender"
+metaTitle: "Motores de políticas de agentes comerciales: reglas y controles"
 date: 2026-05-25
 weight: 154
 category: "Guide"
 description: "Descubra por qué los comerciantes necesitan motores de políticas para los agentes de IA, qué reglas definir y cómo la política del agente se conecta."
+metaDescription: "Descubra por qué los comerciantes necesitan motores de políticas para los agentes de IA, qué reglas definir y cómo la política del agente se conecta."
 summary: "Una guía práctica sobre motores de políticas comerciales para el comercio de agentes, que incluye elegibilidad de productos, reglas de riesgo, límites de gasto, identidad, cumplimiento y preparación para disputas."
 keywords:
   - motor de políticas de agente comercial
@@ -13,7 +14,7 @@ keywords:
   - política de IA comercial
   - política de compra del agente
 ---
-# Motores de políticas de agentes comerciales: reglas para vender a agentes de IA
+# Motores de políticas de agentes comerciales: reglas para vender
 
 Un motor de políticas de agente comercial decide cuándo un agente de IA puede descubrir, agregar al carrito, comprar, devolver o administrar un pedido. Es importante porque el comercio de agentes presenta compradores no humanos con autoridad delegada. Los comerciantes necesitan reglas antes de que llegue el volumen, no después de que aparezcan fallas en el proceso de pago y disputas.
 

@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 183
 category: "Analysis"
 description: "Qwen AgentWorld 是 Hugging Face 上用于智能体仿真的热门模型。了解 AgentWorldBench 对网站、工具和 AEO 意味着什么。"
+metaDescription: "Qwen AgentWorld 是 Hugging Face 上用于智能体仿真的热门模型。了解 AgentWorldBench 对网站、工具和 AEO 意味着什么。"
 summary: "关于 Qwen AgentWorld、AgentWorldBench、环境仿真以及为什么网站需要可测试的智能体工作流的实用 AEO 分析。"
 keywords:
   - Qwen AgentWorld
@@ -14,7 +15,7 @@ keywords:
   - Qwen 智能体模型
 ---
 
-# Qwen AgentWorld 与 AEO
+# Qwen AgentWorld：智能体基准测试对 AEO 意味着什么
 
 Qwen AgentWorld 对 AEO 至关重要，因为它指明了智能体评估的一个转变：模型正在模拟环境中接受训练和评判，而不仅仅是文本任务。网站应当预期智能体会评估操作、状态转换和结果，因此页面和工具需要具备可测试性。
 

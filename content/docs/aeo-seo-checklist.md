@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 161
 category: "Guide"
 description: "Use this AEO SEO checklist to improve crawlability, AI citations, structured content, internal links, agent readability, and execution-layer readiness."
+metaDescription: "Use this AEO SEO checklist to improve crawlability, AI citations, structured content, internal links, agent readability, and execution-layer readiness."
 summary: "A practical 25-point AEO SEO checklist for teams turning SEO visibility into AI-search and agent-readiness improvements."
 keywords:
   - AEO SEO checklist

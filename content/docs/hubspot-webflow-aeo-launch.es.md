@@ -1,6 +1,6 @@
 ---
-title: "HubSpot y Webflow lanzan herramientas AEO: qué significan."
-metaTitle: "Herramientas AEO de HubSpot y Webflow explicadas."
+title: "HubSpot y Webflow lanzan herramientas de AEO: qué significa para Agent Engine Optimization"
+metaTitle: "HubSpot, Webflow y herramientas de AEO"
 date: 2026-04-14
 weight: 103
 category: "Analysis"

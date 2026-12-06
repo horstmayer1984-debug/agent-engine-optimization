@@ -1,6 +1,6 @@
 ---
-title: "Modelos de negocio nativos del agente: cómo la economía."
-metaTitle: "Modelos de negocio de agentes nativos para la economía."
+title: "Modelos de negocio nativos para agentes: cuando la economía máquina a máquina sustituye al clic"
+metaTitle: "Modelos de negocio nativos para agentes"
 date: 2026-03-22
 weight: 40
 category: "Analysis"

@@ -1,10 +1,11 @@
 ---
-title: "Beweise aus Streitigkeiten über Agentengeschäfte: Hinweise."
-metaTitle: "Nachweis von Streitbeilegungsbevollmächtigten im Bereich der Handelsstreitigkeiten."
+title: "Beweise aus Streitigkeiten über Agentengeschäfte: Hinweise"
+metaTitle: "Nachweis von Streitbeilegungsbevollmächtigten im Bereich der Handelsstreitigkeiten"
 date: 2026-05-25
 weight: 157
 category: "Analysis"
 description: "Erfahren Sie, warum die Agentenbranche bessere Streitbeilegungstests benötigt, wie AP2 und Verifiable Intent Prüfpfade erstellen und was sie aufzeichnen sollten."
+metaDescription: "Erfahren Sie, warum die Agentenbranche bessere Streitbeilegungstests benötigt, wie AP2 und Verifiable Intent Prüfpfade erstellen und was sie aufzeichnen"
 summary: "Ein Leitfaden zur Anfechtung von Beweisen im Agentenhandel, der Prüfpfade, überprüfbare Absichten, Mandate, Rückbuchungen, Händlerregistrierungen und Benutzerkontrolle abdeckt."
 keywords:
   - "Nachweis eines Handelsvertreters"
@@ -13,7 +14,7 @@ keywords:
   - "Nachweisbarer Absichtsstreit"
   - "Nachweis der Agentenzahlung"
 ---
-# Beweise für geschäftliche Streitigkeiten zwischen Agenten
+# Beweise aus Streitigkeiten über Agentengeschäfte: Hinweise
 
 Der Streitbeweis für den Agenten-Händler ist die Aufzeichnung, die zeigt, was der Benutzer autorisiert hat, was der Agent angefordert hat, was der Händler zurückgegeben hat, welche Zahlung genehmigt wurde und was erfüllt wurde. Da Agenten Einkaufsbefugnisse erlangen, benötigen Händler und Zahlungsanbieter Prüfpfade, die Transaktionen erklären, ohne sich auf Vermutungen verlassen zu müssen.
 

@@ -1,10 +1,11 @@
 ---
-title: "AEO für Airlines: Flugdatenoptimierung."
-metaTitle: "AEO für Fluggesellschaften: Leitfaden zur KI-Buchungsvorbereitung."
+title: "AEO für Airlines: Flugdaten für autonome Buchungsagenten optimieren"
+metaTitle: "AEO für Airlines: Flugdaten für Agenten"
 date: 2026-04-14
 weight: 102
 category: "Industry"
 description: "Erfahren Sie, wie Fluggesellschaften Buchungsabläufe, Tarifregeln, Gepäckdaten und APIs für KI-Agenten vorbereiten können, die Flüge vergleichen und buchen."
+metaDescription: "Erfahren Sie, wie Fluggesellschaften Buchungsabläufe, Tarifregeln, Gepäckdaten und APIs für KI-Agenten vorbereiten können, die Flüge vergleichen und buchen."
 summary: "KIs buchen Flüge, indem sie Preise in Echtzeit vergleichen, Nebenkosten prüfen und Tickets in Sekundenschnelle ausstellen. Fluggesellschaften, die strukturierte Daten mit Reaktionszeiten von unter einer Sekunde anbieten, erfassen Agentenbuchungen."
 keywords:
   - "AEO-Fluggesellschaften"

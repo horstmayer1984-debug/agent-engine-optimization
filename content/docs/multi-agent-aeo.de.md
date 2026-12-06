@@ -1,10 +1,11 @@
 ---
-title: "Multiagentensysteme und AEO: Optimierung für Arbeitsabläufe."
-metaTitle: "Multi-Agent-Systeme und AEO: Leitfaden zur Website-Vorbereitung."
+title: "Multiagentensysteme und AEO: Optimierung für Arbeitsabläufe"
+metaTitle: "Multi-Agent-Systeme und AEO: Leitfaden zur Website-Vorbereitung"
 date: 2026-03-18
 weight: 13
 category: "Architecture"
 description: "Entdecken Sie, wie Multi-Agent AEO Inhalte, Tools, Berechtigungen und Arbeitsabläufe für eine koordinierte Maschine-zu-Maschine-Interaktion strukturiert."
+metaDescription: "Entdecken Sie, wie Multi-Agent AEO Inhalte, Tools, Berechtigungen und Arbeitsabläufe für eine koordinierte Maschine-zu-Maschine-Interaktion strukturiert."
 summary: "Multiagentensysteme erhöhen den Einsatz für AEOs. Anstatt dass ein Modell eine Seite liest, arbeiten mehrere spezialisierte Agenten bei der Entdeckung, dem Vergleich, der Aktion und der Überprüfung zusammen."
 keywords:
   - "AEO-Multiagentensysteme"

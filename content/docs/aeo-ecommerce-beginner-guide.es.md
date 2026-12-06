@@ -1,6 +1,6 @@
 ---
-title: "Cómo implementar AEO para sitios web de comercio electrónico."
-metaTitle: "AEO para comercio electrónico: Guía de implementación."
+title: "Cómo implementar AEO para sitios web de comercio electrónico"
+metaTitle: "AEO para comercio electrónico: Guía de implementación"
 date: 2026-03-22
 weight: 30
 category: "Guide"

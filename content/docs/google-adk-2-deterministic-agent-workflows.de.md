@@ -1,10 +1,11 @@
 ---
-title: "Google ADK 2.0 und deterministische Agent-Workflows."
-metaTitle: "Deterministische Agent-Workflows von Google ADK 2.0."
+title: "Google ADK 2.0 und deterministische Agent-Workflows"
+metaTitle: "Deterministische Agent-Workflows von Google ADK 2.0"
 date: 2026-07-02
 weight: 194
 category: "Architecture"
 description: "Google ADK 2.0 legt Wert auf deterministische Arbeitsabläufe für vertrauenswürdige Agenten. Erfahren Sie, was es für AEO, Ausführungswege und Genehmigungen bedeutet."
+metaDescription: "Google ADK 2.0 legt Wert auf deterministische Arbeitsabläufe für vertrauenswürdige Agenten. Erfahren Sie, was es für AEO, Ausführungswege und Genehmigungen"
 summary: "Ein AEO-Leitfaden zu Google ADK 2.0, deterministischen Arbeitsabläufen, diagrammbasierter Orchestrierung, Human-in-the-Loop-Kontrollen und Aktionen vertrauenswürdiger Agenten."
 keywords:
   - "GoogleADK 2.0"
@@ -13,7 +14,7 @@ keywords:
   - "Agenten-Orchestrierung"
   - "AEO-Ausführungsschicht"
 ---
-# Google ADK 2.0 und deterministische Agenten-Workflows
+# Google ADK 2.0 und deterministische Agent-Workflows
 
 Google ADK 2.0 ist für AEO wichtig, da es das Agentendesign in Richtung deterministischer Arbeitsabläufe vorantreibt, bei denen der Pfad bekannt, beobachtbar und wiederherstellbar ist. Das ist genau das, was Websites brauchen, wenn Agenten vom Lesen von Seiten zum Abschließen von Reservierungen, Käufen, Supportanfragen und Geschäftsprozessen übergehen.
 

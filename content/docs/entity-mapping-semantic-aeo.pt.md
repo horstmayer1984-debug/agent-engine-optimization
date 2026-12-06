@@ -1,10 +1,11 @@
 ---
-title: "Mapeamento de entidades e clareza semântica: como aumentar as taxas."
-metaTitle: "Mapeamento de entidades para crescimento de citações AEO."
+title: "Mapeamento de entidades e clareza semântica: como aumentar as taxas"
+metaTitle: "Mapeamento de entidades para crescimento de citações AEO"
 date: 2026-04-12
 weight: 83
 category: "Guide"
 description: "O mapeamento de entidades cria relacionamentos legíveis por máquina entre sua marca, produtos e tópicos para que os agentes entendam sua autoridade e citem você."
+metaDescription: "O mapeamento de entidades cria relacionamentos legíveis por máquina entre sua marca, produtos e tópicos para que os agentes entendam sua autoridade e citem"
 summary: "Os agentes citam fontes que entendem claramente. O mapeamento de entidades cria relacionamentos explícitos e legíveis por máquina entre sua marca, produtos e experiência para que os sistemas de IA possam encaminhar consultas para você com precisão."
 keywords:
   - "Mapeamento de entidade AEO"

@@ -1,10 +1,11 @@
 ---
-title: "Observabilidade, grades de proteção e segurança de IA."
-metaTitle: "Observabilidade de agentes e guarda-corpos para AEO."
+title: "Observabilidade, grades de proteção e segurança de IA"
+metaTitle: "Observabilidade de agentes e guarda-corpos para AEO"
 date: 2026-04-12
 weight: 82
 category: "Architecture"
 description: "Transforme agentes de caixa preta em sistemas seguros e auditáveis ​​com rastreamento em tempo real, detecção de anomalias e aplicação de políticas."
+metaDescription: "Transforme agentes de caixa preta em sistemas seguros e auditáveis ​​com rastreamento em tempo real, detecção de anomalias e aplicação de políticas."
 summary: "Sem observabilidade, os sistemas de agentes são caixas pretas. O rastreamento OpenTelemetry, as proteções dinâmicas e os watchdogs fornecem a visibilidade e a segurança necessárias para a produção de AEO."
 keywords:
   - "observabilidade do agente"

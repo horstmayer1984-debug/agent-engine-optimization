@@ -1,9 +1,11 @@
 ---
-title: "Agentenkarten und A2A-Protokoll für fertige Standorte."
+title: "Agentenkarten und A2A-Protokoll für fertige Standorte"
+metaTitle: "Agentenkarten und A2A-Protokoll für fertige Standorte"
 date: 2026-04-12
 weight: 63
 category: "Architecture"
-description: "Wie Agentenkarten und A2A freiberuflichen Agenten dabei helfen, Funktionen zu entdecken, sicher zusammenzuarbeiten und mit fertigen Websites zu interagieren."
+description: "Wie Agentenkarten und A2A autonomen Agenten dabei helfen, Funktionen zu entdecken, sicher zusammenzuarbeiten und mit fertigen Websites zu interagieren."
+metaDescription: "Wie Agentenkarten und A2A autonomen Agenten dabei helfen, Funktionen zu entdecken, sicher zusammenzuarbeiten und mit fertigen Websites zu interagieren."
 summary: "Agentenkarten teilen anderen Agenten mit, was Ihre Website tun kann. Das A2A-Protokoll ermöglicht den direkten Austausch von Aufgaben von Agent zu Agent. Zusammen machen sie Ihre Website in Multi-Agent-Workflows auffindbar und kollaborativ."
 keywords:
   - "JSON-Agentenkarte"

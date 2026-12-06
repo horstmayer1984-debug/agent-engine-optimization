@@ -1,9 +1,11 @@
 ---
 title: "OpenAI Codex i repozytoria gotowe na agenty"
+metaTitle: "OpenAI Codex i repozytoria gotowe na agenty"
 date: 2026-05-23
 weight: 248
 category: "Guide"
 description: "OpenAI Codex działa jako chmurowy agent programistyczny. Dowiedz się, jak struktura repozytorium, dokumentacja, testy i instrukcje zadań wpływają na wydajność agentów i AEO."
+metaDescription: "OpenAI Codex działa jako chmurowy agent programistyczny. Dowiedz się, jak struktura repozytorium, dokumentacja, testy i instrukcje zadań wpływają na"
 summary: "Praktyczny przewodnik przygotowania repozytoriów dla OpenAI Codex i podobnych agentów programistycznych, z wnioskami dla dokumentacji czytelnej dla agentów oraz SEO warstwy wykonawczej."
 keywords:
   - agent programistyczny OpenAI Codex

@@ -1,10 +1,11 @@
 ---
-title: "Agenten nutzen: Warum 2026 das Jahr der Orchestrierung ist."
-metaTitle: "Agenten-Geschirr für die Produktionsorchestrierung."
+title: "Agenten nutzen: Warum 2026 das Jahr der Orchestrierung ist"
+metaTitle: "Agenten-Geschirr für die Produktionsorchestrierung"
 date: 2026-04-12
 weight: 81
 category: "Architecture"
 description: "Erfahren Sie, wie der Agent Orchestrierungstools, Speicher, Genehmigungen, Wiederholungsversuche und Beobachtbarkeit nutzt, um Abläufe zu erreichen."
+metaDescription: "Erfahren Sie, wie der Agent Orchestrierungstools, Speicher, Genehmigungen, Wiederholungsversuche und Beobachtbarkeit nutzt, um Abläufe zu erreichen."
 summary: "Einzelne Agenten führten Demonstrationen durch. Kabelbäume verwandeln sie in zuverlässige Produktionssysteme, indem sie Lebenszyklen, menschliche Genehmigungen, Subagentendelegation, Wiederholungsversuche und dauerhaften Zustand verwalten."
 keywords:
   - "Agentengeschirre"

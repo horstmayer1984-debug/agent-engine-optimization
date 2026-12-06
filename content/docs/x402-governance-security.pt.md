@@ -1,10 +1,11 @@
 ---
-title: "Fundação, governança e segurança x402: o que todo construtor."
-metaTitle: "Governança e segurança x402 para pagamentos de agentes."
+title: "Fundação, governança e segurança x402: o que todo construtor"
+metaTitle: "Governança e segurança x402 para pagamentos de agentes"
 date: 2026-04-12
 weight: 73
 category: "Architecture"
 description: "A x402 Foundation da Linux Foundation fornece padrões neutros de segurança e governança para pagamentos de agentes. Melhores práticas."
+metaDescription: "A x402 Foundation da Linux Foundation fornece padrões neutros de segurança e governança para pagamentos de agentes. Melhores práticas."
 summary: "A x402 Foundation garante que nenhuma empresa controle os pagamentos dos agentes. Especificações abertas, membros fundadores como Google, Stripe e Visa e padrões de segurança claros para implantação em produção."
 keywords:
   - "Fundação x402"

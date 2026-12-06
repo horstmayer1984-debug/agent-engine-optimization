@@ -1,10 +1,11 @@
 ---
-title: "AEO para imóveis comerciais: construção de propriedades."
-metaTitle: "AEO para Imóveis Comerciais: Guia de Preparação."
+title: "AEO para imóveis comerciais: tornar os imóveis descobertos e transacionáveis por agentes"
+metaTitle: "AEO para imóveis comerciais"
 date: 2026-04-14
 weight: 94
 category: "Industry"
 description: "Descubra como os sites imobiliários comerciais podem estruturar listagens, disponibilidade, preços, documentos e fluxos de trabalho de consulta."
+metaDescription: "Descubra como os sites imobiliários comerciais podem estruturar listagens, disponibilidade, preços, documentos e fluxos de trabalho de consulta."
 summary: "Os sistemas de IA estão reduzindo 60 dias de due diligence em horas. As empresas CRE que publicam dados de propriedade estruturados AEO veem 40% a 60% das consultas institucionais provenientes de fluxos de trabalho de agentes."
 keywords:
   - "AEO imóveis comerciais"

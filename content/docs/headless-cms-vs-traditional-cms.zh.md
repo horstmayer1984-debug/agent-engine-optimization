@@ -17,7 +17,7 @@ keywords:
   - 最适合 SEO 的 CMS
 ---
 
-# Headless CMS vs 传统 CMS
+# Headless CMS vs 传统 CMS：哪个更适合 SEO 和内容团队？
 
 传统 CMS 将内容管理和页面呈现结合在一个系统中。Headless CMS 则存储结构化内容，并通过 API 将其交付给独立的前端。实际区别很简单：传统 CMS 通常对编辑人员更友好，而 Headless CMS 对开发者、多渠道发布以及智能体可读的内容交付更加灵活。
 

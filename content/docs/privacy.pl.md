@@ -2,6 +2,7 @@
 title: "Polityka prywatności"
 metaTitle: "Polityka prywatności dla odwiedzających witrynę AEO"
 description: "Sprawdź, jak Agent Engine Optimization obsługuje prywatność, analitykę, zapytania kontaktowe i dane witryny dla odwiedzających oraz zapytań biznesowych."
+metaDescription: "Sprawdź, jak Agent Engine Optimization obsługuje prywatność, analitykę, zapytania kontaktowe i dane witryny dla odwiedzających oraz zapytań biznesowych."
 summary: "Polityka prywatności dla Agent Engine Optimization, obejmująca podstawowe dane witryny, kontekst analityki i oczekiwania dotyczące prywatności użytkowników."
 keywords:
   - polityka prywatności

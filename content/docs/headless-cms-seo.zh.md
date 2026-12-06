@@ -1,9 +1,11 @@
 ---
 title: "Headless CMS SEO：完整技术检查清单"
+metaTitle: "Headless CMS SEO：完整技术检查清单"
 date: 2026-05-23
 weight: 140
 category: "Guide"
 description: "使用这份 Headless CMS SEO 检查清单来控制元数据、渲染、规范链接、站点地图、内部链接、Schema、图片和编辑预览。"
+metaDescription: "使用这份 Headless CMS SEO 检查清单来控制元数据、渲染、规范链接、站点地图、内部链接、Schema、图片和编辑预览。"
 summary: "面向 Headless CMS 项目的技术 SEO 检查清单，涵盖上线要求、内容建模、渲染选择、可抓取性与维护。"
 keywords:
   - headless CMS SEO

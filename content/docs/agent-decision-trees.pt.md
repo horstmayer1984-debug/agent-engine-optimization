@@ -1,10 +1,11 @@
 ---
-title: "Árvores de decisão determinísticas: como os agentes de IA."
-metaTitle: "Árvores de decisão para agentes de IA: guia de avaliação."
+title: "Árvores de decisão determinísticas: como os agentes de IA"
+metaTitle: "Árvores de decisão para agentes de IA: guia de avaliação"
 date: 2026-04-14
 weight: 92
 category: "Architecture"
 description: "Os agentes de IA executam árvores de decisão rigorosas de aprovação/reprovação antes de fazer transações. Que perguntas determinísticas eles fazem, qual a causa."
+metaDescription: "Os agentes de IA executam árvores de decisão rigorosas de aprovação/reprovação antes de fazer transações. Que perguntas determinísticas eles fazem, qual a"
 summary: "Os agentes não navegam nem decidem intuitivamente. Eles executam árvores de decisão determinísticas com critérios rígidos de aprovação/reprovação. Uma verificação falha e o agente passa para um concorrente."
 keywords:
   - "árvores de decisão do agente"

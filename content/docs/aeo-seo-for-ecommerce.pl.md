@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 162
 category: "Guide"
 description: "Dowiedz się, jak zespoły e-commerce mogą łączyć SEO i AEO, aby poprawić odkrywanie produktów, widoczność w zakupach AI, gotowość koszyka oraz konwersję handlu agentowego."
+metaDescription: "Dowiedz się, jak zespoły e-commerce mogą łączyć SEO i AEO, aby poprawić odkrywanie produktów, widoczność w zakupach AI, gotowość koszyka oraz konwersję"
 summary: "Praktyczny przewodnik AEO SEO dla e-commerce dotyczący stron produktowych, danych strukturalnych, agentów zakupowych AI, polityk sprzedawcy, atrybucji i gotowości na handel agentowy."
 keywords:
   - AEO SEO e-commerce

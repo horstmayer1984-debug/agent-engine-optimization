@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 132
 category: "Analysis"
 description: "Fireblocks launched an Agentic Payments Suite for stablecoin-based agent payments. Learn how it fits x402, MPP, wallets, governance, and AEO."
+metaDescription: "Fireblocks launched an Agentic Payments Suite for stablecoin-based agent payments. Learn how it fits x402, MPP, wallets, governance, and AEO."
 summary: "An analysis of Fireblocks Agentic Payments Suite, x402 Foundation participation, agentic wallets, payment governance, and implications for agentic commerce."
 keywords:
   - Fireblocks Agentic Payments Suite

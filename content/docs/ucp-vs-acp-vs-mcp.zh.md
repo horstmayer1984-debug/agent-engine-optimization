@@ -19,6 +19,8 @@ keywords:
 
 2026 年，三大协议主导了 Agent Engine Optimization 的基础设施层。每个协议解决不同的问题。选错协议会浪费开发时间；选择正确的组合，则能为智能体提供从数据访问到交易完成的完整路径。
 
+![MCP、UCP 与 ACP 对比：工具与上下文、商业生命周期、智能体结账](/images/diagrams/protocol-comparison.svg)
+
 MCP（Model Context Protocol）将智能体连接到你的数据。UCP（Universal Commerce Protocol）处理完整的商务生命周期。ACP（Agentic Commerce Protocol）实现在 ChatGPT 内部直接结账，买家无需访问你的网站。
 
 ## MCP：赋予智能体访问数据与工具的权限

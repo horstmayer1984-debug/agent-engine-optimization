@@ -1,10 +1,11 @@
 ---
-title: "Plano de implementação AEO SEO: 30 dias a partir da visibilidade."
-metaTitle: "Plano de implementação AEO SEO: roteiro de 30 dias."
+title: "Plano de implementação AEO SEO: 30 dias a partir da visibilidade"
+metaTitle: "Plano de implementação AEO SEO: roteiro de 30 dias"
 date: 2026-06-16
 weight: 163
 category: "Guide"
 description: "Siga um plano de implementação de AEO SEO de 30 dias que transforma a demanda do Search Console em páginas melhores, visibilidade de pesquisa de IA e muito mais."
+metaDescription: "Siga um plano de implementação de AEO SEO de 30 dias que transforma a demanda do Search Console em páginas melhores, visibilidade de pesquisa de IA e muito"
 summary: "Um plano de implementação de AEO SEO de 30 dias para equipes que já veem impressões e desejam melhorar títulos, conteúdo, links internos, preparação de IA e caminhos de execução."
 keywords:
   - "Implementação de SEO AEO"
@@ -13,7 +14,7 @@ keywords:
   - "AEO passo a passo"
   - "Plano de implementação AISearch"
 ---
-# Plano de implementação de SEO AEO
+# Plano de implementação AEO SEO: 30 dias a partir da visibilidade
 
 Um plano de implementação de AEO SEO deve começar com páginas que já possuem impressões de pesquisa. Melhore primeiro a página de classificação e, em seguida, adicione conteúdo de suporte, links internos, estrutura legível por IA e sinais da camada de execução. Este plano de 30 dias transforma uma consulta de sinal em um sprint prático de otimização.
 

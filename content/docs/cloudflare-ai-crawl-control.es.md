@@ -1,5 +1,5 @@
 ---
-title: "Control de rastreo de IA de Cloudflare para AEO."
+title: "Control de rastreo de IA de Cloudflare para AEO"
 metaTitle: "Cloudflare AI Crawl Control: guía para editores"
 date: 2026-05-17
 weight: 113

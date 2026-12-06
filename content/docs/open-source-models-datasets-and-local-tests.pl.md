@@ -2,6 +2,7 @@
 title: "Modele, zbiory danych i lokalne środowiska testowe dla AEO"
 metaTitle: "Modele Open Source, zbiory danych i lokalne testy AEO (2026)"
 description: "Wyselekcjonowany przewodnik po osadzeniach (embeddings), rerankerach, lokalnych modelach LLM (Qwen3, MLX, llama.cpp) i benchmarkach akademickich (GEO-bench, Mind2Web) do testów AEO."
+metaDescription: "Wyselekcjonowany przewodnik po osadzeniach (embeddings), rerankerach, lokalnych modelach LLM (Qwen3, MLX, llama.cpp) i benchmarkach akademickich (GEO-bench"
 summary: "Przewodnik budowania lokalnych stanowisk testowych AEO: wielojęzyczne osadzenia, neuronowe rerankery, skwantyzowane modele lokalne na Apple Silicon oraz zbiory ewaluacyjne."
 keywords:
   - "modele AEO"

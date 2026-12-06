@@ -2,6 +2,7 @@
 title: "Modelos, Bases de Dados e Ambientes de Teste Locais para AEO"
 metaTitle: "Modelos e Datasets para Testes Locais de AEO (2026)"
 description: "Seleção de modelos de embeddings, rerankers, LLMs locais e benchmarks acadêmicos (GEO-bench, Mind2Web) para testes AEO."
+metaDescription: "Seleção de modelos de embeddings, rerankers, LLMs locais e benchmarks acadêmicos (GEO-bench, Mind2Web) para testes AEO."
 summary: "Montagem de laboratórios locais para AEO: embeddings multilíngues, rerankers neurais e bases de teste."
 keywords:
   - "modelos AEO"

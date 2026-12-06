@@ -2,6 +2,7 @@
 title: "最佳开源 llms.txt 工具：排行与对比"
 metaTitle: "2026 年最佳开源 llms.txt 工具排行"
 description: "精选用于生成、测试与索引 llms.txt 文件的开源工具排行，按 AEO 实用性、活跃度与 GitHub Star 数评估。"
+metaDescription: "精选用于生成、测试与索引 llms.txt 文件的开源工具排行，按 AEO 实用性、活跃度与 GitHub Star 数评估。"
 summary: "主流开源 llms.txt 工具横向基准测试：claude-seo、OpenGSO、官方规范、VitePress/Starlight 插件以及 llms-txt-hub。"
 keywords:
   - llms.txt

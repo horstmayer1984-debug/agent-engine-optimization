@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 192
 category: "Analysis"
 description: "按使用付费可能会改变答案引擎向出版商支付报酬的方式。了解 Cloudflare 2026 年 7 月的实验对 AEO 意味着什么。"
+metaDescription: "按使用付费可能会改变答案引擎向出版商支付报酬的方式。了解 Cloudflare 2026 年 7 月的实验对 AEO 意味着什么。"
 summary: "关于按使用付费答案引擎、Cloudflare 的 AI 搜索实验以及出版商如何为有偿使用准备内容的分析。"
 keywords:
   - 按使用付费答案引擎
@@ -14,7 +15,7 @@ keywords:
   - AEO 变现
 ---
 
-# 按使用付费（Pay Per Use）的答案引擎
+# 按使用付费（Pay Per Use）的答案引擎：下一个 AI 搜索变现模式
 
 按使用付费（Pay per use）是指当特定内容帮助生成答案时，答案引擎向内容所有者支付报酬，而不仅仅是在爬虫抓取页面时付费。Cloudflare 在 2026 年 7 月进行的 AI 搜索实验使其成为一个严肃的 AEO 话题，因为引用、检索和补偿正开始融合。
 

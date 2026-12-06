@@ -1,9 +1,11 @@
 ---
-title: "12 dicas práticas de AEO para sites preparados."
+title: "12 dicas práticas de AEO para sites preparados"
+metaTitle: "12 dicas práticas de AEO para sites preparados"
 date: 2026-05-08
 weight: 116
 category: "Guide"
 description: "Use 12 dicas práticas do AEO para tornar mais fácil para os agentes de IA descobrir, compreender, verificar, confiar e agir em sites usando."
+metaDescription: "Use 12 dicas práticas do AEO para tornar mais fácil para os agentes de IA descobrir, compreender, verificar, confiar e agir em sites usando."
 summary: "Uma lista de verificação prática de dicas de otimização do Agent Engine para melhorar a descoberta, extração, execução e confiança."
 keywords:
   - "Dicas AEO"

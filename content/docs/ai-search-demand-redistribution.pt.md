@@ -1,10 +1,11 @@
 ---
-title: "Redistribuição da demanda de pesquisa com IA: por quê."
-metaTitle: "Redistribuição da demanda de pesquisa por IA e AEO."
+title: "Redistribuição da procura de busca com IA: o tráfego muda, não desaparece apenas"
+metaTitle: "Redistribuição da procura de busca com IA"
 date: 2026-07-02
 weight: 196
 category: "Analysis"
 description: "A pesquisa de IA está redistribuindo a demanda entre tipos de consulta e setores. Descubra o que as equipes de SEO e AEO deveriam medir mais detalhadamente."
+metaDescription: "A pesquisa de IA está redistribuindo a demanda entre tipos de consulta e setores. Descubra o que as equipes de SEO e AEO deveriam medir mais detalhadamente."
 summary: "Uma análise prática da redistribuição da procura de pesquisa de IA, do declínio e crescimento dos conjuntos de consultas e do que as equipas AEO devem prosseguir a seguir."
 keywords:
   - "Redistribuição da demanda de pesquisa de IA"
@@ -13,7 +14,7 @@ keywords:
   - "mudança na demanda de pesquisa"
   - "Medição OEA"
 ---
-# Redistribuição da demanda de pesquisa de IA
+# Redistribuição da procura de busca com IA: o tráfego muda, não desaparece apenas
 
 A pesquisa de IA não reduz apenas cliques. Está redistribuindo a demanda entre tipos de consultas, superfícies e indústrias. Para as equipes do AEO, a resposta prática é parar de tratar o “declínio do tráfego” como um problema e começar a medir para onde a demanda mudou, quais consultas mudaram e quais respostas estão agora substituindo os cliques.
 

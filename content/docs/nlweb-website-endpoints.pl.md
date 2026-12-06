@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 173
 category: "Architecture"
 description: "NLWeb daje stronom internetowym endpointy języka naturalnego dla ludzi i agentów AI. Dowiedz się, jak wykorzystuje Schema.org, RSS, MCP oraz dane witryny."
+metaDescription: "NLWeb daje stronom internetowym endpointy języka naturalnego dla ludzi i agentów AI. Dowiedz się, jak wykorzystuje Schema.org, RSS, MCP oraz dane witryny."
 summary: "Praktyczne wprowadzenie do endpointów stron NLWeb, dlaczego mają znaczenie dla witryn czytelnych dla agentów oraz jak przygotować treści i dane."
 keywords:
   - endpointy stron NLWeb
@@ -14,7 +15,7 @@ keywords:
   - NLWeb MCP
 ---
 
-# Endpointy stron NLWeb
+# Endpointy stron NLWeb: interfejsy czytelne dla maszyn dla agentów
 
 NLWeb to projekt open-source firmy Microsoft służący do dodawania interfejsów języka naturalnego do stron internetowych. Ma znaczenie dla witryn gotowych na agenty, ponieważ zamienia istniejące dane strony, takie jak Schema.org i RSS, w endpointy mogące obsługiwać ludzi i agenty AI. Jest to praktyczny pomost między treścią, wyszukiwaniem a narzędziami w stylu MCP.
 

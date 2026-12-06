@@ -1,10 +1,11 @@
 ---
-title: "Eventos de cumplimiento de Agentic Commerce: pedidos."
-metaTitle: "Eventos de cumplimiento de comercio agente."
+title: "Eventos de cumplimiento de Agentic Commerce: pedidos"
+metaTitle: "Eventos de cumplimiento de comercio agente"
 date: 2026-05-25
 weight: 156
 category: "Architecture"
 description: "Descubra por qué los eventos de cumplimiento son importantes en el comercio de agentes, cómo los agentes necesitan el estado de los pedidos, la entrega."
+metaDescription: "Descubra por qué los eventos de cumplimiento son importantes en el comercio de agentes, cómo los agentes necesitan el estado de los pedidos, la entrega."
 summary: "Una guía para el comercio de agentes posterior a la compra, que cubre eventos de cumplimiento, estado de pedidos, devoluciones, reembolsos, lealtad, ciclo de vida de pedidos UCP y preparación para AEO."
 keywords:
   - cumplimiento del comercio agente
@@ -13,7 +14,7 @@ keywords:
   - El agente de IA regresa
   - lealtad de comercio agente
 ---
-# Eventos de cumplimiento de comercio agente
+# Eventos de cumplimiento de Agentic Commerce: pedidos
 
 El comercio de agentes no termina cuando se autoriza el pago. Los agentes también necesitan el estado del pedido, eventos de envío, confirmación de entrega, cancelación, devoluciones, reembolsos, garantía y datos de fidelidad. Si los estados posteriores a la compra no son legibles por máquina, el agente no puede gestionar la tarea después del pago.
 

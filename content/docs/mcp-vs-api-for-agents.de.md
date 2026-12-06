@@ -1,9 +1,11 @@
 ---
-title: "MCP vs. API: Wie man Systeme baut, die KI-Agenten herstellen."
+title: "MCP vs. API: Wie man Systeme baut, die KI-Agenten herstellen"
+metaTitle: "MCP vs. API: Wie man Systeme baut, die KI-Agenten herstellen"
 date: 2026-04-12
 weight: 61
 category: "Architecture"
 description: "Vergleichen Sie MCPs und APIs für KI-Agenten, einschließlich Toolerkennung, strukturiertem Kontext, Authentifizierung und Workflows."
+metaDescription: "Vergleichen Sie MCPs und APIs für KI-Agenten, einschließlich Toolerkennung, strukturiertem Kontext, Authentifizierung und Workflows."
 summary: "APIs erfordern eine hartcodierte Integration. Mit MCP können Agenten ihre Tools dynamisch erkennen und aufrufen. In diesem Leitfaden werden die Unterschiede erläutert, wann sie jeweils zutreffen und wie MCP zu vorhandenen APIs hinzugefügt wird."
 keywords:
   - "MCP vs. API"

@@ -17,6 +17,8 @@ category: "Analysis"
 
 Em 2026, o universo de otimização digital está repleto de siglas próximas: SEO, AEO, GEO, LLMO e Answer AEO. Tratar GEO e AEO como sinônimos leva a páginas duplicadas e prioridades equivocadas.
 
+![SEO, GEO e AEO em comparação: posições, citações e tarefas concluídas por agentes](/images/diagrams/aeo-seo-geo.svg)
+
 Este guia separa claramente as quatro frentes entre **camada de leitura** e **camada de execução**.
 
 ---

@@ -1,10 +1,11 @@
 ---
-title: "Fireblocks Agentic Payments Suite: Was es bedeutet."
-metaTitle: "Fireblocks Agentic Payments Suite: AEO-Leitfaden."
+title: "Fireblocks Agentic Payments Suite: Was es bedeutet"
+metaTitle: "Fireblocks Agentic Payments Suite: AEO-Leitfaden"
 date: 2026-05-23
 weight: 132
 category: "Analysis"
 description: "Fireblocks hat eine Agentenzahlungssuite für Stablecoin-basierte Agentenzahlungen auf den Markt gebracht. Finden Sie heraus, wie es in x402, MPP, Wallets und Governance passt."
+metaDescription: "Fireblocks hat eine Agentenzahlungssuite für Stablecoin-basierte Agentenzahlungen auf den Markt gebracht. Finden Sie heraus, wie es in x402, MPP, Wallets und"
 summary: "Eine Analyse der Fireblocks Agentic Payments Suite, der Beteiligung der x402 Foundation, Agent Wallets, der Zahlungsverwaltung und der Auswirkungen auf den Agentenhandel."
 keywords:
   - "Fireblocks Agent Payment Suite"
@@ -13,7 +14,7 @@ keywords:
   - "AI-Agent-Zahlungen"
   - "Handel mit Stablecoin-Brokern"
 ---
-# Fireblocks Agentic Payments Suite: Was es für den Agentenhandel bedeutet
+# Fireblocks Agentic Payments Suite: Was es bedeutet
 
 Die Fireblocks Agentic Payments Suite ist eine neue Infrastrukturebene für KI-Agenten, die Stablecoin-Zahlungen unter Kontrollen initiieren kann, die von Benutzern, Fintechs, Zahlungsdienstleistern und Händlern festgelegt werden. Für AEO kommt es nicht darauf an, dass Agenten „zahlen“ können; ist, dass die Zahlungsabwicklung jetzt Wallet-Regeln, Ausgabenlimits, Audit-Trails, Compliance und Protokollkompatibilität erfordert.
 
@@ -23,7 +24,7 @@ Am 20. Mai 2026 gab Fireblocks über [PR Newswire](https://www.prnewswire.com/ne
 
 Laut Fireblocks unterstützt die Suite außerdem neue Agentenzahlungsstandards, einschließlich x402 und MPP, im Rahmen definierter Kontrollen und Prüfpfade.
 
-Den Kontext finden Sie in den vorhandenen Leitfäden für [Agentenzahlungsprotokolle](/de/docs/agent-payment-protocols-compared/), [x402-Agentenzahlungen](/de/docs/x402-agent-payments/) und [Circular Agent Stack](/de/docs/circle-agent-stack-agent-payments/).
+Den Kontext finden Sie in den vorhandenen Leitfäden für [Agentenzahlungsprotokolle](/de/docs/agent-payment-protocols-compared/), [x402-Agentenzahlungen](/de/docs/x402-agent-payments/) und [Circle Agent Stack](/de/docs/circle-agent-stack-agent-payments/).
 
 ##Warum unterscheidet sich das von einer normalen Geldbörse?
 

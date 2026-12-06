@@ -1,9 +1,11 @@
 ---
-title: "Botones de agente, API y esquema de acción para AEO."
+title: "Botones de agente, API y esquema de acción para AEO"
+metaTitle: "Botones de agente, API y esquema de acción para AEO"
 date: 2026-04-12
 weight: 57
 category: "Architecture"
 description: "Descubra cómo los botones de agente, las API y el esquema de acción exponen los siguientes pasos seguros para que los agentes de IA puedan completar."
+metaDescription: "Descubra cómo los botones de agente, las API y el esquema de acción exponen los siguientes pasos seguros para que los agentes de IA puedan completar."
 summary: "Los botones de agente, el esquema de acción y los puntos finales de API transforman las páginas de contenido estático en superficies donde los agentes de IA pueden ejecutar transacciones comerciales reales. Aquí está la guía de implementación completa."
 keywords:
   - implementación de botones de agente

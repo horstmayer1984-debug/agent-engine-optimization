@@ -1,5 +1,6 @@
 ---
-title: "Obtenção de MCP: contribuição humana para fluxos de trabalho."
+title: "Obtenção de MCP: contribuição humana para fluxos de trabalho"
+metaTitle: "Obtenção de MCP: contribuição humana para fluxos de trabalho"
 date: 2026-05-23
 lastmod: 2026-11-28
 weight: 134
@@ -14,7 +15,7 @@ keywords:
   - "Entrada do usuário MCP"
   - "segurança do fluxo de trabalho do agente"
 ---
-# Obtenção de MCP: contribuição humana para fluxos de trabalho de agentes mais seguros
+# Obtenção de MCP: contribuição humana para fluxos de trabalho
 
 A Elicitação MCP permite que um servidor MCP solicite informações estruturadas do usuário por meio do cliente enquanto um fluxo de trabalho está em execução. É útil quando um agente precisa de detalhes faltantes, mas não deve ser usado para informações confidenciais. Um bom design de obtenção torna os fluxos de trabalho dos agentes mais seguros porque os usuários podem aceitar, rejeitar ou cancelar solicitações em vez de passar pela automação oculta.
 

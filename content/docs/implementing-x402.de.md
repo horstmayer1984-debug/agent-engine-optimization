@@ -1,10 +1,11 @@
 ---
-title: "So implementieren Sie x402 auf Ihrer Website oder Zahlungs-API."
-metaTitle: "Implementierung von Agentenzahlungen x402."
+title: "So implementieren Sie x402 auf Ihrer Website oder Zahlungs-API"
+metaTitle: "Implementierung von Agentenzahlungen x402"
 date: 2026-04-12
 weight: 71
 category: "Architecture"
 description: "Schritt-für-Schritt-Anleitung zum Hinzufügen von x402-Zahlungsmiddleware zu Ihrer Website oder API. Deckt das 402-Antwortformat, die Zahlungsvalidierung und die Integration mit llms.txt ab."
+metaDescription: "Schritt-für-Schritt-Anleitung zum Hinzufügen von x402-Zahlungsmiddleware zu Ihrer Website oder API. Deckt das 402-Antwortformat, die Zahlungsvalidierung und"
 summary: "x402 macht Ihre API für den Agenten sofort monetarisierbar. Wenn ein Agent Inhalte oder Computer anfordert, gibt Ihr Server 402 zurück, der Agent zahlt mit USDC und erhält Zugriff. Hier ist der Implementierungsleitfaden."
 keywords:
   - "x402 implementieren"

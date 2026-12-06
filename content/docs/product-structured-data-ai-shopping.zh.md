@@ -1,9 +1,11 @@
 ---
 title: "面向 AI 购物智能体的产品结构化数据"
+metaTitle: "面向 AI 购物智能体的产品结构化数据"
 date: 2026-05-17
 weight: 250
 category: "Guide"
 description: "了解哪些产品结构化数据对 AI 购物至关重要，商家商品信息（merchant listings）与产品摘要（product snippets）有何区别，以及电商团队应优先修复什么。"
+metaDescription: "了解哪些产品结构化数据对 AI 购物至关重要，商家商品信息（merchant listings）与产品摘要（product snippets）有何区别，以及电商团队应优先修复什么。"
 summary: "面向 AI 购物智能体的实用产品结构化数据指南，涵盖商家商品信息、产品摘要、库存状态、变体以及信息流对齐。"
 keywords:
   - 产品结构化数据 AI 购物

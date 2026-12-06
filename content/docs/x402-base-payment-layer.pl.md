@@ -1,9 +1,11 @@
 ---
 title: "x402 w sieci Base: warstwa płatności, której potrzebuje każda strona AEO w 2026 roku"
+metaTitle: "x402 w sieci Base: warstwa płatności, której potrzebuje"
 date: 2026-04-12
 weight: 72
 category: "Architecture"
 description: "Base obsługuje 75% wolumenu x402 z finalizacją poniżej sekundy i opłatami bliskimi zera. Dlaczego jest domyślnym łańcuchem dla mikropłatności agentów i jak go zintegrować."
+metaDescription: "Base obsługuje 75% wolumenu x402 z finalizacją poniżej sekundy i opłatami bliskimi zera. Dlaczego jest domyślnym łańcuchem dla mikropłatności agentów i jak"
 summary: "Base to dominujący łańcuch dla płatności agentowych x402. Finalizacja poniżej sekundy, opłaty poniżej 0,001 dolara oraz wbudowana infrastruktura Coinbase czynią go domyślnym wyborem dla mikropłatności AEO."
 keywords:
   - x402 Base

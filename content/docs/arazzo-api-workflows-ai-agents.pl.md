@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 223
 category: "Architecture"
 description: "Arazzo definiuje czytelne dla maszyn przepływy pracy API na bazie OpenAPI. Dowiedz się, dlaczego ma to znaczenie dla agentów AI, MCP i SEO warstwy wykonania."
+metaDescription: "Arazzo definiuje czytelne dla maszyn przepływy pracy API na bazie OpenAPI. Dowiedz się, dlaczego ma to znaczenie dla agentów AI, MCP i SEO warstwy wykonania."
 summary: "Praktyczny przewodnik po Arazzo dla agentów AI, wyjaśniający opisy przepływów pracy, sekwencjonowanie OpenAPI, kryteria sukcesu i wzorce wdrożenia AEO."
 keywords:
   - specyfikacja Arazzo

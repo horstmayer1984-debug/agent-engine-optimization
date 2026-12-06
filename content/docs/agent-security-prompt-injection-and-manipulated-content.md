@@ -2,6 +2,7 @@
 title: "Prompt Injection and Manipulated Content: Defending the Agent Read Layer"
 metaTitle: "Prompt Injection in AEO: Black-Hat GEO and Tool Poisoning"
 description: "How hidden text, indirect prompt injections, and MCP tool poisoning redirect autonomous AI agents, and what must never be placed in source code."
+metaDescription: "How hidden text, indirect prompt injections, and MCP tool poisoning redirect autonomous AI agents, and what must never be placed in source code."
 summary: "Deep dive into prompt injection: Unit 42 findings on Black-Hat GEO, 1Password MCP tool poisoning analysis, empirical studies, and IBM LLMON."
 keywords:
   - "prompt injection"

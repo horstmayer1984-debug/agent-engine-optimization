@@ -1,7 +1,8 @@
 ---
-title: "Datenschutzrichtlinie."
-metaTitle: "Datenschutzrichtlinie für Besucher der AEO-Website."
+title: "Datenschutzrichtlinie"
+metaTitle: "Datenschutzrichtlinie für Besucher der AEO-Website"
 description: "Sehen Sie sich an, wie Agent Engine Optimization mit Datenschutz, Analysen, Kontaktanfragen und Website-Daten für Besucher und Anfragen umgeht."
+metaDescription: "Sehen Sie sich an, wie Agent Engine Optimization mit Datenschutz, Analysen, Kontaktanfragen und Website-Daten für Besucher und Anfragen umgeht."
 summary: "Datenschutzrichtlinie für die Agent Engine-Optimierung, die grundlegende Website-Daten, analytischen Kontext und Datenschutzerwartungen der Benutzer abdeckt."
 keywords:
   - "Datenschutzrichtlinie"

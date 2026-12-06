@@ -5,6 +5,7 @@ date: 2026-03-22
 weight: 33
 category: "Analysis"
 description: "忽视 AEO 的电商品牌会在 AI 生成的答案中失去可见性。从 schema 基础到智能体就绪度的四阶段实施战略。"
+metaDescription: "忽视 AEO 的电商品牌会在 AI 生成的答案中失去可见性。从 schema 基础到智能体就绪度的四阶段实施战略。"
 summary: "AI 搜索正在重塑买家漏斗。早期实施 AEO 的电商品牌能够捕获更高转化的流量。本文涵盖了战略依据与分阶段实施路径。"
 keywords:
   - 为什么电商需要 AEO

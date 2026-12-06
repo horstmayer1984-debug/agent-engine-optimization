@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 118
 category: "Architecture"
 description: "实用对比 x402、ACP、MPP、AP2、Visa TAP、Mastercard Agent Pay、UCP 和 Nevermined 等 AI 智能体支付协议。"
+metaDescription: "实用对比 x402、ACP、MPP、AP2、Visa TAP、Mastercard Agent Pay、UCP 和 Nevermined 等 AI 智能体支付协议。"
 summary: "2026 年智能体支付协议对比指南，涵盖结算、结账、授权、银行卡、会话和智能体基础设施。"
 keywords:
   - 智能体支付协议

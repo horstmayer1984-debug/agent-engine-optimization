@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 241
 category: "Guide"
 description: "Chrome Lighthouse zawiera teraz eksperymentalne testy agentic browsing. Dowiedz się, co oznaczają audyty llms.txt, WebMCP i gotowości dla agentów."
+metaDescription: "Chrome Lighthouse zawiera teraz eksperymentalne testy agentic browsing. Dowiedz się, co oznaczają audyty llms.txt, WebMCP i gotowości dla agentów."
 summary: "Praktyczny przewodnik po audytach agentic browsing w Chrome Lighthouse, obejmujący testy llms.txt, widoczność narzędzi WebMCP, punktację i kolejne kroki AEO."
 keywords:
   - Lighthouse agentic browsing

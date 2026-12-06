@@ -1,5 +1,6 @@
 ---
-title: "Las mejores plataformas y herramientas AEO para marcas."
+title: "Las mejores plataformas y herramientas AEO para marcas"
+metaTitle: "Las mejores plataformas y herramientas AEO para marcas"
 date: 2026-04-19
 weight: 111
 category: "Guide"

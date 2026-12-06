@@ -1,9 +1,11 @@
 ---
 title: "从答案到行动：AI 搜索的下一次转变"
+metaTitle: "从答案到行动：AI 搜索的下一次转变"
 date: 2026-04-29
 weight: 128
 category: "Analysis"
 description: "AI 搜索正从回答问题转向完成任务。为什么智能体引擎优化是继 SEO、答案引擎优化和 GEO 之后的下一层。"
+metaDescription: "AI 搜索正从回答问题转向完成任务。为什么智能体引擎优化是继 SEO、答案引擎优化和 GEO 之后的下一层。"
 summary: "用户不仅会要求 AI 解释，还会要求它比较、预订、购买和管理。这改变了网站需要成为的样子。以下是这一转变如何展开。"
 keywords:
   - 从答案到行动

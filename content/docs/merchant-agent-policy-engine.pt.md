@@ -1,10 +1,11 @@
 ---
-title: "Mecanismos de Política de Agente Comercial: Regras para Venda."
-metaTitle: "Mecanismos de Política de Agente Comercial: Regras e Controles."
+title: "Mecanismos de Política de Agente Comercial: Regras para Venda"
+metaTitle: "Mecanismos de Política de Agente Comercial: Regras e Controles"
 date: 2026-05-25
 weight: 154
 category: "Guide"
 description: "Descubra por que os comerciantes precisam de mecanismos de política para agentes de IA, quais regras definir e como a política do agente se conecta."
+metaDescription: "Descubra por que os comerciantes precisam de mecanismos de política para agentes de IA, quais regras definir e como a política do agente se conecta."
 summary: "Um guia prático para mecanismos de política comercial para o comércio de agentes, incluindo elegibilidade de produtos, regras de risco, limites de gastos, identidade, conformidade e preparação para disputas."
 keywords:
   - "mecanismo de política de agente comercial"
@@ -13,7 +14,7 @@ keywords:
   - "política comercial de IA"
   - "política de compras do agente"
 ---
-# Mecanismos de política de agente comercial: regras para venda para agentes de IA
+# Mecanismos de Política de Agente Comercial: Regras para Venda
 
 Um mecanismo de política de agente comercial decide quando um agente de IA pode descobrir, adicionar ao carrinho, comprar, devolver ou gerenciar um pedido. É importante porque a negociação de agentes apresenta compradores não humanos com autoridade delegada. Os comerciantes precisam de regras antes que o volume chegue, e não depois que surgem falhas e disputas de pagamento.
 

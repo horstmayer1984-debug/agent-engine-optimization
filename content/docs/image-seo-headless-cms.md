@@ -1,9 +1,11 @@
 ---
 title: "Image SEO in a Headless CMS: Alt Text, URLs, and Performance"
+metaTitle: "Image SEO in a Headless CMS: Alt Text, URLs, and Performance"
 date: 2026-05-23
 weight: 146
 category: "Guide"
 description: "Learn how to handle image SEO in a headless CMS, including alt text, filenames, captions, responsive images, structured data, caching, and CDN delivery."
+metaDescription: "Learn how to handle image SEO in a headless CMS, including alt text, filenames, captions, responsive images, structured data, caching, and CDN delivery."
 summary: "A practical image SEO guide for headless CMS projects, covering asset modeling, rendering, performance, accessibility, and Google Images readiness."
 keywords:
   - image SEO headless CMS
@@ -13,7 +15,7 @@ keywords:
   - SEO images headless CMS
 ---
 
-# Image SEO in a Headless CMS
+# Image SEO in a Headless CMS: Alt Text, URLs, and Performance
 
 Image SEO in a headless CMS depends on asset modeling and frontend rendering. The CMS should store alt text, captions, credits, focal points, dimensions, and usage context. The frontend should render descriptive filenames, responsive images, lazy loading where appropriate, stable URLs, and crawlable image references. See [headless CMS impact on SEO](/docs/headless-cms-impact-on-seo/).
 

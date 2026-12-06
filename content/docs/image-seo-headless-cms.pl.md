@@ -1,9 +1,11 @@
 ---
 title: "SEO obrazów w Headless CMS: tekst alternatywny, URL-e i wydajność"
+metaTitle: "SEO obrazów w Headless CMS: tekst alternatywny, URL-e i wydajność"
 date: 2026-05-23
 weight: 146
 category: "Guide"
 description: "Dowiedz się, jak obsługiwać SEO obrazów w headless CMS, w tym tekst alternatywny, nazwy plików, podpisy, responsywne obrazy, dane strukturalne, buforowanie i dostarczanie przez CDN."
+metaDescription: "Dowiedz się, jak obsługiwać SEO obrazów w headless CMS, w tym tekst alternatywny, nazwy plików, podpisy, responsywne obrazy, dane strukturalne, buforowanie i"
 summary: "Praktyczny przewodnik po SEO obrazów w projektach headless CMS, obejmujący modelowanie zasobów, renderowanie, wydajność, dostępność i gotowość dla Google Images."
 keywords:
   - SEO obrazów headless CMS
@@ -13,7 +15,7 @@ keywords:
   - optymalizacja obrazów headless CMS
 ---
 
-# SEO obrazów w Headless CMS
+# SEO obrazów w Headless CMS: tekst alternatywny, URL-e i wydajność
 
 SEO obrazów w headless CMS zależy od modelowania zasobów i renderowania po stronie frontendu. CMS powinien przechowywać tekst alternatywny (alt text), podpisy, informacje o autorstwie, punkty centralne (focal points), wymiary oraz kontekst użycia. Frontend powinien renderować opisowe nazwy plików, responsywne obrazy, leniwe ładowanie tam, gdzie to właściwe, stabilne adresy URL oraz indeksowalne odwołania do obrazów. Zobacz [wpływ headless CMS na SEO](/pl/docs/headless-cms-impact-on-seo/).
 

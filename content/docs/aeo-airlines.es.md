@@ -1,6 +1,6 @@
 ---
-title: "AEO para aerolíneas: optimización de datos de vuelos."
-metaTitle: "AEO para aerolíneas: guía de preparación para reservas con IA."
+title: "AEO para aerolíneas: optimización de datos de vuelos"
+metaTitle: "AEO para aerolíneas: guía de preparación para reservas con IA"
 date: 2026-04-14
 weight: 102
 category: "Industry"

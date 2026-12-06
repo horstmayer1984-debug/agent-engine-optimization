@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 188
 category: "Analysis"
 description: "Cloudflare now separates AI traffic into Search, Agent, and Training crawlers. Learn what this means for AEO, robots.txt, and crawler access."
+metaDescription: "Cloudflare now separates AI traffic into Search, Agent, and Training crawlers. Learn what this means for AEO, robots.txt, and crawler access."
 summary: "A practical AEO guide to Cloudflare's July 2026 AI traffic taxonomy for Search, Agent, and Training crawlers."
 keywords:
   - Cloudflare Search Agent Training crawlers
@@ -14,7 +15,7 @@ keywords:
   - AEO crawler policy
 ---
 
-# Cloudflare Search, Agent, and Training Crawlers
+# Cloudflare Search, Agent, and Training Crawlers: What AEO Teams Should Do
 
 Cloudflare's July 2026 AI traffic controls split automated AI traffic into three practical categories: Search, Agent, and Training. For AEO teams, the important change is that crawler policy can no longer be a blunt "allow AI" or "block AI" choice. Search visibility, agent task execution, and model training now need separate rules.
 

@@ -1,9 +1,11 @@
 ---
 title: "MCP Registry：服务器发现机制如何运作"
+metaTitle: "MCP Registry：服务器发现机制如何运作"
 date: 2026-05-17
 weight: 136
 category: "Architecture"
 description: "了解官方 MCP Registry 是什么、服务器元数据如何工作，以及为什么注册表就绪度对可发现的智能体工具至关重要。"
+metaDescription: "了解官方 MCP Registry 是什么、服务器元数据如何工作，以及为什么注册表就绪度对可发现的智能体工具至关重要。"
 summary: "MCP Registry 实用指南，涵盖预览状态、服务器元数据、发现字段，以及它如何融入智能体就绪基础设施。"
 keywords:
   - MCP Registry

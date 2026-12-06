@@ -1,6 +1,6 @@
 ---
-title: "Agent UX y diseño Human-in-the-Loop: creación de interfaces."
-metaTitle: "Agent UX y diseño Human-in-The-Loop."
+title: "UX para agentes y diseño human-in-the-loop: interfaces para personas y agentes"
+metaTitle: "UX para agentes y human-in-the-loop"
 date: 2026-04-12
 weight: 86
 category: "Guide"

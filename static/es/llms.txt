@@ -1,16 +1,313 @@
-# Optimización de Motores de Agentes
+# Agent Engine Optimization
 
-Centro de investigación en español sobre AEO, sitios web preparados para agentes, búsqueda con IA, comercio agéntico, protocolos y la capa de ejecución.
+> Centro de investigación y práctica de estrategia para que los agentes de IA autónomos puedan leer sitios, API e infraestructura y actuar a través de ellos. La orientación sale de más de 15 años de marketing de resultados en SEO, GEO y AEO.
 
-## Documentación principal
+## Definición
 
-- https://agent-engine-optimization.com/es/docs/what-is-aeo/
-- https://agent-engine-optimization.com/es/docs/implement-aeo/
-- https://agent-engine-optimization.com/es/docs/protocols/
-- https://agent-engine-optimization.com/es/docs/audit/
-- https://agent-engine-optimization.com/es/docs/aeo-ecommerce/
-- https://agent-engine-optimization.com/es/docs/execution-layer/
+Agent Engine Optimization (AEO) prepara sitios web, API, datos y servicios digitales para que los agentes de IA autónomos los descubran, entiendan sus capacidades y ejecuten acciones.
 
-## Alcance para agentes
+## Conceptos principales
 
-Las páginas explican cómo hacer que el contenido, los datos estructurados, las API y los flujos transaccionales sean descubribles, interpretables, verificables y utilizables por agentes autónomos de IA.
+- Capa de lectura: contenido para el descubrimiento, el resumen y la cita
+- Capa de ejecución: infraestructura para las acciones del agente
+- Protocolos: MCP, A2A, UCP, x402, ACP, AP2
+- Resultados: descubrimiento, lectura, confianza, acción y verificación
+
+## Empieza aquí
+
+- [¿Qué es Agent Engine Optimization (AEO)?](https://agent-engine-optimization.com/es/docs/what-is-aeo/)
+- [AEO vs. SEO vs. GEO: La separación real](https://agent-engine-optimization.com/es/docs/aeo-vs-seo-vs-geo/)
+- [La capa de ejecución: donde actúan los agentes de IA](https://agent-engine-optimization.com/es/docs/execution-layer/)
+- [Cómo implementar la optimización de Agent Engine en su sitio web](https://agent-engine-optimization.com/es/docs/implement-aeo/)
+- [Auditoría de preparación AEO](https://agent-engine-optimization.com/es/docs/audit/)
+- [¿Qué es Answer Engine Optimization (AEO)?](https://agent-engine-optimization.com/es/docs/answer-engine-optimization/)
+- [¿Qué es Generative Engine Optimization (GEO)?](https://agent-engine-optimization.com/es/docs/generative-engine-optimization/)
+
+## Otros idiomas
+
+Catálogos en otros idiomas:
+- https://agent-engine-optimization.com/llms.txt
+- https://agent-engine-optimization.com/de/llms.txt
+- https://agent-engine-optimization.com/pt/llms.txt
+- https://agent-engine-optimization.com/ja/llms.txt
+- https://agent-engine-optimization.com/ru/llms.txt
+- https://agent-engine-optimization.com/zh/llms.txt
+- https://agent-engine-optimization.com/pl/llms.txt
+
+## Grupo de consultas AEO y SEO
+
+- [AEO SEO: cómo la optimización de Agent Engine extiende](https://agent-engine-optimization.com/es/docs/aeo-seo/)
+- [Lista de verificación de SEO AEO: 25 comprobaciones](https://agent-engine-optimization.com/es/docs/aeo-seo-checklist/)
+- [AEO SEO para comercio electrónico: desde clasificaciones](https://agent-engine-optimization.com/es/docs/aeo-seo-for-ecommerce/)
+- [Plan de implementación de AEO SEO: 30 días desde la visibilidad](https://agent-engine-optimization.com/es/docs/aeo-seo-implementation-plan/)
+- [Agent UX y AEO SEO: diseño de páginas para humanos, motores](https://agent-engine-optimization.com/es/docs/agent-ux-aeo-seo/)
+- [Atribución de referencias de IA para AEO SEO: medición](https://agent-engine-optimization.com/es/docs/ai-referral-attribution-seo/)
+
+## June 2026 AI search and agent web updates
+
+- [Visibilidad de marca de Adobe: qué significa para la optimización de búsqueda con IA](https://agent-engine-optimization.com/es/docs/adobe-brand-visibility-ai-search/)
+- [Tráfico web de agentes de IA en 2026: lo que los propietarios](https://agent-engine-optimization.com/es/docs/ai-agent-web-traffic-2026/)
+- [Puntos finales del sitio web NLWeb: interfaces legibles](https://agent-engine-optimization.com/es/docs/nlweb-website-endpoints/)
+- [Prueba de origen de Chrome WebMCP: lista de verificación](https://agent-engine-optimization.com/es/docs/chrome-webmcp-origin-trial/)
+- [Guía de búsqueda de IA generativa de Google 2026: lo](https://agent-engine-optimization.com/es/docs/google-generative-ai-search-guide-2026/)
+
+## July 2026 AEO, AI crawler, and agent framework updates
+
+- [Rastreadores de búsqueda, agentes y capacitación de Cloudflare](https://agent-engine-optimization.com/es/docs/cloudflare-search-agent-training-crawlers/)
+- [Content-Signal para la política de rastreadores de IA: una guía](https://agent-engine-optimization.com/es/docs/content-signal-ai-crawler-policy/)
+- [Relación de rastreo-referencia de IA: cómo medir el valor](https://agent-engine-optimization.com/es/docs/ai-crawl-to-referral-ratio/)
+- [Cloudflare Monetization Gateway y x402: qué significa para los pagos de agentes](https://agent-engine-optimization.com/es/docs/cloudflare-monetization-gateway-x402/)
+- [Pago por uso para motores de respuesta: el próximo modelo](https://agent-engine-optimization.com/es/docs/pay-per-use-answer-engines/)
+- [API de agentes de Google Genkit: lo que deben aprender](https://agent-engine-optimization.com/es/docs/google-genkit-agents-api/)
+- [Google ADK 2.0 y flujos de trabajo de agentes deterministas](https://agent-engine-optimization.com/es/docs/google-adk-2-deterministic-agent-workflows/)
+- [Citas del modo de pensamiento ChatGPT: lo que los equipos de SEO](https://agent-engine-optimization.com/es/docs/chatgpt-thinking-mode-citations/)
+- [Redistribución de la demanda de búsqueda con IA: por qué](https://agent-engine-optimization.com/es/docs/ai-search-demand-redistribution/)
+- [Servidor MCP de WordPress de WPVibe: qué significa para flujos CMS listos para agentes](https://agent-engine-optimization.com/es/docs/wpvibe-wordpress-mcp-server/)
+
+## GitHub and Hugging Face agent infrastructure trends
+
+- [SDK y AEO de agentes de OpenAI: lo que los equipos de sitios web](https://agent-engine-optimization.com/es/docs/openai-agents-sdk-aeo/)
+- [Uso del navegador para agentes web: lecciones de AEO para sitios](https://agent-engine-optimization.com/es/docs/browser-use-web-agents/)
+- [Flujos de trabajo del agente LangGraph: qué significan para AEO](https://agent-engine-optimization.com/es/docs/langgraph-agent-workflows/)
+- [Llamada de herramientas de smolagents: guía de AEO](https://agent-engine-optimization.com/es/docs/smolagents-tool-calling/)
+- [Flujos de trabajo de múltiples agentes de CrewAI: qué deben](https://agent-engine-optimization.com/es/docs/crewai-multi-agent-workflows/)
+- [mem0 Memoria del agente: por qué el contexto persistente es](https://agent-engine-optimization.com/es/docs/mem0-agent-memory/)
+- [Herramientas de agente FastMCP: una guía práctica para API](https://agent-engine-optimization.com/es/docs/fastmcp-agent-tools/)
+- [Qwen AgentWorld: Qué significan los puntos de referencia](https://agent-engine-optimization.com/es/docs/qwen-agentworld-agent-benchmark/)
+- [GLM-5.2 para flujos de trabajo agentes: lo que los equipos AEO](https://agent-engine-optimization.com/es/docs/glm-5-2-agentic-model/)
+- [BrowserGym y AutomationBench: puntos de referencia de agentes](https://agent-engine-optimization.com/es/docs/web-agent-benchmarks-browsergym-automationbench/)
+
+
+## Agent payment protocols
+
+- [Protocolos de pago del agente comparados: x402, ACP, MPP, AP2](https://agent-engine-optimization.com/es/docs/agent-payment-protocols-compared/)
+- [x402 vs ACP vs MPP: capa de pago, capa de pago, capa de pago](https://agent-engine-optimization.com/es/docs/x402-vs-acp-vs-mpp/)
+- [AP2 vs x402: capa de autorización versus capa de liquidación](https://agent-engine-optimization.com/es/docs/ap2-vs-x402/)
+- [Visa TAP vs Mastercard Agent Pay: pagos con red de tarjetas](https://agent-engine-optimization.com/es/docs/visa-tap-mastercard-agent-pay/)
+- [Cómo x402 cambia la optimización de Agent Engine en 2026](https://agent-engine-optimization.com/es/docs/x402-agent-payments/)
+
+
+## Daily research additions
+
+- [¿Qué es el software sin cabeza? Significado, ejemplos](https://agent-engine-optimization.com/es/docs/what-is-headless-software/)
+- [CMS sin cabeza frente a CMS tradicional: ¿cuál es mejor?](https://agent-engine-optimization.com/es/docs/headless-cms-vs-traditional-cms/)
+- [Explicación del comercio sin cabeza: beneficios, riesgos, SEO](https://agent-engine-optimization.com/es/docs/headless-commerce-explained/)
+- [Automatización del navegador sin cabeza: cómo funciona](https://agent-engine-optimization.com/es/docs/headless-browser-automation/)
+- [Componentes de la interfaz de usuario sin cabeza: significado](https://agent-engine-optimization.com/es/docs/headless-ui-components/)
+- [Impacto del CMS sin cabeza en el SEO: beneficios, riesgos](https://agent-engine-optimization.com/es/docs/headless-cms-impact-on-seo/)
+- [SEO CMS sin cabeza: lista de verificación técnica completa](https://agent-engine-optimization.com/es/docs/headless-cms-seo/)
+- [SEO sin cabeza: cómo optimizar sitios web desacoplados](https://agent-engine-optimization.com/es/docs/headless-seo/)
+- [CMS sin cabeza para la optimización de la IA: tradicional frente](https://agent-engine-optimization.com/es/docs/headless-cms-ai-optimization/)
+- [CMS sin cabeza o sin cabeza: ¿cuál debería elegir?](https://agent-engine-optimization.com/es/docs/headless-vs-non-headless-cms/)
+- [CMS sin cabeza versus CMS con cabeza: significado, SEO](https://agent-engine-optimization.com/es/docs/headless-vs-headful-cms/)
+- [SEO de imágenes en un CMS headless: texto alternativo, URL](https://agent-engine-optimization.com/es/docs/image-seo-headless-cms/)
+- [¿Es un CMS tradicional más rápido que un CMS headless?](https://agent-engine-optimization.com/es/docs/is-traditional-cms-faster-than-headless/)
+- [Cuándo utilizar un CMS sin cabeza: SEO y lista de verificación](https://agent-engine-optimization.com/es/docs/when-to-use-headless-cms/)
+- [AWS MCP Server GA: qué cambia para la infraestructura de nube](https://agent-engine-optimization.com/es/docs/aws-mcp-server-ga-agent-infrastructure/)
+- [Pagos de Amazon Bedrock AgentCore: Por qué el comercio](https://agent-engine-optimization.com/es/docs/bedrock-agentcore-payments-x402/)
+
+## May 2026 protocol, search, and agent infrastructure updates
+
+- [Circle Agent Stack: qué significa para la AEO](https://agent-engine-optimization.com/es/docs/circle-agent-stack-agent-payments/)
+- [WebMCP para sitios web listos para agentes](https://agent-engine-optimization.com/es/docs/webmcp-agent-ready-websites/)
+- [Guía de auditoría de navegación de Lighthouse Agentic](https://agent-engine-optimization.com/es/docs/lighthouse-agentic-browsing-audit/)
+- [Informe de rendimiento de Bing AI para GEO](https://agent-engine-optimization.com/es/docs/bing-ai-performance-report/)
+- [IndexNow para visibilidad de búsqueda de IA](https://agent-engine-optimization.com/es/docs/indexnow-ai-search-visibility/)
+- [Control de rastreo de IA de Cloudflare para AEO](https://agent-engine-optimization.com/es/docs/cloudflare-ai-crawl-control/)
+- [Autorización MCP: OAuth para agentes de IA](https://agent-engine-optimization.com/es/docs/mcp-authorization-oauth-ai-agents/)
+- [Flujos de trabajo de la API de Arazzo para agentes de IA](https://agent-engine-optimization.com/es/docs/arazzo-api-workflows-ai-agents/)
+- [Lista de verificación SEO de recomendaciones de productos](https://agent-engine-optimization.com/es/docs/chatgpt-product-recommendations-seo/)
+- [OWASP Agentic AI Top 10 y seguridad AEO](https://agent-engine-optimization.com/es/docs/owasp-agentic-ai-top-10/)
+
+## May 23, 2026 AI search, crawler trust, MCP, and coding-agent guides
+
+- [Modo IA de Google en Search Console: lo que pueden medir](https://agent-engine-optimization.com/es/docs/google-ai-mode-search-console-reporting/)
+- [Google Search Live y AEO: cómo la búsqueda con IA en tiempo real cambia el contenido](https://agent-engine-optimization.com/es/docs/google-search-live-aeo/)
+- [Cloudflare AI Labyrinth: qué significa para los rastreadores de IA y la AEO](https://agent-engine-optimization.com/es/docs/cloudflare-ai-labyrinth/)
+- [Autenticación de bots web para rastreadores de IA: una guía](https://agent-engine-optimization.com/es/docs/web-bot-auth-ai-crawlers/)
+- [Fireblocks Agentic Payments Suite: qué significa para el comercio de agentes](https://agent-engine-optimization.com/es/docs/fireblocks-agentic-payments-suite/)
+- [Explicación del muestreo de MCP: cómo los servidores solicitan](https://agent-engine-optimization.com/es/docs/mcp-sampling-ai-agents/)
+- [Obtención de MCP: aportación humana para flujos de trabajo](https://agent-engine-optimization.com/es/docs/mcp-elicitation-human-input/)
+- [Recursos de MCP frente a herramientas frente a indicaciones](https://agent-engine-optimization.com/es/docs/mcp-resources-tools-prompts/)
+- [OpenAI Codex y repositorios listos para agentes](https://agent-engine-optimization.com/es/docs/openai-codex-coding-agent/)
+- [Agente de codificación GitHub Copilot: Cómo preparar](https://agent-engine-optimization.com/es/docs/github-copilot-coding-agent-agent-ready-repos/)
+
+## Search, discovery, and commerce implementation guides
+
+- [SEO en modo IA de Google: lo que deben hacer los propietarios](https://agent-engine-optimization.com/es/docs/google-ai-mode-seo/)
+- [Rastreadores de IA y robots.txt: qué permitir, bloquear](https://agent-engine-optimization.com/es/docs/ai-crawlers-robots-txt/)
+- [llms.txt vs robots.txt: la diferencia práctica para AEO](https://agent-engine-optimization.com/es/docs/llms-txt-vs-robots-txt/)
+- [MCP vs A2A: ¿Qué protocolo de agente necesita?](https://agent-engine-optimization.com/es/docs/mcp-vs-a2a/)
+- [Protocolo de Comercio Universal (UCP): una guía práctica](https://agent-engine-optimization.com/es/docs/universal-commerce-protocol/)
+- [Agentic Commerce Protocol (ACP): lo que los comercios deben saber](https://agent-engine-optimization.com/es/docs/agentic-commerce-protocol/)
+- [Los 5 niveles del comercio agente: un modelo de ciclo de vida](https://agent-engine-optimization.com/es/docs/five-levels-agentic-commerce/)
+- [Universal Cart y Agentic Commerce: Guía de preparación](https://agent-engine-optimization.com/es/docs/universal-cart-agentic-commerce/)
+- [Atribución de comercio agente: medición de las referencias](https://agent-engine-optimization.com/es/docs/agentic-commerce-attribution/)
+- [Autenticación agente para el comercio: FIDO, AP2 e intención](https://agent-engine-optimization.com/es/docs/agentic-authentication-commerce/)
+- [Carteras agentes y gobernanza del gasto: cómo los agentes de IA](https://agent-engine-optimization.com/es/docs/agentic-wallets-spend-governance/)
+- [Motores de políticas de agentes comerciales: reglas para vender](https://agent-engine-optimization.com/es/docs/merchant-agent-policy-engine/)
+- [Preparación del catálogo de compras con IA: datos de productos](https://agent-engine-optimization.com/es/docs/ai-shopping-catalog-readiness/)
+- [Eventos de cumplimiento de Agentic Commerce: pedidos](https://agent-engine-optimization.com/es/docs/agentic-commerce-fulfillment-events/)
+- [Evidencia de disputas comerciales de agentes: pistas](https://agent-engine-optimization.com/es/docs/agentic-commerce-dispute-evidence/)
+- [Agentes de adquisiciones B2B: la próxima tendencia del comercio](https://agent-engine-optimization.com/es/docs/b2b-procurement-agentic-commerce/)
+- [Guía de interoperabilidad del protocolo de comercio agente](https://agent-engine-optimization.com/es/docs/agentic-commerce-protocol-interoperability/)
+- [Visa Trusted Agent Protocol: qué significa para el comercio con IA](https://agent-engine-optimization.com/es/docs/visa-trusted-agent-protocol/)
+- [Aplicaciones MCP: interfaces interactivas para flujos de trabajo](https://agent-engine-optimization.com/es/docs/mcp-apps-guide/)
+- [Registro MCP: cómo funciona el descubrimiento de servidores](https://agent-engine-optimization.com/es/docs/mcp-registry-guide/)
+- [Desarrollos de AEO en noviembre de 2026: agentes visuales, gobernanza de rastreadores y el cambio hacia zero-click](https://agent-engine-optimization.com/es/docs/aeo-developments-november-2026/)
+- [Agentic SEO y AEO en la práctica: el caso de estudio de NVIDIA, marcos operativos y debates del sector](https://agent-engine-optimization.com/es/docs/agentic-seo-case-studies-and-frameworks/)
+- [La economía B2A y ChatGPT Wallet: cómo los agentes autónomos redefinen el comercio a finales de 2026](https://agent-engine-optimization.com/es/docs/b2a-economy-chatgpt-wallet-agentic-commerce/)
+- [Paid vs. Cited in ChatGPT: anuncios, citas orgánicas y atribución](https://agent-engine-optimization.com/es/docs/paid-vs-cited-in-chatgpt/)
+- [Datos estructurados de productos para agentes de compras con IA](https://agent-engine-optimization.com/es/docs/product-structured-data-ai-shopping/)
+- [OpenAEO y la ola de skills de agentes AEO de diciembre de 2026](https://agent-engine-optimization.com/es/docs/openaeo-agent-skills-ecosystem/)
+- [Cómo hacerse oír en la conversación de búsqueda con IA: guía de Google de diciembre de 2026](https://agent-engine-optimization.com/es/docs/ai-search-conversation/)
+- [Nash-GEO: hallazgos de teoría de juegos sobre quién recibe citas en la búsqueda generativa](https://agent-engine-optimization.com/es/docs/nash-geo-who-gets-cited/)
+- [Novedades AEO diciembre de 2026: cambio de término, informes de IA y agentes gobernados](https://agent-engine-optimization.com/es/docs/aeo-developments-december-2026/)
+- [Servidores MCP y CLI de Google Workspace para agentes de IA: fechas, OAuth y gobierno](https://agent-engine-optimization.com/es/docs/google-workspace-mcp-cli-ai-agents/)
+- [AEO con LLMs, agentes de código y herramientas de pago: Qué está realmente demostrado](https://agent-engine-optimization.com/es/docs/aeo-tools-2026/)
+
+## Industry, country, and audience guides
+
+- [AEO para proveedores de atención médica: preparación](https://agent-engine-optimization.com/es/docs/aeo-for-healthcare-providers/)
+- [AEO para servicios financieros: preparación de los agentes](https://agent-engine-optimization.com/es/docs/aeo-for-financial-services/)
+- [AEO para empresas alemanas: Preparación para la IA en la UE](https://agent-engine-optimization.com/es/docs/aeo-for-german-companies/)
+- [AEO para PYMES: Preparación de agentes de IA para pequeñas](https://agent-engine-optimization.com/es/docs/aeo-for-smbs/)
+
+## Herramientas
+
+- [Comprobador gratuito de preparación AEO](https://agent-engine-optimization.com/es/tools/aeo-readiness-checker.html)
+
+## Servicios
+
+- Auditoría de preparación AEO
+- Arquitectura de contenido legible por agentes
+- Datos estructurados y schema
+- Hoja de ruta de la capa de ejecución
+- [Auditoría de preparación](https://agent-engine-optimization.com/es/docs/audit/)
+
+
+## Recursos legibles por máquinas
+
+- Sitemap: https://agent-engine-optimization.com/sitemap.xml
+- Catálogo: https://agent-engine-optimization.com/es/llms.txt
+- Catálogo completo: https://agent-engine-optimization.com/es/llms-full.txt
+- Comprobador: https://agent-engine-optimization.com/es/tools/aeo-readiness-checker.html
+- Manifiesto: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## Seguridad para agentes
+
+- [Seguridad de Agentes: Protección de sitios web en la era de la IA autónoma](https://agent-engine-optimization.com/es/docs/agent-security/)
+- [Acceso e Identidad de Agentes: Reconocimiento y verificación de agentes de IA](https://agent-engine-optimization.com/es/docs/agent-security-agent-access-and-identity/)
+- [Ataques por Agentes de IA: Panorama de amenazas y herramientas autónomas](https://agent-engine-optimization.com/es/docs/agent-security-attacks-by-ai-agents/)
+- [Prompt Injection y Contenido Manipulado: Defensa de la capa de lectura](https://agent-engine-optimization.com/es/docs/agent-security-prompt-injection-and-manipulated-content/)
+- [Interfaces Seguras para Agentes: Protección de API, MCP y WebMCP](https://agent-engine-optimization.com/es/docs/agent-security-secure-interfaces/)
+- [Comercio Agéntico y Prevención del Fraude: Autorización de compras por agentes](https://agent-engine-optimization.com/es/docs/agent-security-agentic-commerce-and-fraud-prevention/)
+- [Desarrollo Seguro en la Era de la IA: Protección de credenciales y agentes de código](https://agent-engine-optimization.com/es/docs/agent-security-secure-development/)
+
+## Código abierto para Agent Engine Optimization
+
+- [Código Abierto para Agent Engine Optimization (AEO)](https://agent-engine-optimization.com/es/docs/open-source/)
+- [Las mejores herramientas de código abierto para llms.txt: Comparativa](https://agent-engine-optimization.com/es/docs/open-source-machine-readable-files/)
+- [Ver lo que ven los agentes: Los mejores crawlers open source evaluados](https://agent-engine-optimization.com/es/docs/open-source-crawlers-and-extractors/)
+- [Herramientas Schema.org y JSON-LD para AEO: Comparativa](https://agent-engine-optimization.com/es/docs/open-source-structured-data/)
+- [MCP, WebMCP y Navegadores de Agentes: Repositorios esenciales evaluados](https://agent-engine-optimization.com/es/docs/open-source-agent-interfaces/)
+- [Detección y Verificación de Visitas de Agentes: Mejores herramientas open source](https://agent-engine-optimization.com/es/docs/open-source-identity-and-agent-traffic/)
+- [Modelos, Conjuntos de Datos y Entornos de Prueba Locales para AEO](https://agent-engine-optimization.com/es/docs/open-source-models-datasets-and-local-tests/)
+
+## Última actualización
+
+2026-12-05
+
+## Guías adicionales
+
+- [Acerca de Agent Engine Optimization](https://agent-engine-optimization.com/es/docs/about/)
+- [Las mejores agencias y empresas AEO para el comercio electrónico](https://agent-engine-optimization.com/es/docs/aeo-agencies-ecommerce/)
+- [AEO para aerolíneas: optimización de datos de vuelos](https://agent-engine-optimization.com/es/docs/aeo-airlines/)
+- [AEO para la venta de automóviles: cómo los agentes de IA transforman el mercado](https://agent-engine-optimization.com/es/docs/aeo-automobile-sales/)
+- [AEO para CEOs: la hoja de ruta ejecutiva de 90 días hacia una infraestructura lista para agentes](https://agent-engine-optimization.com/es/docs/aeo-ceo-roadmap/)
+- [AEO para bienes raíces comerciales: hacer que las propiedades](https://agent-engine-optimization.com/es/docs/aeo-commercial-real-estate/)
+- [Estrategia de contenido AEO: cómo los equipos de marketing crean](https://agent-engine-optimization.com/es/docs/aeo-content-strategy/)
+- [AEO para el comercio electrónico: 10 estrategias para agentes](https://agent-engine-optimization.com/es/docs/aeo-ecommerce/)
+- [Cómo implementar AEO para sitios web de comercio electrónico](https://agent-engine-optimization.com/es/docs/aeo-ecommerce-beginner-guide/)
+- [12 consejos prácticos de AEO para tiendas de comercio electrónico en 2026](https://agent-engine-optimization.com/es/docs/aeo-ecommerce-tips/)
+- [AEO para hoteles: hacer que los asistentes de IA puedan reservar](https://agent-engine-optimization.com/es/docs/aeo-hotels/)
+- [AEO para compañías de seguros: preparación de agentes de IA](https://agent-engine-optimization.com/es/docs/aeo-insurance-carriers/)
+- [KPIs de AEO: cómo medir Agent Engine Optimization](https://agent-engine-optimization.com/es/docs/aeo-kpis-measurement/)
+- [¿Cómo funciona la optimización de Agent Engine en la práctica?](https://agent-engine-optimization.com/es/docs/aeo-step-by-step-guide/)
+- [Estrategia AEO para comercio electrónico, marcas DTC y empresas](https://agent-engine-optimization.com/es/docs/aeo-strategy-ecommerce-dtc-enterprise/)
+- [12 consejos prácticos de AEO para sitios web preparados](https://agent-engine-optimization.com/es/docs/aeo-tips/)
+- [AEO para viajes y reservas: cómo se reestructura la industria](https://agent-engine-optimization.com/es/docs/aeo-travel-booking/)
+- [Casos de uso de optimización de Agent Engine para SaaS B2B](https://agent-engine-optimization.com/es/docs/aeo-use-cases-b2b-saas/)
+- [Casos de uso de Agent Engine Optimization para desarrolladores y automatización de código en 2026](https://agent-engine-optimization.com/es/docs/aeo-use-cases-developers/)
+- [Casos de uso de optimización de Agent Engine para comercio](https://agent-engine-optimization.com/es/docs/aeo-use-cases-ecommerce/)
+- [Casos de uso de optimización de Agent Engine para marketing](https://agent-engine-optimization.com/es/docs/aeo-use-cases-marketing/)
+- [Casos de uso de optimización de Agent Engine para atención al](https://agent-engine-optimization.com/es/docs/aeo-use-cases-support/)
+- [Botones de agente, API y esquema de acción para AEO](https://agent-engine-optimization.com/es/docs/agent-buttons-action-schema/)
+- [Tarjetas de agente y protocolo A2A para sitios listos](https://agent-engine-optimization.com/es/docs/agent-cards-a2a-protocol/)
+- [Optimización de costos y escalamiento sostenible para agentes](https://agent-engine-optimization.com/es/docs/agent-cost-optimization/)
+- [Árboles de decisión deterministas: cómo los agentes de IA](https://agent-engine-optimization.com/es/docs/agent-decision-trees/)
+- [La economía de los agentes en cifras: 480.000 agentes activos y el problema de descubrimiento](https://agent-engine-optimization.com/es/docs/agent-economy-discovery/)
+- [Optimización del motor de agente frente a optimización del motor](https://agent-engine-optimization.com/es/docs/agent-engine-vs-answer-engine-ecommerce/)
+- [Marcos de referencia y evaluación de agentes: AEO basado](https://agent-engine-optimization.com/es/docs/agent-evaluation-benchmarks/)
+- [Cómo crear bucles de retroalimentación para agentes de IA y mejorar la implementación de AEO](https://agent-engine-optimization.com/es/docs/agent-feedback-loops/)
+- [Arneses de agentes: por qué 2026 es el año de la orquestación](https://agent-engine-optimization.com/es/docs/agent-harnesses-orchestration/)
+- [Modelos de negocio nativos para agentes: cuando la economía máquina a máquina sustituye al clic](https://agent-engine-optimization.com/es/docs/agent-native-business-models/)
+- [Creación de plataformas de marketing nativas para agentes](https://agent-engine-optimization.com/es/docs/agent-native-marketing-stack/)
+- [Observabilidad, barreras de seguridad y seguridad de la IA](https://agent-engine-optimization.com/es/docs/agent-observability-guardrails/)
+- [Cómo preparar aplicaciones web para agentes: la lista](https://agent-engine-optimization.com/es/docs/agent-ready-web-apps/)
+- [UX para agentes y diseño human-in-the-loop: interfaces para personas y agentes](https://agent-engine-optimization.com/es/docs/agent-ux-human-in-the-loop/)
+- [IA agéntica en el deporte: cómo las plataformas verticales transforman operaciones, afición y rendimiento](https://agent-engine-optimization.com/es/docs/agentic-ai-sports/)
+- [El auge del comercio agente: por qué el AEO es esencial](https://agent-engine-optimization.com/es/docs/agentic-commerce/)
+- [Comercio agente: creación de una capa de ejecución a través](https://agent-engine-optimization.com/es/docs/agentic-commerce-execution/)
+- [Cómo ha evolucionado RAG para los agentes de IA en 2026](https://agent-engine-optimization.com/es/docs/agentic-rag-evolution/)
+- [Atención al cliente agente: de la recuperación de conocimientos](https://agent-engine-optimization.com/es/docs/agentic-support/)
+- [Estrategia de citas de IA: cómo convertirse en una fuente](https://agent-engine-optimization.com/es/docs/ai-citation-strategy/)
+- [El modelo de madurez de optimización de la IA: del SEO](https://agent-engine-optimization.com/es/docs/ai-optimization-maturity-model/)
+- [El enfoque AEO impulsado por IA para marcas de comercio](https://agent-engine-optimization.com/es/docs/ai-powered-aeo-ecommerce/)
+- [Optimización de búsqueda con IA: el marco completo para SEO, AEO, GEO y preparación para agentes](https://agent-engine-optimization.com/es/docs/ai-search-optimization/)
+- [Lista de verificación para la optimización del motor](https://agent-engine-optimization.com/es/docs/answer-engine-optimization-checklist/)
+- [Optimización de plataformas B2B SaaS para el descubrimiento](https://agent-engine-optimization.com/es/docs/b2b-saas-aeo/)
+- [Adquisición B2B SaaS: cómo hacer que los agentes de compras](https://agent-engine-optimization.com/es/docs/b2b-saas-procurement/)
+- [Las mejores plataformas y herramientas AEO para marcas](https://agent-engine-optimization.com/es/docs/best-aeo-platforms-ecommerce/)
+- [Las 7 mejores herramientas para la optimización de Agent Engine](https://agent-engine-optimization.com/es/docs/best-aeo-tools-2026/)
+- [Las mejores herramientas AEO para compañías de seguros](https://agent-engine-optimization.com/es/docs/best-aeo-tools-insurance/)
+- [Cómo crear un equipo AEO: funciones, habilidades y estructura](https://agent-engine-optimization.com/es/docs/building-aeo-team/)
+- [ChatGPT SEO: cómo hacer que sea más fácil hacer referencia](https://agent-engine-optimization.com/es/docs/chatgpt-seo/)
+- [¿Qué es la ingeniería de contexto en la optimización del motor](https://agent-engine-optimization.com/es/docs/context-engineering-aeo/)
+- [La economía de la delegación: cinco niveles de autonomía](https://agent-engine-optimization.com/es/docs/delegation-economy-agent-autonomy/)
+- [Cómo los desarrolladores pueden crear sitios web](https://agent-engine-optimization.com/es/docs/developers-guide-aeo/)
+- [Aviso Legal](https://agent-engine-optimization.com/es/docs/disclaimer/)
+- [La guía de comercio electrónico para la optimización y la compra](https://agent-engine-optimization.com/es/docs/ecommerce-agentic-buying/)
+- [Mapeo de entidades y claridad semántica: cómo aumentar las tasas](https://agent-engine-optimization.com/es/docs/entity-mapping-semantic-aeo/)
+- [De las respuestas a las acciones: el próximo cambio](https://agent-engine-optimization.com/es/docs/from-answers-to-actions/)
+- [El futuro de AEO: cómo será la optimización del motor de agentes](https://agent-engine-optimization.com/es/docs/future-of-aeo/)
+- [GEO vs AEO: de la visibilidad de la IA a la usabilidad](https://agent-engine-optimization.com/es/docs/geo-vs-aeo/)
+- [Optimización de las descripciones generales de IA de Google: lo](https://agent-engine-optimization.com/es/docs/google-ai-overviews-optimization/)
+- [HubSpot y Webflow lanzan herramientas de AEO: qué significa para Agent Engine Optimization](https://agent-engine-optimization.com/es/docs/hubspot-webflow-aeo-launch/)
+- [Cómo implementar x402 en su sitio web o API para pagos](https://agent-engine-optimization.com/es/docs/implementing-x402/)
+- [¿La optimización del motor de agentes es demasiado temprana o](https://agent-engine-optimization.com/es/docs/is-aeo-too-early/)
+- [LLM SEO: Cómo hacer que el contenido sea más fácil de entender](https://agent-engine-optimization.com/es/docs/llm-seo/)
+- [Cómo gestionar varios agentes de IA sin perder el control](https://agent-engine-optimization.com/es/docs/managing-multiple-ai-agents/)
+- [Estrategias de marketing para la Web Agentic](https://agent-engine-optimization.com/es/docs/marketing-agentic-web/)
+- [MCP vs API: cómo construir sistemas que los agentes de IA](https://agent-engine-optimization.com/es/docs/mcp-vs-api-for-agents/)
+- [Sistemas multiagente y AEO: optimización para flujos de trabajo](https://agent-engine-optimization.com/es/docs/multi-agent-aeo/)
+- [Perplexity SEO: cómo crear contenido que valga la pena citar](https://agent-engine-optimization.com/es/docs/perplexity-seo/)
+- [Preparándose para la era de la IA agente: una hoja de ruta](https://agent-engine-optimization.com/es/docs/preparing-for-agentic-era/)
+- [política de privacidad](https://agent-engine-optimization.com/es/docs/privacy/)
+- [Cómo escribir llms.txt correctamente para que los agentes de IA](https://agent-engine-optimization.com/es/docs/programming-llms-txt/)
+- [Cómo programar sitios web para agentes de IA: 5 elementos](https://agent-engine-optimization.com/es/docs/programming-websites-for-ai-agents/)
+- [Protocolos de agentes de IA para la optimización del motor](https://agent-engine-optimization.com/es/docs/protocols/)
+- [SEO vs. GEO vs. Answer Engine Optimization vs. Agent Engine Optimization](https://agent-engine-optimization.com/es/docs/seo-vs-geo-vs-answer-aeo-vs-agent-aeo/)
+- [Transformando la atención al cliente con flujos de trabajo](https://agent-engine-optimization.com/es/docs/support-agentic-workflows/)
+- [UCP, ACP y MCP: los tres protocolos que impulsan Agent Engine Optimization en 2026](https://agent-engine-optimization.com/es/docs/ucp-vs-acp-vs-mcp/)
+- [Plano de control universal: gobernanza para la capa de ejecución](https://agent-engine-optimization.com/es/docs/universal-control-plane/)
+- [Plataformas verticales de agentes en 2026: cómo la IA transforma inmobiliario, finanzas, marketing, viajes y deporte](https://agent-engine-optimization.com/es/docs/vertical-agent-platforms/)
+- [Por qué las marcas de comercio electrónico necesitan AEO](https://agent-engine-optimization.com/es/docs/why-ecommerce-needs-aeo/)
+- [x402 en base: la capa de pago que todo sitio AEO necesita](https://agent-engine-optimization.com/es/docs/x402-base-payment-layer/)
+- [Fundación, gobernanza y seguridad x402: lo que todo constructor](https://agent-engine-optimization.com/es/docs/x402-governance-security/)
+- [x402 + MCP + A2A: la pila completa de optimización de Agent](https://agent-engine-optimization.com/es/docs/x402-mcp-a2a-full-stack/)
+
+- Full catalog: https://agent-engine-optimization.com/llms-full.txt
+- Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## Contact and legal notice

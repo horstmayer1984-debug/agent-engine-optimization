@@ -16,7 +16,7 @@ keywords:
   - Google Universal Cart atribuição
 ---
 
-# Paid vs. Cited in ChatGPT: como funcionam os anúncios, menções orgânicas e atribuição
+# Paid vs. Cited in ChatGPT: anúncios, citações orgânicas e atribuição
 
 Ser citado organicamente em uma resposta do ChatGPT e pagar por um anúncio no ChatGPT atendem a públicos diferentes, seguem mecânicas distintas e compartilham o mesmo ponto cego: a análise web tradicional oculta a maior parte das visitas que geram. Segundo o [relatório da Similarweb de 15 de novembro de 2026](https://aisearch.similarweb.com/blog/where-is-my-customer/), cerca de 1 em cada 3 usuários elegíveis do ChatGPT Free e Go no mundo todo viu pelo menos um anúncio entre 26 de outubro e 8 de novembro de 2026, mas no estudo de funil da Similarweb nos EUA apenas 8,8% das visitas após uma recomendação orgânica do ChatGPT chegaram por um canal de referência de IA.
 

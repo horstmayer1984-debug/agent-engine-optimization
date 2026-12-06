@@ -1,9 +1,11 @@
 ---
 title: "AEO dla e-commerce: 10 strategii dla agentów zakupowych AI"
+metaTitle: "AEO dla e-commerce: 10 strategii dla agentów zakupowych AI"
 date: 2026-03-18
 weight: 11
 category: "Industry"
 description: "Dziesięć strategii AEO dla e-commerce, obejmujących dane produktowe, gotowość do porównań, ścieżki finalizacji zakupu, zaufanie do stanów magazynowych i weryfikację posprzedażową."
+metaDescription: "Dziesięć strategii AEO dla e-commerce, obejmujących dane produktowe, gotowość do porównań, ścieżki finalizacji zakupu, zaufanie do stanów magazynowych i"
 summary: "E-commerce jest najwyraźniejszym poligonem doświadczalnym dla AEO. Te dziesięć strategii pomaga sklepom internetowym stać się czytelnymi, porównywalnymi i zdolnymi do realizacji transakcji dla agentów AI."
 keywords:
   - AEO e-commerce

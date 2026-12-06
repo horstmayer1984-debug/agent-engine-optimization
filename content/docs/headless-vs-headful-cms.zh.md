@@ -1,9 +1,11 @@
 ---
 title: "Headless vs Headful CMS：含义、SEO 与混合选项"
+metaTitle: "Headless vs Headful CMS：含义、SEO 与混合选项"
 date: 2026-05-23
 weight: 145
 category: "Guide"
 description: "了解 Headless vs Headful CMS 架构、各自如何影响 SEO 和 AI 优化，以及何时混合 CMS 模型是更好的选择。"
+metaDescription: "了解 Headless vs Headful CMS 架构、各自如何影响 SEO 和 AI 优化，以及何时混合 CMS 模型是更好的选择。"
 summary: "面向 SEO、内容团队、开发者和智能体就绪发布系统的 Headless、Headful 和混合 CMS 模型实用解释。"
 keywords:
   - headless vs headful CMS

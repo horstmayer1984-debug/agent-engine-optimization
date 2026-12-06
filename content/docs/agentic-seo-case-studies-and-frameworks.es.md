@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 199
 category: "Analysis"
 description: "Cómo funciona Agentic SEO en la práctica: análisis del caso de NVIDIA por The Prompting Company, el marco AEO de Addy Osmani y debates sobre atribución."
+metaDescription: "Cómo funciona Agentic SEO en la práctica: análisis del caso de NVIDIA por The Prompting Company, el marco AEO de Addy Osmani y debates sobre atribución."
 summary: "Análisis práctico de la Optimización de Motores de Agentes (AEO) a finales de 2026: el caso de NVIDIA, el marco operativo de Addy Osmani y debates sobre ingresos."
 keywords:
   - Agentic SEO

@@ -5,6 +5,7 @@ date: 2026-04-12
 weight: 51
 category: "Framework"
 description: "A comparação definitiva entre SEO, GEO, Answer Engine Optimization e Agent Engine Optimization. Quatro disciplinas diferentes com objetivos diferentes."
+metaDescription: "A comparação definitiva entre SEO, GEO, Answer Engine Optimization e Agent Engine Optimization. Quatro disciplinas diferentes com objetivos diferentes."
 summary: "Quatro siglas, quatro disciplinas diferentes. SEO visa classificações. GEO tem como alvo compromissos de IA. Objetivos da resposta AEO apresentou respostas. O agente AEO visa a realização autônoma de tarefas. Veja como eles diferem e onde se sobrepõem."
 keywords:
   - "SEO, GEO e AEO"

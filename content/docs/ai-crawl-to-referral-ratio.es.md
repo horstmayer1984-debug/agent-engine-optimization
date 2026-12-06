@@ -1,10 +1,11 @@
 ---
-title: "Relación de rastreo-referencia de IA: cómo medir el valor."
-metaTitle: "Relación de rastreo a referencia de IA para AEO."
+title: "Relación de rastreo-referencia de IA: cómo medir el valor"
+metaTitle: "Relación de rastreo a referencia de IA para AEO"
 date: 2026-07-02
 weight: 190
 category: "Guide"
 description: "La relación entre rastreo y referencia de IA muestra si los rastreadores devuelven valor. Aprenda a medir el tráfico del rastreador de IA antes de bloquearlo."
+metaDescription: "La relación entre rastreo y referencia de IA muestra si los rastreadores devuelven valor. Aprenda a medir el tráfico del rastreador de IA antes de bloquearlo."
 summary: "Una guía de medición de la proporción de rastreo y referencia de IA, valor del rastreador, referencias de IA y decisiones de control de acceso."
 keywords:
   - Relación de rastreo y referencia de IA
@@ -13,7 +14,7 @@ keywords:
   - referencias de rastreadores
   - Medición AEO
 ---
-# Relación de rastreo a referencia de IA
+# Relación de rastreo-referencia de IA: cómo medir el valor
 
 La relación de rastreo a referencia de IA compara la frecuencia con la que un rastreador de IA solicita su contenido con la frecuencia con la que ese sistema de IA devuelve a los usuarios. Es una de las métricas AEO más útiles porque convierte el debate sobre los rastreadores de opinión en evidencia.
 

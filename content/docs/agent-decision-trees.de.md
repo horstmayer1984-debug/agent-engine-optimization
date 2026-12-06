@@ -1,10 +1,11 @@
 ---
-title: "Deterministische Entscheidungsbäume: Wie KI-Agenten."
-metaTitle: "Entscheidungsbäume für KI-Agenten: Evaluierungsleitfaden."
+title: "Deterministische Entscheidungsbäume: Wie KI-Agenten eine Website bewerten"
+metaTitle: "Entscheidungsbäume: Wie Agenten Websites bewerten"
 date: 2026-04-14
 weight: 92
 category: "Architecture"
 description: "KI-Agenten führen strenge Pass/Fail-Entscheidungsbäume durch, bevor sie Transaktionen durchführen. Welche deterministischen Fragen stellen sie, welche Ursache."
+metaDescription: "KI-Agenten führen strenge Pass/Fail-Entscheidungsbäume durch, bevor sie Transaktionen durchführen. Welche deterministischen Fragen stellen sie, welche"
 summary: "Agenten navigieren oder entscheiden nicht intuitiv. Sie führen deterministische Entscheidungsbäume mit strengen Pass/Fail-Kriterien aus. Eine Prüfung schlägt fehl und der Agent wechselt zu einem Konkurrenten."
 keywords:
   - "Agentenentscheidungsbäume"

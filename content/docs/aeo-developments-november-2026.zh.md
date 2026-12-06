@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 198
 category: "Analysis"
 description: "2026 年 11 月核心 AEO 动态：视觉计算机使用代理、欧盟 AI 法案爬虫治理，以及从零点击搜索向代理转化的转变。"
+metaDescription: "2026 年 11 月核心 AEO 动态：视觉计算机使用代理、欧盟 AI 法案爬虫治理，以及从零点击搜索向代理转化的转变。"
 summary: "2026 年末 AEO 里程碑分析：自主浏览器代理（CUA）、欧盟 AI 法案强制执行后的爬虫规则、机器可读 TDM 选择退出机制以及全新代理转化指标。"
 keywords:
   - 2026 年 11 月 AEO 动态

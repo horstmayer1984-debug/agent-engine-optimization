@@ -1,9 +1,11 @@
 ---
 title: "AI 购物目录就绪度：面向智能体的产品数据"
+metaTitle: "AI 购物目录就绪度：面向智能体的产品数据"
 date: 2026-05-25
 weight: 155
 category: "Guide"
 description: "学习如何通过结构化数据、Feed、变体、库存状态、策略和实时商业信号，为 AI 购物智能体准备产品目录。"
+metaDescription: "学习如何通过结构化数据、Feed、变体、库存状态、策略和实时商业信号，为 AI 购物智能体准备产品目录。"
 summary: "面向 AI 购物智能体的目录就绪度指南，涵盖产品 Feed、Schema、UCP 目录能力、变体、定价、库存、策略和 AEO。"
 keywords:
   - AI 购物目录就绪度

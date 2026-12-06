@@ -1,5 +1,6 @@
 ---
 title: "Universal Control Plane: управление уровнем исполнения"
+metaTitle: "Universal Control Plane: управление уровнем исполнения"
 date: 2026-03-22
 weight: 254
 category: "Architecture"

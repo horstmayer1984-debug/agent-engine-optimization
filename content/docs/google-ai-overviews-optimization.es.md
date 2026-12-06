@@ -1,10 +1,11 @@
 ---
-title: "Optimización de las descripciones generales de IA de Google: lo."
-metaTitle: "Guía de optimización de descripciones generales de IA de Google."
+title: "Optimización de las descripciones generales de IA de Google: lo"
+metaTitle: "Guía de optimización de descripciones generales de IA de Google"
 date: 2026-04-29
 weight: 127
 category: "Guide"
 description: "La optimización de Google AI Overviews comienza con un SEO sólido, contenido útil, estructura clara e información confiable. No se requieren trucos."
+metaDescription: "La optimización de Google AI Overviews comienza con un SEO sólido, contenido útil, estructura clara e información confiable. No se requieren trucos."
 summary: "La optimización de AI Overviews no es un truco aparte. Comienza con un SEO sólido, contenido útil, estructura clara e información confiable. Esto es lo que realmente funciona."
 keywords:
   - Optimización de las descripciones generales de IA de Google

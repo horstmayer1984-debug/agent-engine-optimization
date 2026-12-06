@@ -1,9 +1,11 @@
 ---
-title: "Preparación del catálogo de compras con IA: datos de productos."
+title: "Preparación del catálogo de compras con IA: datos de productos"
+metaTitle: "Preparación del catálogo de compras con IA: datos de productos"
 date: 2026-05-25
 weight: 155
 category: "Guide"
 description: "Aprenda a preparar catálogos de productos para agentes de compras de IA con datos estructurados, feeds, variantes, disponibilidad, políticas y señales."
+metaDescription: "Aprenda a preparar catálogos de productos para agentes de compras de IA con datos estructurados, feeds, variantes, disponibilidad, políticas y señales."
 summary: "Una guía de preparación del catálogo para agentes de compras con IA, que cubre feeds de productos, esquemas, capacidades del catálogo UCP, variantes, precios, inventario, políticas y AEO."
 keywords:
   - Preparación del catálogo de compras de IA
@@ -12,7 +14,7 @@ keywords:
   - catálogo de productos legible por máquina
   - SEO de compras con IA
 ---
-# Preparación del catálogo de compras con IA: datos de productos para agentes
+# Preparación del catálogo de compras con IA: datos de productos
 
 La preparación del catálogo de compras con IA significa que los sistemas de IA pueden encontrar, comparar, confiar y agregar sus productos al carrito. Un catálogo legible es más que un esquema de producto. Necesita identificaciones estables, variantes, precio y estado de inventario, reglas de envío, políticas de devolución, imágenes, reseñas y una estructura suficiente para que los agentes eviten adivinar.
 

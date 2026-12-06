@@ -8,7 +8,18 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://agent-engine-optimization.com/tools/aeo-readiness-checker.html">
 <link rel="alternate" hreflang="en" href="https://agent-engine-optimization.com/tools/aeo-readiness-checker.html">
+<link rel="alternate" hreflang="de" href="https://agent-engine-optimization.com/de/tools/aeo-readiness-checker.html">
+<link rel="alternate" hreflang="es" href="https://agent-engine-optimization.com/es/tools/aeo-readiness-checker.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agent-engine-optimization.com/pt/tools/aeo-readiness-checker.html">
+<link rel="alternate" hreflang="ja" href="https://agent-engine-optimization.com/ja/tools/aeo-readiness-checker.html">
+<link rel="alternate" hreflang="ru" href="https://agent-engine-optimization.com/ru/tools/aeo-readiness-checker.html">
+<link rel="alternate" hreflang="zh-CN" href="https://agent-engine-optimization.com/zh/tools/aeo-readiness-checker.html">
+<link rel="alternate" hreflang="pl" href="https://agent-engine-optimization.com/pl/tools/aeo-readiness-checker.html">
 <link rel="alternate" hreflang="x-default" href="https://agent-engine-optimization.com/tools/aeo-readiness-checker.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://agent-engine-optimization.com/#organization","name":"Agent Engine Optimization","url":"https://agent-engine-optimization.com/","logo":{"@type":"ImageObject","url":"https://agent-engine-optimization.com/images/logo-512.png","width":512,"height":512}},{"@type":"WebApplication","name":"AEO Readiness Checker","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"en","url":"https://agent-engine-optimization.com/tools/aeo-readiness-checker.html","description":"Free AEO Readiness Checker for discovery, structured data, execution-layer readiness, trust signals, and agent-friendly infrastructure.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@id":"https://agent-engine-optimization.com/#organization"}}]}
+</script>
+<script src="/tools/checker-i18n.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://agent-engine-optimization.com/tools/aeo-readiness-checker.html">
 <meta property="og:title" content="AEO Readiness Checker: Free Agent-Ready Website Score">
@@ -164,7 +175,14 @@ a:hover{color:var(--accent)}
       <a href="/docs/execution-layer/">Protocols</a>
       <a href="/docs/implement-aeo/">Guides</a>
       <a href="/docs/audit/">Resources</a>
-      <a href="/docs/future-of-aeo/">Research</a>
+      <a href="/tools/aeo-readiness-checker.html" hreflang="en">EN</a>
+      <a href="/de/tools/aeo-readiness-checker.html" hreflang="de">DE</a>
+      <a href="/es/tools/aeo-readiness-checker.html" hreflang="es">ES</a>
+      <a href="/pt/tools/aeo-readiness-checker.html" hreflang="pt-BR">PT</a>
+      <a href="/ja/tools/aeo-readiness-checker.html" hreflang="ja">JA</a>
+      <a href="/ru/tools/aeo-readiness-checker.html" hreflang="ru">RU</a>
+      <a href="/zh/tools/aeo-readiness-checker.html" hreflang="zh-CN">ZH</a>
+      <a href="/pl/tools/aeo-readiness-checker.html" hreflang="pl">PL</a>
     </nav>
   </div>
 </header>
@@ -232,6 +250,12 @@ a:hover{color:var(--accent)}
     {min:25,grade:"D",color:"#f97316",label:"Early Stage"},
     {min:0,grade:"F",color:"#ef4444",label:"Not Agent-Ready"}
   ];
+
+  var pack = (window.CHECKER_I18N && window.CHECKER_I18N[(document.documentElement.lang || "en").split("-")[0]]) || {};
+  function L(group, key, fallback) {
+    var table = pack[group] || {};
+    return table[key] || fallback;
+  }
 
   var totalW = CHECKS.reduce(function(s, c) { return s + c.weight; }, 0);
 
@@ -310,12 +334,12 @@ a:hover{color:var(--accent)}
 
     // Description header
     html += '<div style="margin-bottom:36px">';
-    html += '<p style="font-size:15px;color:var(--text-muted);line-height:1.7;margin:0">Evaluate whether your website is readable, actionable, and trustworthy for autonomous AI agents. Answer each check honestly — your score reflects how an agent would evaluate your infrastructure.</p>';
+    html += '<p style="font-size:15px;color:var(--text-muted);line-height:1.7;margin:0">' + L("ui", "lede", "Evaluate whether your website is readable, actionable, and trustworthy for autonomous AI agents. Answer each check honestly — your score reflects how an agent would evaluate your infrastructure.") + '</p>';
     html += '</div>';
 
     // URL input
     html += '<div class="checker-field">';
-    html += '<label class="checker-label" for="site-url">Website URL (optional)</label>';
+    html += '<label class="checker-label" for="site-url">' + L("ui", "url", "Website URL (optional)") + '</label>';
     html += '<input id="site-url" class="checker-input" type="text" placeholder="https://yoursite.com" value="' + (state.url ? state.url.replace(/"/g, '&quot;') : '') + '">';
     html += '</div>';
 
@@ -326,7 +350,7 @@ a:hover{color:var(--accent)}
       var active = state.activeCat === cat;
       var style = active ? 'background:' + CAT_COLORS[cat] + '18;border-color:' + CAT_COLORS[cat] + ';color:' + CAT_COLORS[cat] + ';' : '';
       var badge = answered > 0 ? ' ' + cs.score + '%' : '';
-      html += '<button type="button" class="cat-pill' + (active ? ' active' : '') + '" style="' + style + '" data-cat="' + cat + '">' + cat + badge + '</button>';
+      html += '<button type="button" class="cat-pill' + (active ? ' active' : '') + '" style="' + style + '" data-cat="' + cat + '">' + L("categories", cat, cat) + badge + '</button>';
     });
     html += '</div>';
 
@@ -336,7 +360,7 @@ a:hover{color:var(--accent)}
       html += '<div class="cat-group">';
       html += '<div class="cat-header">';
       html += '<div class="cat-dot" style="background:' + CAT_COLORS[cat] + '"></div>';
-      html += '<h2 class="cat-title">' + cat + '</h2>';
+      html += '<h2 class="cat-title">' + L("categories", cat, cat) + '</h2>';
       html += '</div>';
 
       var catChecks = CHECKS.filter(function(c) { return c.category === cat; });
@@ -346,16 +370,16 @@ a:hover{color:var(--accent)}
         html += '<div class="check-item' + stateCls + '">';
         html += '<div class="check-info">';
         html += '<div class="check-header">';
-        html += '<span class="check-label">' + check.label + '</span>';
+        html += '<span class="check-label">' + L("labels", check.id, check.label) + '</span>';
         html += '<span class="check-weight">+' + check.weight + 'pt</span>';
         html += '</div>';
-        html += '<div class="check-desc">' + check.description + '</div>';
+        html += '<div class="check-desc">' + L("descriptions", check.id, check.description) + '</div>';
         html += '</div>';
         html += '<div class="check-actions">';
         ['yes', 'partial', 'no'].forEach(function(opt) {
           var isSel = val === opt;
           var btnCls = 'opt-btn opt-' + opt + (isSel ? ' active' : '');
-          html += '<button type="button" class="' + btnCls + '" data-check="' + check.id + '" data-val="' + opt + '">' + opt + '</button>';
+          html += '<button type="button" class="' + btnCls + '" data-check="' + check.id + '" data-val="' + opt + '">' + L("answers", opt, opt) + '</button>';
         });
         html += '</div>';
         html += '</div>';
@@ -368,18 +392,18 @@ a:hover{color:var(--accent)}
       html += '<div class="results-card">';
       html += '<div class="results-main">';
       html += '<div>';
-      html += '<div class="score-lead">AEO Readiness Score</div>';
+      html += '<div class="score-lead">' + L("ui", "score", "AEO Readiness Score") + '</div>';
       html += '<div class="score-row">';
       html += '<span class="score-number" style="color:' + grade.color + '">' + norm + '</span>';
       html += '<span class="score-grade" style="color:' + grade.color + '">' + grade.grade + '</span>';
       html += '</div>';
-      html += '<div class="score-label">' + grade.label + '</div>';
+      html += '<div class="score-label">' + L("grades", grade.grade, grade.label) + '</div>';
       html += '</div>';
 
       html += '<div class="cat-bars">';
       catScores.forEach(function(cat) {
         html += '<div class="cat-bar-row">';
-        html += '<span class="cat-bar-name">' + cat.name + '</span>';
+        html += '<span class="cat-bar-name">' + L("categories", cat.name, cat.name) + '</span>';
         html += '<div class="cat-bar-track">';
         html += '<div class="cat-bar-fill" style="width:' + cat.score + '%;background:' + CAT_COLORS[cat.name] + '"></div>';
         html += '</div>';
@@ -391,11 +415,11 @@ a:hover{color:var(--accent)}
 
       if (missing.length > 0) {
         html += '<div class="missing-section">';
-        html += '<div class="missing-title">Highest Impact Missing</div>';
+        html += '<div class="missing-title">' + L("ui", "missing", "Highest Impact Missing") + '</div>';
         missing.slice(0, 5).forEach(function(c) {
           html += '<div class="missing-item">';
           html += '<span class="missing-dot" style="background:' + CAT_COLORS[c.category] + '"></span>';
-          html += '<span class="missing-label">' + c.label + '</span>';
+          html += '<span class="missing-label">' + L("labels", c.id, c.label) + '</span>';
           html += '<span class="missing-pts">+' + c.weight + 'pt</span>';
           html += '</div>';
         });
@@ -403,21 +427,21 @@ a:hover{color:var(--accent)}
       }
 
       var advice = norm >= 75
-        ? 'Your site has strong agent readiness. Focus on the execution layer and trust layer to reach excellence.'
+        ? L("ui", "adviceHigh", "Your site has strong agent readiness. Focus on the execution layer and trust layer to reach excellence.")
         : norm >= 45
-        ? 'Your read layer is developing but the execution layer needs work. Agents can find you but may struggle to act through your infrastructure.'
-        : 'Your site is in early AEO stages. Start with llms.txt and schema markup (read layer), then build toward API endpoints (execution layer).';
+        ? L("ui", "adviceMid", "Your read layer is developing but the execution layer needs work. Agents can find you but may struggle to act through your infrastructure.")
+        : L("ui", "adviceLow", "Your site is in early AEO stages. Start with llms.txt and schema markup (read layer), then build toward API endpoints (execution layer).");
 
       html += '<div class="feedback-text"><p>' + advice + '</p></div>';
 
       html += '<div class="action-buttons">';
-      html += '<a class="btn-primary" href="/docs/implement-aeo/">Implementation Guide</a>';
-      html += '<a class="btn-secondary" href="/docs/audit/">Professional Audit</a>';
-      html += '<button type="button" class="btn-reset" id="btn-reset">Reset</button>';
+      html += '<a class="btn-primary" href="' + L("ui", "guideHref", "/docs/implement-aeo/") + '">' + L("ui", "guide", "Implementation Guide") + '</a>';
+      html += '<a class="btn-secondary" href="' + L("ui", "auditHref", "/docs/audit/") + '">' + L("ui", "audit", "AEO audit") + '</a>';
+      html += '<button type="button" class="btn-reset" id="btn-reset">' + L("ui", "reset", "Reset") + '</button>';
       html += '</div>';
       html += '</div>';
     } else {
-      html += '<div class="prompt-hint">Answer at least 5 checks to see your AEO Readiness Score (' + answered + '/5)</div>';
+      html += '<div class="prompt-hint">' + L("ui", "prompt", "Answer at least 5 checks to see your AEO Readiness Score") + ' (' + answered + '/5)</div>';
     }
 
     html += '<div class="credit-line"><p>AEO Readiness Checker by <a href="/">agent-engine-optimization.com</a></p></div>';

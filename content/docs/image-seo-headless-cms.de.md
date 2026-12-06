@@ -1,9 +1,11 @@
 ---
-title: "Bild-SEO in einem Headless-CMS: Alternativtext, URL."
+title: "Bild-SEO in einem Headless-CMS: Alternativtext, URL"
+metaTitle: "Bild-SEO in einem Headless-CMS: Alternativtext, URL"
 date: 2026-05-23
 weight: 146
 category: "Guide"
 description: "Erfahren Sie, wie Sie mit Bild-SEO in einem Headless-CMS umgehen, einschließlich Alternativtext, Dateinamen, Bildunterschriften, responsiven Bildern und Daten."
+metaDescription: "Erfahren Sie, wie Sie mit Bild-SEO in einem Headless-CMS umgehen, einschließlich Alternativtext, Dateinamen, Bildunterschriften, responsiven Bildern und"
 summary: "Ein praktischer Bild-SEO-Leitfaden für Headless-CMS-Projekte, der Asset-Modellierung, Rendering, Leistung, Zugänglichkeit und Google Images-Vorbereitung abdeckt."
 keywords:
   - "Headless SEO CMS-Bild"
@@ -12,7 +14,7 @@ keywords:
   - "Headless CMS-responsive Bilder"
   - "Headless CMS für SEO-Bilder"
 ---
-# Bild-SEO in einem Headless-CMS
+# Bild-SEO in einem Headless-CMS: Alternativtext, URL
 
 Bild-SEO in einem Headless-CMS hängt von der Asset-Modellierung und dem Front-End-Rendering ab. Das CMS sollte Alternativtext, Untertitel, Credits, Schwerpunkte, Dimensionen und Nutzungskontext speichern. Die Benutzeroberfläche sollte beschreibende Dateinamen, reaktionsfähige Bilder, ggf. Lazy Loading, stabile URLs und crawlbare Bildverweise anzeigen. Siehe [Auswirkungen von Headless CMS auf SEO](/de/docs/headless-cms-impact-on-seo/).
 

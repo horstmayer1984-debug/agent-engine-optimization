@@ -1,10 +1,11 @@
 ---
-title: "Universal Cart y Agentic Commerce: Guía de preparación."
-metaTitle: "Carro Universal y Comercio Agentico."
+title: "Universal Cart y Agentic Commerce: Guía de preparación"
+metaTitle: "Carro Universal y Comercio Agentico"
 date: 2026-05-25
 weight: 150
 category: "Guide"
 description: "Descubra cómo Universal Cart cambia el comercio agente, qué deben preparar los comerciantes y por qué la portabilidad del carrito afecta el proceso de pago."
+metaDescription: "Descubra cómo Universal Cart cambia el comercio agente, qué deben preparar los comerciantes y por qué la portabilidad del carrito afecta el proceso de pago."
 summary: "Una guía para comerciantes sobre Universal Cart en el comercio de agentes, que cubre carritos entre minoristas, pago UCP, datos de productos, atribución, política y pasos de preparación."
 keywords:
   - Comercio agente Universal Cart
@@ -13,7 +14,7 @@ keywords:
   - pago UCP
   - preparación comercial
 ---
-# Carrito universal y comercio agente: guía de preparación para comerciantes
+# Universal Cart y Agentic Commerce: Guía de preparación
 
 Universal Cart mueve el carrito de compras de una sesión propiedad del comerciante a una capa de compras transversal asistida por un agente. Para los comerciantes, el riesgo no es sólo perder una vista de la página de pago. El cambio más importante es que los datos del producto, las reglas del carrito, la identidad, las políticas y la disposición de pago ahora influyen en si un agente puede agregar, comparar y enrutar con confianza los artículos para comprar.
 

@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 190
 category: "Guide"
 description: "AI crawl-to-referral ratio shows whether crawlers return value. Learn how to measure AI crawler traffic before blocking or monetizing it."
+metaDescription: "AI crawl-to-referral ratio shows whether crawlers return value. Learn how to measure AI crawler traffic before blocking or monetizing it."
 summary: "A measurement guide for AI crawl-to-referral ratio, crawler value, AI referrals, and access-control decisions."
 keywords:
   - AI crawl-to-referral ratio
@@ -14,7 +15,7 @@ keywords:
   - AEO measurement
 ---
 
-# AI Crawl-to-Referral Ratio
+# AI Crawl-to-Referral Ratio: How to Measure Crawler Value
 
 AI crawl-to-referral ratio compares how often an AI crawler requests your content with how often that AI system sends users back. It is one of the most useful AEO metrics because it turns the crawler debate from opinion into evidence.
 

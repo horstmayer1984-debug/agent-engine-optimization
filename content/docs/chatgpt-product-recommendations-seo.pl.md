@@ -1,9 +1,11 @@
 ---
 title: "Lista kontrolna SEO dla rekomendacji produktów ChatGPT"
+metaTitle: "Lista kontrolna SEO dla rekomendacji produktów ChatGPT"
 date: 2026-05-17
 weight: 228
 category: "Guide"
 description: "ChatGPT może wyświetlać rekomendacje produktów w wyszukiwaniu. Dowiedz się, jak zespoły e-commerce mogą przygotować dane produktów, indeksowanie, schemę i feedy."
+metaDescription: "ChatGPT może wyświetlać rekomendacje produktów w wyszukiwaniu. Dowiedz się, jak zespoły e-commerce mogą przygotować dane produktów, indeksowanie, schemę i"
 summary: "Praktyczna lista kontrolna dla rekomendacji produktów ChatGPT, obejmująca OAI-SearchBot, metadane produktów, dane strukturalne, opinie, feedy oraz gotowość AEO."
 keywords:
   - rekomendacje produktów ChatGPT

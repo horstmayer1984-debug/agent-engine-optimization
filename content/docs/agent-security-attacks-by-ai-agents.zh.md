@@ -2,6 +2,7 @@
 title: "AI 智能体的攻击：威胁态势与自主渗透测试"
 metaTitle: "AI 智能体的攻击：ARTEX、漏洞利用与撞库"
 description: "威胁态势分析：如 ARTEX 等自主黑客智能体、初始访问目标以及冒充智能体的撞库攻击。"
+metaDescription: "威胁态势分析：如 ARTEX 等自主黑客智能体、初始访问目标以及冒充智能体的撞库攻击。"
 summary: "自主进攻型 AI 智能体带来的威胁：FBI 关于 ARTEX 的 Flash 警报、欧盟委员会事件、九头蛇效应以及 WorkOS 沙箱逃逸。"
 keywords:
   - "AI 智能体攻击"

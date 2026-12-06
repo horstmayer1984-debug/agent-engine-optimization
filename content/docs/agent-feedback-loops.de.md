@@ -1,10 +1,11 @@
 ---
-title: "So erstellen Sie Feedbackschleifen für KI-Agenten."
-metaTitle: "Feedbackschleifen für KI-Agenten: AEO-Leitfaden."
+title: "Feedbackschleifen für KI-Agenten: eine AEO-Umsetzung, die sich verbessert"
+metaTitle: "Feedbackschleifen für KI-Agenten"
 date: 2026-04-12
 weight: 52
 category: "Architecture"
 description: "Erfahren Sie, wie Agenten-Feedbackschleifen Korrekturen erfassen, die Genauigkeit verbessern und fehlgeschlagene KI-Interaktionen umwandeln."
+metaDescription: "Erfahren Sie, wie Agenten-Feedbackschleifen Korrekturen erfassen, die Genauigkeit verbessern und fehlgeschlagene KI-Interaktionen umwandeln."
 summary: "Ohne Rückkopplungsschleifen wiederholt ein Agent, der einen Fehler macht, diesen für immer. Dieser Leitfaden behandelt die vierstufige Schleifenarchitektur, Implementierungsmuster und fortgeschrittene Techniken wie Reflexionsketten."
 keywords:
   - "KI-Agent-Feedbackschleifen"

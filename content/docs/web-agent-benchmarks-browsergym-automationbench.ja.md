@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 185
 category: "Analysis"
 description: "BrowserGym と AutomationBench は、Web エージェントと API がどのように評価されるかを示します。それらの教訓を実践的な AEO テストに変える方法を学びましょう。"
+metaDescription: "BrowserGym と AutomationBench は、Web エージェントと API がどのように評価されるかを示します。それらの教訓を実践的な AEO テストに変える方法を学びましょう。"
 summary: "AEO の観点から見た BrowserGym と AutomationBench の実践的なガイド。Web エージェントのタスク、API ワークフロー、ポリシー チェック、タスクの成功について説明します。"
 keywords:
   - "ブラウザジムオートメーションベンチ"
@@ -13,7 +14,7 @@ keywords:
   - "APIエージェントの比較"
   - "ブラウザエージェントの評価"
 ---
-# BrowserGym と AutomationBench
+# BrowserGym および AutomationBench: エージェントのベンチマーク。
 
 BrowserGym と AutomationBench は、ページ ビューではなく、タスクを完了したかどうかによってエージェントがどのように評価されるかを示すため、AEO にとって重要です。エージェントと連携したい Web サイトは、ナビゲーション、API 検出、ポリシーの適用、最終状態の検証などの実際のワークフローをテストする必要があります。
 

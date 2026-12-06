@@ -1,6 +1,6 @@
 ---
-title: "Cómo escribir llms.txt correctamente para que los agentes de IA."
-metaTitle: "Cómo escribir llms.txt para agentes de IA."
+title: "Cómo escribir llms.txt correctamente para que los agentes de IA"
+metaTitle: "Cómo escribir llms.txt para agentes de IA"
 date: 2026-04-12
 weight: 62
 category: "Guide"

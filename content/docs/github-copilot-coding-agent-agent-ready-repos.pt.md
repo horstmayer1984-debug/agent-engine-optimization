@@ -1,10 +1,11 @@
 ---
-title: "Agente de codificação GitHub Copilot: como se preparar."
-metaTitle: "Repositórios do agente de codificação GitHub Copilot."
+title: "Agente de codificação GitHub Copilot: como se preparar"
+metaTitle: "Repositórios do agente de codificação GitHub Copilot"
 date: 2026-05-23
 weight: 137
 category: "Guide"
 description: "O agente de codificação GitHub Copilot traz o trabalho do agente assíncrono para os fluxos de trabalho do GitHub. Aprenda como estruturar repositórios."
+metaDescription: "O agente de codificação GitHub Copilot traz o trabalho do agente assíncrono para os fluxos de trabalho do GitHub. Aprenda como estruturar repositórios."
 summary: "Um guia prático para preparar o agente de codificação GitHub Copilot, abrangendo higiene do repositório, design de problemas, CI, permissões e lições para sistemas legíveis pelo agente."
 keywords:
   - "Agente de codificação do GitHub Copilot"
@@ -13,7 +14,7 @@ keywords:
   - "agente co-piloto"
   - "otimização de repositório"
 ---
-# Agente de codificação GitHub Copilot: como preparar repositórios prontos para agente
+# Agente de codificação GitHub Copilot: como se preparar
 
 O agente de codificação GitHub Copilot torna a qualidade do repositório parte do desempenho do agente. Se os problemas forem vagos, os testes forem instáveis ​​e a configuração não for documentada, os agentes de codificação assíncronos perderão tempo ou produzirão alterações arriscadas. Preparar um repositório para agentes significa tornar explícitas tarefas, limites, comandos e etapas de verificação.
 

@@ -1,5 +1,6 @@
 ---
 title: "7 najlepszych narzędzi do Agent Engine Optimization w 2026 roku"
+metaTitle: "7 najlepszych narzędzi do Agent Engine Optimization w 2026 roku"
 date: 2026-04-12
 weight: 56
 category: "Guide"

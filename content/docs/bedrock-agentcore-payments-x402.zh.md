@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 225
 category: "Architecture"
 description: "Amazon Bedrock AgentCore Payments 预览版为自主智能体交易增加了托管式 x402 处理、钱包连接、支出限额和可观测性。"
+metaDescription: "Amazon Bedrock AgentCore Payments 预览版为自主智能体交易增加了托管式 x402 处理、钱包连接、支出限额和可观测性。"
 summary: "关于 AgentCore Payments、其 x402 角色以及对机器可付费服务的 AEO 启示的实用指南。"
 keywords:
   - Amazon Bedrock AgentCore Payments

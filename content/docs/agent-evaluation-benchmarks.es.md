@@ -1,6 +1,6 @@
 ---
-title: "Marcos de referencia y evaluación de agentes: AEO basado."
-metaTitle: "Puntos de referencia de evaluación de agentes para AEO basado."
+title: "Marcos de referencia y evaluación de agentes: AEO basado"
+metaTitle: "Puntos de referencia de evaluación de agentes para AEO basado"
 date: 2026-04-12
 weight: 84
 category: "Guide"

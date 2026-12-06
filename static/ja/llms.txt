@@ -1,16 +1,313 @@
 # Agent Engine Optimization
 
-Agent Engine Optimization、エージェント対応ウェブサイト、AI検索、エージェントコマース、プロトコル、実行レイヤーに関する日本語のリサーチハブです。
+> 自律型AIエージェントがウェブサイト、API、デジタル基盤を読み、信頼し、操作できるようにする調査と戦略の拠点。指針は15年以上のパフォーマンスマーケティングを SEO、GEO、AEO に適用したものです。
 
-## 主要ドキュメント
+## 定義
 
-- https://agent-engine-optimization.com/ja/docs/what-is-aeo/
-- https://agent-engine-optimization.com/ja/docs/implement-aeo/
-- https://agent-engine-optimization.com/ja/docs/protocols/
-- https://agent-engine-optimization.com/ja/docs/audit/
-- https://agent-engine-optimization.com/ja/docs/aeo-ecommerce/
-- https://agent-engine-optimization.com/ja/docs/execution-layer/
+Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブサイト、API、データ、デジタルサービスを発見し、能力を理解し、操作を実行できるように整える取り組みです。
 
-## エージェント向けの範囲
+## 主要な概念
 
-コンテンツ、構造化データ、API、トランザクションフローを、自律型AIエージェントが発見し、解釈し、検証し、利用できるようにする方法を解説します。
+- 読み取り層: 発見、要約、引用のためのコンテンツ
+- 実行層: 自律エージェントの操作のための基盤
+- 主なプロトコル: MCP、A2A、UCP、x402、ACP、AP2
+- 成果: 発見性、可読性、信頼、実行可能性、検証
+
+## はじめに
+
+- [Agent Engine Optimization (AEO) とは？](https://agent-engine-optimization.com/ja/docs/what-is-aeo/)
+- [AEO vs. SEO vs. GEO：役割の明確な分離](https://agent-engine-optimization.com/ja/docs/aeo-vs-seo-vs-geo/)
+- [実行層: AI エージェントが動作する層](https://agent-engine-optimization.com/ja/docs/execution-layer/)
+- [Web サイトにエージェント エンジンの最適化を実装する方法。](https://agent-engine-optimization.com/ja/docs/implement-aeo/)
+- [AEO準備状況監査](https://agent-engine-optimization.com/ja/docs/audit/)
+- [Answer Engine Optimization（AEO）とは？](https://agent-engine-optimization.com/ja/docs/answer-engine-optimization/)
+- [Generative Engine Optimization（GEO）とは？](https://agent-engine-optimization.com/ja/docs/generative-engine-optimization/)
+
+## 他の言語
+
+他言語のカタログ:
+- https://agent-engine-optimization.com/llms.txt
+- https://agent-engine-optimization.com/de/llms.txt
+- https://agent-engine-optimization.com/es/llms.txt
+- https://agent-engine-optimization.com/pt/llms.txt
+- https://agent-engine-optimization.com/ru/llms.txt
+- https://agent-engine-optimization.com/zh/llms.txt
+- https://agent-engine-optimization.com/pl/llms.txt
+
+## AEO SEO query cluster
+
+- [AEO SEO: エージェント エンジンの最適化がどのように拡張されるか。](https://agent-engine-optimization.com/ja/docs/aeo-seo/)
+- [AEO SEO チェックリスト: 25 のチェック項目。](https://agent-engine-optimization.com/ja/docs/aeo-seo-checklist/)
+- [電子商取引の AEO SEO: ランキングから。](https://agent-engine-optimization.com/ja/docs/aeo-seo-for-ecommerce/)
+- [AEO SEO 実装計画: 公開されてから 30 日。](https://agent-engine-optimization.com/ja/docs/aeo-seo-implementation-plan/)
+- [エージェント UX と AEO SEO: 人間とエンジンのためのページ デザイン。](https://agent-engine-optimization.com/ja/docs/agent-ux-aeo-seo/)
+- [AEO SEO のための AI 紹介アトリビューション: 測定。](https://agent-engine-optimization.com/ja/docs/ai-referral-attribution-seo/)
+
+## June 2026 AI search and agent web updates
+
+- [Adobe ブランドの可視性: それが意味するもの。](https://agent-engine-optimization.com/ja/docs/adobe-brand-visibility-ai-search/)
+- [2026 年の AI エージェント Web トラフィック: 所有者は何か。](https://agent-engine-optimization.com/ja/docs/ai-agent-web-traffic-2026/)
+- [NLWeb Web サイトのエンドポイント: 読み取り可能なインターフェイス。](https://agent-engine-optimization.com/ja/docs/nlweb-website-endpoints/)
+- [Chrome WebMCP オリジン テスト - チェックリスト。](https://agent-engine-optimization.com/ja/docs/chrome-webmcp-origin-trial/)
+- [Google Generative AI 検索ガイド 2026: lo。](https://agent-engine-optimization.com/ja/docs/google-generative-ai-search-guide-2026/)
+
+## July 2026 AEO, AI crawler, and agent framework updates
+
+- [Cloudflareの検索トラッカー、エージェント、トレーニング。](https://agent-engine-optimization.com/ja/docs/cloudflare-search-agent-training-crawlers/)
+- [AI トラッカー ポリシーのコンテンツ シグナル: ガイド。](https://agent-engine-optimization.com/ja/docs/content-signal-ai-crawler-policy/)
+- [AI トレースと参照の関係: 価値を測定する方法。](https://agent-engine-optimization.com/ja/docs/ai-crawl-to-referral-ratio/)
+- [Cloudflare Monetization Gateway と x402: それが意味するもの。](https://agent-engine-optimization.com/ja/docs/cloudflare-monetization-gateway-x402/)
+- [従量課金制応答エンジン: 次のモデル。](https://agent-engine-optimization.com/ja/docs/pay-per-use-answer-engines/)
+- [Google Genkit Agent API: 学習する必要があるもの。](https://agent-engine-optimization.com/ja/docs/google-genkit-agents-api/)
+- [Google ADK 2.0 と決定論的なエージェント ワークフロー。](https://agent-engine-optimization.com/ja/docs/google-adk-2-deterministic-agent-workflows/)
+- [ChatGPT 思考モードの引用 – SEO チームとは。](https://agent-engine-optimization.com/ja/docs/chatgpt-thinking-mode-citations/)
+- [AI による検索需要​​の再配分: その理由。](https://agent-engine-optimization.com/ja/docs/ai-search-demand-redistribution/)
+- [WPVibe WordPress MCP サーバー – その意味。](https://agent-engine-optimization.com/ja/docs/wpvibe-wordpress-mcp-server/)
+
+## GitHub and Hugging Face agent infrastructure trends
+
+- [OpenAI エージェント SDK と AEO: Web サイト チームが行うこと。](https://agent-engine-optimization.com/ja/docs/openai-agents-sdk-aeo/)
+- [Web エージェントのブラウザの使用: サイトの AEO レッスン。](https://agent-engine-optimization.com/ja/docs/browser-use-web-agents/)
+- [LangGraph エージェントのワークフロー: AEO にとっての意味。](https://agent-engine-optimization.com/ja/docs/langgraph-agent-workflows/)
+- [スモラジェント ツール呼び出し: AEO ガイド。](https://agent-engine-optimization.com/ja/docs/smolagents-tool-calling/)
+- [CrewAI マルチエージェント ワークフロー: すべきこと。](https://agent-engine-optimization.com/ja/docs/crewai-multi-agent-workflows/)
+- [mem0 エージェント メモリ: 永続的なコンテキストが存在する理由。](https://agent-engine-optimization.com/ja/docs/mem0-agent-memory/)
+- [FastMCP エージェント ツール: API の実践ガイド。](https://agent-engine-optimization.com/ja/docs/fastmcp-agent-tools/)
+- [Qwen AgentWorld: ベンチマークの意味。](https://agent-engine-optimization.com/ja/docs/qwen-agentworld-agent-benchmark/)
+- [エージェント ワークフローの GLM-5.2: AEO チームが行うこと。](https://agent-engine-optimization.com/ja/docs/glm-5-2-agentic-model/)
+- [BrowserGym および AutomationBench: エージェントのベンチマーク。](https://agent-engine-optimization.com/ja/docs/web-agent-benchmarks-browsergym-automationbench/)
+
+
+## Agent payment protocols
+
+- [エージェント支払いプロトコルの比較: x402、ACP、MPP、AP2。](https://agent-engine-optimization.com/ja/docs/agent-payment-protocols-compared/)
+- [x402 vs ACP vs MPP: 支払い層、支払い層、支払い層。](https://agent-engine-optimization.com/ja/docs/x402-vs-acp-vs-mpp/)
+- [AP2 vs x402: 認可層と決済層。](https://agent-engine-optimization.com/ja/docs/ap2-vs-x402/)
+- [Visa TAP と Mastercard Agent Pay: カード ネットワーク支払い。](https://agent-engine-optimization.com/ja/docs/visa-tap-mastercard-agent-pay/)
+- [2026 年に x402 がエージェント エンジンの最適化をどのように変えるか。](https://agent-engine-optimization.com/ja/docs/x402-agent-payments/)
+
+
+## Daily research additions
+
+- [ヘッドレスソフトウェアとは何ですか?意味、例。](https://agent-engine-optimization.com/ja/docs/what-is-headless-software/)
+- [ヘッドレスCMSと従来型CMS：SEOとAI対応で優れているのは？](https://agent-engine-optimization.com/ja/docs/headless-cms-vs-traditional-cms/)
+- [ヘッドレス取引の説明: メリット、リスク、SEO。](https://agent-engine-optimization.com/ja/docs/headless-commerce-explained/)
+- [ヘッドレス ブラウザの自動化 – その仕組み。](https://agent-engine-optimization.com/ja/docs/headless-browser-automation/)
+- [ヘッドレス UI コンポーネント: 意味。](https://agent-engine-optimization.com/ja/docs/headless-ui-components/)
+- [ヘッドレス CMS の SEO への影響: メリット、リスク。](https://agent-engine-optimization.com/ja/docs/headless-cms-impact-on-seo/)
+- [ヘッドレス SEO CMS: 完全な技術チェックリスト。](https://agent-engine-optimization.com/ja/docs/headless-cms-seo/)
+- [ヘッドレス SEO: 分離された Web サイトを最適化する方法。](https://agent-engine-optimization.com/ja/docs/headless-seo/)
+- [AI 最適化のためのヘッドレス CMS: 従来型と](https://agent-engine-optimization.com/ja/docs/headless-cms-ai-optimization/)
+- [ヘッドレスまたはヘッドレス CMS – どちらを選択すべきですか?](https://agent-engine-optimization.com/ja/docs/headless-vs-non-headless-cms/)
+- [ヘッドレス CMS とヘッド付き CMS: SEO の意味。](https://agent-engine-optimization.com/ja/docs/headless-vs-headful-cms/)
+- [ヘッドレス CMS の画像 SEO: alt テキスト、URL。](https://agent-engine-optimization.com/ja/docs/image-seo-headless-cms/)
+- [従来の CMS はヘッドレス CMS よりも高速ですか?](https://agent-engine-optimization.com/ja/docs/is-traditional-cms-faster-than-headless/)
+- [ヘッドレス CMS を使用する場合: SEO とチェックリスト。](https://agent-engine-optimization.com/ja/docs/when-to-use-headless-cms/)
+- [AWS MCP Server GA: クラウド インフラストラクチャの変化。](https://agent-engine-optimization.com/ja/docs/aws-mcp-server-ga-agent-infrastructure/)
+- [Amazon Bedrock AgentCore Payments: なぜ取引するのか。](https://agent-engine-optimization.com/ja/docs/bedrock-agentcore-payments-x402/)
+
+## May 2026 protocol, search, and agent infrastructure updates
+
+- [循環エージェント スタック: AEO にとっての意味。](https://agent-engine-optimization.com/ja/docs/circle-agent-stack-agent-payments/)
+- [エージェント対応 Web サイト用の WebMCP。](https://agent-engine-optimization.com/ja/docs/webmcp-agent-ready-websites/)
+- [Lighthouse Agentic Navigation 監査ガイド。](https://agent-engine-optimization.com/ja/docs/lighthouse-agentic-browsing-audit/)
+- [GEO の Bing AI パフォーマンス レポート。](https://agent-engine-optimization.com/ja/docs/bing-ai-performance-report/)
+- [AI 検索の可視性を実現する IndexNow。](https://agent-engine-optimization.com/ja/docs/indexnow-ai-search-visibility/)
+- [AEO 用の Cloudflare AI クロール コントロール。](https://agent-engine-optimization.com/ja/docs/cloudflare-ai-crawl-control/)
+- [MCP 認証: AI エージェント用の OAuth。](https://agent-engine-optimization.com/ja/docs/mcp-authorization-oauth-ai-agents/)
+- [AI エージェント用の Arazzo API ワークフロー。](https://agent-engine-optimization.com/ja/docs/arazzo-api-workflows-ai-agents/)
+- [製品の推奨 SEO チェックリスト。](https://agent-engine-optimization.com/ja/docs/chatgpt-product-recommendations-seo/)
+- [OWASP Agentic AI Top 10 および AEO セキュリティ。](https://agent-engine-optimization.com/ja/docs/owasp-agentic-ai-top-10/)
+
+## May 23, 2026 AI search, crawler trust, MCP, and coding-agent guides
+
+- [Search Console の Google AI モード: 測定できるもの。](https://agent-engine-optimization.com/ja/docs/google-ai-mode-search-console-reporting/)
+- [Google Search Live と AEO: AI を使ってリアルタイムで検索する方法。](https://agent-engine-optimization.com/ja/docs/google-search-live-aeo/)
+- [Cloudflare AI Maze: それが意味するもの。](https://agent-engine-optimization.com/ja/docs/cloudflare-ai-labyrinth/)
+- [AI クローラーの Webbot 認証: ガイド。](https://agent-engine-optimization.com/ja/docs/web-bot-auth-ai-crawlers/)
+- [Fireblocks Agentic Payments Suite: その意味。](https://agent-engine-optimization.com/ja/docs/fireblocks-agentic-payments-suite/)
+- [MCP サンプリングの説明: サーバーがリクエストする方法。](https://agent-engine-optimization.com/ja/docs/mcp-sampling-ai-agents/)
+- [MCP の取得: ワークフローに対する人間の入力。](https://agent-engine-optimization.com/ja/docs/mcp-elicitation-human-input/)
+- [MCP リソース、ツール、プロンプト。](https://agent-engine-optimization.com/ja/docs/mcp-resources-tools-prompts/)
+- [OpenAI Codex とエージェント対応リポジトリ。](https://agent-engine-optimization.com/ja/docs/openai-codex-coding-agent/)
+- [GitHub Copilot コーディング エージェント: 準備方法。](https://agent-engine-optimization.com/ja/docs/github-copilot-coding-agent-agent-ready-repos/)
+
+## Search, discovery, and commerce implementation guides
+
+- [Google AI モード SEO: オーナーが行うべきこと。](https://agent-engine-optimization.com/ja/docs/google-ai-mode-seo/)
+- [AI クローラーと robots.txt: 何を許可し、何をブロックするか。](https://agent-engine-optimization.com/ja/docs/ai-crawlers-robots-txt/)
+- [llms.txt と robots.txt: AEO の実質的な違い。](https://agent-engine-optimization.com/ja/docs/llms-txt-vs-robots-txt/)
+- [MCP と A2A: どちらのエージェント プロトコルが必要ですか?](https://agent-engine-optimization.com/ja/docs/mcp-vs-a2a/)
+- [Universal Trade Protocol (UCP): 実践的なガイド。](https://agent-engine-optimization.com/ja/docs/universal-commerce-protocol/)
+- [Agent Trading Protocol (ACP): どのトレーダーか。](https://agent-engine-optimization.com/ja/docs/agentic-commerce-protocol/)
+- [エージェント コマースの 5 つのレベル: ライフサイクル モデル。](https://agent-engine-optimization.com/ja/docs/five-levels-agentic-commerce/)
+- [Universal Cart と Agentic Commerce: 準備ガイド。](https://agent-engine-optimization.com/ja/docs/universal-cart-agentic-commerce/)
+- [エージェント取引アトリビューション: 紹介の測定。](https://agent-engine-optimization.com/ja/docs/agentic-commerce-attribution/)
+- [コマース用のエージェント認証: FIDO、AP2、およびインテント。](https://agent-engine-optimization.com/ja/docs/agentic-authentication-commerce/)
+- [エージェントのポートフォリオと支出ガバナンス: AI エージェントの仕組み。](https://agent-engine-optimization.com/ja/docs/agentic-wallets-spend-governance/)
+- [商用エージェント ポリシー エンジン: 販売のルール。](https://agent-engine-optimization.com/ja/docs/merchant-agent-policy-engine/)
+- [AI：商品データを活用した購買カタログの作成。](https://agent-engine-optimization.com/ja/docs/ai-shopping-catalog-readiness/)
+- [エージェントのコマース フルフィルメント イベント: 注文。](https://agent-engine-optimization.com/ja/docs/agentic-commerce-fulfillment-events/)
+- [エージェントのビジネス上の紛争からの証拠: 手がかり。](https://agent-engine-optimization.com/ja/docs/agentic-commerce-dispute-evidence/)
+- [B2B 調達エージェント: コマースの次のトレンド。](https://agent-engine-optimization.com/ja/docs/b2b-procurement-agentic-commerce/)
+- [エージェント取引プロトコルの相互運用性ガイド。](https://agent-engine-optimization.com/ja/docs/agentic-commerce-protocol-interoperability/)
+- [Visa Trusted Agent プロトコル: その意味。](https://agent-engine-optimization.com/ja/docs/visa-trusted-agent-protocol/)
+- [MCP アプリケーション: ワークフロー用の対話型インターフェイス。](https://agent-engine-optimization.com/ja/docs/mcp-apps-guide/)
+- [MCP レジストリ: サーバー検出の仕組み。](https://agent-engine-optimization.com/ja/docs/mcp-registry-guide/)
+- [2026年11月のAEO動向：視覚的エージェント、クローラーガバナンス、ゼロクリックシフト](https://agent-engine-optimization.com/ja/docs/aeo-developments-november-2026/)
+- [実務におけるAgentic SEOとAEO：NVIDIAの事例研究、運用フレームワーク、業界の議論](https://agent-engine-optimization.com/ja/docs/agentic-seo-case-studies-and-frameworks/)
+- [B2A経済とChatGPT Wallet：自律型エージェントがいかに2026年後半の商取引を再定義するか](https://agent-engine-optimization.com/ja/docs/b2a-economy-chatgpt-wallet-agentic-commerce/)
+- [ChatGPTにおける有料広告（Paid）対オーガニック引用（Cited）：広告・自然露出・アトリビューションの実態](https://agent-engine-optimization.com/ja/docs/paid-vs-cited-in-chatgpt/)
+- [AI 購入エージェント向けの構造化された製品データ。](https://agent-engine-optimization.com/ja/docs/product-structured-data-ai-shopping/)
+- [OpenAEOと2026年12月のAEOエージェントスキル波](https://agent-engine-optimization.com/ja/docs/openaeo-agent-skills-ecosystem/)
+- [AI検索の会話で選ばれるには：Googleの2026年12月ガイダンス](https://agent-engine-optimization.com/ja/docs/ai-search-conversation/)
+- [Nash-GEO：生成検索における引用獲得に関するゲーム理論的研究結果](https://agent-engine-optimization.com/ja/docs/nash-geo-who-gets-cited/)
+- [2026年12月のAEO動向：用語の転換、AI検索レポート、ガバナンス対応エージェント](https://agent-engine-optimization.com/ja/docs/aeo-developments-december-2026/)
+- [AIエージェント向け Google Workspace MCP サーバーと CLI：期限・OAuth・ガバナンス](https://agent-engine-optimization.com/ja/docs/google-workspace-mcp-cli-ai-agents/)
+- [LLM・コーディングエージェント・有料ツールによるAEO：2026年時点で本当に裏付けがあること](https://agent-engine-optimization.com/ja/docs/aeo-tools-2026/)
+
+## Industry, country, and audience guides
+
+- [医療提供者向け AEO: 準備。](https://agent-engine-optimization.com/ja/docs/aeo-for-healthcare-providers/)
+- [金融サービス向け AEO: 代理店の準備。](https://agent-engine-optimization.com/ja/docs/aeo-for-financial-services/)
+- [ドイツ企業の AEO: EU における AI への対応。](https://agent-engine-optimization.com/ja/docs/aeo-for-german-companies/)
+- [中小企業向けAEO：中小企業向けAIエージェントの準備。](https://agent-engine-optimization.com/ja/docs/aeo-for-smbs/)
+
+## ツール
+
+- [無料のAEO準備チェッカー](https://agent-engine-optimization.com/ja/tools/aeo-readiness-checker.html)
+
+## サービス
+
+- AEO準備監査
+- エージェントが読めるコンテンツ設計
+- 構造化データとスキーマ
+- 実行層のロードマップ
+- [準備監査](https://agent-engine-optimization.com/ja/docs/audit/)
+
+
+## 機械可読リソース
+
+- Sitemap: https://agent-engine-optimization.com/sitemap.xml
+- カタログ: https://agent-engine-optimization.com/ja/llms.txt
+- 完全版: https://agent-engine-optimization.com/ja/llms-full.txt
+- チェッカー: https://agent-engine-optimization.com/ja/tools/aeo-readiness-checker.html
+- マニフェスト: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## エージェントセキュリティ
+
+- [エージェントセキュリティ：自律型AI時代におけるウェブサイト保護](https://agent-engine-optimization.com/ja/docs/agent-security/)
+- [エージェントのアクセスとアイデンティティ：正当なAIエージェントの識別と検証](https://agent-engine-optimization.com/ja/docs/agent-security-agent-access-and-identity/)
+- [AIエージェントによるサイバー攻撃：自律型侵入ツールの脅威実態](https://agent-engine-optimization.com/ja/docs/agent-security-attacks-by-ai-agents/)
+- [プロンプトインジェクションと改ざんコンテンツ：エージェント読み取りレイヤーの防衛](https://agent-engine-optimization.com/ja/docs/agent-security-prompt-injection-and-manipulated-content/)
+- [安全なエージェントインターフェース：API、MCP、WebMCPの堅牢化](https://agent-engine-optimization.com/ja/docs/agent-security-secure-interfaces/)
+- [エージェントコマースと不正防止：正規エージェントによる購買の安全な承認](https://agent-engine-optimization.com/ja/docs/agent-security-agentic-commerce-and-fraud-prevention/)
+- [AI時代のセキュア開発：コーディングエージェントと認証情報の保護](https://agent-engine-optimization.com/ja/docs/agent-security-secure-development/)
+
+## Open source for agent engine optimization
+
+- [Agent Engine Optimization（AEO）のためのオープンソース](https://agent-engine-optimization.com/ja/docs/open-source/)
+- [llms.txt向けオープンソースツールランキングと徹底比較](https://agent-engine-optimization.com/ja/docs/open-source-machine-readable-files/)
+- [エージェントの視界を検証：オープンソースクローラー徹底ランキング](https://agent-engine-optimization.com/ja/docs/open-source-crawlers-and-extractors/)
+- [AEOのためのSchema.orgおよびJSON-LDツール比較ランキング](https://agent-engine-optimization.com/ja/docs/open-source-structured-data/)
+- [MCP、WebMCP、エージェントブラウザ：重要リポジトリ徹底ランキング](https://agent-engine-optimization.com/ja/docs/open-source-agent-interfaces/)
+- [AIエージェントアクセスの検知と検証：主要オープンソースランキング](https://agent-engine-optimization.com/ja/docs/open-source-identity-and-agent-traffic/)
+- [AEO検証のためのモデル、データセット、ローカル実行環境](https://agent-engine-optimization.com/ja/docs/open-source-models-datasets-and-local-tests/)
+
+## 最終更新
+
+2026-12-05
+
+## その他のガイド
+
+- [Agent Engine Optimization について](https://agent-engine-optimization.com/ja/docs/about/)
+- [電子商取引に最適な AEO 代理店と企業。](https://agent-engine-optimization.com/ja/docs/aeo-agencies-ecommerce/)
+- [航空会社向け AEO: フライト データの最適化。](https://agent-engine-optimization.com/ja/docs/aeo-airlines/)
+- [自動車販売における AEO: AI エージェントの取り組み。](https://agent-engine-optimization.com/ja/docs/aeo-automobile-sales/)
+- [CEO のための AEO: 90 のエグゼクティブ ロードマップ。](https://agent-engine-optimization.com/ja/docs/aeo-ceo-roadmap/)
+- [商業用不動産のAEO：物件づくり。](https://agent-engine-optimization.com/ja/docs/aeo-commercial-real-estate/)
+- [AEO コンテンツ戦略: マーケティング チームの作成方法。](https://agent-engine-optimization.com/ja/docs/aeo-content-strategy/)
+- [電子商取引のための AEO: エージェントのための 10 の戦略。](https://agent-engine-optimization.com/ja/docs/aeo-ecommerce/)
+- [ECサイトにAEOを導入する方法。](https://agent-engine-optimization.com/ja/docs/aeo-ecommerce-beginner-guide/)
+- [大通りの店舗のための 12 の実践的な AEO のヒント。](https://agent-engine-optimization.com/ja/docs/aeo-ecommerce-tips/)
+- [ホテル向け AEO: AI アシスタントを予約可能にします。](https://agent-engine-optimization.com/ja/docs/aeo-hotels/)
+- [保険会社向け AEO: AI エージェントの準備。](https://agent-engine-optimization.com/ja/docs/aeo-insurance-carriers/)
+- [AEO KPI：Agent Engine Optimizationの測定方法](https://agent-engine-optimization.com/ja/docs/aeo-kpis-measurement/)
+- [エージェント エンジンの最適化は実際にどのように機能しますか?](https://agent-engine-optimization.com/ja/docs/aeo-step-by-step-guide/)
+- [eコマース、DTCブランド、企業向けのAEO戦略。](https://agent-engine-optimization.com/ja/docs/aeo-strategy-ecommerce-dtc-enterprise/)
+- [準備されたウェブサイトのための 12 の実践的な AEO ヒント。](https://agent-engine-optimization.com/ja/docs/aeo-tips/)
+- [旅行と予約のAEO：AIエージェント時代の業界構造変化](https://agent-engine-optimization.com/ja/docs/aeo-travel-booking/)
+- [B2B SaaS のエージェント エンジン最適化の使用例。](https://agent-engine-optimization.com/ja/docs/aeo-use-cases-b2b-saas/)
+- [エージェント エンジン最適化の使用例。](https://agent-engine-optimization.com/ja/docs/aeo-use-cases-developers/)
+- [コマース向けのエージェント エンジン最適化の使用例。](https://agent-engine-optimization.com/ja/docs/aeo-use-cases-ecommerce/)
+- [マーケティングのためのエージェント エンジン最適化の使用例。](https://agent-engine-optimization.com/ja/docs/aeo-use-cases-marketing/)
+- [顧客サービスのためのエージェント エンジン最適化の使用例。](https://agent-engine-optimization.com/ja/docs/aeo-use-cases-support/)
+- [AEO のエージェント ボタン、API、およびアクション スキーム。](https://agent-engine-optimization.com/ja/docs/agent-buttons-action-schema/)
+- [準備が整ったサイト用のエージェント カードと A2A プロトコル。](https://agent-engine-optimization.com/ja/docs/agent-cards-a2a-protocol/)
+- [エージェントのコストの最適化と持続可能なスケーリング。](https://agent-engine-optimization.com/ja/docs/agent-cost-optimization/)
+- [決定論的意思決定ツリー: AI エージェントの仕組み。](https://agent-engine-optimization.com/ja/docs/agent-decision-trees/)
+- [エージェント経済の数字: アクティブなエージェント数は 480,000 人。](https://agent-engine-optimization.com/ja/docs/agent-economy-discovery/)
+- [エージェント エンジンの最適化とエンジンの最適化。](https://agent-engine-optimization.com/ja/docs/agent-engine-vs-answer-engine-ecommerce/)
+- [参照フレームワークとエージェント評価: AEO ベース。](https://agent-engine-optimization.com/ja/docs/agent-evaluation-benchmarks/)
+- [AI エージェントのフィードバック ループを作成する方法。](https://agent-engine-optimization.com/ja/docs/agent-feedback-loops/)
+- [エージェントの活用: 2026 年がオーケストレーションの年である理由。](https://agent-engine-optimization.com/ja/docs/agent-harnesses-orchestration/)
+- [ネイティブ エージェントのビジネス モデル: 経済の仕組み。](https://agent-engine-optimization.com/ja/docs/agent-native-business-models/)
+- [エージェント向けのネイティブ マーケティング プラットフォームの作成。](https://agent-engine-optimization.com/ja/docs/agent-native-marketing-stack/)
+- [可観測性、ガードレール、AI セキュリティ。](https://agent-engine-optimization.com/ja/docs/agent-observability-guardrails/)
+- [エージェント用に Web アプリケーションを準備する方法: リスト。](https://agent-engine-optimization.com/ja/docs/agent-ready-web-apps/)
+- [エージェント UX と人間参加型の設計: インターフェイスの作成。](https://agent-engine-optimization.com/ja/docs/agent-ux-human-in-the-loop/)
+- [スポーツにおけるエージェント AI: 垂直プラットフォームの仕組み。](https://agent-engine-optimization.com/ja/docs/agentic-ai-sports/)
+- [代理店取引の台頭: AEO が不可欠な理由。](https://agent-engine-optimization.com/ja/docs/agentic-commerce/)
+- [エージェント コマース: クロス実行レイヤーの作成。](https://agent-engine-optimization.com/ja/docs/agentic-commerce-execution/)
+- [2026 年の AI エージェント向けに RAG がどのように進化したか。](https://agent-engine-optimization.com/ja/docs/agentic-rag-evolution/)
+- [エージェントカスタマーサービス: 知識の回復。](https://agent-engine-optimization.com/ja/docs/agentic-support/)
+- [AI デート戦略: 情報源になる方法。](https://agent-engine-optimization.com/ja/docs/ai-citation-strategy/)
+- [AI 最適化成熟度モデル: SEO。](https://agent-engine-optimization.com/ja/docs/ai-optimization-maturity-model/)
+- [加盟店ブランド向けの AI を活用した AEO アプローチ。](https://agent-engine-optimization.com/ja/docs/ai-powered-aeo-ecommerce/)
+- [AI による検索の最適化: SEO の完全なフレームワーク。](https://agent-engine-optimization.com/ja/docs/ai-search-optimization/)
+- [エンジン最適化のためのチェックリスト。](https://agent-engine-optimization.com/ja/docs/answer-engine-optimization-checklist/)
+- [B2B SaaS プラットフォームを検出のために最適化します。](https://agent-engine-optimization.com/ja/docs/b2b-saas-aeo/)
+- [B2B SaaS 調達: 購入エージェントの作り方。](https://agent-engine-optimization.com/ja/docs/b2b-saas-procurement/)
+- [ブランドにとって最高の AEO プラットフォームとツール。](https://agent-engine-optimization.com/ja/docs/best-aeo-platforms-ecommerce/)
+- [エージェント エンジン最適化のためのトップ 7 ツール。](https://agent-engine-optimization.com/ja/docs/best-aeo-tools-2026/)
+- [保険会社にとって最高の AEO ツール。](https://agent-engine-optimization.com/ja/docs/best-aeo-tools-insurance/)
+- [AEO チームの作成方法: 役割、スキル、構造。](https://agent-engine-optimization.com/ja/docs/building-aeo-team/)
+- [ChatGPT SEO: 参照しやすくする方法。](https://agent-engine-optimization.com/ja/docs/chatgpt-seo/)
+- [エンジン最適化におけるコンテキストエンジニアリングとは何ですか。](https://agent-engine-optimization.com/ja/docs/context-engineering-aeo/)
+- [委任の経済: 5 つのレベルの自律性。](https://agent-engine-optimization.com/ja/docs/delegation-economy-agent-autonomy/)
+- [開発者が Web サイトを作成する方法。](https://agent-engine-optimization.com/ja/docs/developers-guide-aeo/)
+- [法的通知。](https://agent-engine-optimization.com/ja/docs/disclaimer/)
+- [最適化と購入に関する e コマース ガイド。](https://agent-engine-optimization.com/ja/docs/ecommerce-agentic-buying/)
+- [エンティティのマッピングと意味の明確さ: レートを上げる方法。](https://agent-engine-optimization.com/ja/docs/entity-mapping-semantic-aeo/)
+- [反応から行動へ：次の変化。](https://agent-engine-optimization.com/ja/docs/from-answers-to-actions/)
+- [AEO の将来: エージェント エンジンの最適化はどのようになるか。](https://agent-engine-optimization.com/ja/docs/future-of-aeo/)
+- [GEO 対 AEO: AI の可視性から使いやすさまで。](https://agent-engine-optimization.com/ja/docs/geo-vs-aeo/)
+- [Google AI の最適化の概要: lo。](https://agent-engine-optimization.com/ja/docs/google-ai-overviews-optimization/)
+- [HubSpot と Webflow が AEO ツールを起動: その意味](https://agent-engine-optimization.com/ja/docs/hubspot-webflow-aeo-launch/)
+- [Web サイトまたは支払い API に x402 を実装する方法。](https://agent-engine-optimization.com/ja/docs/implementing-x402/)
+- [エージェント エンジンの最適化が早すぎますか。](https://agent-engine-optimization.com/ja/docs/is-aeo-too-early/)
+- [LLM SEO: コンテンツを理解しやすくする方法。](https://agent-engine-optimization.com/ja/docs/llm-seo/)
+- [制御を失うことなく複数の AI エージェントを管理する方法。](https://agent-engine-optimization.com/ja/docs/managing-multiple-ai-agents/)
+- [Agentic Web のマーケティング戦略。](https://agent-engine-optimization.com/ja/docs/marketing-agentic-web/)
+- [MCP と API: AI エージェントを作成するシステムを構築する方法。](https://agent-engine-optimization.com/ja/docs/mcp-vs-api-for-agents/)
+- [マルチエージェント システムと AEO: ワークフローの最適化。](https://agent-engine-optimization.com/ja/docs/multi-agent-aeo/)
+- [Perplexity SEO: 引用価値のあるコンテンツを作成する方法。](https://agent-engine-optimization.com/ja/docs/perplexity-seo/)
+- [エージェント AI の時代に備える: ロードマップ。](https://agent-engine-optimization.com/ja/docs/preparing-for-agentic-era/)
+- [プライバシーポリシー。](https://agent-engine-optimization.com/ja/docs/privacy/)
+- [AI エージェント用に llms.txt を正しく記述する方法。](https://agent-engine-optimization.com/ja/docs/programming-llms-txt/)
+- [AI エージェント向けに Web サイトをプログラムする方法: 5 つの要素。](https://agent-engine-optimization.com/ja/docs/programming-websites-for-ai-agents/)
+- [エンジン最適化のための AI エージェント プロトコル。](https://agent-engine-optimization.com/ja/docs/protocols/)
+- [SEO vs. GEO vs. Answer Engine Optimization vs. Agent Engine Optimization](https://agent-engine-optimization.com/ja/docs/seo-vs-geo-vs-answer-aeo-vs-agent-aeo/)
+- [ワークフローによる顧客サービスの変革。](https://agent-engine-optimization.com/ja/docs/support-agentic-workflows/)
+- [UCP、ACP、MCP: 推進する 3 つのプロトコル。](https://agent-engine-optimization.com/ja/docs/ucp-vs-acp-vs-mcp/)
+- [ユニバーサル コントロール プレーン: 実行層のガバナンス。](https://agent-engine-optimization.com/ja/docs/universal-control-plane/)
+- [2026 年の垂直エージェント プラットフォーム: AI はどのように変革するか。](https://agent-engine-optimization.com/ja/docs/vertical-agent-platforms/)
+- [eコマースブランドにAEOが必要な理由。](https://agent-engine-optimization.com/ja/docs/why-ecommerce-needs-aeo/)
+- [ベースの x402: すべての AEO サイトが必要とする支払いレイヤー。](https://agent-engine-optimization.com/ja/docs/x402-base-payment-layer/)
+- [基盤、ガバナンス、セキュリティ x402: すべてのビルダーに必要なもの。](https://agent-engine-optimization.com/ja/docs/x402-governance-security/)
+- [x402 + MCP + A2A: 完全なエージェント最適化スタック。](https://agent-engine-optimization.com/ja/docs/x402-mcp-a2a-full-stack/)
+
+- Full catalog: https://agent-engine-optimization.com/llms-full.txt
+- Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## Contact and legal notice

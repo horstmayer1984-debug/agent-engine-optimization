@@ -1,10 +1,11 @@
 ---
-title: "Como implementar x402 em seu site ou API de pagamento."
-metaTitle: "Implementação de pagamentos de agentes x402."
+title: "Como implementar x402 em seu site ou API de pagamento"
+metaTitle: "Implementação de pagamentos de agentes x402"
 date: 2026-04-12
 weight: 71
 category: "Architecture"
 description: "Guia passo a passo para adicionar middleware de pagamento x402 ao seu site ou API. Abrange formato de resposta 402, validação de pagamento, integração com llms.txt."
+metaDescription: "Guia passo a passo para adicionar middleware de pagamento x402 ao seu site ou API. Abrange formato de resposta 402, validação de pagamento, integração com"
 summary: "O x402 torna sua API monetizável instantaneamente pelo agente. Quando um agente solicita conteúdo ou computação, seu servidor retorna 402, o agente paga com USDC e recebe acesso. Aqui está o guia de implementação."
 keywords:
   - "implementar x402"

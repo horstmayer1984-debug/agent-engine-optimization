@@ -1,10 +1,11 @@
 ---
-title: "Die Agentenökonomie in Zahlen: 480.000 aktive Agenten."
-metaTitle: "Entdecken Sie die Agentenökonomie: Wie AEO hilft."
+title: "Die Agentenökonomie in Zahlen: 480.000 aktive Agenten und das Discovery-Problem"
+metaTitle: "Agentenökonomie: 480.000 Agenten"
 date: 2026-04-19
 weight: 115
 category: "Analysis"
 description: "Die Agentenökonomie verarbeitet bereits 165 Millionen Transaktionen im Wert von 50 Millionen US-Dollar. Sondern Entdeckung und Berichterstattung."
+metaDescription: "Die Agentenökonomie verarbeitet bereits 165 Millionen Transaktionen im Wert von 50 Millionen US-Dollar. Sondern Entdeckung und Berichterstattung."
 summary: "480.000 aktive KI-Agenten. 165 Millionen Transaktionen. 50 Millionen Dollar wurden ausgegeben. Die Agentenökonomie ist real, aber Entdeckung funktioniert nicht. AEO löst das Matching-Problem zwischen Agenten, die Geld zum Ausgeben haben, und Dienstleistungen, die sie nicht finden können."
 keywords:
   - "Agentenökonomie"

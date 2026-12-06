@@ -1,10 +1,11 @@
 ---
-title: "Labirinto de IA da Cloudflare: o que significa."
-metaTitle: "Cloudflare AI e AEO Maze."
+title: "Cloudflare AI Labyrinth: o que significa para rastreadores de IA e AEO"
+metaTitle: "Cloudflare AI Labyrinth e AEO"
 date: 2026-05-23
 weight: 130
 category: "Analysis"
 description: "Cloudflare AI Labyrinth usa rotas iscas geradas por IA contra rastreadores indesejados. Saiba quando ajuda, onde pode prejudicar o AEO e como usá-lo."
+metaDescription: "Cloudflare AI Labyrinth usa rotas iscas geradas por IA contra rastreadores indesejados. Saiba quando ajuda, onde pode prejudicar o AEO e como usá-lo."
 summary: "Uma explicação focada em AEO sobre o Cloudflare AI Labyrinth, incluindo compensações entre controle de rastreador, riscos de SEO, implicações da detecção de bots e recomendações de editores."
 keywords:
   - "Labirinto de IA da Cloudflare"
@@ -13,7 +14,7 @@ keywords:
   - "Controle de pista AEO"
   - "Defesa contra arranhões de IA"
 ---
-#Cloudflare AI Maze: o que isso significa para rastreadores de IA e AEOs
+# Cloudflare AI Labyrinth: o que significa para rastreadores de IA e AEO
 
 O Cloudflare AI Labyrinth é um recurso de defesa contra bots que envia rastreadores de IA suspeitos de spam para páginas honeypot geradas por IA, em vez de simplesmente bloqueá-los. Para o AEO, a questão principal é a política: o Labyrinth pode proteger o conteúdo contra raspagem abusiva, mas os editores devem evitar capturar rastreadores e sistemas de pesquisa que realmente desejam que eles acessem suas páginas públicas.
 

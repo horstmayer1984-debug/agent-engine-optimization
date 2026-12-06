@@ -1,5 +1,6 @@
 ---
-title: "¿Qué es la ingeniería de contexto en la optimización del motor."
+title: "¿Qué es la ingeniería de contexto en la optimización del motor"
+metaTitle: "¿Qué es la ingeniería de contexto en la optimización del motor"
 date: 2026-04-12
 weight: 80
 category: "Architecture"

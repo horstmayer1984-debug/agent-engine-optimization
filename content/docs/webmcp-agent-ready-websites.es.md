@@ -1,6 +1,6 @@
 ---
-title: "WebMCP para sitios web listos para agentes."
-metaTitle: "WebMCP para sitios web listos para agentes: guía."
+title: "WebMCP para sitios web listos para agentes"
+metaTitle: "WebMCP para sitios web listos para agentes: guía"
 date: 2026-05-17
 lastmod: 2026-11-28
 weight: 109

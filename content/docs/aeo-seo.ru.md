@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 160
 category: "Guide"
 description: "Узнайте, что означает связка AEO и SEO, как Agent Engine Optimization расширяет традиционное SEO и какие доработки помогают страницам ранжироваться, цитироваться и быть готовыми к агентам."
+metaDescription: "Узнайте, что означает связка AEO и SEO, как Agent Engine Optimization расширяет традиционное SEO и какие доработки помогают страницам ранжироваться"
 summary: "Практическое руководство по AEO и SEO: взаимосвязь SEO, ИИ-поиска и Agent Engine Optimization для команд, замечающих новый поисковый спрос вокруг AEO."
 keywords:
   - AEO SEO

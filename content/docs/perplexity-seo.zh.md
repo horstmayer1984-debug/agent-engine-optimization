@@ -1,9 +1,11 @@
 ---
 title: "Perplexity SEO：如何创作值得引用的内容"
+metaTitle: "Perplexity SEO：如何创作值得引用的内容"
 date: 2026-04-29
 weight: 126
 category: "Guide"
 description: "Perplexity SEO 奖励清晰、有据可查、结构化的内容。了解如何创建以引用为导向的 AI 搜索系统愿意参考的页面。"
+metaDescription: "Perplexity SEO 奖励清晰、有据可查、结构化的内容。了解如何创建以引用为导向的 AI 搜索系统愿意参考的页面。"
 summary: "以引用为导向的 AI 搜索会奖励直接、可靠且易于验证的页面。以下是如何在 Perplexity 及类似系统中创作值得引用的内容。"
 keywords:
   - Perplexity SEO

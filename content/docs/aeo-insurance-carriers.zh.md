@@ -1,9 +1,11 @@
 ---
 title: "保险公司 AEO：AI 代理就绪度指南"
+metaTitle: "保险公司 AEO：AI 代理就绪度指南"
 date: 2026-04-14
 weight: 93
 category: "Industry"
 description: "保险公司如何为自主 AI 代理优化核保 API、保单数据、理赔工作流以及信任信号。"
+metaDescription: "保险公司如何为自主 AI 代理优化核保 API、保单数据、理赔工作流以及信任信号。"
 summary: "实施 AEO 的保险公司由代理发起的保单转化率高出 2 到 3 倍。缺乏结构化文档的保险公司会被悄然排除在代理推荐流程之外。"
 keywords:
   - 保险业 AEO

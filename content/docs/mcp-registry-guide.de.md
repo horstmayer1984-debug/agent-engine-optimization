@@ -1,9 +1,11 @@
 ---
-title: "MCP-Registrierung: So funktioniert die Servererkennung."
+title: "MCP-Registrierung: So funktioniert die Servererkennung"
+metaTitle: "MCP-Registrierung: So funktioniert die Servererkennung"
 date: 2026-05-17
 weight: 136
 category: "Architecture"
 description: "Erfahren Sie, was die offizielle MCP-Registrierung ist, wie Servermetadaten funktionieren und warum die Registrierungsvorbereitung für Tools wichtig ist."
+metaDescription: "Erfahren Sie, was die offizielle MCP-Registrierung ist, wie Servermetadaten funktionieren und warum die Registrierungsvorbereitung für Tools wichtig ist."
 summary: "Ein praktischer Leitfaden für MCP Registry, der den Vorschaustatus, Servermetadaten, Erkennungsfelder und die Einbindung in eine agentenbereite Infrastruktur abdeckt."
 keywords:
   - "MCP-Registrierung"
@@ -12,7 +14,7 @@ keywords:
   - "server.json"
   - "Agent-Tool-Erkennung"
 ---
-#MCP-Registrierung: So funktioniert die Servererkennung
+# MCP-Registrierung: So funktioniert die Servererkennung
 
 Das MCP Registry ist das offizielle zentrale Metadaten-Repository für öffentlich zugängliche MCP-Server. Der Zweck ist einfach: die Servererkennung konsistenter zu gestalten, indem den Erstellern ein Ort zum Veröffentlichen standardisierter Metadaten geboten wird und den Kunden eine strukturierte Möglichkeit geboten wird, verfügbare Server zu finden. Für AEO ist dies eine Erinnerung daran, dass die Entdeckung zunehmend über maschinenlesbare Aufzeichnungen und nicht nur über Webseiten erfolgt.
 

@@ -1,9 +1,11 @@
 ---
-title: "Guía de interoperabilidad del protocolo de comercio agente."
+title: "Guía de interoperabilidad del protocolo de comercio agente"
+metaTitle: "Guía de interoperabilidad del protocolo de comercio agente"
 date: 2026-05-25
 weight: 159
 category: "Architecture"
 description: "Compare cómo UCP, AP2, MCP, A2A, x402 y las capas de confianza de red de tarjetas encajan entre sí en descubrimiento, carrito, pago y cumplimiento."
+metaDescription: "Compare cómo UCP, AP2, MCP, A2A, x402 y las capas de confianza de red de tarjetas encajan entre sí en descubrimiento, carrito, pago y cumplimiento."
 summary: "Un mapa práctico de interoperabilidad para protocolos de comercio de agentes, que muestra en qué se diferencian el descubrimiento, el contexto, la autorización, el pago, la coordinación y el cumplimiento."
 keywords:
   - interoperabilidad del protocolo de comercio agente
@@ -12,7 +14,7 @@ keywords:
   - Arquitectura de comercio de IA
   - protocolos de pago del agente
 ---
-# Interoperabilidad del protocolo de comercio agente
+# Guía de interoperabilidad del protocolo de comercio agente
 
 El comercio agente no se ejecutará en un solo protocolo. UCP ayuda a los sistemas comerciales a interoperar, AP2 maneja la autorización de pago verificable, MCP expone herramientas y contexto, A2A coordina a los agentes, x402 maneja las solicitudes de pago nativas de la máquina y las capas de confianza de la red de tarjetas agregan controles de identidad y pago. La tendencia es la interoperabilidad, no el monopolio de protocolos.
 

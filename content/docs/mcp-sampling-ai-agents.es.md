@@ -1,9 +1,11 @@
 ---
-title: "Explicación del muestreo de MCP: cómo los servidores solicitan."
+title: "Explicación del muestreo de MCP: cómo los servidores solicitan"
+metaTitle: "Explicación del muestreo de MCP: cómo los servidores solicitan"
 date: 2026-05-23
 weight: 133
 category: "Architecture"
 description: "MCP Sampling permite a los servidores solicitar generaciones de modelos a través de un cliente. Descubra cómo funciona, dónde ayuda y por qué es importante."
+metaDescription: "MCP Sampling permite a los servidores solicitar generaciones de modelos a través de un cliente. Descubra cómo funciona, dónde ayuda y por qué es importante."
 summary: "Una explicación práctica para MCP Sampling, que cubre generaciones de LLM solicitadas por el servidor, control del cliente, preferencias de modelo, seguridad e implicaciones de AEO."
 keywords:
   - Muestreo MCP
@@ -12,7 +14,7 @@ keywords:
   - Arquitectura del agente de IA
   - Servidores MCP
 ---
-# Explicación del muestreo de MCP: cómo los servidores solicitan la salida del modelo de IA
+# Explicación del muestreo de MCP: cómo los servidores solicitan
 
 MCP Sampling permite que un servidor MCP solicite al cliente que genere resultados del modelo durante un flujo de trabajo. El servidor no necesita su propia clave API modelo. El cliente mantiene el control sobre el acceso al modelo, los permisos, la revisión y la entrega final. Esto hace que el muestreo sea útil para flujos de trabajo agentes, pero riesgoso si las indicaciones y los resultados generados no se muestran claramente al usuario.
 

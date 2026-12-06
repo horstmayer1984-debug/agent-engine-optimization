@@ -1,9 +1,11 @@
 ---
 title: "Dane strukturalne produktów dla agentów zakupowych AI"
+metaTitle: "Dane strukturalne produktów dla agentów zakupowych AI"
 date: 2026-05-17
 weight: 251
 category: "Guide"
 description: "Dowiedz się, które dane strukturalne produktów mają znaczenie dla zakupów AI, czym różnią się merchant listings od product snippets i co zespoły e-commerce powinny naprawić w pierwszej kolejności."
+metaDescription: "Dowiedz się, które dane strukturalne produktów mają znaczenie dla zakupów AI, czym różnią się merchant listings od product snippets i co zespoły e-commerce"
 summary: "Praktyczny przewodnik po danych strukturalnych produktów dla agentów zakupowych AI, obejmujący merchant listings, product snippets, dostępność, warianty i spójność feedów."
 keywords:
   - dane strukturalne produktów zakupy AI

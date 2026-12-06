@@ -1,9 +1,11 @@
 ---
 title: "Headless CMS SEO: Kompletna techniczna lista kontrolna"
+metaTitle: "Headless CMS SEO: Kompletna techniczna lista kontrolna"
 date: 2026-05-23
 weight: 140
 category: "Guide"
 description: "Użyj tej listy kontrolnej headless CMS SEO do kontrolowania metadanych, renderowania, canonicali, map witryny, linków wewnętrznych, schema, obrazów i podglądów redakcyjnych."
+metaDescription: "Użyj tej listy kontrolnej headless CMS SEO do kontrolowania metadanych, renderowania, canonicali, map witryny, linków wewnętrznych, schema, obrazów i"
 summary: "Techniczna lista kontrolna SEO dla projektów headless CMS, obejmująca wymagania startowe, modelowanie treści, wybory renderowania, indeksowalność i utrzymanie."
 keywords:
   - headless CMS SEO

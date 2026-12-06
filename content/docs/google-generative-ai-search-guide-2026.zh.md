@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 175
 category: "Guide"
 description: "Google 2026 年 AI 搜索指南将有用的 SEO 工作与炒作区分开来。了解该修复什么、该忽略什么以及如何准备内容。"
+metaDescription: "Google 2026 年 AI 搜索指南将有用的 SEO 工作与炒作区分开来。了解该修复什么、该忽略什么以及如何准备内容。"
 summary: "对 Google 2026 年搜索中生成式 AI 功能指南的实用解读，聚焦可抓取性、摘要、内容质量与常见误区。"
 keywords:
   - Google 生成式 AI 搜索指南 2026
@@ -14,7 +15,7 @@ keywords:
   - Google AI SEO 误区
 ---
 
-# Google 生成式 AI 搜索指南 2026
+# Google 生成式 AI 搜索指南 2026：真正重要的是什么
 
 Google 2026 年针对生成式 AI 功能的指南指出，基本面仍然重要：可抓取的内容、有用的页面、摘要资格、语义清晰度以及技术 SEO。它还指出，网站所有者不需要 `llms.txt` 等专门面向 AI 的文件来获得 Google 搜索可见性，尽管这些文件可能对其他智能体有帮助。
 

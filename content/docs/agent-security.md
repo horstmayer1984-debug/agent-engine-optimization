@@ -2,6 +2,7 @@
 title: "Agent Security: Protecting Websites in the Autonomous AI Era"
 metaTitle: "Agent Security Overview: Defending Web Endpoints for AI Agents"
 description: "Overview of Agent Security for Agent Engine Optimization. Learn how to verify legitimate agents, prevent attacks, and secure APIs and commerce flows."
+metaDescription: "Overview of Agent Security for Agent Engine Optimization. Learn how to verify legitimate agents, prevent attacks, and secure APIs and commerce flows."
 summary: "A comprehensive introduction to Agent Security: verifying good bots, threat landscapes, prompt injection, secure interfaces, and fraud prevention."
 keywords:
   - "Agent Security"

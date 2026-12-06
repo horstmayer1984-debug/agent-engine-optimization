@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 189
 category: "Guide"
 description: "Content-Signal 为网站提供了一种机器可读的方式来表达 AI 内容使用偏好。了解它如何与 robots.txt 和 AEO 配合。"
+metaDescription: "Content-Signal 为网站提供了一种机器可读的方式来表达 AI 内容使用偏好。了解它如何与 robots.txt 和 AEO 配合。"
 summary: "关于 Content-Signal、Cloudflare 2026 年 7 月 use 参数以及网站如何表达 AI 爬虫偏好的指南。"
 keywords:
   - Content-Signal AI 爬虫
@@ -14,7 +15,7 @@ keywords:
   - AEO 爬虫信号
 ---
 
-# 用于 AI 爬虫策略的 Content-Signal
+# 用于 AI 爬虫策略的 Content-Signal：实用 AEO 指南
 
 Content-Signal 是一种机器可读的方式，让网站能够表达希望自动化系统如何使用其内容。2026 年 7 月，Cloudflare 开始在 robots.txt 中测试 Content Signals 的 `use` 扩展，使该信号与 AEO、AI 搜索和智能体访问策略更加紧密相关。
 

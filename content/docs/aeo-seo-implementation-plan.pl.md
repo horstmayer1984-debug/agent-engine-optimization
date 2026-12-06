@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 163
 category: "Guide"
 description: "Postępuj zgodnie z 30-dniowym planem wdrożenia AEO SEO, który przekształca popyt z Search Console w lepsze strony, widoczność w wyszukiwaniu AI i infrastrukturę gotową na agentów."
+metaDescription: "Postępuj zgodnie z 30-dniowym planem wdrożenia AEO SEO, który przekształca popyt z Search Console w lepsze strony, widoczność w wyszukiwaniu AI i"
 summary: "30-dniowy plan wdrożenia AEO SEO dla zespołów, które widzą już wyświetlenia i chcą poprawić tytuły, treści, linki wewnętrzne, gotowość na AI oraz ścieżki wykonania."
 keywords:
   - wdrożenie AEO SEO
@@ -14,7 +15,7 @@ keywords:
   - plan wdrożenia wyszukiwania AI
 ---
 
-# Plan wdrożenia AEO SEO
+# Plan wdrożenia AEO SEO: 30 dni od widoczności w wyszukiwarce do gotowości na agentów
 
 Plan wdrożenia AEO SEO powinien zaczynać się od stron, które mają już wyświetlenia w wyszukiwarce. Najpierw ulepsz stronę rankującą, a następnie dodaj treści wspierające, linki wewnętrzne, strukturę czytelną dla AI oraz sygnały warstwy wykonawczej. Ten 30-dniowy plan zamienia sygnał z zapytania w praktyczny sprint optymalizacyjny.
 

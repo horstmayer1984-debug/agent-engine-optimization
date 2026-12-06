@@ -1,9 +1,11 @@
 ---
 title: "MCP Sampling 详解：服务器如何请求 AI 模型输出"
+metaTitle: "MCP Sampling 详解：服务器如何请求 AI 模型输出"
 date: 2026-05-23
 weight: 245
 category: "Architecture"
 description: "MCP Sampling 允许服务器通过客户端请求模型生成结果。了解它的工作原理、适用场景，以及为什么人工审核至关重要。"
+metaDescription: "MCP Sampling 允许服务器通过客户端请求模型生成结果。了解它的工作原理、适用场景，以及为什么人工审核至关重要。"
 summary: "MCP Sampling 实用解析，涵盖服务器请求的 LLM 生成、客户端控制、模型偏好、安全性以及对 AEO 的影响。"
 keywords:
   - MCP Sampling

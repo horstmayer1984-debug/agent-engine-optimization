@@ -1,9 +1,11 @@
 ---
 title: "MCP vs A2A: którego protokołu agentowego potrzebujesz?"
+metaTitle: "MCP vs A2A: którego protokołu agentowego potrzebujesz?"
 date: 2026-05-17
 weight: 247
 category: "Architecture"
 description: "Porównaj MCP i A2A, dowiedz się, czym się różnią, kiedy używać każdego protokołu i dlaczego systemy gotowe na agenty często potrzebują zarówno dostępu do narzędzi, jak i koordynacji agentów."
+metaDescription: "Porównaj MCP i A2A, dowiedz się, czym się różnią, kiedy używać każdego protokołu i dlaczego systemy gotowe na agenty często potrzebują zarówno dostępu do"
 summary: "Praktyczne porównanie MCP vs A2A dla programistów, obejmujące narzędzia, wymianę zadań, odkrywanie, transport i architekturę wieloagentową."
 keywords:
   - MCP vs A2A

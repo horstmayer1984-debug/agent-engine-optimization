@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 173
 category: "Architecture"
 description: "NLWeb gives websites natural-language endpoints for humans and AI agents. Learn how it uses Schema.org, RSS, MCP, and site data."
+metaDescription: "NLWeb gives websites natural-language endpoints for humans and AI agents. Learn how it uses Schema.org, RSS, MCP, and site data."
 summary: "A practical introduction to NLWeb website endpoints, why they matter for agent-readable websites, and how to prepare content and data."
 keywords:
   - NLWeb website endpoints
@@ -14,7 +15,7 @@ keywords:
   - NLWeb MCP
 ---
 
-# NLWeb Website Endpoints
+# NLWeb Website Endpoints: Machine-Readable Interfaces for Agents
 
 NLWeb is an open-source Microsoft project for adding natural-language interfaces to websites. It matters for agent-ready sites because it turns existing site data, such as Schema.org and RSS, into endpoints that can serve humans and AI agents. It is a practical bridge between content, search, and MCP-style tools.
 

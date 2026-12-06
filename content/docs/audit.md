@@ -2,6 +2,7 @@
 title: "AEO Readiness Audit"
 metaTitle: "AEO Readiness Audit: Website, API & Execution Assessment"
 description: "Audit your website, APIs, structured data, llms.txt, and execution-layer readiness for AI agents, answer engines, and agentic commerce."
+metaDescription: "Audit your website, APIs, structured data, llms.txt, and execution-layer readiness for AI agents, answer engines, and agentic commerce."
 summary: "A practical AEO audit framework covering AI discoverability, structured content, protocol readiness, data determinism, and action capability."
 keywords:
   - AEO audit
@@ -11,6 +12,9 @@ keywords:
 date: 2026-11-25
 weight: 10
 category: "Tool"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 
 A systematic evaluation of your digital infrastructure across two layers:

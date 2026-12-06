@@ -1,9 +1,11 @@
 ---
 title: "Agentic Commerce Protocol (ACP): co sprzedawcy muszą wiedzieć"
+metaTitle: "Agentic Commerce Protocol (ACP): co sprzedawcy muszą wiedzieć"
 date: 2026-05-17
 weight: 133
 category: "Architecture"
 description: "Dowiedz się, czym jest Agentic Commerce Protocol, gdzie ACP pasuje w kasie AI oraz jak sprzedawcy powinni porównywać go z szerszymi protokołami handlowymi."
+metaDescription: "Dowiedz się, czym jest Agentic Commerce Protocol, gdzie ACP pasuje w kasie AI oraz jak sprzedawcy powinni porównywać go z szerszymi protokołami handlowymi."
 summary: "Praktyczny przewodnik po ACP dla sprzedawców, obejmujący sprzedaż w kontekście rozmowy, kasę AI, zakres płatności oraz różnice między ACP, UCP i MCP."
 keywords:
   - Agentic Commerce Protocol

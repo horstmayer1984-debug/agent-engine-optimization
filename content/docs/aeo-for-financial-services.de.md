@@ -1,5 +1,6 @@
 ---
-title: "AEO für Finanzdienstleistungen: Vorbereitung von Agenten."
+title: "AEO für Finanzdienstleistungen: Vorbereitung von Agenten"
+metaTitle: "AEO für Finanzdienstleistungen: Vorbereitung von Agenten"
 date: 2026-05-13
 lastmod: 2026-11-28
 weight: 105

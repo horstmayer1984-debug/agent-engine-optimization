@@ -1,10 +1,11 @@
 ---
-title: "Google Search Live e AEO: como pesquisar com IA em tempo real."
-metaTitle: "Google Search Live AEO: Guia de pesquisa de IA em tempo real."
+title: "Google Search Live e AEO: como a busca com IA em tempo real muda o conteúdo"
+metaTitle: "Google Search Live e AEO"
 date: 2026-05-23
 weight: 138
 category: "Analysis"
 description: "O Google Search Live traz interações de IA direcionadas por voz para a Pesquisa. Descubra o que isso significa para AEO, estrutura de conteúdo, intenção."
+metaDescription: "O Google Search Live traz interações de IA direcionadas por voz para a Pesquisa. Descubra o que isso significa para AEO, estrutura de conteúdo, intenção."
 summary: "Um guia focado em AEO para o Google Search Live, comportamento de pesquisa de IA em tempo real, distribuição de consultas, interações de voz e como os sites devem preparar o conteúdo."
 keywords:
   - "Pesquisa Google ao vivo"
@@ -13,7 +14,7 @@ keywords:
   - "pesquisa de IA em tempo real"
   - "otimização de pesquisa conversacional"
 ---
-# Google Search Live e AEO: como a pesquisa de IA em tempo real muda o conteúdo
+# Google Search Live e AEO: como a busca com IA em tempo real muda o conteúdo
 
 O Google Search Live impulsiona a pesquisa em direção à exploração falada bidirecional. Para o AEO, a lição é clara: o conteúdo deve responder a perguntas de acompanhamento, e não apenas a uma palavra-chave digitada. Páginas que definem entidades, comparam opções, expõem restrições e vinculam etapas mais profundas são mais adequadas para jornadas de pesquisa de IA do que páginas de palavras-chave isoladas.
 

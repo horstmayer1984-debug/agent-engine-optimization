@@ -1,10 +1,11 @@
 ---
-title: "AEO für Autoverkäufe: Wie es KI-Agenten geht."
-metaTitle: "AEO für den Autoverkauf: Leitfaden zur Agentenvorbereitung."
+title: "AEO für den Autoverkauf: Wie KI-Agenten den Markt verändern"
+metaTitle: "AEO für den Autoverkauf: Leitfaden für KI-Agenten"
 date: 2026-04-14
 weight: 95
 category: "Industry"
 description: "KI-Agenten erstellen jetzt in Sekundenschnelle Auswahllisten mit 100 Fahrzeugen. Wie OEMs und Händler Konfiguratordaten strukturieren sollten."
+metaDescription: "KI-Agenten erstellen jetzt in Sekundenschnelle Auswahllisten mit 100 Fahrzeugen. Wie OEMs und Händler Konfiguratordaten strukturieren sollten."
 summary: "OEMs, die AEO einführen, erfassen drei- bis fünfmal mehr von Agenten gesteuerte Leads. Konfigurationsagenten, Flottenbeschaffungsroboter und Kundendienstmitarbeiter benötigen strukturierte Fahrzeugdaten und deterministische Bestellendpunkte."
 keywords:
   - "AEO-Autoverkauf"

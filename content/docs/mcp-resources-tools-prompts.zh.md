@@ -1,9 +1,11 @@
 ---
 title: "MCP Resources vs Tools vs Prompts：实际差异解析"
+metaTitle: "MCP Resources vs Tools vs Prompts：实际差异解析"
 date: 2026-05-23
 weight: 244
 category: "Guide"
 description: "对比 MCP 的 resources、tools 与 prompts。了解每项功能的作用、适用时机，以及如何设计更清晰的智能体集成。"
+metaDescription: "对比 MCP 的 resources、tools 与 prompts。了解每项功能的作用、适用时机，以及如何设计更清晰的智能体集成。"
 summary: "面向构建智能体可读系统与 Model Context Protocol 集成的开发者，提供 MCP resources、tools 与 prompts 的实用对比。"
 keywords:
   - MCP resources

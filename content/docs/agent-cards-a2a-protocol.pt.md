@@ -1,9 +1,11 @@
 ---
-title: "Cartões de agente e protocolo A2A para sites prontos."
+title: "Cartões de agente e protocolo A2A para sites prontos"
+metaTitle: "Cartões de agente e protocolo A2A para sites prontos"
 date: 2026-04-12
 weight: 63
 category: "Architecture"
 description: "Como os cartões de agente e o A2A ajudam os agentes autônomos a descobrir recursos, colaborar com segurança e interagir com sites prontos."
+metaDescription: "Como os cartões de agente e o A2A ajudam os agentes autônomos a descobrir recursos, colaborar com segurança e interagir com sites prontos."
 summary: "Os Cartões de Agente informam a outros agentes o que seu site pode fazer. O protocolo A2A permite a troca direta de tarefas de agente para agente. Juntos, eles tornam seu site detectável e colaborativo em fluxos de trabalho multiagentes."
 keywords:
   - "cartão de agente json"

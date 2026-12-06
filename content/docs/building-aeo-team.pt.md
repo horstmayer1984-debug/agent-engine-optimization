@@ -1,10 +1,11 @@
 ---
-title: "Como criar uma equipa AEO: funções, competências e estrutura."
-metaTitle: "Como criar uma equipe AEO para agentes de IA e pesquisa."
+title: "Como criar uma equipa AEO: funções, competências e estrutura"
+metaTitle: "Como criar uma equipe AEO para agentes de IA e pesquisa"
 date: 2026-04-19
 weight: 113
 category: "Guide"
 description: "Aprenda como construir uma equipe AEO que abranja funções de conteúdo, engenharia, análise, produto e governança sem excesso de pessoal."
+metaDescription: "Aprenda como construir uma equipe AEO que abranja funções de conteúdo, engenharia, análise, produto e governança sem excesso de pessoal."
 summary: "AEO requer habilidades que abrangem conteúdo, engenharia e análise. Veja como construir a equipe de um operador individual para uma função de negócios, com definições de funções específicas e prioridades de contratação."
 keywords:
   - "equipamento aéreo"

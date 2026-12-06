@@ -1,6 +1,6 @@
 ---
-title: "IA agente en los deportes: cómo las plataformas verticales."
-metaTitle: "IA agente en los deportes: guía de plataformas."
+title: "IA agéntica en el deporte: cómo las plataformas verticales transforman operaciones, afición y rendimiento"
+metaTitle: "IA agéntica en el deporte"
 date: 2026-03-22
 weight: 44
 category: "Industry"

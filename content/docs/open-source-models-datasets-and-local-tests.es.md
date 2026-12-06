@@ -2,6 +2,7 @@
 title: "Modelos, Conjuntos de Datos y Entornos de Prueba Locales para AEO"
 metaTitle: "Modelos y Datasets para Pruebas Locales de AEO (2026)"
 description: "Guía de modelos de embeddings, rerankers, LLMs locales y benchmarks académicos (GEO-bench, Mind2Web) para auditorías AEO."
+metaDescription: "Guía de modelos de embeddings, rerankers, LLMs locales y benchmarks académicos (GEO-bench, Mind2Web) para auditorías AEO."
 summary: "Configuración de entornos locales para pruebas de AEO: embeddings multilingües, rerankers y datasets de evaluación."
 keywords:
   - "modelos AEO"

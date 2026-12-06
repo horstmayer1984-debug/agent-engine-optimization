@@ -1,9 +1,11 @@
 ---
-title: "Google AI-Modus in der Search Console: Was sie messen können."
+title: "Google AI-Modus in der Search Console: Was sie messen können"
+metaTitle: "Google AI-Modus in der Search Console: Was sie messen können"
 date: 2026-12-03
 weight: 129
 category: "Guide"
 description: "Erfahren Sie, wie Google AI Mode und AI Overviews nach den Updates vom Dezember 2026 in der Search Console erscheinen: Klicks, CTR, Suchgruppen, Impression Share und Plattform-Properties."
+metaDescription: "Erfahren Sie, wie Google AI Mode und AI Overviews nach den Updates vom Dezember 2026 in der Search Console erscheinen: Klicks, CTR, Suchgruppen, Impression"
 summary: "Aktualisierter Leitfaden zum Search-Console-Reporting für Google AI Mode und AI Overviews: Klicks, CTR, fünfstufiger Impression Share, Plattform-Properties und Property-Gruppen."
 keywords:
   - "Google AI Mode Search Console"
@@ -12,7 +14,7 @@ keywords:
   - "KI-Suchmessung"
   - "AEO-Metriken"
 ---
-# Google AI-Modus in der Search Console: Was SEO-Teams messen können
+# Google AI-Modus in der Search Console: Was sie messen können
 
 Die Search Console beschränkt die Sichtbarkeit in generativer KI-Suche nicht mehr auf ungetrennte Web-Durchschnittswerte. Anfang 2026 (als dieser Leitfaden im Mai 2026 erstmals veröffentlicht wurde) erschienen Links aus KI-Funktionen wie AI Overviews und AI Mode lediglich innerhalb des regulären Leistungsberichts unter dem Suchtyp „Web“, ohne eigene Klick- oder Abfragegruppen-Berichte. Mit den Google-Search-Console-Updates 2026 – insbesondere der [Erweiterung vom 1. Dezember 2026 zu Search Generative AI und Property-Gruppen](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) – stehen Website-Betreibern nun dedizierte Leistungsberichte für generative KI mit Klicks und durchschnittlicher CTR neben Impressionen sowie schrittweise ausgerollte Suchgruppen mit Impression Share in den Search Console Insights zur Verfügung.
 

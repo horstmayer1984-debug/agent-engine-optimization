@@ -2,6 +2,7 @@
 title: "Angriffe durch KI-Agents: Die Bedrohungslage durch autonome Hacking-Tools"
 metaTitle: "Angriffe durch KI-Agents: ARTEX, Exploits und Credential Stuffing"
 description: "Analyse der Bedrohungslage: autonome Hacking-Agents wie ARTEX, typische Erstzugriffsziele und Credential Stuffing unter falschem Agent-Namen."
+metaDescription: "Analyse der Bedrohungslage: autonome Hacking-Agents wie ARTEX, typische Erstzugriffsziele und Credential Stuffing unter falschem Agent-Namen."
 summary: "Die Bedrohung durch autonome offensive KI-Agents: FBI-Warnung zu ARTEX, EU-Kommission Vorfall, Hydra-Effekt und WorkOS-Ausbruch."
 keywords:
   - "KI-Agenten Angriffe"

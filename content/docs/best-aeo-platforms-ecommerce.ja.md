@@ -1,9 +1,11 @@
 ---
 title: "ブランドにとって最高の AEO プラットフォームとツール。"
+metaTitle: "ブランドにとって最高の AEO プラットフォームとツール。"
 date: 2026-04-19
 weight: 111
 category: "Guide"
 description: "電子商取引用 AEO プラットフォームの比較: HubSpot AEO、Webflow AEO、Conductor、および専用ツール。各プラットフォームの機能にはコストがかかります。"
+metaDescription: "電子商取引用 AEO プラットフォームの比較: HubSpot AEO、Webflow AEO、Conductor、および専用ツール。各プラットフォームの機能にはコストがかかります。"
 summary: "現在、5 つのプラットフォームが電子商取引用の AEO 機能を提供しています。それぞれの機能、費用、および AEO スイートのどの部分をカバーするかは次のとおりです。"
 keywords:
   - "最高のAeo eコマースプラットフォーム"

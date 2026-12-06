@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 226
 category: "Architecture"
 description: "Wersja preview Amazon Bedrock AgentCore Payments dodaje zarządzaną obsługę x402, połączenia portfeli, limity wydatków i obserwowalność dla autonomicznych transakcji agentów."
+metaDescription: "Wersja preview Amazon Bedrock AgentCore Payments dodaje zarządzaną obsługę x402, połączenia portfeli, limity wydatków i obserwowalność dla autonomicznych"
 summary: "Praktyczny przewodnik po AgentCore Payments, roli x402 oraz konsekwencjach AEO dla usług płatnych maszynowo."
 keywords:
   - Amazon Bedrock AgentCore Payments

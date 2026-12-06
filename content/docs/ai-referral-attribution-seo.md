@@ -16,7 +16,7 @@ keywords:
   - Search Console AEO
 ---
 
-# AI Referral Attribution for AEO SEO
+# AI Referral Attribution for AEO SEO: Measuring Search, Answers, and Agents
 
 AI referral attribution for AEO SEO connects three signals: search impressions, AI-assisted discovery, and agent-origin actions. Search Console shows query demand and page performance. Analytics can show AI referrals. Execution-layer logs show whether agents actually completed tasks.
 

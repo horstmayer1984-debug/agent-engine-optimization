@@ -1,9 +1,11 @@
 ---
-title: "Headless SEO CMS: Vollständige technische Checkliste."
+title: "Headless SEO CMS: Vollständige technische Checkliste"
+metaTitle: "Headless SEO CMS: Vollständige technische Checkliste"
 date: 2026-05-23
 weight: 140
 category: "Guide"
 description: "Verwenden Sie diese Headless-CMS-SEO-Checkliste, um Metadaten, Rendering, Canonicals, Sitemaps, interne Links und Schemata zu kontrollieren."
+metaDescription: "Verwenden Sie diese Headless-CMS-SEO-Checkliste, um Metadaten, Rendering, Canonicals, Sitemaps, interne Links und Schemata zu kontrollieren."
 summary: "Eine technische SEO-Checkliste für Headless-CMS-Projekte, die Startanforderungen, Inhaltsmodellierung, Rendering-Optionen, Crawlbarkeit und Wartung abdeckt."
 keywords:
   - "Kopfloses SEO-CMS"
@@ -12,7 +14,7 @@ keywords:
   - "Checkliste für Headless CMS"
   - "Headless SEO Technisches CMS"
 ---
-#Headless SEO CMS: Vollständige technische Checkliste
+# Headless SEO CMS: Vollständige technische Checkliste
 
 Headless CMS SEO funktioniert, wenn das CMS-Inhaltsmodell und die Frontend-Rendering-Ebene die Verantwortung teilen. Das CMS sollte SEO-Felder, strukturierte Beziehungen, Bildmetadaten und Veröffentlichungsstatus speichern. Die Schnittstelle muss crawlbares HTML, gültige Metadaten, kanonische URLs, Schemata, interne Links und Sitemaps darstellen.
 

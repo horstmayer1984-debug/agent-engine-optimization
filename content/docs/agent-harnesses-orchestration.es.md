@@ -1,6 +1,6 @@
 ---
-title: "Arneses de agentes: por qué 2026 es el año de la orquestación."
-metaTitle: "Arneses de agentes para la orquestación de producción."
+title: "Arneses de agentes: por qué 2026 es el año de la orquestación"
+metaTitle: "Arneses de agentes para la orquestación de producción"
 date: 2026-04-12
 weight: 81
 category: "Architecture"

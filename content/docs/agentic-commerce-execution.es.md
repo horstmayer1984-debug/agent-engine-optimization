@@ -1,6 +1,6 @@
 ---
-title: "Comercio agente: creación de una capa de ejecución a través."
-metaTitle: "Guía de capas de ejecución de comercio agente."
+title: "Comercio agente: creación de una capa de ejecución a través"
+metaTitle: "Guía de capas de ejecución de comercio agente"
 date: 2026-03-22
 weight: 20
 category: "Analysis"

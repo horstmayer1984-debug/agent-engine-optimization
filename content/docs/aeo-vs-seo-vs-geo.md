@@ -17,6 +17,8 @@ category: "Analysis"
 
 The search and AI optimization landscape in late 2026 is full of overlapping acronyms: SEO, AEO, GEO, LLMO, and Answer AEO. Many teams treat GEO and AEO as interchangeable buzzwords, which leads to misplaced engineering and content priorities.
 
+![SEO, GEO, and AEO compared: rankings, citations, and completed agent tasks](/images/diagrams/aeo-seo-geo.svg)
+
 This guide establishes a clean four-part separation across **the read layer** and **the execution layer**.
 
 ---

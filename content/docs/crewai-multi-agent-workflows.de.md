@@ -1,10 +1,11 @@
 ---
-title: "CrewAI Multi-Agent-Workflows: Was sie sollten."
-metaTitle: "CrewAI-Workflows: Website-Vorbereitung."
+title: "CrewAI Multi-Agent-Workflows: Was sie sollten"
+metaTitle: "CrewAI-Workflows: Website-Vorbereitung"
 date: 2026-06-28
 weight: 180
 category: "Architecture"
 description: "CrewAI ist ein beliebtes Multi-Agent-Framework. Erfahren Sie, was rollenbasierte Agenten-Workflows für die AEO-Struktur bedeuten."
+metaDescription: "CrewAI ist ein beliebtes Multi-Agent-Framework. Erfahren Sie, was rollenbasierte Agenten-Workflows für die AEO-Struktur bedeuten."
 summary: "Ein praktischer AEO-Leitfaden für Multi-Agent-Workflows im CrewAI-Stil mit Auswirkungen auf Aufgabendesign, Übergaben, Richtlinien und Website-Staging."
 keywords:
   - "CrewAI Multi-Agent-Workflows"
@@ -13,7 +14,7 @@ keywords:
   - "Vorbereitung einer Website mit mehreren Agenten"
   - "autonome Agenten-Workflows"
 ---
-# CrewAI Multi-Agent-Workflows
+# CrewAI Multi-Agent-Workflows: Was sie sollten
 
 CrewAI ist für AEO wichtig, weil es zeigt, wie die Arbeit von Agenten auf Rollen aufgeteilt werden kann. Ein Agent kann Untersuchungen durchführen, ein anderer kann vergleichen, ein anderer kann schreiben und ein anderer kann ausführen. Websites sollten auf koordinierte Arbeitsabläufe von Agenten vorbereitet sein, nicht nur auf Besuche einzelner Agenten.
 

@@ -1,10 +1,11 @@
 ---
-title: "Explicación del comercio sin cabeza: beneficios, riesgos, SEO."
+title: "Explicación del comercio sin cabeza: beneficios, riesgos, SEO"
 metaTitle: "Headless commerce explicado: beneficios, riesgos y SEO"
 date: 2026-05-13
 weight: 123
 category: "Guide"
 description: "Descubra qué es el comercio headless, cómo funciona, cuándo ayuda a las tiendas online y cuándo genera costes y complejidad innecesarios."
+metaDescription: "Descubra qué es el comercio headless, cómo funciona, cuándo ayuda a las tiendas online y cuándo genera costes y complejidad innecesarios."
 summary: "Una guía práctica de comercio sin cabeza que cubre la separación entre tienda y backend, riesgos de SEO, Shopify sin cabeza, agentes de inteligencia artificial, límites de pago, costos y criterios de decisión."
 keywords:
   - comercio sin cabeza
@@ -13,7 +14,7 @@ keywords:
   - API de comercio
   - escaparate personalizado
 ---
-# Comercio sin cabeza explicado
+# Explicación del comercio sin cabeza: beneficios, riesgos, SEO
 
 El comercio sin cabeza es una arquitectura de comercio electrónico en la que el escaparate está separado del backend del comercio. El backend gestiona productos, precios, inventario, carritos, pago, pagos y pedidos. El frontend controla la experiencia de compra. Las dos capas se comunican a través de API, lo que crea flexibilidad pero también agrega responsabilidad de ingeniería y SEO.
 

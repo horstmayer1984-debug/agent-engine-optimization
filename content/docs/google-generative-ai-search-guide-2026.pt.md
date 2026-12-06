@@ -1,10 +1,11 @@
 ---
-title: "Guia de pesquisa de IA generativa do Google 2026: eis."
-metaTitle: "Guia de pesquisa de IA generativa do Google 2026."
+title: "Guia de pesquisa de IA generativa do Google 2026: eis"
+metaTitle: "Guia de pesquisa de IA generativa do Google 2026"
 date: 2026-06-28
 weight: 175
 category: "Guide"
 description: "O guia de pesquisa de IA do Google para 2026 separa o trabalho útil de SEO do hype. Aprenda o que consertar, o que ignorar e como se preparar."
+metaDescription: "O guia de pesquisa de IA do Google para 2026 separa o trabalho útil de SEO do hype. Aprenda o que consertar, o que ignorar e como se preparar."
 summary: "Uma leitura prática do roteiro do Google para 2026 para recursos generativos de IA na Pesquisa, com foco em rastreabilidade, snippets, qualidade de conteúdo e mitos."
 keywords:
   - "Guia de pesquisa de IA generativa do Google 2026"
@@ -13,7 +14,7 @@ keywords:
   - "Guia de SEO no modo AI"
   - "Mitos sobre SEO da IA ​​do Google"
 ---
-#Guia de pesquisa de IA generativa do Google 2026
+# Guia de pesquisa de IA generativa do Google 2026: eis
 
 A orientação de 2026 do Google sobre recursos generativos de IA diz que os fundamentos ainda são importantes: conteúdo rastreável, páginas úteis, elegibilidade de snippets, clareza semântica e SEO técnico. Ele também diz que os proprietários de sites não precisam de arquivos especiais somente de IA, como `llms.txt`, para visibilidade da Pesquisa Google, embora esses arquivos possam ajudar outros agentes.
 

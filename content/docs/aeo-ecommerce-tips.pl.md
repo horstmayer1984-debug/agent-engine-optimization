@@ -1,9 +1,11 @@
 ---
 title: "12 praktycznych wskazówek AEO dla sklepów e-commerce w 2026 roku"
+metaTitle: "12 praktycznych wskazówek AEO dla sklepów e-commerce w 2026 roku"
 date: 2026-03-22
 weight: 31
 category: "Guide"
 description: "Dwanaście praktycznych wskazówek AEO dla sklepów e-commerce. Od atomowych struktur danych i formatowania answer-first po KPI specyficzne dla AI i gotowość agentową."
+metaDescription: "Dwanaście praktycznych wskazówek AEO dla sklepów e-commerce. Od atomowych struktur danych i formatowania answer-first po KPI specyficzne dla AI i gotowość"
 summary: "Dwanaście praktycznych wskazówek, które pomagają sklepom e-commerce zdobywać cytowania w odpowiedziach AI i przygotować się na autonomicznych agentów zakupowych. Każdą wskazówkę można wdrożyć od razu."
 keywords:
   - wskazówki AEO e-commerce

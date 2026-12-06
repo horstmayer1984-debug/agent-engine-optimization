@@ -1,10 +1,11 @@
 ---
-title: "HubSpot e Webflow lançam ferramentas AEO: o que elas significam."
-metaTitle: "Explicação das ferramentas HubSpot e Webflow AEO."
+title: "HubSpot e Webflow lançam ferramentas AEO: o que elas significam"
+metaTitle: "Explicação das ferramentas HubSpot e Webflow AEO"
 date: 2026-04-14
 weight: 103
 category: "Analysis"
 description: "Revise os recursos do HubSpot e Webflow AEO, seus limites e o que as equipes ainda precisam para visibilidade de IA e acesso de agente."
+metaDescription: "Revise os recursos do HubSpot e Webflow AEO, seus limites e o que as equipes ainda precisam para visibilidade de IA e acesso de agente."
 summary: "Em 14 de abril de 2026, a HubSpot lançou o AEO com inteligência rápida baseada em CRM e o Webflow lançou o AEO com otimização de agente em CMS. Ambos observam que a otimização do agente está passando da teoria para a função da plataforma."
 keywords:
   - "Lançamento do HubSpot AEO"

@@ -1,9 +1,11 @@
 ---
 title: "B2B 采购智能体：下一个智能体商业趋势"
+metaTitle: "B2B 采购智能体：下一个智能体商业趋势"
 date: 2026-05-25
 weight: 158
 category: "Industry"
 description: "了解 B2B 采购智能体如何改变寻源、供应商选择、审批、支付与合规，以及供应商应如何做好准备。"
+metaDescription: "了解 B2B 采购智能体如何改变寻源、供应商选择、审批、支付与合规，以及供应商应如何做好准备。"
 summary: "智能体商业中的 B2B 采购智能体指南，涵盖目录、审批、供应商策略、AP2、UCP、支出控制、履约及 AEO 就绪度。"
 keywords:
   - B2B 采购智能体

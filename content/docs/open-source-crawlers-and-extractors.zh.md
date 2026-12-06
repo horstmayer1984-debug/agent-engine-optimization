@@ -2,6 +2,7 @@
 title: "看见智能体所见：最佳开源网页爬虫排行"
 metaTitle: "2026 年最佳开源 AI 智能体网页爬虫"
 description: "将 HTML 转换为智能体就绪 Markdown 的开源爬虫排行：Firecrawl、Crawl4AI、Jina Reader、Trafilatura 与 Readability。"
+metaDescription: "将 HTML 转换为智能体就绪 Markdown 的开源爬虫排行：Firecrawl、Crawl4AI、Jina Reader、Trafilatura 与 Readability。"
 summary: "面向 AEO 流水线的网页提取器与抓取工具横向基准测试，涵盖开源协议影响（AGPL-3.0 vs Apache）、速度与 Token 保留率。"
 keywords:
   - 开源爬虫

@@ -1,10 +1,11 @@
 ---
-title: "Informe de rendimiento de Bing AI para GEO."
-metaTitle: "Informe de rendimiento de Bing AI: guía GEO y AEO."
+title: "Informe de rendimiento de Bing AI para GEO"
+metaTitle: "Informe de rendimiento de Bing AI: guía GEO y AEO"
 date: 2026-05-17
 weight: 111
 category: "Guide"
 description: "Bing Webmaster Tools AI Performance muestra citas de IA, consultas fundamentadas y páginas citadas. Aprenda a usarlo para GEO y AEO."
+metaDescription: "Bing Webmaster Tools AI Performance muestra citas de IA, consultas fundamentadas y páginas citadas. Aprenda a usarlo para GEO y AEO."
 summary: "Una guía práctica sobre el rendimiento de la IA de Bing en las Herramientas para webmasters de Google, que incluye citas de IA, consultas fundamentadas, páginas citadas, actualidad y acciones de contenido."
 keywords:
   - Rendimiento de la IA de Bing

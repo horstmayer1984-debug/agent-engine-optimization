@@ -1,10 +1,11 @@
 ---
-title: "Aviso Legal."
-metaTitle: "Isenção de responsabilidade legal para pesquisa."
+title: "Aviso Legal"
+metaTitle: "Isenção de responsabilidade legal para pesquisa"
 date: 2026-03-08
 weight: 101
 category: "Guide"
 description: "Isenção de responsabilidade legal cobrindo criptomoeda, informações financeiras e conteúdo relacionado a pagamentos em agent-engine-optimization.com."
+metaDescription: "Isenção de responsabilidade legal cobrindo criptomoeda, informações financeiras e conteúdo relacionado a pagamentos em agent-engine-optimization.com."
 summary: "Isenção de responsabilidade sobre Agent Engine Optimization, incluindo escopo editorial, uso informativo e limites de protocolo e análise de mercado."
 keywords:
   - "Isenção de responsabilidade AEO"

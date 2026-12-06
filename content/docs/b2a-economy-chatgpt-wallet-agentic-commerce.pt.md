@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 200
 category: "Analysis"
 description: "Análise estratégica da economia B2A (Business-to-Agent): ChatGPT Wallet da OpenAI, checkout UCP do Google e redes de pagamento de Visa e Mastercard."
+metaDescription: "Análise estratégica da economia B2A (Business-to-Agent): ChatGPT Wallet da OpenAI, checkout UCP do Google e redes de pagamento de Visa e Mastercard."
 summary: "Um panorama sobre a ascensão da economia Business-to-Agent (B2A) no final de 2026: ChatGPT Wallet, Web Bot Auth, Google Universal Cart e dados de tráfego."
 keywords:
   - economia B2A

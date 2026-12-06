@@ -1,10 +1,11 @@
 ---
-title: "Redistribución de la demanda de búsqueda con IA: por qué."
-metaTitle: "Redistribución de la demanda de búsqueda de IA y AEO."
+title: "Redistribución de la demanda de búsqueda con IA: por qué"
+metaTitle: "Redistribución de la demanda de búsqueda de IA y AEO"
 date: 2026-07-02
 weight: 196
 category: "Analysis"
 description: "La búsqueda con IA está redistribuyendo la demanda entre tipos de consultas e industrias. Descubra qué deberían medir los equipos de SEO y AEO más allá."
+metaDescription: "La búsqueda con IA está redistribuyendo la demanda entre tipos de consultas e industrias. Descubra qué deberían medir los equipos de SEO y AEO más allá."
 summary: "Un análisis práctico de la redistribución de la demanda de búsqueda de IA, la disminución y el crecimiento de los grupos de consultas, y lo que los equipos AEO deberían seguir a continuación."
 keywords:
   - Redistribución de la demanda de búsqueda de IA
@@ -13,7 +14,7 @@ keywords:
   - cambio en la demanda de búsqueda
   - Medición AEO
 ---
-# Redistribución de la demanda de búsqueda de IA
+# Redistribución de la demanda de búsqueda con IA: por qué
 
 La búsqueda con IA no solo reduce los clics. Está redistribuyendo la demanda entre tipos de consultas, superficies e industrias. Para los equipos de AEO, la respuesta práctica es dejar de tratar la "caída del tráfico" como un problema y comenzar a medir dónde se movió la demanda, qué consultas cambiaron y qué respuestas ahora reemplazan a los clics.
 

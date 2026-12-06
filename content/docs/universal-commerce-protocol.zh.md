@@ -1,9 +1,11 @@
 ---
 title: "Universal Commerce Protocol (UCP)：实用指南"
+metaTitle: "Universal Commerce Protocol (UCP)：实用指南"
 date: 2026-05-17
 weight: 253
 category: "Architecture"
 description: "了解什么是 Universal Commerce Protocol，UCP 如何处理智能体商务工作流，以及商家在采用前应准备什么。"
+metaDescription: "了解什么是 Universal Commerce Protocol，UCP 如何处理智能体商务工作流，以及商家在采用前应准备什么。"
 summary: "面向商家和开发者的实用 UCP 指南，涵盖能力协商、结账、履约、传输灵活性以及 AEO 启示。"
 keywords:
   - Universal Commerce Protocol

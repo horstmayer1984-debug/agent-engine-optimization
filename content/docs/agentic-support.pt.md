@@ -1,10 +1,11 @@
 ---
-title: "Atendimento ao cliente do agente: recuperação do conhecimento."
-metaTitle: "Suporte ao Cliente Agentic: Guia de Execução."
+title: "Atendimento ao cliente do agente: recuperação do conhecimento"
+metaTitle: "Suporte ao Cliente Agentic: Guia de Execução"
 date: 2026-03-22
 weight: 22
 category: "Analysis"
 description: "Uma melhor recuperação ajuda os agentes de IA a compreender os problemas de suporte. Isso não os resolve. Como criar fluxos de trabalho de suporte executáveis."
+metaDescription: "Uma melhor recuperação ajuda os agentes de IA a compreender os problemas de suporte. Isso não os resolve. Como criar fluxos de trabalho de suporte"
 summary: "O suporte do agente começa quando o sistema passa do diagnóstico à ação. Este artigo explica como projetar pontos de extremidade de resolução seguros, limitados e com reconhecimento de políticas."
 keywords:
   - "agente de atendimento ao cliente"

@@ -1,6 +1,6 @@
 ---
-title: "Cómo preparar aplicaciones web para agentes: la lista."
-metaTitle: "Aplicaciones web listas para agentes: lista de verificación."
+title: "Cómo preparar aplicaciones web para agentes: la lista"
+metaTitle: "Aplicaciones web listas para agentes: lista de verificación"
 date: 2026-04-12
 weight: 64
 category: "Guide"

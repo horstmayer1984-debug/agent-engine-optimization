@@ -1,10 +1,11 @@
 ---
-title: "Como preparar aplicações web para agentes: a lista."
-metaTitle: "Aplicativos Web prontos para agente: lista de verificação."
+title: "Como preparar aplicações web para agentes: a lista completa do programador para 2026"
+metaTitle: "Aplicações web prontas para agentes"
 date: 2026-04-12
 weight: 64
 category: "Guide"
 description: "Use esta lista de verificação do desenvolvedor para tornar os aplicativos da web legíveis e acionáveis ​​para agentes de IA."
+metaDescription: "Use esta lista de verificação do desenvolvedor para tornar os aplicativos da web legíveis e acionáveis ​​para agentes de IA."
 summary: "O aplicativo Web pronto para agente começa com o back-end, não com o front-end. APIs limpas, MCP nativo, autenticação específica de agente, cotas de custos e endpoints de comentários públicos. Aqui está a lista de verificação do desenvolvedor."
 keywords:
   - "aplicativos da web prontos para agentes"

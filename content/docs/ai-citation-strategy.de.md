@@ -1,10 +1,11 @@
 ---
-title: "KI-Dating-Strategie: Wie man eine Quelle wird."
-metaTitle: "KI-Zitierstrategie – Erhalten Sie Erwähnungen in KI-Antworten."
+title: "KI-Dating-Strategie: Wie man eine Quelle wird"
+metaTitle: "KI-Zitierstrategie – Erhalten Sie Erwähnungen in KI-Antworten"
 date: 2026-04-29
 weight: 131
 category: "Guide"
 description: "Erfahren Sie, wie Sie eine KI-Zitierstrategie mit quellengestützten Inhalten, Entitätsklarheit, internen Links und antwortbereiten Seiten erstellen."
+metaDescription: "Erfahren Sie, wie Sie eine KI-Zitierstrategie mit quellengestützten Inhalten, Entitätsklarheit, internen Links und antwortbereiten Seiten erstellen."
 summary: "Eine Website lässt sich einfacher zitieren, wenn Inhalte veröffentlicht werden, die spezifisch, zuverlässig und leicht zu extrahieren sind. Originelle Frames, Themencluster und Vertrauenssignale schaffen einen Vorsprung beim Dating."
 keywords:
   - "KI-Dating-Strategie"

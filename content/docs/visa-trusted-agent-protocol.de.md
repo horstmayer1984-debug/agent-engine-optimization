@@ -1,9 +1,11 @@
 ---
-title: "Visa Trusted Agent Protocol: Was es bedeutet."
+title: "Visa Trusted Agent Protocol: Was es bedeutet"
+metaTitle: "Visa Trusted Agent Protocol: Was es bedeutet"
 date: 2026-05-17
 weight: 134
 category: "Architecture"
 description: "Erfahren Sie, was das Visa Trusted Agent Protocol ist, warum die Identität vertrauenswürdiger Agenten im KI-Handel wichtig ist und was sie schulden."
+metaDescription: "Erfahren Sie, was das Visa Trusted Agent Protocol ist, warum die Identität vertrauenswürdiger Agenten im KI-Handel wichtig ist und was sie schulden."
 summary: "Ein praktischer Leitfaden zum Trusted Agent Protocol von Visa, der die Identifizierung vertrauenswürdiger Agenten, geschäftliche Auswirkungen und die Frage behandelt, wo TAP in den Agentenhandel passt."
 keywords:
   - "Visa Trusted Agent-Protokoll"
@@ -12,7 +14,7 @@ keywords:
   - "Agentenhandelssicherheit"
   - "AI-Visa-Agenten"
 ---
-#Visa Trusted Agent Protocol: Was es für den KI-Handel bedeutet
+# Visa Trusted Agent Protocol: Was es bedeutet
 
 Das Visa Trusted Agent Protocol ist ein Rahmenwerk zur Unterscheidung legitimer KI-Einkäufer von unbekanntem oder böswilligem automatisiertem Datenverkehr. Laut Visa ist das Protokoll über das Visa Developer Center und GitHub verfügbar. Für Händler geht es nicht nur um die Bezahlung. Es geht um Vertrauen: Kann ein Händler erkennen, dass ein automatisierter Akteur ein legitimer delegierter Agent ist, bevor er in einen Handelsfluss eintreten darf?
 

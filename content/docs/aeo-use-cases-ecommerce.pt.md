@@ -1,9 +1,11 @@
 ---
-title: "Casos de uso de otimização do Agent Engine para comércio."
+title: "Casos de uso de otimização do Agent Engine para comércio"
+metaTitle: "Casos de uso de otimização do Agent Engine para comércio"
 date: 2026-03-19
 weight: 20
 category: "Guide"
 description: "Casos de uso práticos de AEO para comércio eletrônico: como agentes autônomos de IA descobrem produtos, comparam ofertas e negociam preços."
+metaDescription: "Casos de uso práticos de AEO para comércio eletrônico: como agentes autônomos de IA descobrem produtos, comparam ofertas e negociam preços."
 summary: "O comércio eletrónico é onde o AEO se torna concreto. Esses casos de uso mostram como os agentes de IA interagem com lojas online quando dados de produtos, caminhos de compra e políticas são otimizados para execução automática."
 keywords:
   - "Casos de uso de comércio eletrônico AEO"

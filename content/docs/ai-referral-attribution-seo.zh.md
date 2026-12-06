@@ -16,7 +16,7 @@ keywords:
   - Search Console AEO
 ---
 
-# AEO SEO 的 AI 引荐归因
+# AEO SEO 的 AI 引荐归因：衡量搜索、回答与智能体
 
 AEO SEO 的 AI 引荐归因连接了三个信号：搜索展示、AI 辅助发现以及智能体发起的操作。Search Console 展示了查询需求和页面表现；分析工具可以展示 AI 引荐流量；执行层日志则展示了智能体是否真正完成了任务。
 

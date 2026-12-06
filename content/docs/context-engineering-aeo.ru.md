@@ -1,5 +1,6 @@
 ---
 title: "Что такое Context Engineering в Agent Engine Optimization?"
+metaTitle: "Что такое Context Engineering в Agent Engine Optimization?"
 date: 2026-04-12
 weight: 80
 category: "Architecture"

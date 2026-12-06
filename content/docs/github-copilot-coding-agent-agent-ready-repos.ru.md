@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 137
 category: "Guide"
 description: "GitHub Copilot coding agent привносит асинхронную работу агентов в процессы GitHub. Узнайте, как структурировать репозитории, задачи, тесты и документацию."
+metaDescription: "GitHub Copilot coding agent привносит асинхронную работу агентов в процессы GitHub. Узнайте, как структурировать репозитории, задачи, тесты и документацию."
 summary: "Практическое руководство по готовности к GitHub Copilot coding agent: гигиена репозитория, оформление задач, CI, разрешения и уроки для агентно-читаемых систем."
 keywords:
   - GitHub Copilot coding agent

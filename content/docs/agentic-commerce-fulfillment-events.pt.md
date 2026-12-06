@@ -1,10 +1,11 @@
 ---
-title: "Eventos de atendimento de comércio agente: pedidos."
-metaTitle: "Eventos de conformidade comercial de agentes."
+title: "Eventos de atendimento de comércio agente: pedidos"
+metaTitle: "Eventos de conformidade comercial de agentes"
 date: 2026-05-25
 weight: 156
 category: "Architecture"
 description: "Descubra por que os eventos de atendimento são importantes na negociação de agentes, como os agentes precisam do status do pedido e da entrega."
+metaDescription: "Descubra por que os eventos de atendimento são importantes na negociação de agentes, como os agentes precisam do status do pedido e da entrega."
 summary: "Um guia para o comércio pós-compra do agente, abrangendo eventos de atendimento, status do pedido, devoluções, reembolsos, fidelidade, ciclo de vida do pedido UCP e prontidão para AEO."
 keywords:
   - "conformidade comercial do agente"
@@ -13,7 +14,7 @@ keywords:
   - "O agente de IA retorna"
   - "agente comercial de fidelidade"
 ---
-# Eventos de atendimento comercial de agente
+# Eventos de atendimento de comércio agente: pedidos
 
 A negociação do agente não termina quando o pagamento é autorizado. Os agentes também precisam do status do pedido, eventos de envio, confirmação de entrega, cancelamento, devoluções, reembolsos, garantia e dados de fidelidade. Se os status pós-compra não forem legíveis por máquina, o agente não poderá realizar a tarefa após o pagamento.
 

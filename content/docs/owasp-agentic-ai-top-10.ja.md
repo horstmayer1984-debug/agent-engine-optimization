@@ -1,9 +1,11 @@
 ---
 title: "OWASP Agentic AI Top 10 および AEO セキュリティ。"
+metaTitle: "OWASP Agentic AI Top 10 および AEO セキュリティ。"
 date: 2026-05-17
 weight: 117
 category: "Guide"
 description: "OWASP Agentic AI Top 10 では、自律エージェントのリスクについて説明しています。 AEO チームが代理店、ツール、メモリをどのように扱うべきかを調べてください。"
+metaDescription: "OWASP Agentic AI Top 10 では、自律エージェントのリスクについて説明しています。 AEO チームが代理店、ツール、メモリをどのように扱うべきかを調べてください。"
 summary: "OWASP Top 10 for Agentic Applications に基づいた実践的な AEO セキュリティ ガイド。ツール、メモリ、ID、権限、監視の制御が含まれています。"
 keywords:
   - "トップ 10 OWASP AI エージェント"
@@ -12,7 +14,7 @@ keywords:
   - "AIエージェントのリスク"
   - "自律エージェントのガバナンス"
 ---
-#OWASP Agentic AI トップ 10 と AEO セキュリティ
+# OWASP Agentic AI Top 10 および AEO セキュリティ。
 
 OWASP Agentic AI Top 10 は、エージェント対応 Web サイトがアクション、ツール、API、メモリ、支払いを公開しているため、AEO にとって重要です。これらの機能は、制御されている場合にのみ価値を生み出します。エージェントが承認、制限、監視、回復パスなしで動作できるサイトは、エージェント対応ではありません。それはただ暴露されただけです。
 

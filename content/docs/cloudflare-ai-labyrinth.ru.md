@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 229
 category: "Analysis"
 description: "Cloudflare AI Labyrinth использует сгенерированные ИИ страницы-ловушки против нежелательных краулеров. Узнайте, когда это помогает и где может навредить AEO."
+metaDescription: "Cloudflare AI Labyrinth использует сгенерированные ИИ страницы-ловушки против нежелательных краулеров. Узнайте, когда это помогает и где может навредить AEO."
 summary: "Разбор Cloudflare AI Labyrinth с точки зрения AEO: компромиссы контроля краулеров, риски для SEO, последствия для детекции ботов и рекомендации издателям."
 keywords:
   - Cloudflare AI Labyrinth

@@ -1,9 +1,11 @@
 ---
-title: "Strukturierte Produktdaten für KI-Einkäufer."
+title: "Strukturierte Produktdaten für KI-Einkäufer"
+metaTitle: "Strukturierte Produktdaten für KI-Einkäufer"
 date: 2026-05-17
 weight: 137
 category: "Guide"
 description: "Erfahren Sie, welche strukturierten Produktdaten für KI-Shopping wichtig sind und wie sich Händlerlisten von Snippets unterscheiden."
+metaDescription: "Erfahren Sie, welche strukturierten Produktdaten für KI-Shopping wichtig sind und wie sich Händlerlisten von Snippets unterscheiden."
 summary: "Ein praktischer Leitfaden zu strukturierten Produktdaten für KI-Einkaufsagenten, der Händlereinträge, Produktausschnitte, Verfügbarkeit, Varianten und Feed-Ausrichtung abdeckt."
 keywords:
   - "KI-Einkauf strukturierter Produktdaten"

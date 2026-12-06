@@ -1,9 +1,11 @@
 ---
-title: "Protocolo de Comercio Universal (UCP): una guía práctica."
+title: "Protocolo de Comercio Universal (UCP): una guía práctica"
+metaTitle: "Protocolo de Comercio Universal (UCP): una guía práctica"
 date: 2026-05-17
 weight: 132
 category: "Architecture"
 description: "Conozca qué es el Protocolo de Comercio Universal, cómo UCP maneja los flujos de trabajo de comercio agente y qué deben preparar los comerciantes antes de su."
+metaDescription: "Conozca qué es el Protocolo de Comercio Universal, cómo UCP maneja los flujos de trabajo de comercio agente y qué deben preparar los comerciantes antes de su."
 summary: "Una guía práctica de UCP para comerciantes y desarrolladores, que cubre la negociación de capacidades, el pago, el cumplimiento, la flexibilidad del transporte y las implicaciones de AEO."
 keywords:
   - Protocolo de comercio universal

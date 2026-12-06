@@ -1,9 +1,11 @@
 ---
-title: "Lista de verificación SEO de recomendaciones de productos."
+title: "Lista de verificación SEO de recomendaciones de productos"
+metaTitle: "Lista de verificación SEO de recomendaciones de productos"
 date: 2026-05-17
 weight: 116
 category: "Guide"
 description: "ChatGPT puede mostrar recomendaciones de productos en la búsqueda. Descubra cómo los equipos de comercio electrónico pueden preparar datos, rastreo, esquemas."
+metaDescription: "ChatGPT puede mostrar recomendaciones de productos en la búsqueda. Descubra cómo los equipos de comercio electrónico pueden preparar datos, rastreo, esquemas."
 summary: "Una lista de verificación práctica para recomendaciones de productos ChatGPT, que cubre OAI-SearchBot, metadatos de productos, datos estructurados, reseñas, feeds y preparación para AEO."
 keywords:
   - Recomendaciones de productos ChatGPT
@@ -12,7 +14,7 @@ keywords:
   - AEO de comercio electrónico
   - Descubrimiento de productos de IA
 ---
-# Lista de verificación de SEO de recomendaciones de productos de ChatGPT
+# Lista de verificación SEO de recomendaciones de productos
 
 Las recomendaciones de productos de ChatGPT son importantes porque el descubrimiento del comercio electrónico se está trasladando a las conversaciones de IA. OpenAI dice que ChatGPT puede mostrar productos cuando una consulta implica intención de compra. Las tiendas que quieran ser consideradas necesitan páginas rastreables, metadatos de productos precisos, datos estructurados e información de productos que responda a las limitaciones de los compradores.
 

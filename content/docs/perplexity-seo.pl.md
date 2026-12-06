@@ -1,9 +1,11 @@
 ---
 title: "Perplexity SEO: jak tworzyć treści warte cytowania"
+metaTitle: "Perplexity SEO: jak tworzyć treści warte cytowania"
 date: 2026-04-29
 weight: 126
 category: "Guide"
 description: "Perplexity SEO nagradza jasne, poparte źródłami i ustrukturyzowane treści. Jak tworzyć strony, do których systemy wyszukiwania AI zorientowane na cytowania chcą się odwoływać."
+metaDescription: "Perplexity SEO nagradza jasne, poparte źródłami i ustrukturyzowane treści. Jak tworzyć strony, do których systemy wyszukiwania AI zorientowane na cytowania"
 summary: "Wyszukiwanie AI zorientowane na cytowania nagradza strony, które są bezpośrednie, wiarygodne i łatwe do zweryfikowania. Oto jak tworzyć treści warte cytowania w Perplexity i podobnych systemach."
 keywords:
   - Perplexity SEO

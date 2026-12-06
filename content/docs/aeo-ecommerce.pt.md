@@ -1,5 +1,5 @@
 ---
-title: "AEO para e-commerce: 10 estratégias para agentes."
+title: "AEO para e-commerce: 10 estratégias para agentes"
 metaTitle: "AEO para e-commerce: 10 estratégias para agentes de IA"
 date: 2026-03-18
 weight: 11

@@ -1,9 +1,11 @@
 ---
 title: "Headless CMS vs tradycyjny (non-headless) CMS: co wybrać?"
+metaTitle: "Headless CMS vs tradycyjny (non-headless) CMS: co wybrać?"
 date: 2026-05-23
 weight: 144
 category: "Guide"
 description: "Porównaj headless CMS i tradycyjny (non-headless) CMS pod kątem SEO, edycji, wydajności, optymalizacji pod AI, kosztów i długoterminowego utrzymania."
+metaDescription: "Porównaj headless CMS i tradycyjny (non-headless) CMS pod kątem SEO, edycji, wydajności, optymalizacji pod AI, kosztów i długoterminowego utrzymania."
 summary: "Praktyczny przewodnik po wyborze między headless CMS a tradycyjnym CMS, wyjaśniający, kiedy lepsza jest architektura połączona, a kiedy rozdzielona."
 keywords:
   - headless vs non headless CMS

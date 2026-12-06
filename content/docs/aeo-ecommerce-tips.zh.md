@@ -1,9 +1,11 @@
 ---
 title: "2026 年电商商店的 12 个实用 AEO 技巧"
+metaTitle: "2026 年电商商店的 12 个实用 AEO 技巧"
 date: 2026-03-22
 weight: 31
 category: "Guide"
 description: "面向电商商店的十二个可落地 AEO 技巧。涵盖原子化数据结构、答案优先格式、AI 专属 KPI 以及代理就绪度。"
+metaDescription: "面向电商商店的十二个可落地 AEO 技巧。涵盖原子化数据结构、答案优先格式、AI 专属 KPI 以及代理就绪度。"
 summary: "十二个实用技巧，帮助电商商店在 AI 回答中获得引用，并为自主购物代理做好准备。每个技巧均可立即落地。"
 keywords:
   - 电商 AEO 技巧

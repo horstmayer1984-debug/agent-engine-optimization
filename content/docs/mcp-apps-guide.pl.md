@@ -1,9 +1,11 @@
 ---
 title: "MCP Apps: interaktywne interfejsy dla przepływów pracy agentów"
+metaTitle: "MCP Apps: interaktywne interfejsy dla przepływów pracy agentów"
 date: 2026-05-17
 weight: 135
 category: "Architecture"
 description: "Dowiedz się, czym są MCP Apps, jak interaktywne komponenty UI działają wewnątrz hostów MCP i kiedy strony internetowe lub narzędzia powinny z nich korzystać."
+metaDescription: "Dowiedz się, czym są MCP Apps, jak interaktywne komponenty UI działają wewnątrz hostów MCP i kiedy strony internetowe lub narzędzia powinny z nich korzystać."
 summary: "Praktyczny przewodnik po MCP Apps obejmujący wbudowany interfejs UI, bezpieczne renderowanie, przypadki użycia oraz wpływ tego rozszerzenia na projektowanie produktów dla agentów."
 keywords:
   - MCP Apps

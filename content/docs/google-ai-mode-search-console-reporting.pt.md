@@ -1,9 +1,11 @@
 ---
-title: "Modo Google AI no Search Console: o que eles podem medir."
+title: "Modo Google AI no Search Console: o que eles podem medir"
+metaTitle: "Modo Google AI no Search Console: o que eles podem medir"
 date: 2026-12-03
 weight: 129
 category: "Guide"
 description: "Descubra como o Google AI Mode e as AI Overviews aparecem no Search Console após as atualizações de dezembro de 2026: cliques, CTR, grupos de consultas, participação de impressões e propriedades de plataforma."
+metaDescription: "Descubra como o Google AI Mode e as AI Overviews aparecem no Search Console após as atualizações de dezembro de 2026: cliques, CTR, grupos de consultas"
 summary: "Guia atualizado de relatórios no Search Console para Google AI Mode e AI Overviews: cliques, CTR, grupos de consultas com participação de impressões em 5 faixas, propriedades de plataforma e grupos de propriedades."
 keywords:
   - "Console de pesquisa do modo IA do Google"
@@ -12,7 +14,7 @@ keywords:
   - "Medição de pesquisa de IA"
   - "Métricas AEO"
 ---
-# Modo Google AI no Search Console: o que as equipes de SEO podem medir
+# Modo Google AI no Search Console: o que eles podem medir
 
 O Search Console não limita mais a visibilidade na pesquisa com IA generativa a médias web sem separação. No início de 2026 (quando este guia foi publicado originalmente em maio de 2026), os links de recursos de IA como AI Overviews e AI Mode apareciam apenas no relatório geral de Desempenho sob o tipo de pesquisa Web, sem relatórios dedicados de cliques ou grupos de consultas. Após as atualizações do Search Console em 2026 — especialmente a [expansão de 1º de dezembro de 2026 sobre Search Generative AI e grupos de propriedades](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) — os proprietários de sites agora podem acompanhar relatórios dedicados de desempenho em IA generativa com cliques e CTR médio junto às impressões, além de grupos de consultas e participação de impressões no Search Console Insights conforme a liberação avança.
 

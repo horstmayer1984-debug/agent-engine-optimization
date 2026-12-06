@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 180
 category: "Architecture"
 description: "CrewAI to popularny framework wieloagentowy. Dowiedz się, co przepływy pracy oparte na rolach agentów oznaczają dla AEO, struktury treści, zatwierdzeń i pomiarów."
+metaDescription: "CrewAI to popularny framework wieloagentowy. Dowiedz się, co przepływy pracy oparte na rolach agentów oznaczają dla AEO, struktury treści, zatwierdzeń i"
 summary: "Praktyczny przewodnik AEO po wieloagentowych przepływach pracy w stylu CrewAI z wnioskami dla projektowania zadań, przekazań, polityk i gotowości witryn."
 keywords:
   - CrewAI wieloagentowe przepływy pracy
@@ -14,7 +15,7 @@ keywords:
   - autonomiczne przepływy pracy agentów
 ---
 
-# Wieloagentowe przepływy pracy CrewAI
+# Wieloagentowe przepływy pracy CrewAI: Co powinny przygotować zespoły webowe
 
 CrewAI ma znaczenie dla AEO, ponieważ pokazuje, jak praca agenta może zostać podzielona między role. Jeden agent może badać, inny porównywać, kolejny tworzyć szkic, a jeszcze inny wykonywać akcję. Witryny powinny przygotować się na skoordynowane przepływy pracy agentów, a nie tylko na wizyty pojedynczego agenta.
 

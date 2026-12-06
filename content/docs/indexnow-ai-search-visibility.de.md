@@ -1,10 +1,11 @@
 ---
-title: "IndexNow für KI-Suchsichtbarkeit."
-metaTitle: "IndexNow für KI-Suchsichtbarkeit: AEO-Leitfaden."
+title: "IndexNow für KI-Suchsichtbarkeit"
+metaTitle: "IndexNow für KI-Suchsichtbarkeit: AEO-Leitfaden"
 date: 2026-05-17
 weight: 112
 category: "Guide"
 description: "IndexNow hilft Suchmaschinen, Updates schneller zu entdecken. Finden Sie heraus, warum Aktualität für KI-Antworten wichtig ist."
+metaDescription: "IndexNow hilft Suchmaschinen, Updates schneller zu entdecken. Finden Sie heraus, warum Aktualität für KI-Antworten wichtig ist."
 summary: "Ein IndexNow-Leitfaden zur Sichtbarkeit der KI-Suche, der aktuelle Themen, KI-Zitate, Bing-Webmaster-Tools, Inhaltsaktualisierungen und AEO-Workflows abdeckt."
 keywords:
   - "KI-Suche auf IndexNow"

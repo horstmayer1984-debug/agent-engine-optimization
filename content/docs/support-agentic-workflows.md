@@ -1,9 +1,11 @@
 ---
 title: "Transforming Customer Support with Agentic Workflows"
+metaTitle: "Transforming Customer Support with Agentic Workflows"
 date: 2026-03-22
 weight: 24
 category: "Industry"
 description: "How to structure knowledge bases, resolution endpoints, escalation paths, and cross-channel support so AI agents can resolve customer issues autonomously."
+metaDescription: "How to structure knowledge bases, resolution endpoints, escalation paths, and cross-channel support so AI agents can resolve customer issues autonomously."
 summary: "Customer support becomes invisible when AI agents can access structured knowledge bases, trigger resolution actions, and escalate with full context. Here is how to build that system."
 keywords:
   - agentic customer support

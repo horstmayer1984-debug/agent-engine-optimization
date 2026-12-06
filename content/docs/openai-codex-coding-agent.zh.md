@@ -1,9 +1,11 @@
 ---
 title: "OpenAI Codex 与智能体就绪型代码仓库"
+metaTitle: "OpenAI Codex 与智能体就绪型代码仓库"
 date: 2026-05-23
 weight: 247
 category: "Guide"
 description: "OpenAI Codex 作为云端编程智能体运行。了解仓库结构、文档、测试和任务指令如何影响智能体性能与 AEO。"
+metaDescription: "OpenAI Codex 作为云端编程智能体运行。了解仓库结构、文档、测试和任务指令如何影响智能体性能与 AEO。"
 summary: "面向 OpenAI Codex 及类似编程智能体的代码仓库准备实用指南，并从中提炼智能体可读文档与执行层 SEO 的经验。"
 keywords:
   - OpenAI Codex 编程智能体

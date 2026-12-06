@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 157
 category: "Analysis"
 description: "Dowiedz się, dlaczego handel agentowy potrzebuje lepszych dowodów spornych, jak AP2 i Verifiable Intent tworzą ścieżki audytu oraz co powinni rejestrować sprzedawcy."
+metaDescription: "Dowiedz się, dlaczego handel agentowy potrzebuje lepszych dowodów spornych, jak AP2 i Verifiable Intent tworzą ścieżki audytu oraz co powinni rejestrować"
 summary: "Przewodnik po dowodach spornych w handlu agentowym, obejmujący ścieżki audytu, Verifiable Intent, mandaty, chargebacki, logi sprzedawców i kontrolę użytkownika."
 keywords:
   - dowody sporne w handlu agentowym
@@ -14,7 +15,7 @@ keywords:
   - dowody płatności agentów
 ---
 
-# Dowody sporne w handlu agentowym
+# Dowody sporne w handlu agentowym: ścieżki audytu dla zakupów AI
 
 Dowody sporne w handlu agentowym to zapis potwierdzający, co użytkownik autoryzował, czego zażądał agent, co zwrócił sprzedawca, jaka płatność została zatwierdzona i co zostało zrealizowane. W miarę jak agenty zyskują uprawnienia zakupowe, sprzedawcy i operatorzy płatności potrzebują ścieżek audytu wyjaśniających transakcje bez polegania na domysłach.
 

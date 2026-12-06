@@ -1,10 +1,11 @@
 ---
-title: "Protocolos de pagamento de agente comparados: x402, ACP, MPP, AP2."
-metaTitle: "Protocolos de pagamento de agentes comparados para negociação de IA."
+title: "Protocolos de pagamento de agente comparados: x402, ACP, MPP, AP2"
+metaTitle: "Protocolos de pagamento de agentes comparados para negociação de IA"
 date: 2026-05-08
 weight: 118
 category: "Architecture"
 description: "Uma comparação prática de x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP e Nevermined para pagamentos de agentes AI."
+metaDescription: "Uma comparação prática de x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP e Nevermined para pagamentos de agentes AI."
 summary: "Guia de comparação de protocolos de pagamento de agentes em 2026, abrangendo liquidação, pagamento, autorização, cartões, sessões e infraestrutura de agentes."
 keywords:
   - "protocolos de pagamento de agentes"
@@ -13,7 +14,7 @@ keywords:
   - "Pagamentos de agente de IA"
   - "protocolos de negociação de agentes"
 ---
-# Protocolos de pagamento de agente comparados: x402, ACP, MPP, AP2, TAP, pagamento de agente
+# Protocolos de pagamento de agente comparados: x402, ACP, MPP, AP2
 
 Os protocolos de pagamento dos agentes serão divididos em três camadas em 2026: liquidação, orquestração comercial e confiança. x402 é mais poderoso para pagamentos HTTP leves e liquidação de stablecoin. ACP e UCP cobrem a jornada de compras. O MPP visa pagamentos recorrentes automáticos. AP2, Visa TAP e Mastercard Agent Pay focam na autorização, identidade e confiança na rede de cartões.
 

@@ -1,10 +1,11 @@
 ---
-title: "Flujos de trabajo de múltiples agentes de CrewAI: qué deben."
-metaTitle: "Flujos de trabajo de CrewAI: preparación del sitio web."
+title: "Flujos de trabajo de múltiples agentes de CrewAI: qué deben"
+metaTitle: "Flujos de trabajo de CrewAI: preparación del sitio web"
 date: 2026-06-28
 weight: 180
 category: "Architecture"
 description: "CrewAI es un marco popular de múltiples agentes. Descubra qué significan los flujos de trabajo de agentes basados ​​en roles para AEO, estructura."
+metaDescription: "CrewAI es un marco popular de múltiples agentes. Descubra qué significan los flujos de trabajo de agentes basados ​​en roles para AEO, estructura."
 summary: "Una guía práctica de AEO para flujos de trabajo de múltiples agentes estilo CrewAI, con implicaciones para el diseño de tareas, transferencias, políticas y preparación del sitio web."
 keywords:
   - Flujos de trabajo multiagente de CrewAI
@@ -13,7 +14,7 @@ keywords:
   - preparación del sitio web para múltiples agentes
   - flujos de trabajo de agentes autónomos
 ---
-# Flujos de trabajo de múltiples agentes de CrewAI
+# Flujos de trabajo de múltiples agentes de CrewAI: qué deben
 
 CrewAI es importante para AEO porque muestra cómo el trabajo de los agentes se puede dividir entre roles. Un agente puede investigar, otro puede comparar, otro puede redactar y otro puede ejecutar. Los sitios web deben prepararse para flujos de trabajo coordinados de agentes, no solo visitas de un solo agente.
 

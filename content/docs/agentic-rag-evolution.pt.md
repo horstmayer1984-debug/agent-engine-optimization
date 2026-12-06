@@ -1,10 +1,11 @@
 ---
-title: "Como o RAG evoluiu para agentes de IA em 2026."
-metaTitle: "Agentic RAG em 2026: Guia de pilha de recuperação."
+title: "Como o RAG evoluiu para agentes de IA em 2026: a nova pilha de recuperação"
+metaTitle: "Como o RAG evoluiu para agentes de IA"
 date: 2026-04-12
 weight: 85
 category: "Architecture"
 description: "O agente RAG moderno é modular, multi-hop e autocorretivo. Oito padrões de arquitetura, desde recuperação básica até híbrida e baseada em RAG."
+metaDescription: "O agente RAG moderno é modular, multi-hop e autocorretivo. Oito padrões de arquitetura, desde recuperação básica até híbrida e baseada em RAG."
 summary: "O RAG em 2026 evoluiu muito além da simples pesquisa vetorial. As abordagens Agentic RAG, Graph RAG e híbridas fornecem aos agentes recuperação multi-hop autocorretiva que melhora drasticamente a precisão da extração."
 keywords:
   - "Agente RAG 2026"

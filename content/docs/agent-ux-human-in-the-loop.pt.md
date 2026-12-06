@@ -1,10 +1,11 @@
 ---
-title: "Agent UX e design Human-in-the-Loop: criação de interface."
-metaTitle: "UX do agente e design Human-in-The-Loop."
+title: "UX para agentes e desenho human-in-the-loop: interfaces para pessoas e agentes"
+metaTitle: "UX para agentes e human-in-the-loop"
 date: 2026-04-12
 weight: 86
 category: "Guide"
 description: "Projete a experiência do usuário do agente com aprovações claras, visualizações, reversibilidade e feedback de status para que as pessoas possam monitorar as ações."
+metaDescription: "Projete a experiência do usuário do agente com aprovações claras, visualizações, reversibilidade e feedback de status para que as pessoas possam monitorar as"
 summary: "As interfaces modernas devem atender dois públicos simultaneamente: usuários humanos e agentes de IA. O design responsivo do agente usa HTML semântico, terminais estruturados e ciclos de feedback para satisfazer ambos."
 keywords:
   - "design UX do agente"

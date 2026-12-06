@@ -1,10 +1,11 @@
 ---
-title: "Wie Entwickler Websites erstellen können."
-metaTitle: "Entwicklerhandbuch für Agent- und AEO-fähige Websites."
+title: "Wie Entwickler Websites für Agent Engine Optimization bauen"
+metaTitle: "Websites für AEO bauen"
 date: 2026-03-22
 weight: 20
 category: "Guide"
 description: "Ein technischer Leitfaden für Entwickler, die agentenbereite Websites erstellen. Umfasst strukturierte Daten, API-Design und Sandbox-Tests."
+metaDescription: "Ein technischer Leitfaden für Entwickler, die agentenbereite Websites erstellen. Umfasst strukturierte Daten, API-Design und Sandbox-Tests."
 summary: "Entwickler müssen über das menschenzentrierte Webdesign hinausgehen. Dieser Leitfaden behandelt die technischen Anforderungen für Websites, die von autonomen KI-Agenten auf der Laufzeitebene betrieben werden können."
 keywords:
   - "AEO für Entwickler"
@@ -14,7 +15,7 @@ keywords:
   - "API-Design für Agenten."
   - "Entwicklung eines MCP-Servers"
 ---
-# Wie Entwickler Websites für die Agent Engine-Optimierung erstellen können
+# Wie Entwickler Websites für Agent Engine Optimization bauen
 
 Die meisten Websites sind für Menschen konzipiert. Eine Person liest eine Überschrift, überfliegt einen Absatz, klickt auf eine Schaltfläche und füllt ein Formular aus. Dieses Modell funktionierte zwei Jahrzehnte lang. Funktioniert nicht für autonome KI-Agenten.
 

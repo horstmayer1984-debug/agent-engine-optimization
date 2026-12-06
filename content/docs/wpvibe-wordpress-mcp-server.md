@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 197
 category: "Tool"
 description: "WPVibe connects WordPress to MCP-compatible AI clients. Learn what it means for agent-ready CMS operations, approvals, and AEO."
+metaDescription: "WPVibe connects WordPress to MCP-compatible AI clients. Learn what it means for agent-ready CMS operations, approvals, and AEO."
 summary: "A practical AEO guide to WPVibe, the Vibe AI WordPress plugin, MCP access, AI approvals, WordPress REST API actions, and safe CMS workflows."
 keywords:
   - WPVibe WordPress MCP
@@ -14,7 +15,7 @@ keywords:
   - agent-ready CMS
 ---
 
-# WPVibe WordPress MCP Server
+# WPVibe WordPress MCP Server: What It Means for Agent-Ready CMS Workflows
 
 WPVibe is a WordPress MCP server that connects self-hosted WordPress sites to MCP-compatible AI clients such as Claude, ChatGPT, Cursor, and Claude Code. For AEO, the important point is not the tool itself. It is the broader shift from CMS pages that humans edit to CMS workflows that agents can operate with approvals.
 

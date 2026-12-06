@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 120
 category: "Architecture"
 description: "Amazon Bedrock AgentCore Payments プレビューでは、マネージド x402 処理、ウォレット接続、支出制限、オブザーバビリティが追加されています。"
+metaDescription: "Amazon Bedrock AgentCore Payments プレビューでは、マネージド x402 処理、ウォレット接続、支出制限、オブザーバビリティが追加されています。"
 summary: "AgentCore Payments、その x402 機能、および自動支払いサービスに対する AEO の影響に関する実践的なガイド。"
 keywords:
   - "Amazon Bedrock AgentCore Payments"
@@ -13,7 +14,7 @@ keywords:
   - "自営業者からの支払い"
   - "AIエージェント取引インフラ"
 ---
-#Amazon Bedrock AgentCore Payments: マネージド x402 交換エージェントを取引する理由
+# Amazon Bedrock AgentCore Payments: なぜ取引するのか。
 
 Amazon は、2026 年 5 月 7 日に Bedrock AgentCore Payments のプレビューを発表しました。このサービスは、x402 支払いネゴシエーション、ウォレット認証、支払い実行、支出制限、エージェント ランタイム内での可観測性を処理するため、重要です。 AEO の場合、これにより自動支払いがプロトコルの概念からマネージド実行層のプリミティブに移行します。
 

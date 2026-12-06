@@ -1,9 +1,11 @@
 ---
 title: "Jak zarządzać wieloma agentami AI bez utraty kontroli"
+metaTitle: "Jak zarządzać wieloma agentami AI bez utraty kontroli"
 date: 2026-04-12
 weight: 53
 category: "Guide"
 description: "Praktyczne ramy zarządzania od 5 do 20 agentami AI działającymi równolegle. Obejmują definiowanie ról, pulpity monitorujące, mapę skalowania i granice operacyjne."
+metaDescription: "Praktyczne ramy zarządzania od 5 do 20 agentami AI działającymi równolegle. Obejmują definiowanie ról, pulpity monitorujące, mapę skalowania i granice"
 summary: "Równoległe uruchamianie wielu agentów wymaga jasnego podziału ról, scentralizowanego monitorowania i twardych granic operacyjnych. Ten przewodnik opisuje ramy zarządzania utrzymujące produktywność."
 keywords:
   - zarządzanie wieloma agentami AI

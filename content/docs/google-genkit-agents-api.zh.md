@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 193
 category: "Architecture"
 description: "Google 的 Genkit Agents API 展示了智能体应用如何管理工具、状态、流式传输和审批。了解其 AEO 影响。"
+metaDescription: "Google 的 Genkit Agents API 展示了智能体应用如何管理工具、状态、流式传输和审批。了解其 AEO 影响。"
 summary: "关于 Google Genkit Agents API、工具循环、人工审批、状态、流式传输以及智能体就绪网站的实用 AEO 指南。"
 keywords:
   - Google Genkit Agents API
@@ -14,7 +15,7 @@ keywords:
   - AEO 开发者指南
 ---
 
-# Google Genkit Agents API
+# Google Genkit Agents API：智能体就绪网站团队应学到什么
 
 Google 的 Genkit Agents API 对 AEO 很重要，因为它展示了生产级智能体应用是如何构建的：工具调用、状态、流式传输、持久化、前端协议和人工审批。网站团队应将其视为一个信号：智能体需要明确的任务表面，而不仅仅是可读页面。
 

@@ -1,5 +1,6 @@
 ---
 title: "GEO vs AEO: Od widoczności AI do użyteczności dla agentów"
+metaTitle: "GEO vs AEO: Od widoczności AI do użyteczności dla agentów"
 date: 2026-04-29
 weight: 122
 category: "Framework"

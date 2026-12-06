@@ -1,7 +1,20 @@
 {{- if ne .Kind "404" -}}
 {{- $xdefault := "" -}}
 {{- range .AllTranslations -}}
-  <link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}" title="{{ partial "docs/title" . }}">
+  {{- $hreflangTitle := partial "docs/title" . -}}
+  {{- if .IsHome -}}
+    {{- if eq .Language.Lang "de" -}}{{- $hreflangTitle = "Agent Engine Optimization (AEO): Websites für KI-Agenten" -}}
+    {{- else if eq .Language.Lang "es" -}}{{- $hreflangTitle = "Optimización de Motores de Agentes (AEO): sitios web preparados para agentes" -}}
+    {{- else if eq .Language.Lang "pt" -}}{{- $hreflangTitle = "Otimização de Motores de Agentes (AEO): sites preparados para agentes" -}}
+    {{- else if eq .Language.Lang "ja" -}}{{- $hreflangTitle = "Agent Engine Optimization (AEO): AIエージェント対応ウェブサイト" -}}
+    {{- else if eq .Language.Lang "ru" -}}{{- $hreflangTitle = "Agent Engine Optimization (AEO): сайты для ИИ-агентов" -}}
+    {{- else if eq .Language.Lang "zh" -}}{{- $hreflangTitle = "Agent Engine Optimization (AEO)：面向 AI 智能体的网站优化" -}}
+    {{- else if eq .Language.Lang "pl" -}}{{- $hreflangTitle = "Agent Engine Optimization (AEO): Strony gotowe na obsługę agentów AI" -}}
+    {{- else -}}{{- $hreflangTitle = "Agent Engine Optimization (AEO): Agent-Ready Websites" -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $hreflangTitle = $hreflangTitle | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
+  <link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}" title="{{ $hreflangTitle }}">
   {{- if eq .Language.Lang "en" -}}{{- $xdefault = .Permalink -}}{{- end -}}
 {{- end -}}
 {{- if not $xdefault -}}

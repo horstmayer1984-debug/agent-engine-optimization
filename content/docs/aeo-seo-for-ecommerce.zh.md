@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 162
 category: "Guide"
 description: "了解电商团队如何结合 SEO 与 AEO，提升产品发现率、AI 购物可见性、购物车就绪度以及代理商务转化率。"
+metaDescription: "了解电商团队如何结合 SEO 与 AEO，提升产品发现率、AI 购物可见性、购物车就绪度以及代理商务转化率。"
 summary: "实用的电商 AEO SEO 指南，涵盖产品页面、结构化数据、AI 购物代理、商家政策、归因以及代理商务就绪度。"
 keywords:
   - 电商 AEO SEO

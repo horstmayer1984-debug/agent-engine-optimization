@@ -1,10 +1,11 @@
 ---
-title: "BrowserGym e AutomationBench: benchmarks de agentes."
-metaTitle: "BrowserGym e AutomationBench para AEO."
+title: "BrowserGym e AutomationBench: benchmarks de agentes"
+metaTitle: "BrowserGym e AutomationBench para AEO"
 date: 2026-06-28
 weight: 185
 category: "Analysis"
 description: "BrowserGym e AutomationBench mostram como os agentes web e APIs são avaliados. Aprenda como transformar essas lições em testes práticos de AEO."
+metaDescription: "BrowserGym e AutomationBench mostram como os agentes web e APIs são avaliados. Aprenda como transformar essas lições em testes práticos de AEO."
 summary: "Um guia prático para BrowserGym e AutomationBench de uma perspectiva AEO, cobrindo tarefas de agente web, fluxos de trabalho de API, verificações de políticas e sucesso de tarefas."
 keywords:
   - "BrowserGym AutomationBench"
@@ -13,7 +14,7 @@ keywords:
   - "Comparação de agentes de API"
   - "avaliação do agente do navegador"
 ---
-# BrowserGym e AutomationBench
+# BrowserGym e AutomationBench: benchmarks de agentes
 
 BrowserGym e AutomationBench são importantes para AEO porque mostram como os agentes são avaliados: não pelas visualizações de página, mas pela conclusão de tarefas. Os sites que desejam trabalhar com agentes devem testar fluxos de trabalho reais, incluindo navegação, descoberta de API, aplicação de políticas e verificação do estado final.
 

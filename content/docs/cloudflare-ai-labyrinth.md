@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 130
 category: "Analysis"
 description: "Cloudflare AI Labyrinth uses AI-generated decoy paths against unwanted crawlers. Learn when it helps, where it can hurt AEO, and how to use it carefully."
+metaDescription: "Cloudflare AI Labyrinth uses AI-generated decoy paths against unwanted crawlers. Learn when it helps, where it can hurt AEO, and how to use it carefully."
 summary: "An AEO-focused explanation of Cloudflare AI Labyrinth, including crawler-control tradeoffs, SEO risks, bot detection implications, and publisher recommendations."
 keywords:
   - Cloudflare AI Labyrinth

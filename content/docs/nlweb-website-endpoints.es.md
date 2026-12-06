@@ -1,10 +1,11 @@
 ---
-title: "Puntos finales del sitio web NLWeb: interfaces legibles."
-metaTitle: "Puntos finales del sitio web NLWeb para agentes."
+title: "Puntos finales del sitio web NLWeb: interfaces legibles"
+metaTitle: "Puntos finales del sitio web NLWeb para agentes"
 date: 2026-06-28
 weight: 173
 category: "Architecture"
 description: "NLWeb ofrece a los sitios web puntos finales en lenguaje natural para humanos y agentes de IA. Descubra cómo utiliza Schema.org, RSS, MCP y datos del sitio."
+metaDescription: "NLWeb ofrece a los sitios web puntos finales en lenguaje natural para humanos y agentes de IA. Descubra cómo utiliza Schema.org, RSS, MCP y datos del sitio."
 summary: "Una introducción práctica a los puntos finales de sitios web de NLWeb, por qué son importantes para los sitios web legibles por agentes y cómo preparar contenido y datos."
 keywords:
   - Puntos finales del sitio web NLWeb
@@ -13,7 +14,7 @@ keywords:
   - API web en lenguaje natural
   - NL Web MCP
 ---
-# Puntos finales del sitio web NLWeb
+# Puntos finales del sitio web NLWeb: interfaces legibles
 
 NLWeb es un proyecto de Microsoft de código abierto para agregar interfaces de lenguaje natural a sitios web. Es importante para los sitios listos para agentes porque convierte los datos existentes del sitio, como Schema.org y RSS, en puntos finales que pueden servir a humanos y agentes de IA. Es un puente práctico entre el contenido, la búsqueda y las herramientas de estilo MCP.
 

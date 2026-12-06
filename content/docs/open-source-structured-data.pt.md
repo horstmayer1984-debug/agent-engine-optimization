@@ -2,6 +2,7 @@
 title: "Ferramentas Schema.org e JSON-LD para AEO: Comparativo"
 metaTitle: "Ferramentas Schema.org e JSON-LD para Agentes IA"
 description: "Comparativo de ferramentas para estruturação de Schema.org e JSON-LD: schemaorg, schema-dts, extruct e jsonld.js."
+metaDescription: "Comparativo de ferramentas para estruturação de Schema.org e JSON-LD: schemaorg, schema-dts, extruct e jsonld.js."
 summary: "Guia de dados estruturados para AEO: tipagem rigorosa, auditorias de extração e entidades essenciais."
 keywords:
   - "Schema.org"

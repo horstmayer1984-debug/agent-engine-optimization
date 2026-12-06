@@ -1,10 +1,11 @@
 ---
-title: "Preparando-se para a era da IA ​​do agente: um roteiro."
-metaTitle: "Preparando-se para a era do agente AI: roteiro AEO."
+title: "Preparar a era da IA agêntica: um roteiro de 2026 para empresas e profissionais"
+metaTitle: "Roteiro para a era da IA agêntica"
 date: 2026-03-22
 weight: 42
 category: "Guide"
 description: "Prepare-se para a era da agência com atualizações práticas sobre habilidades, modelos de negócios, governança, fluxos de trabalho e preparação."
+metaDescription: "Prepare-se para a era da agência com atualizações práticas sobre habilidades, modelos de negócios, governança, fluxos de trabalho e preparação."
 summary: "A era dos agentes exige uma mudança da execução de tarefas para a orquestração de agentes. Este roteiro abrange as competências, transições de modelos de negócios e mudanças operacionais necessárias nos próximos 12 meses."
 keywords:
   - "preparando-se para o agente AI"

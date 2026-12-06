@@ -1,10 +1,11 @@
 ---
-title: "Otimização de custos e escalabilidade sustentável para agentes."
-metaTitle: "Guia de otimização de custos do agente AI."
+title: "Otimização de custos e escalabilidade sustentável para agentes"
+metaTitle: "Guia de otimização de custos do agente AI"
 date: 2026-04-12
 weight: 87
 category: "Guide"
 description: "Reduza os custos do agente de IA com roteamento de modelos, limites de ferramentas, armazenamento em cache, observabilidade e orçamentos claros."
+metaDescription: "Reduza os custos do agente de IA com roteamento de modelos, limites de ferramentas, armazenamento em cache, observabilidade e orçamentos claros."
 summary: "Os sistemas de agentes ficam caros rapidamente sem controles de custos. O armazenamento em cache, o roteamento de modelos, o gerenciamento de cotas e o faturamento por agente transformam o tráfego experimental de agentes em receita sustentável."
 keywords:
   - "otimização de custos do agente"

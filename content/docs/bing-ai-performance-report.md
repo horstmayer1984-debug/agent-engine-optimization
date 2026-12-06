@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 111
 category: "Guide"
 description: "Bing Webmaster Tools AI Performance shows AI citations, grounding queries, and cited pages. Learn how to use it for GEO and AEO."
+metaDescription: "Bing Webmaster Tools AI Performance shows AI citations, grounding queries, and cited pages. Learn how to use it for GEO and AEO."
 summary: "A practical guide to Bing AI Performance in Webmaster Tools, including AI citations, grounding queries, cited pages, freshness, and content actions."
 keywords:
   - Bing AI Performance

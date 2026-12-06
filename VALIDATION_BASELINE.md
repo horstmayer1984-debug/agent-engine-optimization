@@ -1,5 +1,10 @@
 # Validation Baseline
 
+Current check on 2026-12-06, after the review fixes: content baseline
+4455 occurrences / 2008 groups (tables, heading spacing, duplicate weights, and
+broken link spacing remain). SEO/AEO baseline is empty: 0 findings. Hugo
+Extended 0.147.0 builds with no warnings in this environment.
+
 This document records the validation baseline for the Phase 1 content and
 SEO/AEO repairs, the WP6 Open Graph unification, the WP7 hreflang and
 internationalization repair, the before/after numbers, and the debt that

@@ -1,5 +1,5 @@
 ---
-title: "Rastreadores de IA y robots.txt: qué permitir, bloquear."
+title: "Rastreadores de IA y robots.txt: qué permitir, bloquear"
 metaTitle: "Rastreadores de IA y robots.txt: qué permitir y bloquear"
 date: 2026-05-17
 weight: 129
@@ -14,7 +14,7 @@ keywords:
   - Rastreador de búsqueda ChatGPT
   - robots txt robots de IA
 ---
-# Rastreadores de IA y robots.txt: qué permitir, bloquear y monitorear
+# Rastreadores de IA y robots.txt: qué permitir, bloquear
 
 `robots.txt` sigue siendo importante en la era de la IA porque es el primer lugar donde muchos rastreadores automatizados buscan reglas de permiso. Si desea que el contenido sea reconocible en ChatGPT Search, OpenAI dice que se debe permitir que `OAI-SearchBot` rastree el sitio. Si desea restringir el acceso, `robots.txt` puede expresar esa elección, pero no puede resolver los problemas de atribución, pago o calidad del contenido por sí solo.
 

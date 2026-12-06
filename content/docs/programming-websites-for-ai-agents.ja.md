@@ -5,6 +5,7 @@ date: 2026-04-12
 weight: 60
 category: "Architecture"
 description: "llms.txt、OpenAPI 仕様、MCP エンドポイント、セマンティック HTML、およびエージェント カードを使用して、エージェント用の Web サイトを準備します。サンドボックス機能が含まれます。"
+metaDescription: "llms.txt、OpenAPI 仕様、MCP エンドポイント、セマンティック HTML、およびエージェント カードを使用して、エージェント用の Web サイトを準備します。サンドボックス機能が含まれます。"
 summary: "Web サイトは、検出用の llms.txt、エージェント向けの説明を含む OpenAPI 仕様、動的ツール アクセス用の MCP サーバー、抽出用のセマンティック HTML、A2A コラボレーション用のエージェント カードを追加することでエージェント対応になります。"
 keywords:
   - "AI エージェント向けの Web サイト プログラミング。"

@@ -1,10 +1,11 @@
 ---
-title: "Citações do modo de pensamento ChatGPT – Quais equipes de SEO."
-metaTitle: "Namoro no modo de pensamento ChatGPT e AEO."
+title: "Citações do modo de pensamento ChatGPT – Quais equipes de SEO"
+metaTitle: "Namoro no modo de pensamento ChatGPT e AEO"
 date: 2026-07-02
 weight: 195
 category: "Analysis"
 description: "O modo de pensamento ChatGPT pode citar fontes diferentes dos modos mais leves. Descubra como as equipes de SEO e AEO devem testar."
+metaDescription: "O modo de pensamento ChatGPT pode citar fontes diferentes dos modos mais leves. Descubra como as equipes de SEO e AEO devem testar."
 summary: "Um guia prático para testes de citações no modo de raciocínio, com base na análise de julho de 2026 da sobreposição de fontes do ChatGPT e do comportamento de citações."
 keywords:
   - "Citações do modo de pensamento ChatGPT"
@@ -13,7 +14,7 @@ keywords:
   - "Teste de visibilidade de IA"
   - "Citações AEO"
 ---
-# Citações do modo de pensamento ChatGPT
+# Citações do modo de pensamento ChatGPT – Quais equipes de SEO
 
 O modo de pensamento ChatGPT pode se comportar como uma superfície de descoberta diferente dos modos de resposta mais leves. Um resumo do Search Engine Land de julho de 2026 da análise de Semrush e Kevin Indig encontrou baixa sobreposição de fontes entre respostas de raciocínio mínimo e alto. As equipes de SEO e AEO devem testar a visibilidade do modo de raciocínio separadamente.
 

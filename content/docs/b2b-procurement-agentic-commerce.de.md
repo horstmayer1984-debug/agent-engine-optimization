@@ -1,9 +1,11 @@
 ---
-title: "B2B-Beschaffungsagenten: Der nächste Trend im Handel."
+title: "B2B-Beschaffungsagenten: Der nächste Trend im Handel"
+metaTitle: "B2B-Beschaffungsagenten: Der nächste Trend im Handel"
 date: 2026-05-25
 weight: 158
 category: "Industry"
 description: "Entdecken Sie, wie und wie B2B-Beschaffungsagenten Beschaffung, Lieferantenauswahl, Genehmigungen, Zahlungen und Compliance verändern."
+metaDescription: "Entdecken Sie, wie und wie B2B-Beschaffungsagenten Beschaffung, Lieferantenauswahl, Genehmigungen, Zahlungen und Compliance verändern."
 summary: "Ein Leitfaden für B2B-Beschaffungsagenten im Agentenhandel, der Kataloge, Genehmigungen, Lieferantenrichtlinien, AP2, UCP, Ausgabenkontrollen, Compliance und AEO-Vorbereitung abdeckt."
 keywords:
   - "B2B-Beschaffungsagenten"
@@ -12,7 +14,7 @@ keywords:
   - "Selbstständigkeit"
   - "AEO-Lieferant"
 ---
-#B2B-Beschaffungsagenten: Der nächste Trend im Agentenhandel
+# B2B-Beschaffungsagenten: Der nächste Trend im Handel
 
 Die B2B-Beschaffung ist eine der stärksten ersten Optionen für den Agentenhandel, da die Einkaufsregeln bereits eindeutig sind: genehmigte Lieferanten, Angebote, Kataloge, Verträge, Lieferzeiten und Compliance-Anforderungen. Agenten können die manuelle Arbeit reduzieren, aber Anbieter müssen strukturierte Produkt-, Richtlinien-, Preis-, Autorisierungs- und Compliance-Daten offenlegen.
 
@@ -57,7 +59,7 @@ Beschaffungsagenten benötigen möglicherweise mehrere Standards:
 - A2A zur Koordination von Einkäufern, Lieferanten und Genehmigungsbehörden.
 - Karten- oder Wallet-Netzwerkkontrollen für delegierte Ausgaben
 
-Die Seite [Agent Trading Protocol Interoperability](/de/docs/agentic-commerce-protocol-interoperability/) bildet diese Teile ab.
+Die Seite [Agentic Commerce Protocol Interoperability](/de/docs/agentic-commerce-protocol-interoperability/) bildet diese Teile ab.
 
 ## Welche Anbieter veröffentlichen müssen
 

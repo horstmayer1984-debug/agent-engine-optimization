@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 161
 category: "Guide"
 description: "使用这份 AEO SEO 检查清单，全面提升可抓取性、AI 引用、结构化内容、内链、代理可读性以及执行层就绪度。"
+metaDescription: "使用这份 AEO SEO 检查清单，全面提升可抓取性、AI 引用、结构化内容、内链、代理可读性以及执行层就绪度。"
 summary: "一份实用的 25 项 AEO SEO 检查清单，帮助团队将 SEO 可见性转化为 AI 搜索与代理就绪度提升。"
 keywords:
   - AEO SEO 检查清单

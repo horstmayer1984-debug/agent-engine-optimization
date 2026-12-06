@@ -1,9 +1,11 @@
 ---
-title: "Modo IA de Google en Search Console: lo que pueden medir."
+title: "Modo IA de Google en Search Console: lo que pueden medir"
+metaTitle: "Modo IA de Google en Search Console: lo que pueden medir"
 date: 2026-12-03
 weight: 129
 category: "Guide"
 description: "Descubre cómo aparecen Google AI Mode y AI Overviews en Search Console tras las actualizaciones de diciembre de 2026: clics, CTR, grupos de consultas, cuota de impresiones y propiedades de plataforma."
+metaDescription: "Descubre cómo aparecen Google AI Mode y AI Overviews en Search Console tras las actualizaciones de diciembre de 2026: clics, CTR, grupos de consultas, cuota"
 summary: "Guía actualizada de informes en Search Console para Google AI Mode y AI Overviews: clics, CTR, grupos de consultas con cuota de impresiones en 5 tramos, propiedades de plataforma y grupos de propiedades."
 keywords:
   - Consola de búsqueda en modo IA de Google
@@ -12,7 +14,7 @@ keywords:
   - Medición de búsqueda por IA
   - Métricas AEO
 ---
-# Modo IA de Google en Search Console: lo que pueden medir los equipos de SEO
+# Modo IA de Google en Search Console: lo que pueden medir
 
 Search Console ya no limita la visibilidad en búsqueda generativa con IA a promedios web sin separar. A comienzos de 2026 (cuando esta guía se publicó por primera vez en mayo de 2026), los enlaces de funciones de IA como AI Overviews y AI Mode aparecían únicamente dentro del informe general de Rendimiento en el tipo de búsqueda Web, sin informes dedicados de clics ni de grupos de consultas. Tras las actualizaciones de 2026 en Search Console —especialmente la [ampliación del 1 de diciembre de 2026 sobre Search Generative AI y grupos de propiedades](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)— los propietarios de sitios ya pueden consultar informes específicos de rendimiento de IA generativa con clics y CTR medio junto a las impresiones, además de grupos de consultas y cuota de impresiones en Search Console Insights a medida que se despliegan.
 

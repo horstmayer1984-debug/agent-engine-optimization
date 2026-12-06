@@ -13,9 +13,14 @@ date: 2026-11-25
 lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 
 当 AI 系统在生成的答案中引用你的内容时，那是读取层在工作。很有用，但它是被动的。
+
+![阅读层与执行层对比：引用，以及智能体完成的动作](/images/diagrams/read-vs-execution.svg)
 
 当 AI 智能体使用你的 API 检查实时库存、将其与用户的预算约束进行匹配并完成购买时——那就是执行层。主动、交易型，且在基础设施要求上与以往截然不同。
 

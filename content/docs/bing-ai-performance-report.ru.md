@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 226
 category: "Guide"
 description: "Отчёт AI Performance в Bing Webmaster Tools показывает цитирования в ИИ, grounding-запросы и цитируемые страницы. Узнайте, как применять его в GEO и AEO."
+metaDescription: "Отчёт AI Performance в Bing Webmaster Tools показывает цитирования в ИИ, grounding-запросы и цитируемые страницы. Узнайте, как применять его в GEO и AEO."
 summary: "Практическое руководство по Bing AI Performance в Webmaster Tools: цитирования ИИ, grounding-запросы, цитируемые страницы, свежесть контента и доработки."
 keywords:
   - Bing AI Performance

@@ -1,18 +1,20 @@
 ---
-title: "Pila de agentes circulares: lo que significa para AEO."
+title: "Circle Agent Stack: qué significa para la AEO"
+metaTitle: "Circle Agent Stack y AEO"
 date: 2026-05-17
 weight: 108
 category: "Analysis"
 description: "Circle Agent Stack ofrece a los agentes de IA billeteras, pagos x402, herramientas CLI y mercados. Conozca qué cambia para los AEO y el comercio de agentes."
+metaDescription: "Circle Agent Stack ofrece a los agentes de IA billeteras, pagos x402, herramientas CLI y mercados. Conozca qué cambia para los AEO y el comercio de agentes."
 summary: "Un análisis práctico de Circle Agent Stack, Agent Wallets, Circle CLI, Agent Marketplace, Nanopaids, x402 y las implicaciones de AEO para el comercio de agentes."
 keywords:
-  - Pila de agentes circulares
+  - Circle Agent Stack
   - Carteras de agentes
   - Círculo CLI
   - nanopagos x402
   - pagos de agentes AEO
 ---
-# Pila de agentes circulares: lo que significa para AEO
+# Circle Agent Stack: qué significa para la AEO
 
 Circle Agent Stack es importante para AEO porque convierte los pagos de agentes de un concepto futuro a una pila de desarrolladores concreta: carteras de agentes, herramientas de pago de línea de comandos, servicios compatibles con x402 y nanopagos de USDC por menos de un centavo. Para los propietarios de sitios web, la pregunta práctica ya no es sólo "¿Puede un agente leer esta página?" También es "¿Puede un agente pagar este servicio de forma segura?"
 

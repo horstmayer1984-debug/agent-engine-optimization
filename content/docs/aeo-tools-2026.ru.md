@@ -5,6 +5,7 @@ date: 2026-12-05
 weight: 266
 category: "Guide"
 description: "Какие инструменты реально работают для Agent Engine Optimization (AEO), что подтверждено данными и как выстроить рабочий процесс для Hugo на GitHub Pages (декабрь 2026)."
+metaDescription: "Какие инструменты реально работают для Agent Engine Optimization (AEO), что подтверждено данными и как выстроить рабочий процесс для Hugo на GitHub Pages"
 summary: "Какие инструменты реально работают для Agent Engine Optimization (AEO), что подтверждено данными и как выстроить рабочий процесс для Hugo на GitHub Pages (декабрь 2026)."
 keywords:
   - "инструменты AEO 2026"

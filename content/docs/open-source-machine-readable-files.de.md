@@ -2,6 +2,7 @@
 title: "Die besten Open-Source-Tools für llms.txt im Vergleich"
 metaTitle: "Beste Open Source llms.txt Tools im Ranking (2026)"
 description: "Kuriertes Ranking der besten Open-Source-Tools zur Erstellung, Prüfung und Erfassung von llms.txt. Bewertet nach AEO-Nutzen, Aktivität und Sternen."
+metaDescription: "Kuriertes Ranking der besten Open-Source-Tools zur Erstellung, Prüfung und Erfassung von llms.txt. Bewertet nach AEO-Nutzen, Aktivität und Sternen."
 summary: "Vergleich der besten Open-Source-Tools für llms.txt: claude-seo, OpenGSO, offizielle Spezifikation, Plugins für VitePress/Starlight und llms-txt-hub."
 keywords:
   - "llms.txt"

@@ -1,5 +1,6 @@
 ---
 title: "AEO for Hotels: Making Rooms Bookable by AI Assistants"
+metaTitle: "AEO for Hotels: Making Rooms Bookable by AI Assistants"
 date: 2026-04-14
 weight: 101
 category: "Industry"

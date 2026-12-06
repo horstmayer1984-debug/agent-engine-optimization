@@ -1,9 +1,11 @@
 ---
 title: "面向智能体就绪网站的 Agent Cards 与 A2A 协议"
+metaTitle: "面向智能体就绪网站的 Agent Cards 与 A2A 协议"
 date: 2026-04-12
 weight: 63
 category: "Architecture"
 description: "Agent Cards 和 A2A 如何帮助自主智能体安全地发现能力、协同工作并与智能体就绪网站交互。"
+metaDescription: "Agent Cards 和 A2A 如何帮助自主智能体安全地发现能力、协同工作并与智能体就绪网站交互。"
 summary: "Agent Cards 告诉其他智能体您的网站能做什么，A2A 协议实现智能体之间的直接任务交换。两者结合使您的网站在多智能体工作流中变得可发现且可协作。"
 keywords:
   - agent card json

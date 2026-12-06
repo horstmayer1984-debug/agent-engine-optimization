@@ -1,9 +1,11 @@
 ---
-title: "OWASP Agentic AI Top 10 y seguridad AEO."
+title: "OWASP Agentic AI Top 10 y seguridad AEO"
+metaTitle: "OWASP Agentic AI Top 10 y seguridad AEO"
 date: 2026-05-17
 weight: 117
 category: "Guide"
 description: "OWASP Agentic AI Top 10 explica los riesgos de los agentes autónomos. Descubra cómo los equipos AEO deben manejar la agencia, las herramientas, la memoria."
+metaDescription: "OWASP Agentic AI Top 10 explica los riesgos de los agentes autónomos. Descubra cómo los equipos AEO deben manejar la agencia, las herramientas, la memoria."
 summary: "Una guía práctica de seguridad AEO basada en OWASP Top 10 para Aplicaciones Agentic, con controles para herramientas, memoria, identidad, permisos y monitoreo."
 keywords:
   - Top 10 de IA agente de OWASP

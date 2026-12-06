@@ -1,10 +1,11 @@
 ---
-title: "Evidências de disputas comerciais entre agentes: pistas."
-metaTitle: "Provas de agentes de disputas comerciais."
+title: "Evidências de disputas comerciais entre agentes: pistas"
+metaTitle: "Provas de agentes de disputas comerciais"
 date: 2026-05-25
 weight: 157
 category: "Analysis"
 description: "Descubra por que o comércio de agentes precisa de melhores testes de disputa, como o AP2 e o Verifiable Intent criam trilhas de auditoria e o que devem registrar."
+metaDescription: "Descubra por que o comércio de agentes precisa de melhores testes de disputa, como o AP2 e o Verifiable Intent criam trilhas de auditoria e o que devem"
 summary: "Um guia para contestar evidências no comércio de agentes, abrangendo trilhas de auditoria, intenções verificáveis, mandatos, estornos, registros de comerciantes e controle de usuários."
 keywords:
   - "evidência de agente de disputa comercial"
@@ -13,7 +14,7 @@ keywords:
   - "Disputa de intenção verificável"
   - "prova de pagamento do agente"
 ---
-# Evidência de disputas comerciais entre agentes
+# Evidências de disputas comerciais entre agentes: pistas
 
 A evidência de disputa entre o agente e o comerciante é o registro que demonstra o que o usuário autorizou, o que o agente solicitou, o que o comerciante devolveu, qual pagamento foi aprovado e o que foi cumprido. À medida que os agentes ganham autoridade de compra, os comerciantes e provedores de pagamento precisam de trilhas de auditoria que expliquem as transações sem depender de suposições.
 

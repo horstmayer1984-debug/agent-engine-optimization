@@ -1,9 +1,11 @@
 ---
-title: "Plano de controle universal: governança para a camada de execução."
+title: "Plano de controle universal: governança para a camada de execução"
+metaTitle: "Plano de controle universal: governança para a camada de execução"
 date: 2026-03-22
 weight: 24
 category: "Architecture"
 description: "A camada de execução torna-se perigosa sem governança. Como construir um plano de controle que separe a leitura da execução, aplique políticas e controle."
+metaDescription: "A camada de execução torna-se perigosa sem governança. Como construir um plano de controle que separe a leitura da execução, aplique políticas e controle."
 summary: "Uma vez que os sistemas autônomos interagem com os serviços internos, um site se torna um sistema de fronteiras. O Plano de Controle Universal governa o que pode ser inspecionado, o que pode ser executado e sob que autoridade."
 keywords:
   - "arquitetura de plano de controle universal"

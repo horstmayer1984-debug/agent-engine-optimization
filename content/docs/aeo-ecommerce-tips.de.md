@@ -1,10 +1,12 @@
 ---
-title: "12 praktische AEO-Tipps für Haupteinkaufsstraßen."
+title: "12 praktische AEO-Tipps für E-Commerce-Shops im Jahr 2026"
+metaTitle: "12 AEO-Tipps für E-Commerce-Shops"
 date: 2026-03-22
 weight: 31
 category: "Guide"
 description: "Zwölf praktische AEO-Tipps für E-Commerce-Shops. Von atomaren Datenstrukturen und Response-First-Formatierung bis hin zu spezifischen KPIs."
-summary: "Zwölf praktische Tipps, die E-Commerce-Shops dabei helfen, in KI-Antworten zitiert zu werden und sich auf freiberufliche Einkäufer vorzubereiten. Jeder Tipp ist sofort umsetzbar."
+metaDescription: "Zwölf praktische AEO-Tipps für E-Commerce-Shops. Von atomaren Datenstrukturen und Response-First-Formatierung bis hin zu spezifischen KPIs."
+summary: "Zwölf praktische Tipps, die E-Commerce-Shops dabei helfen, in KI-Antworten zitiert zu werden und sich auf autonome Einkaufsagenten vorzubereiten. Jeder Tipp ist sofort umsetzbar."
 keywords:
   - "AEO-E-Commerce-Tipps"
   - "Tipps zur Antwort-Engine-Optimierung"

@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 132
 category: "Analysis"
 description: "Fireblocks запустила Agentic Payments Suite для платежей агентов на базе стейблкоинов. Узнайте, как это сочетается с x402, MPP, кошельками, управлением и AEO."
+metaDescription: "Fireblocks запустила Agentic Payments Suite для платежей агентов на базе стейблкоинов. Узнайте, как это сочетается с x402, MPP, кошельками, управлением и AEO."
 summary: "Анализ Fireblocks Agentic Payments Suite, участия в x402 Foundation, агентных кошельков, управления платежами и последствий для агентной коммерции."
 keywords:
   - Fireblocks Agentic Payments Suite
