@@ -1,10 +1,11 @@
 ---
-title: "AWS MCP Server GA: O que está mudando na infraestrutura de nuvem."
-metaTitle: "Servidor AWS MCP GA: Guia de infraestrutura AEO."
+title: "AWS MCP Server GA: O que está mudando na infraestrutura de nuvem"
+metaTitle: "Servidor AWS MCP GA: Guia de infraestrutura AEO"
 date: 2026-05-12
 weight: 119
 category: "Architecture"
 description: "O AWS MCP Server GA fornece aos agentes de criptografia de IA acesso controlado à AWS por meio de MCP, firewalls IAM e métricas do CloudWatch."
+metaDescription: "O AWS MCP Server GA fornece aos agentes de criptografia de IA acesso controlado à AWS por meio de MCP, firewalls IAM e métricas do CloudWatch."
 summary: "Uma análise prática de AEO da disponibilidade geral do servidor AWS MCP e suas mudanças para execução segura de agentes na AWS."
 keywords:
   - "Servidor AWS MCP"
@@ -13,7 +14,7 @@ keywords:
   - "Agentes de codificação AWS AI"
   - "Kit de ferramentas do agente para AWS"
 ---
-# AWS MCP Server GA: O que está mudando na infraestrutura de nuvem legível pelo agente
+# AWS MCP Server GA: O que está mudando na infraestrutura de nuvem
 
 A AWS disponibilizou o servidor AWS MCP em 6 de maio de 2026. O lançamento é importante para o Agent Engine Optimization porque transforma o AWS Access em uma camada de execução gerenciada e auditável para agentes de codificação de IA, em vez de um monte de integrações únicas. As equipes podem expor os recursos da AWS por meio do MCP, mantendo as proteções do IAM, a visibilidade do CloudWatch e a auditabilidade do CloudTrail.
 

@@ -1,9 +1,11 @@
 ---
 title: "2026 年 B2B SaaS 的 Agent Engine Optimization 用例"
+metaTitle: "2026 年 B2B SaaS 的 Agent Engine Optimization 用例"
 date: 2026-03-19
 weight: 21
 category: "Guide"
 description: "B2B SaaS 企业如何从 AEO 中获益：AI 代理自主调研供应商、对比功能、核验合规性并发起演示预约。"
+metaDescription: "B2B SaaS 企业如何从 AEO 中获益：AI 代理自主调研供应商、对比功能、核验合规性并发起演示预约。"
 summary: "B2B SaaS 是 AEO 与长销售周期交汇的领域。在人类介入对话之前，AI 代理如今就已经完成供应商调研、功能对比、合规检查和演示预约。"
 keywords:
   - B2B SaaS AEO

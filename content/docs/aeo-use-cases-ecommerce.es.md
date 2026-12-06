@@ -1,5 +1,6 @@
 ---
-title: "Casos de uso de optimización de Agent Engine para comercio."
+title: "Casos de uso de optimización de Agent Engine para comercio"
+metaTitle: "Casos de uso de optimización de Agent Engine para comercio"
 date: 2026-03-19
 weight: 20
 category: "Guide"

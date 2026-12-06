@@ -1,9 +1,11 @@
 ---
 title: "ChatGPT 产品推荐 SEO 检查清单"
+metaTitle: "ChatGPT 产品推荐 SEO 检查清单"
 date: 2026-05-17
 weight: 227
 category: "Guide"
 description: "ChatGPT 可以在搜索中展示产品推荐。了解电商团队如何准备产品数据、抓取配置、Schema 和 Feed。"
+metaDescription: "ChatGPT 可以在搜索中展示产品推荐。了解电商团队如何准备产品数据、抓取配置、Schema 和 Feed。"
 summary: "ChatGPT 产品推荐实用检查清单，涵盖 OAI-SearchBot、产品元数据、结构化数据、评价、Feed 及 AEO 就绪度。"
 keywords:
   - ChatGPT 产品推荐

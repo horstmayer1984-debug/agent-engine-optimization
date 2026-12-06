@@ -1,9 +1,11 @@
 ---
-title: "MCP vs API: como construir sistemas que tornem agentes de IA."
+title: "MCP vs API: como construir sistemas que tornem agentes de IA"
+metaTitle: "MCP vs API: como construir sistemas que tornem agentes de IA"
 date: 2026-04-12
 weight: 61
 category: "Architecture"
 description: "Compare MCPs e APIs para agentes de IA, incluindo descoberta de ferramentas, contexto estruturado, autenticação e fluxos de trabalho."
+metaDescription: "Compare MCPs e APIs para agentes de IA, incluindo descoberta de ferramentas, contexto estruturado, autenticação e fluxos de trabalho."
 summary: "APIs requerem uma integração codificada. O MCP permite que os agentes descubram e chamem suas ferramentas de forma dinâmica. Este guia explica a diferença, quando cada uma se aplica e como adicionar o MCP às APIs existentes."
 keywords:
   - "MCP versus API"

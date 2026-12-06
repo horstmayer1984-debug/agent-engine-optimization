@@ -1,10 +1,11 @@
 ---
-title: "Optimierung von B2B-SaaS-Plattformen für die Entdeckung."
-metaTitle: "B2B SaaS AEO für die Erkennung von KI-Agenten."
+title: "Optimierung von B2B-SaaS-Plattformen für die Entdeckung"
+metaTitle: "B2B SaaS AEO für die Erkennung von KI-Agenten"
 date: 2026-03-22
 weight: 22
 category: "Industry"
 description: "Wie B2B-SaaS-Unternehmen Preise, Funktionen, Erfüllungsdaten und Buchungsabläufe strukturieren können, damit KI-Agenten sie auswerten können."
+metaDescription: "Wie B2B-SaaS-Unternehmen Preise, Funktionen, Erfüllungsdaten und Buchungsabläufe strukturieren können, damit KI-Agenten sie auswerten können."
 summary: "KI-Agenten werden die Software bewerten, bevor Menschen eine Demo sehen. SaaS-Unternehmen, die strukturierte Funktionsdaten, transparente Preise und maschinenzugängliche Buchungsabläufe bereitstellen, kommen in die engere Wahl."
 keywords:
   - "B2B SaaS AEO"
@@ -14,7 +15,7 @@ keywords:
   - "SaaS-Agent-Erkennung"
   - "Feature-Matrix-Optimierung"
 ---
-# Optimierung von B2B-SaaS-Plattformen für die Entdeckung und Auswahl von KI-Agenten
+# Optimierung von B2B-SaaS-Plattformen für die Entdeckung
 
 Der Kauf von Software ist langsam. Ein menschlicher Gutachter liest Marketingseiten, schaut sich Demovideos an, lädt Vergleichs-PDFs herunter, nimmt an Verkaufsgesprächen teil und verhandelt Preise. Dieser Prozess dauert Wochen, manchmal Monate.
 

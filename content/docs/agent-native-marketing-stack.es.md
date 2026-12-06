@@ -1,6 +1,6 @@
 ---
-title: "Creación de plataformas de marketing nativas para agentes."
-metaTitle: "Pila de marketing nativo de agentes para agentes y búsqueda."
+title: "Creación de plataformas de marketing nativas para agentes"
+metaTitle: "Pila de marketing nativo de agentes para agentes y búsqueda"
 date: 2026-03-22
 weight: 43
 category: "Architecture"

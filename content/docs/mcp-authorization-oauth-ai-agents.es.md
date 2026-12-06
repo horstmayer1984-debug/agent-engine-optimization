@@ -1,10 +1,11 @@
 ---
-title: "Autorización MCP: OAuth para agentes de IA."
-metaTitle: "Autorización de MCP para agentes de IA: Guía de OAuth."
+title: "Autorización MCP: OAuth para agentes de IA"
+metaTitle: "Autorización de MCP para agentes de IA: Guía de OAuth"
 date: 2026-05-17
 weight: 114
 category: "Architecture"
 description: "La autorización MCP define cómo los agentes de IA acceden a herramientas restringidas a través de HTTP. Aprenda OAuth, metadatos de recursos protegidos."
+metaDescription: "La autorización MCP define cómo los agentes de IA acceden a herramientas restringidas a través de HTTP. Aprenda OAuth, metadatos de recursos protegidos."
 summary: "Una guía práctica para la autorización de MCP para agentes de IA, que cubre flujos de OAuth, metadatos de recursos protegidos, registro de clientes, alcances y preparación de OAO."
 keywords:
   - Autorización MCP

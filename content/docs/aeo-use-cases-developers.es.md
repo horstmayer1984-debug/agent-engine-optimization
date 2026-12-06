@@ -1,6 +1,6 @@
 ---
-title: "Casos de uso de optimización de Agent Engine."
-metaTitle: "Casos de uso de AEO para desarrolladores y flujos de trabajo."
+title: "Casos de uso de Agent Engine Optimization para desarrolladores y automatización de código en 2026"
+metaTitle: "Casos de uso de AEO para desarrolladores"
 date: 2026-03-19
 weight: 24
 category: "Guide"

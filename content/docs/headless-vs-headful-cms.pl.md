@@ -1,9 +1,11 @@
 ---
 title: "Headless vs Headful CMS: Znaczenie, SEO i opcje hybrydowe"
+metaTitle: "Headless vs Headful CMS: Znaczenie, SEO i opcje hybrydowe"
 date: 2026-05-23
 weight: 145
 category: "Guide"
 description: "Zrozum architekturę headless vs headful CMS, jak każda z nich wpływa na SEO i optymalizację AI oraz kiedy hybrydowy model CMS jest lepszym wyborem."
+metaDescription: "Zrozum architekturę headless vs headful CMS, jak każda z nich wpływa na SEO i optymalizację AI oraz kiedy hybrydowy model CMS jest lepszym wyborem."
 summary: "Praktyczne wyjaśnienie modeli headless, headful i hybrydowych CMS dla SEO, zespołów treściowych, programistów i systemów publikacji gotowych na AI."
 keywords:
   - headless vs headful CMS

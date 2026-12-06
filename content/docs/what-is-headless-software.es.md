@@ -1,10 +1,11 @@
 ---
-title: "¿Qué es el software sin cabeza? Significado, ejemplos."
-metaTitle: "¿Qué es el software sin cabeza? Significado y ejemplos."
+title: "¿Qué es el software sin cabeza? Significado, ejemplos"
+metaTitle: "¿Qué es el software sin cabeza? Significado y ejemplos"
 date: 2026-05-13
 weight: 121
 category: "Guide"
 description: "Descubra qué significa el software headless, cómo funciona, dónde se utiliza y cuándo la arquitectura headless ayuda a los sitios web, las tiendas."
+metaDescription: "Descubra qué significa el software headless, cómo funciona, dónde se utiliza y cuándo la arquitectura headless ayuda a los sitios web, las tiendas."
 summary: "Una guía en inglés sencillo sobre software sin cabeza, que cubre CMS sin cabeza, comercio, automatización del navegador, componentes de interfaz de usuario, plataformas empresariales, riesgos de SEO y arquitectura lista para agentes."
 keywords:
   - ¿Qué es el software sin cabeza?
@@ -14,7 +15,7 @@ keywords:
   - comercio sin cabeza
   - navegador sin cabeza
 ---
-# ¿Qué es el software sin cabeza?
+# ¿Qué es el software sin cabeza? Significado, ejemplos
 
 El software headless es software cuya capa funcional está separada de una interfaz visual fija. El sistema aún almacena datos, ejecuta lógica, ofrece contenido o ejecuta tareas, pero se controla mediante API, scripts, herramientas de línea de comandos, herramientas MCP u otro software en lugar de una pantalla obligatoria. Esto lo hace útil para sitios web, aplicaciones, automatización, comercio y agentes de inteligencia artificial.
 

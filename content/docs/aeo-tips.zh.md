@@ -1,9 +1,11 @@
 ---
 title: "打造代理就绪网站的 12 个实用 AEO 技巧"
+metaTitle: "打造代理就绪网站的 12 个实用 AEO 技巧"
 date: 2026-05-08
 weight: 116
 category: "Guide"
 description: "运用 12 个实用 AEO 技巧，让 AI 代理更轻松地发现、理解、核验、信任你的网站，并通过清晰的下一步采取行动。"
+metaDescription: "运用 12 个实用 AEO 技巧，让 AI 代理更轻松地发现、理解、核验、信任你的网站，并通过清晰的下一步采取行动。"
 summary: "一份实用的 Agent Engine Optimization 技巧清单，旨在全面提升发现率、提取率、执行力与信任度。"
 keywords:
   - AEO 技巧

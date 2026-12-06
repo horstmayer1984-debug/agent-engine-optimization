@@ -1,5 +1,6 @@
 ---
 title: "Jak x402 zmienia Agent Engine Optimization w 2026 roku"
+metaTitle: "Jak x402 zmienia Agent Engine Optimization w 2026 roku"
 date: 2026-04-12
 lastmod: 2026-11-28
 weight: 70

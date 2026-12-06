@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 194
 category: "Architecture"
 description: "Google ADK 2.0 强调面向可靠智能体的确定性工作流。了解这对 AEO、执行路径和审批的意义。"
+metaDescription: "Google ADK 2.0 强调面向可靠智能体的确定性工作流。了解这对 AEO、执行路径和审批的意义。"
 summary: "关于 Google ADK 2.0、确定性工作流、基于图的编排、人在回路控制以及可靠智能体操作的 AEO 指南。"
 keywords:
   - Google ADK 2.0
@@ -14,7 +15,7 @@ keywords:
   - AEO 执行层
 ---
 
-# Google ADK 2.0 与确定性智能体工作流
+# Google ADK 2.0 与确定性智能体工作流：AEO 启示
 
 Google ADK 2.0 对 AEO 很重要，因为它推动智能体设计走向路径已知、可观测且可恢复的确定性工作流。当智能体从阅读页面转向完成预订、购买、支持请求和业务流程时，这正是网站所需要的。
 

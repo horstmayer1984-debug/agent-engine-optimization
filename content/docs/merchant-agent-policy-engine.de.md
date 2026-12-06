@@ -1,10 +1,11 @@
 ---
-title: "Policy Engines für Handelsvertreter: Regeln für den Verkauf."
-metaTitle: "Richtlinien-Engines für Handelsvertreter: Regeln und Kontrollen."
+title: "Policy Engines für Handelsvertreter: Regeln für den Verkauf"
+metaTitle: "Richtlinien-Engines für Handelsvertreter: Regeln und Kontrollen"
 date: 2026-05-25
 weight: 154
 category: "Guide"
 description: "Erfahren Sie, warum Händler Richtlinien-Engines für KI-Agenten benötigen, welche Regeln definiert werden müssen und wie Agentenrichtlinien eine Verbindung herstellen."
+metaDescription: "Erfahren Sie, warum Händler Richtlinien-Engines für KI-Agenten benötigen, welche Regeln definiert werden müssen und wie Agentenrichtlinien eine Verbindung"
 summary: "Ein praktischer Leitfaden zu Commerce Policy Engines für den Agentenhandel, einschließlich Produktberechtigung, Risikoregeln, Ausgabenlimits, Identität, Compliance und Streitbeilegung."
 keywords:
   - "Handelsvertreter-Richtlinien-Engine"
@@ -13,7 +14,7 @@ keywords:
   - "kommerzielle KI-Politik"
   - "Einkaufspolitik des Agenten"
 ---
-# Richtlinien-Engines für Handelsagenten: Regeln für den Verkauf an KI-Agenten
+# Policy Engines für Handelsvertreter: Regeln für den Verkauf
 
 Eine Richtlinien-Engine für Händleragenten entscheidet, wann ein KI-Agent eine Bestellung entdecken, in den Warenkorb legen, kaufen, zurückgeben oder verwalten kann. Dies ist wichtig, da beim Agentenhandel nichtmenschliche Käufer mit delegierten Befugnissen vertreten sind. Händler brauchen Regeln, bevor das Volumen erreicht ist, und nicht, nachdem Zahlungsstörungen und Streitigkeiten aufgetreten sind.
 

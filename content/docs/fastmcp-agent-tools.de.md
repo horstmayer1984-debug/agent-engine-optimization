@@ -1,10 +1,11 @@
 ---
-title: "FastMCP Agent Tools: Ein praktischer Leitfaden zu APIs."
-metaTitle: "FastMCP Tools – Erstellen Sie agentenbereite APIs mit MCP."
+title: "FastMCP Agent Tools: Ein praktischer Leitfaden zu APIs"
+metaTitle: "FastMCP Tools – Erstellen Sie agentenbereite APIs mit MCP"
 date: 2026-06-28
 weight: 182
 category: "Guide"
 description: "FastMCP unterstützt Entwickler bei der Erstellung von MCP-Servern und -Clients. Finden Sie heraus, was es für AEO, API-Vorbereitung und Werkzeugpläne bedeutet."
+metaDescription: "FastMCP unterstützt Entwickler bei der Erstellung von MCP-Servern und -Clients. Finden Sie heraus, was es für AEO, API-Vorbereitung und Werkzeugpläne"
 summary: "Ein praktischer AEO-Leitfaden für FastMCP, der sich darauf konzentriert, APIs und Geschäftsaktionen in strukturierte Tools umzuwandeln, die Agenten entdecken und verwenden können."
 keywords:
   - "FastMCP-Agent-Tools"
@@ -13,7 +14,7 @@ keywords:
   - "Agentenbereite APIs"
   - "MCP-Tool-Schemata"
 ---
-# FastMCP-Agent-Tools
+# FastMCP Agent Tools: Ein praktischer Leitfaden zu APIs
 
 FastMCP ist für AEO wichtig, da es die Reibung bei der Konvertierung von APIs und Geschäftsabläufen in MCP-Tools verringert. Wenn Agenten strukturierte Tools aufrufen können, anstatt Seiten zu durchsuchen oder Formulare zu erraten, können Websites und Anwendungen zu zuverlässigeren Ausführungszielen werden.
 

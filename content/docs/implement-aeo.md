@@ -15,9 +15,14 @@ keywords:
   - execution layer
   - MCP server
   - structured data for agents
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 
 Agent Engine Optimization is the practical layer of visibility for a web shaped by autonomous systems. Search engine optimization helped pages rank. Generative engine optimization helped pages get cited in synthesized answers. AEO goes one step further. It helps AI agents understand what your site can do, decide whether it is safe and useful, and complete a task without friction.
+
+![Implementation sequence for Agent Engine Optimization across read, execution, trust, and governance](/images/diagrams/aeo-four-layer.svg)
 
 That shift matters because agents do not browse like people. A human tolerates clutter, vague navigation, inconsistent flows. An agent cannot. It needs clear structure, stable endpoints, explicit capabilities, machine readable content, and predictable outcomes. If your site is difficult to parse or hard to act on, you might still get traffic from humans, but you will be invisible in agent driven workflows.
 

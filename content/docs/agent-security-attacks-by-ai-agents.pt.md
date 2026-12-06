@@ -2,6 +2,7 @@
 title: "Ataques por Agentes de IA: Cenário de ameaças e pentest autônomo"
 metaTitle: "Ataques por Agentes de IA: ARTEX e Credential Stuffing"
 description: "Análise do cenário de ameaças: agentes autônomos como ARTEX, alvos de acesso inicial e credential stuffing simulando agentes."
+metaDescription: "Análise do cenário de ameaças: agentes autônomos como ARTEX, alvos de acesso inicial e credential stuffing simulando agentes."
 summary: "Ameaças de agentes ofensivos de IA: alerta do FBI sobre ARTEX, incidente na Comissão Europeia e quebra de sandbox."
 keywords:
   - "ataques de agentes IA"

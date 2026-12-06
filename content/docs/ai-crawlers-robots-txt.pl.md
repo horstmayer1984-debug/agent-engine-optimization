@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 129
 category: "Guide"
 description: "Dowiedz się, jak robots.txt wpływa na crawlery AI, dlaczego OAI-SearchBot ma znaczenie dla ChatGPT Search oraz jak wydawcy mogą wybrać praktyczną politykę indeksowania."
+metaDescription: "Dowiedz się, jak robots.txt wpływa na crawlery AI, dlaczego OAI-SearchBot ma znaczenie dla ChatGPT Search oraz jak wydawcy mogą wybrać praktyczną politykę"
 summary: "Praktyczny przewodnik po crawlerach AI i robots.txt, obejmujący dostęp indeksowania, OAI-SearchBot, widoczność w wyszukiwaniu, kontrole CDN oraz kompromisy wydawców."
 keywords:
   - crawlery AI robots.txt

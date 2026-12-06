@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 160
 category: "Guide"
 description: "Learn what AEO SEO means, how Agent Engine Optimization extends traditional SEO, and which fixes help pages rank, get cited, and become agent-ready."
+metaDescription: "Learn what AEO SEO means, how Agent Engine Optimization extends traditional SEO, and which fixes help pages rank, get cited, and become agent-ready."
 summary: "A practical guide to AEO SEO: the relationship between SEO, AI search, and Agent Engine Optimization for teams seeing new search demand around AEO."
 keywords:
   - AEO SEO

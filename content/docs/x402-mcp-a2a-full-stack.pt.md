@@ -1,10 +1,11 @@
 ---
-title: "x402 + MCP + A2A: A pilha completa de otimização do Agente."
-metaTitle: "x402 + MCP + A2A: Arquitetura AEO full-stack."
+title: "x402 + MCP + A2A: A pilha completa de otimização do Agente"
+metaTitle: "x402 + MCP + A2A: Arquitetura AEO full-stack"
 date: 2026-04-12
 weight: 74
 category: "Framework"
 description: "O x402 completa a pilha AEO adicionando pagamentos a chamadas de ferramentas MCP e colaboração de agentes A2A. A arquitetura de quatro camadas para um agente."
+metaDescription: "O x402 completa a pilha AEO adicionando pagamentos a chamadas de ferramentas MCP e colaboração de agentes A2A. A arquitetura de quatro camadas para um agente."
 summary: "Descoberta usando llms.txt, execução de ferramenta usando MCP, colaboração usando A2A, pagamento usando x402. Juntos, eles formam a pilha AEO completa para interações de agentes totalmente autônomas."
 keywords:
   - "Bateria x402 MCP A2A"

@@ -2,6 +2,7 @@
 title: "提示词注入与被操纵的内容：防御智能体读取层"
 metaTitle: "AEO 中的提示词注入：黑帽 GEO 与工具投毒"
 description: "隐藏文本、间接提示词注入和 MCP 工具投毒如何重定向自主 AI 智能体，以及源代码中绝对不能出现的内容。"
+metaDescription: "隐藏文本、间接提示词注入和 MCP 工具投毒如何重定向自主 AI 智能体，以及源代码中绝对不能出现的内容。"
 summary: "深入探讨提示词注入：Unit 42 关于黑帽 GEO 的发现、1Password 对 MCP 工具投毒的分析、实证研究以及 IBM LLMON。"
 keywords:
   - "提示词注入"

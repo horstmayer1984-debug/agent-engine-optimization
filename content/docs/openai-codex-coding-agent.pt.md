@@ -1,9 +1,11 @@
 ---
-title: "OpenAI Codex e repositórios prontos para agente."
+title: "OpenAI Codex e repositórios prontos para agente"
+metaTitle: "OpenAI Codex e repositórios prontos para agente"
 date: 2026-05-23
 weight: 136
 category: "Guide"
 description: "OpenAI Codex funciona como um agente de codificação em nuvem. Descubra como funciona a estrutura do repositório, documentos, testes e instruções."
+metaDescription: "OpenAI Codex funciona como um agente de codificação em nuvem. Descubra como funciona a estrutura do repositório, documentos, testes e instruções."
 summary: "Um guia prático para preparar repositórios para OpenAI Codex e agentes de codificação semelhantes, com lições para documentação legível pelo agente e SEO na camada de tempo de execução."
 keywords:
   - "Agente de codificação OpenAI Codex"

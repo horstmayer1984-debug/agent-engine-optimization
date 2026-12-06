@@ -16,7 +16,7 @@ keywords:
   - agent identity commerce
 ---
 
-# Agentic Authentication for Commerce
+# Agentic Authentication for Commerce: FIDO, AP2, and Verifiable Intent
 
 Agentic authentication is the trust layer that proves a user authorized an AI agent to act. It matters because commerce moves real money, inventory, loyalty, and liability. AP2, Verifiable Intent, and FIDO's agentic authentication work are converging around one core need: make delegated intent explicit, verifiable, private, and auditable.
 

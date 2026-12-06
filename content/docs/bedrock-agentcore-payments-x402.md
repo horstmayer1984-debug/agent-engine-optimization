@@ -5,6 +5,7 @@ date: 2026-05-12
 weight: 120
 category: "Architecture"
 description: "Amazon Bedrock AgentCore Payments preview adds managed x402 handling, wallet connections, spending limits, and observability for autonomous agent transactions."
+metaDescription: "Amazon Bedrock AgentCore Payments preview adds managed x402 handling, wallet connections, spending limits, and observability for autonomous agent"
 summary: "A practical guide to AgentCore Payments, its x402 role, and the AEO implications for machine-payable services."
 keywords:
   - Amazon Bedrock AgentCore Payments

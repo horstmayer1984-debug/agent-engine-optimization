@@ -1,9 +1,11 @@
 ---
 title: "Visa Trusted Agent Protocol: co oznacza dla handlu AI"
+metaTitle: "Visa Trusted Agent Protocol: co oznacza dla handlu AI"
 date: 2026-05-17
 weight: 257
 category: "Architecture"
 description: "Dowiedz się, czym jest Visa Trusted Agent Protocol, dlaczego tożsamość zaufanego agenta ma znaczenie w handlu AI i co sprzedawcy powinni przygotować wokół niego."
+metaDescription: "Dowiedz się, czym jest Visa Trusted Agent Protocol, dlaczego tożsamość zaufanego agenta ma znaczenie w handlu AI i co sprzedawcy powinni przygotować wokół"
 summary: "Praktyczny przewodnik po Visa Trusted Agent Protocol, obejmujący identyfikację zaufanych agentów, implikacje dla sprzedawców oraz miejsce TAP w handlu agentowym."
 keywords:
   - Visa Trusted Agent Protocol

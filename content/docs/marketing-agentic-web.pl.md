@@ -1,5 +1,6 @@
 ---
 title: "Strategie marketingowe dla Agentic Web"
+metaTitle: "Strategie marketingowe dla Agentic Web"
 date: 2026-03-22
 weight: 244
 category: "Guide"

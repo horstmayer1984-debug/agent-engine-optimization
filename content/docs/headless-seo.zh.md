@@ -1,9 +1,11 @@
 ---
 title: "Headless SEO：如何优化解耦网站"
+metaTitle: "Headless SEO：如何优化解耦网站"
 date: 2026-05-23
 weight: 141
 category: "Guide"
 description: "Headless SEO 解释了如何针对可抓取性、元数据、性能、图片和 AI 搜索优化解耦的 CMS、商业和 Web 应用架构。"
+metaDescription: "Headless SEO 解释了如何针对可抓取性、元数据、性能、图片和 AI 搜索优化解耦的 CMS、商业和 Web 应用架构。"
 summary: "跨越 CMS、商业和 Web 应用的 Headless SEO 实用指南，涵盖渲染选择、可抓取性检查、元数据规则和 AEO 影响。"
 keywords:
   - headless SEO

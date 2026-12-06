@@ -1,10 +1,11 @@
 ---
-title: "Pacote Fireblocks Agentic Payments: o que significa."
-metaTitle: "Pacote Fireblocks Agentic Payments: Guia AEO."
+title: "Fireblocks Agentic Payments Suite: o que significa para o comércio de agentes"
+metaTitle: "Fireblocks Agentic Payments Suite"
 date: 2026-05-23
 weight: 132
 category: "Analysis"
 description: "Fireblocks lançou um pacote de pagamentos de agentes para pagamentos de agentes baseados em stablecoin. Descubra como ele se encaixa em x402, MPP, carteiras e governança."
+metaDescription: "Fireblocks lançou um pacote de pagamentos de agentes para pagamentos de agentes baseados em stablecoin. Descubra como ele se encaixa em x402, MPP, carteiras"
 summary: "Uma análise do Fireblocks Agentic Payments Suite, envolvimento da x402 Foundation, carteiras de agentes, governança de pagamentos e implicações para o comércio de agentes."
 keywords:
   - "Pacote de pagamento para agente Fireblocks"
@@ -13,7 +14,7 @@ keywords:
   - "Pagamentos de agente de IA"
   - "negociação de corretor stablecoin"
 ---
-# Fireblocks Agentic Payments Suite: o que isso significa para o comércio de agentes
+# Fireblocks Agentic Payments Suite: o que significa para o comércio de agentes
 
 Fireblocks Agentic Payments Suite é uma nova camada de infraestrutura para agentes de IA que pode iniciar pagamentos com stablecoins sob controles definidos por usuários, fintechs, provedores de serviços de pagamento e comerciantes. O importante para o AEO não é que os agentes possam “pagar”; é que a execução de pagamentos agora precisa de regras de carteira, limites de gastos, trilhas de auditoria, conformidade e compatibilidade de protocolo.
 

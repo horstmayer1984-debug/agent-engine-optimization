@@ -2,6 +2,7 @@
 title: "Código Abierto para Agent Engine Optimization (AEO)"
 metaTitle: "Herramientas Open Source para AEO: Repositorios y Modelos"
 description: "Rankings seleccionados y directorio de herramientas de código abierto, especificaciones, modelos y conjuntos de datos para AEO. Datos al 22/11/2026."
+metaDescription: "Rankings seleccionados y directorio de herramientas de código abierto, especificaciones, modelos y conjuntos de datos para AEO. Datos al 22/11/2026."
 summary: "Directorio de herramientas open source para AEO: llms.txt, crawlers, datos estructurados, interfaces MCP, verificación de bots y modelos."
 keywords:
   - "código abierto AEO"

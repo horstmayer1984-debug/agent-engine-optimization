@@ -1,10 +1,11 @@
 ---
-title: "KI-Trace-Referenz-Beziehung: So messen Sie den Wert."
-metaTitle: "KI-Crawling-Referenz-Verhältnis für AEO."
+title: "KI-Trace-Referenz-Beziehung: So messen Sie den Wert"
+metaTitle: "KI-Crawling-Referenz-Verhältnis für AEO"
 date: 2026-07-02
 weight: 190
 category: "Guide"
 description: "Die KI-Crawling-zu-Referenz-Beziehung zeigt, ob Crawler einen Wert zurückgeben. Erfahren Sie, wie Sie den AI-Tracker-Verkehr messen, bevor Sie ihn blockieren."
+metaDescription: "Die KI-Crawling-zu-Referenz-Beziehung zeigt, ob Crawler einen Wert zurückgeben. Erfahren Sie, wie Sie den AI-Tracker-Verkehr messen, bevor Sie ihn blockieren."
 summary: "Ein Leitfaden zur Messung des KI-Crawling-zu-Referral-Verhältnisses, des Crawler-Werts, der KI-Referenzen und von Zugriffskontrollentscheidungen."
 keywords:
   - "KI-Trace- und Referenzbeziehung"
@@ -13,7 +14,7 @@ keywords:
   - "Tracker-Referenzen"
   - "AEO-Messung"
 ---
-# AI-Spur-zu-Referenz-Verhältnis
+# KI-Trace-Referenz-Beziehung: So messen Sie den Wert
 
 Das KI-Crawling-zu-Referral-Verhältnis vergleicht, wie oft ein KI-Crawler Ihre Inhalte anfordert, mit der Häufigkeit, mit der das KI-System Benutzer zurückgibt. Es handelt sich um eine der nützlichsten AEO-Kennzahlen, da sie die Debatte über Sentiment-Tracker in Beweise umwandelt.
 

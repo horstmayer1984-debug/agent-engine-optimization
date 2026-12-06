@@ -1,9 +1,11 @@
 ---
 title: "Google AI Mode в Search Console: что могут измерять SEO-команды"
+metaTitle: "Google AI Mode в Search Console: что могут измерять SEO-команды"
 date: 2026-12-03
 weight: 233
 category: "Guide"
 description: "Узнайте, как Google AI Mode и AI Overviews отображаются в Search Console после обновлений декабря 2026 года: клики, CTR, группы запросов, доля показов и ресурсы платформ."
+metaDescription: "Узнайте, как Google AI Mode и AI Overviews отображаются в Search Console после обновлений декабря 2026 года: клики, CTR, группы запросов, доля показов и"
 summary: "Обновлённое руководство по отчётности Search Console для Google AI Mode и AI Overviews: клики, CTR, группы запросов с 5-уровневой долей показов, ресурсы платформ и группы ресурсов."
 keywords:
   - Google AI Mode Search Console

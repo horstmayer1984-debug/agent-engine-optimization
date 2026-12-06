@@ -1,9 +1,11 @@
 ---
 title: "Product Structured Data for AI Shopping Agents"
+metaTitle: "Product Structured Data for AI Shopping Agents"
 date: 2026-05-17
 weight: 137
 category: "Guide"
 description: "Learn which product structured data matters for AI shopping, how merchant listings differ from product snippets, and what ecommerce teams should fix first."
+metaDescription: "Learn which product structured data matters for AI shopping, how merchant listings differ from product snippets, and what ecommerce teams should fix first."
 summary: "A practical product structured data guide for AI shopping agents, covering merchant listings, product snippets, availability, variants, and feed alignment."
 keywords:
   - product structured data AI shopping

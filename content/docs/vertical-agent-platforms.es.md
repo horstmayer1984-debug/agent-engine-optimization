@@ -1,6 +1,6 @@
 ---
-title: "Plataformas de agentes verticales en 2026: cómo la IA transforma."
-metaTitle: "Plataformas de agentes verticales en 2026: Guía del mercado AEO."
+title: "Plataformas verticales de agentes en 2026: cómo la IA transforma inmobiliario, finanzas, marketing, viajes y deporte"
+metaTitle: "Plataformas verticales de agentes en 2026"
 date: 2026-03-22
 weight: 41
 category: "Industry"

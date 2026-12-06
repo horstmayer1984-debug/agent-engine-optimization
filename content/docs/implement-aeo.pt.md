@@ -1,10 +1,11 @@
 ---
-title: "Como implementar a otimização do Agent Engine em seu site."
-metaTitle: "Como implementar a otimização do mecanismo do agente."
+title: "Como implementar a otimização do Agent Engine em seu site"
+metaTitle: "Como implementar a otimização do mecanismo do agente"
 date: 2026-03-18
 weight: 10
 category: "Guide"
 description: "Um guia prático passo a passo para tornar seu site legível e acionável para agentes autônomos de IA. Abrange a estrutura do conteúdo."
+metaDescription: "Um guia prático passo a passo para tornar seu site legível e acionável para agentes autônomos de IA. Abrange a estrutura do conteúdo."
 summary: "A Agent Engine Optimization vai além de SEO e GEO. Este guia explica como tornar seu site legível e operável para agentes de IA que precisam ler, decidir e agir."
 keywords:
   - "otimização do mecanismo do agente"
@@ -14,8 +15,13 @@ keywords:
   - "camada de execução"
   - "servidor mcp"
   - "dados estruturados para agentes"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Agent Engine Optimization é a camada prática de visibilidade para um site composto por sistemas autônomos. A otimização de mecanismos de pesquisa ajudou a classificar as páginas. A otimização generativa do mecanismo ajudou as páginas a serem citadas nas respostas sintetizadas. AEO vai um passo além. Ajuda os agentes de IA a entender o que seu site pode fazer, decidir se é seguro e útil e concluir uma tarefa sem atrito.
+
+![Sequência de implementação da Agent Engine Optimization: leitura, execução, confiança e governação](/images/diagrams/aeo-four-layer.svg)
 
 Essa mudança é importante porque os agentes não navegam como as pessoas. Um ser humano tolera desordem, navegação preguiçosa e fluxos inconsistentes. Um agente não pode. Você precisa de uma estrutura clara, endpoints estáveis, recursos explícitos, conteúdo legível por máquina e resultados previsíveis. Se for difícil analisar ou agir em seu site, você ainda poderá receber tráfego humano, mas será invisível em fluxos de trabalho orientados por agentes.
 

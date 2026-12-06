@@ -1,10 +1,11 @@
 ---
-title: "AEO para CEOs: 90 Roteiro Executivo."
-metaTitle: "AEO para CEOs: roteiro de 90 dias."
+title: "AEO para CEOs: o roteiro executivo de 90 dias para uma infraestrutura pronta para agentes"
+metaTitle: "AEO para CEOs: roteiro de 90 dias"
 date: 2026-04-14
 weight: 96
 category: "Guide"
 description: "Um roteiro do CEO para otimização do mecanismo do agente, abrangendo orçamento, alinhamento da equipe e KPIs."
+metaDescription: "Um roteiro do CEO para otimização do mecanismo do agente, abrangendo orçamento, alinhamento da equipe e KPIs."
 summary: "AEO não é uma tarefa técnica. É um fosso estratégico. Este roteiro de 90 dias abrange alinhamento do conselho, alocação orçamentária, mandatos organizacionais e medição para executivos."
 keywords:
   - "Roteiro do CEO da AEO"
@@ -14,6 +15,8 @@ keywords:
   - "Estratégia de liderança da AEOL"
 ---
 Agent Engine Optimization não é uma iniciativa técnica que você delega à equipe de SEO. É uma decisão estratégica que determina se a sua empresa se tornará o back-end padrão para milhares de agentes autônomos ou será discretamente excluída do canal de distribuição que mais cresce em uma década.
+
+![Roteiro executivo de 90 dias: camada de leitura, camada de execução e depois medição e governação](/images/diagrams/executive-roadmap.svg)
 
 Este roteiro de 90 dias é para executivos que tomam essa decisão. Veja [guia de implementação de AEO](/pt/docs/implement-aeo/).
 

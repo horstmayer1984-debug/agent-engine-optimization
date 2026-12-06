@@ -2,6 +2,7 @@
 title: "Prompt Injection und manipulierte Inhalte: Schutz der Lese-Ebene für KI-Agents"
 metaTitle: "Prompt Injection bei AEO: Black-Hat-GEO und Tool Poisoning"
 description: "Wie versteckter Inhalt, indirekte Prompt Injection und MCP Tool Poisoning KI-Agents manipulieren und was niemals im Seitencode stehen darf."
+metaDescription: "Wie versteckter Inhalt, indirekte Prompt Injection und MCP Tool Poisoning KI-Agents manipulieren und was niemals im Seitencode stehen darf."
 summary: "Detaillierte Analyse zu Prompt Injection: Unit 42 zu Black-Hat-GEO, 1Password zu Tool Poisoning, empirische Erfolgsraten und IBM LLMON."
 keywords:
   - "Prompt Injection"

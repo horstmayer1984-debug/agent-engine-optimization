@@ -199,6 +199,11 @@ def url_for_route(base_url: str, route: str) -> str:
     return base_url.rstrip("/") + route
 
 
+TOOL_RE = re.compile(
+    r"^/(?:(?P<lang>es|pt|de|ja|ru|zh|pl)/)?tools/(?P<name>[^/]+)\.html$"
+)
+
+
 def translation_group_key(route: str) -> tuple[str, str]:
     if route in HOME_ROUTES:
         return ("home", "")
@@ -207,6 +212,9 @@ def translation_group_key(route: str) -> tuple[str, str]:
     match = DOCS_RE.match(route)
     if match:
         return ("docs", match.group("slug"))
+    tool = TOOL_RE.match(route)
+    if tool:
+        return ("tool", tool.group("name"))
     return ("page", route)
 
 
@@ -964,8 +972,12 @@ def sitemap_target_path(public: Path, url: str) -> Path | None:
         return None
     if path == "/":
         return public / "index.html"
+    relative = path.lstrip("/")
+    direct = public / relative
+    if direct.is_file():
+        return direct
     if path.endswith(".html"):
-        return public / path.lstrip("/")
+        return direct
     if not path.endswith("/"):
         path += "/"
     return public / path.lstrip("/") / "index.html"
@@ -1201,6 +1213,9 @@ def validate_sitemap_hreflang(
         child_path = entry.child_path
         links = entry.links
         relative_path = sitemap_relative_path(public, child_path)
+        located = sitemap_target_path(public, entry.loc_url)
+        if located is not None and located.is_file() and located.suffix.lower() not in {".html", ".htm"}:
+            continue
         codes = [code for code, _ in links]
 
         expected_code = expected_language_code(
@@ -1662,7 +1677,7 @@ def main(argv: list[str] | None = None) -> int:
         fixed,
         args.max_details,
     )
-    if not baseline_entries:
+    if not baseline_path.exists():
         print(f"No baseline found. Create it with: --baseline {baseline_path.as_posix()} --update-baseline")
         return 1
     if new:

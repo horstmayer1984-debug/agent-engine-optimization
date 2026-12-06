@@ -1,5 +1,6 @@
 ---
 title: "Podejście AI-Powered AEO dla marek e-commerce w 2026 roku"
+metaTitle: "Podejście AI-Powered AEO dla marek e-commerce w 2026 roku"
 date: 2026-03-22
 weight: 32
 category: "Analysis"

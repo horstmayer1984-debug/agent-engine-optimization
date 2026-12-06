@@ -1,6 +1,6 @@
 ---
-title: "Cómo implementar x402 en su sitio web o API para pagos."
-metaTitle: "Implementación de pagos de agentes x402."
+title: "Cómo implementar x402 en su sitio web o API para pagos"
+metaTitle: "Implementación de pagos de agentes x402"
 date: 2026-04-12
 weight: 71
 category: "Architecture"

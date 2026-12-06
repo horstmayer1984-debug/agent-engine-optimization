@@ -1,6 +1,6 @@
 ---
-title: "Mapeo de entidades y claridad semántica: cómo aumentar las tasas."
-metaTitle: "Mapeo de entidades para el crecimiento de las citas AEO."
+title: "Mapeo de entidades y claridad semántica: cómo aumentar las tasas"
+metaTitle: "Mapeo de entidades para el crecimiento de las citas AEO"
 date: 2026-04-12
 weight: 83
 category: "Guide"

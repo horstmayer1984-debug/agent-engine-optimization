@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 228
 category: "Guide"
 description: "Cloudflare AI Crawl Control 有助于管理 AI 爬虫访问、按次抓取付费和内容信号。了解出版商在 AEO 中的权衡。"
+metaDescription: "Cloudflare AI Crawl Control 有助于管理 AI 爬虫访问、按次抓取付费和内容信号。了解出版商在 AEO 中的权衡。"
 summary: "Cloudflare AI Crawl Control、Content Signals Policy、Pay Per Crawl、爬虫可见性以及访问选择如何影响 AEO 的指南。"
 keywords:
   - Cloudflare AI Crawl Control

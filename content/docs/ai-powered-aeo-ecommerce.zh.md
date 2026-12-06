@@ -1,5 +1,6 @@
 ---
 title: "2026 年电商品牌的 AI 驱动 AEO 方法"
+metaTitle: "2026 年电商品牌的 AI 驱动 AEO 方法"
 date: 2026-03-22
 weight: 32
 category: "Analysis"

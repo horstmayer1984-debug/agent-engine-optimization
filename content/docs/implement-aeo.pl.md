@@ -15,9 +15,14 @@ keywords:
   - warstwa wykonawcza
   - serwer MCP
   - dane strukturalne dla agentów
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 
 Agent Engine Optimization to praktyczna warstwa widoczności w sieci kształtowanej przez systemy autonomiczne. Optymalizacja pod wyszukiwarki (SEO) pomagała stronom zajmować wysokie pozycje. Generative Engine Optimization (GEO) pomagało stronom być cytowanymi w syntezowanych odpowiedziach. AEO idzie o krok dalej. Pomaga agentom AI zrozumieć, co potrafi Twoja strona, zdecydować, czy jest bezpieczna i użyteczna, oraz wykonać zadanie bez tarcia.
+
+![Kolejność wdrożenia Agent Engine Optimization: odczyt, wykonanie, zaufanie i nadzór](/images/diagrams/aeo-four-layer.svg)
 
 Ta zmiana ma znaczenie, ponieważ agenty nie przeglądają sieci tak jak ludzie. Człowiek toleruje bałagan, niejasną nawigację i niespójne przepływy. Agent nie potrafi. Potrzebuje przejrzystej struktury, stabilnych endpointów, jawnych możliwości, treści czytelnych dla maszyn oraz przewidywalnych wyników. Jeśli Twoja strona jest trudna do przetworzenia lub trudna w obsłudze, nadal możesz mieć ruch od ludzi, ale będziesz niewidoczny w przepływach pracy sterowanych przez agenty.
 

@@ -1,9 +1,11 @@
 ---
 title: "无头 CMS 中的图片 SEO：Alt 文本、URL 与性能"
+metaTitle: "无头 CMS 中的图片 SEO：Alt 文本、URL 与性能"
 date: 2026-05-23
 weight: 146
 category: "Guide"
 description: "学习如何在无头 CMS 中处理图片 SEO，包括 Alt 文本、文件名、图注、响应式图片、结构化数据、缓存与 CDN 分发。"
+metaDescription: "学习如何在无头 CMS 中处理图片 SEO，包括 Alt 文本、文件名、图注、响应式图片、结构化数据、缓存与 CDN 分发。"
 summary: "面向无头 CMS 项目的实用图片 SEO 指南，涵盖资产建模、前端渲染、性能优化、无障碍访问以及 Google 图片搜索就绪度。"
 keywords:
   - 无头 CMS 图片 SEO
@@ -13,7 +15,7 @@ keywords:
   - SEO 图片优化无头 CMS
 ---
 
-# 无头 CMS 中的图片 SEO
+# 无头 CMS 中的图片 SEO：Alt 文本、URL 与性能
 
 无头 CMS 中的图片 SEO 取决于资产建模与前端渲染。CMS 应当存储 Alt 文本、图注（captions）、版权署名、焦点位置（focal points）、尺寸以及使用上下文；前端则应渲染描述性文件名、响应式图片、恰当的懒加载、稳定的 URL 以及可抓取的图片引用。请参阅[无头 CMS 对 SEO 的影响](/zh/docs/headless-cms-impact-on-seo/)。
 

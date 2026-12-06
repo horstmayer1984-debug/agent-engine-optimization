@@ -1,10 +1,11 @@
 ---
-title: "Fluxos de trabalho da API Arazzo para agentes de IA."
-metaTitle: "Fluxos de trabalho da API Arazzo para agentes de IA: guia."
+title: "Fluxos de trabalho da API Arazzo para agentes de IA"
+metaTitle: "Fluxos de trabalho da API Arazzo para agentes de IA: guia"
 date: 2026-05-17
 weight: 115
 category: "Architecture"
 description: "Arazzo define fluxos de trabalho de API legíveis por máquina com base no OpenAPI. Descubra por que isso é importante para os agentes de IA, MCP e SEO na camada."
+metaDescription: "Arazzo define fluxos de trabalho de API legíveis por máquina com base no OpenAPI. Descubra por que isso é importante para os agentes de IA, MCP e SEO na"
 summary: "Um guia prático da Arazzo para agentes de IA, explicando descrições de fluxo de trabalho, sequenciamento OpenAPI, critérios de sucesso e padrões de implantação AEO."
 keywords:
   - "Especificação Arazzo"

@@ -1,5 +1,6 @@
 ---
 title: "MCP Elicitation: Human Input for Safer Agent Workflows"
+metaTitle: "MCP Elicitation: Human Input for Safer Agent Workflows"
 date: 2026-05-23
 lastmod: 2026-11-28
 weight: 134

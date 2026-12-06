@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 177
 category: "Guide"
 description: "browser-use shows how agents operate real websites. Learn the AEO implications for forms, labels, checkout, support flows, and analytics."
+metaDescription: "browser-use shows how agents operate real websites. Learn the AEO implications for forms, labels, checkout, support flows, and analytics."
 summary: "A practical AEO guide to browser-use and browser agents, focused on making websites easier for agents to inspect, navigate, and use."
 keywords:
   - browser-use web agents
@@ -14,7 +15,7 @@ keywords:
   - agent-friendly websites
 ---
 
-# browser-use for Web Agents
+# browser-use for Web Agents: AEO Lessons for Real Websites
 
 browser-use matters for AEO because it represents a fast-growing pattern: agents using real browsers to complete web tasks. If a browser agent cannot understand labels, forms, errors, policies, or confirmations, it will fail or choose another path. AEO must therefore cover real interface behavior, not only text content.
 

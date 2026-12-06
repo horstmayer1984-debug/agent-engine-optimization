@@ -17,7 +17,7 @@ keywords:
   - ChatGPT ad share of voice
 ---
 
-# Paid vs. Cited in ChatGPT: How Ads, Organic Mentions, and Attribution Actually Work
+# Paid vs. Cited in ChatGPT: Ads, Organic & Attribution
 
 Being cited organically in a ChatGPT answer and paying for a ChatGPT Ad serve different audiences, follow different mechanics, and share the same blind spot: standard web analytics hides most of the visits they generate. According to [Similarweb's November 15, 2026 report](https://aisearch.similarweb.com/blog/where-is-my-customer/), roughly 1 in 3 eligible ChatGPT Free and Go users worldwide saw at least one ad between October 26 and November 8, 2026, yet in Similarweb's US funnel study only 8.8% of visits following an organic ChatGPT recommendation arrived through an AI referral channel.
 

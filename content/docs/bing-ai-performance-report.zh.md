@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 226
 category: "Guide"
 description: "Bing Webmaster Tools 的 AI Performance 展示了 AI 引用、接地查询（grounding queries）和被引用页面。了解如何将其用于 GEO 和 AEO。"
+metaDescription: "Bing Webmaster Tools 的 AI Performance 展示了 AI 引用、接地查询（grounding queries）和被引用页面。了解如何将其用于 GEO 和 AEO。"
 summary: "Webmaster Tools 中 Bing AI Performance 的实用指南，涵盖 AI 引用、接地查询、被引用页面、新鲜度和内容行动。"
 keywords:
   - Bing AI Performance

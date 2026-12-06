@@ -1,5 +1,6 @@
 ---
 title: "Universal Control Plane: Governance for the Execution Layer"
+metaTitle: "Universal Control Plane: Governance for the Execution Layer"
 date: 2026-03-22
 weight: 24
 category: "Architecture"

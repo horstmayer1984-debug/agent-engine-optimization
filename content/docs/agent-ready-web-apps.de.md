@@ -1,10 +1,11 @@
 ---
-title: "So bereiten Sie Webanwendungen für Agenten vor: die Liste."
-metaTitle: "Agentenfähige Web-Apps: Checkliste."
+title: "So bereiten Sie Webanwendungen für Agenten vor: die Liste"
+metaTitle: "Agentenfähige Web-Apps: Checkliste"
 date: 2026-04-12
 weight: 64
 category: "Guide"
 description: "Verwenden Sie diese Entwickler-Checkliste, um Webanwendungen für KI-Agenten lesbar und umsetzbar zu machen."
+metaDescription: "Verwenden Sie diese Entwickler-Checkliste, um Webanwendungen für KI-Agenten lesbar und umsetzbar zu machen."
 summary: "Die agentenbereite Webanwendung beginnt mit dem Backend, nicht mit dem Frontend. Saubere APIs, natives MCP, agentenspezifische Authentifizierung, Kostenkontingente und öffentliche Kommentarendpunkte. Hier ist die Entwickler-Checkliste."
 keywords:
   - "Agentenfähige Webanwendungen"

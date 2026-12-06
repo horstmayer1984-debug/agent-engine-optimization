@@ -13,8 +13,13 @@ date: 2026-11-25
 lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Wenn ein KI-System seinen Inhalt in einer generierten Antwort zitiert, ist das die Leseebene am Werk. Hilfsbereit, aber passiv.
+
+![Leseschicht im Vergleich zur Ausführungsschicht: Zitate gegenüber abgeschlossenen Agentenaktionen](/images/diagrams/read-vs-execution.svg)
 
 Wenn ein KI-Agent seine API verwendet, um den Bestand in Echtzeit zu überprüfen, ihn mit den Budgetbeschränkungen eines Benutzers zu vergleichen und einen Kauf abzuschließen, ist das die Ausführungsebene. Aktiv, transaktional und grundlegend anders in den Anforderungen an seine Infrastruktur.
 
@@ -24,7 +29,7 @@ Auf der Ausführungsebene unterscheidet sich AEO von allem, was davor war. Es ha
 
 ## Welche Agenten müssen handeln?
 
-Ein freiberuflicher Makler, der eine Aufgabe ausführt (Buchung eines Hotelzimmers für weniger als 150 Euro in Barcelona für nächsten Dienstag), benötigt:
+Ein autonomer Agent, der eine Aufgabe ausführt (Buchung eines Hotelzimmers für weniger als 150 Euro in Barcelona für nächsten Dienstag), benötigt:
 
 ### 1. Entdeckung
 

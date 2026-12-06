@@ -1,9 +1,11 @@
 ---
 title: "Universal Commerce Protocol (UCP): praktyczny przewodnik"
+metaTitle: "Universal Commerce Protocol (UCP): praktyczny przewodnik"
 date: 2026-05-17
 weight: 254
 category: "Architecture"
 description: "Dowiedz się, czym jest Universal Commerce Protocol, jak UCP obsługuje przepływy pracy handlu agentowego oraz co sprzedawcy powinni przygotować przed wdrożeniem."
+metaDescription: "Dowiedz się, czym jest Universal Commerce Protocol, jak UCP obsługuje przepływy pracy handlu agentowego oraz co sprzedawcy powinni przygotować przed"
 summary: "Praktyczny przewodnik po UCP dla sprzedawców i programistów, obejmujący negocjację możliwości, kasę, realizację zamówień, elastyczność transportu i implikacje dla AEO."
 keywords:
   - Universal Commerce Protocol

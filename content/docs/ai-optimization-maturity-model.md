@@ -5,6 +5,7 @@ date: 2026-04-29
 weight: 129
 category: "Framework"
 description: "Seven levels from crawlable to verifiable. Use this maturity model to assess how far your website has progressed toward full agent readiness."
+metaDescription: "Seven levels from crawlable to verifiable. Use this maturity model to assess how far your website has progressed toward full agent readiness."
 summary: "AI optimization is a progression, not a single tactic. Seven levels from crawlable to verifiable show where your site stands and what to build next."
 keywords:
   - AI optimization maturity model

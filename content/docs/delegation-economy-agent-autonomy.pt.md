@@ -1,10 +1,11 @@
 ---
-title: "A economia da delegação: cinco níveis de autonomia."
-metaTitle: "Economia de delegação e autonomia dos agentes."
+title: "A economia da delegação: cinco níveis de autonomia"
+metaTitle: "Economia de delegação e autonomia dos agentes"
 date: 2026-04-14
 weight: 91
 category: "Framework"
 description: "Explore cinco níveis de autonomia do agente no comércio, desde pesquisa assistida até compras delegadas governadas por políticas."
+metaDescription: "Explore cinco níveis de autonomia do agente no comércio, desde pesquisa assistida até compras delegadas governadas por políticas."
 summary: "O comércio está passando da busca para a delegação. Cinco níveis de autonomia do agente definem quanto controle os humanos mantêm, desde a navegação assistida até a compra totalmente autônoma."
 keywords:
   - "economia de delegação"

@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 229
 category: "Analysis"
 description: "Cloudflare AI Labyrinth 使用 AI 生成的诱饵路径对抗不受欢迎的爬虫。了解它何时有效、何处可能损害 AEO，以及如何谨慎使用。"
+metaDescription: "Cloudflare AI Labyrinth 使用 AI 生成的诱饵路径对抗不受欢迎的爬虫。了解它何时有效、何处可能损害 AEO，以及如何谨慎使用。"
 summary: "以 AEO 为重点的 Cloudflare AI Labyrinth 解释，涵盖爬虫控制权衡、SEO 风险、机器人检测影响及出版商建议。"
 keywords:
   - Cloudflare AI Labyrinth

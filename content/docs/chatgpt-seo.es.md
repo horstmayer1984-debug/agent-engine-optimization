@@ -1,6 +1,6 @@
 ---
-title: "ChatGPT SEO: cómo hacer que sea más fácil hacer referencia."
-metaTitle: "ChatGPT SEO: Cómo obtener referencias de IA."
+title: "ChatGPT SEO: cómo hacer que sea más fácil hacer referencia"
+metaTitle: "ChatGPT SEO: Cómo obtener referencias de IA"
 date: 2026-04-29
 weight: 125
 category: "Guide"

@@ -1,9 +1,11 @@
 ---
-title: "O que é engenharia de contexto na otimização de mecanismos."
+title: "O que é engenharia de contexto na otimização de mecanismos"
+metaTitle: "O que é engenharia de contexto na otimização de mecanismos"
 date: 2026-04-12
 weight: 80
 category: "Architecture"
 description: "A engenharia de contexto seleciona, compacta e estrutura informações de forma dinâmica para que os agentes de IA tomem decisões mais rápidas e precisas."
+metaDescription: "A engenharia de contexto seleciona, compacta e estrutura informações de forma dinâmica para que os agentes de IA tomem decisões mais rápidas e precisas."
 summary: "Os agentes falham em 70% das tarefas de várias etapas devido à poluição do contexto. A engenharia de contexto reduz o uso de tokens em 40% a 60% enquanto aumenta as taxas de sucesso acima de 95%. É assim que funciona."
 keywords:
   - "Engenharia de contexto AEO"

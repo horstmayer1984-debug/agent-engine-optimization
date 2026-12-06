@@ -1,10 +1,11 @@
 ---
-title: "Tráfico web de agentes de IA en 2026: lo que los propietarios."
-metaTitle: "Tráfico web de agentes de IA 2026: métricas y análisis de bots."
+title: "Tráfico web de agentes de IA en 2026: lo que los propietarios"
+metaTitle: "Tráfico web de agentes de IA 2026: métricas y análisis de bots"
 date: 2026-06-28
 weight: 172
 category: "Analysis"
 description: "El tráfico web de los agentes de IA aumentará rápidamente en 2026. Conozca qué significan los datos, qué pretenden tratar con cuidado y cómo realizar."
+metaDescription: "El tráfico web de los agentes de IA aumentará rápidamente en 2026. Conozca qué significan los datos, qué pretenden tratar con cuidado y cómo realizar."
 summary: "Una guía práctica para el tráfico web de agentes de IA en 2026, que cubre BrightEdge, informes de bots, brechas de análisis, registros de servidores y decisiones de control de acceso."
 keywords:
   - Tráfico web de agentes de IA 2026
@@ -13,7 +14,7 @@ keywords:
   - Tráfico de bots de IA 2026
   - seguimiento del tráfico de agentes
 ---
-# Tráfico web del agente de IA en 2026
+# Tráfico web de agentes de IA en 2026: lo que los propietarios
 
 El tráfico web de los agentes de IA está creciendo rápidamente, pero los informes más sólidos miden cosas diferentes. BrightEdge dice que las solicitudes de agentes de IA alcanzaron el 88% de la actividad de búsqueda orgánica humana. Los informes de seguridad de los bots muestran que el tráfico automatizado es ahora un problema importante en las operaciones web. Los propietarios de sitios web deben realizar un seguimiento de las búsquedas de agentes, no sólo de las páginas vistas.
 

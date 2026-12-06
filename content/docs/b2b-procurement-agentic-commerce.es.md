@@ -1,9 +1,11 @@
 ---
-title: "Agentes de adquisiciones B2B: la próxima tendencia del comercio."
+title: "Agentes de adquisiciones B2B: la próxima tendencia del comercio"
+metaTitle: "Agentes de adquisiciones B2B: la próxima tendencia del comercio"
 date: 2026-05-25
 weight: 158
 category: "Industry"
 description: "Descubra cómo los agentes de adquisiciones B2B cambian el abastecimiento, la selección de proveedores, las aprobaciones, los pagos y el cumplimiento, y cómo."
+metaDescription: "Descubra cómo los agentes de adquisiciones B2B cambian el abastecimiento, la selección de proveedores, las aprobaciones, los pagos y el cumplimiento, y cómo."
 summary: "Una guía para agentes de adquisiciones B2B en el comercio de agentes, que cubre catálogos, aprobaciones, política de proveedores, AP2, UCP, controles de gastos, cumplimiento y preparación para AEO."
 keywords:
   - Agentes de adquisiciones B2B
@@ -12,7 +14,7 @@ keywords:
   - contratación autónoma
   - proveedor AEO
 ---
-# Agentes de adquisiciones B2B: la próxima tendencia del comercio agente
+# Agentes de adquisiciones B2B: la próxima tendencia del comercio
 
 La adquisición B2B es una de las primeras opciones más sólidas para el comercio agente porque las reglas de compra ya son explícitas: proveedores aprobados, presupuestos, catálogos, contratos, plazos de entrega y requisitos de cumplimiento. Los agentes pueden reducir el trabajo manual, pero los proveedores deben exponer datos estructurados de productos, políticas, precios, autorizaciones y cumplimiento.
 

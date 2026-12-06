@@ -6,6 +6,7 @@ lastmod: 2026-11-28
 weight: 109
 category: "Architecture"
 description: "WebMCP pozwala stronom internetowym udostępniać agentom AI narzędzia natywne dla przeglądarki. Dowiedz się, kiedy używać WebMCP, czym różni się od MCP i jak się przygotować."
+metaDescription: "WebMCP pozwala stronom internetowym udostępniać agentom AI narzędzia natywne dla przeglądarki. Dowiedz się, kiedy używać WebMCP, czym różni się od MCP i jak"
 summary: "Praktyczny przewodnik po WebMCP dla stron gotowych na agenty, obejmujący narzędzia natywne dla przeglądarki, różnice względem MCP, formularze, wzorce wdrożenia oraz implikacje dla AEO."
 keywords:
   - WebMCP

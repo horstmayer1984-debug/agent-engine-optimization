@@ -1,6 +1,6 @@
 ---
-title: "Optimización del motor de agente frente a optimización del motor."
-metaTitle: "Optimización de agente versus motor de respuesta para comercio."
+title: "Optimización del motor de agente frente a optimización del motor"
+metaTitle: "Optimización de agente versus motor de respuesta para comercio"
 date: 2026-03-22
 weight: 34
 category: "Framework"

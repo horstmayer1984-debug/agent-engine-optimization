@@ -21,9 +21,19 @@
   <meta property="og:image" content="https://agent-engine-optimization.com/images/og-default.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
+  {{- range .Translations }}
+  <meta property="og:locale:alternate" content="{{ if eq .Language.Lang "ja" }}ja_JP{{ else if eq .Language.Lang "de" }}de_DE{{ else if eq .Language.Lang "pt" }}pt_BR{{ else if eq .Language.Lang "es" }}es_ES{{ else if eq .Language.Lang "ru" }}ru_RU{{ else if eq .Language.Lang "zh" }}zh_CN{{ else if eq .Language.Lang "pl" }}pl_PL{{ else }}en_US{{ end }}">
+  {{- end }}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ if eq .Language.Lang "ja" }}Agent Engine Optimization (AEO): AIエージェント対応ウェブサイト{{ else if eq .Language.Lang "de" }}Agent Engine Optimization (AEO): Websites für KI-Agenten{{ else if eq .Language.Lang "pt" }}Otimização de Motores de Agentes (AEO): sites preparados para agentes{{ else if eq .Language.Lang "es" }}Optimización de Motores de Agentes (AEO): sitios web preparados para agentes{{ else if eq .Language.Lang "ru" }}Agent Engine Optimization (AEO): сайты для ИИ-агентов{{ else if eq .Language.Lang "zh" }}Agent Engine Optimization (AEO)：面向 AI 智能体的网站优化{{ else if eq .Language.Lang "pl" }}Agent Engine Optimization (AEO): Strony gotowe na obsługę agentów AI{{ else }}Agent Engine Optimization (AEO): Agent-Ready Websites{{ end }}">
+  <meta name="twitter:description" content="{{ if eq .Language.Lang "ja" }}AEOガイド、実行レイヤー、プロトコル解説、監査、チェックリストでウェブサイトをAIエージェント対応にします。{{ else if eq .Language.Lang "de" }}Machen Sie Ihre Website mit AEO-Leitfäden, Ausführungsebenen, Protokollerklärungen, Audits und Checklisten bereit für KI-Agenten.{{ else if eq .Language.Lang "pt" }}Prepare seu site para agentes de IA com guias de AEO, estruturas de execução, explicações de protocolos, auditorias e listas práticas.{{ else if eq .Language.Lang "es" }}Prepara tu sitio web para agentes de IA con guías de AEO, marcos de ejecución, protocolos, auditorías y listas prácticas.{{ else if eq .Language.Lang "ru" }}Подготовьте сайт для ИИ-агентов с руководствами по AEO, слоем исполнения, разбором протоколов, аудитом и чек-листами.{{ else if eq .Language.Lang "zh" }}通过 AEO 指南、执行层架构、协议解析、审计与实用清单，让您的网站做好迎接 AI 智能体的准备。{{ else if eq .Language.Lang "pl" }}Przygotuj swoją stronę na obsługę agentów AI dzięki przewodnikom AEO, warstwie wykonania, opisom protokołów, audytom i listom kontrolnym.{{ else }}Make your website ready for AI agents with AEO guides, execution-layer frameworks, protocol explainers, audits, and practical checklists.{{ end }}">
+  <meta name="twitter:image" content="https://agent-engine-optimization.com/images/og-default.png">
+  <link rel="alternate" type="text/plain" title="llms.txt" href="{{ if eq .Language.Lang "en" }}/llms.txt{{ else }}/{{ .Language.Lang }}/llms.txt{{ end }}">
   <meta name="ai-usage" content="allowed">
-  <link rel="icon" href="/favicon.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <link rel="manifest" href="/manifest.json">
   <script type="application/ld+json">
   {{- $hLang := or .Language.LanguageCode .Language.Lang -}}
@@ -95,9 +105,34 @@
       (dict "@type" "Question" "name" "Jak mierzyć skuteczność AEO?" "acceptedAnswer" (dict "@type" "Answer" "text" "Monitoruj częstotliwość cytowań AI, ruch agentowy, odsetek udanych wywołań punktów końcowych oraz konwersje agentów obok tradycyjnych metryk wyszukiwania."))
     -}}
   {{- end -}}
+  {{- $orgDesc := "Research hub and strategy practice for making websites, APIs, and digital infrastructure readable and actionable for autonomous AI agents." -}}
+  {{- $personJob := "SEO, GEO, and AEO practitioner" -}}
+  {{- if eq .Language.Lang "de" -}}
+    {{- $orgDesc = "Forschungszentrum und Strategieberatung, die Websites, APIs und digitale Infrastruktur für autonome KI-Agenten lesbar und nutzbar macht." -}}
+    {{- $personJob = "Praktiker für SEO, GEO und AEO" -}}
+  {{- else if eq .Language.Lang "es" -}}
+    {{- $orgDesc = "Centro de investigación y práctica de estrategia que prepara sitios web, API e infraestructura digital para agentes de IA autónomos." -}}
+    {{- $personJob = "Especialista en SEO, GEO y AEO" -}}
+  {{- else if eq .Language.Lang "pt" -}}
+    {{- $orgDesc = "Centro de pesquisa e prática de estratégia que prepara sites, APIs e infraestrutura digital para agentes de IA autónomos." -}}
+    {{- $personJob = "Praticante de SEO, GEO e AEO" -}}
+  {{- else if eq .Language.Lang "ja" -}}
+    {{- $orgDesc = "自律型AIエージェントが読めて操作できるよう、ウェブサイト、API、デジタル基盤を整える調査と戦略の拠点。" -}}
+    {{- $personJob = "SEO・GEO・AEO の実務家" -}}
+  {{- else if eq .Language.Lang "ru" -}}
+    {{- $orgDesc = "Исследовательский центр и стратегическая практика: сайты, API и цифровая инфраструктура, которые автономные ИИ-агенты могут читать и использовать." -}}
+    {{- $personJob = "Практик SEO, GEO и AEO" -}}
+  {{- else if eq .Language.Lang "zh" -}}
+    {{- $orgDesc = "研究与策略实践：让网站、API 和数字基础设施能被自主 AI 智能体阅读并用于操作。" -}}
+    {{- $personJob = "SEO、GEO 与 AEO 实践者" -}}
+  {{- else if eq .Language.Lang "pl" -}}
+    {{- $orgDesc = "Ośrodek badawczy i praktyka strategii: strony, API i infrastruktura cyfrowa, które autonomiczni agenci AI mogą czytać i używać." -}}
+    {{- $personJob = "Praktyk SEO, GEO i AEO" -}}
+  {{- end -}}
   {{- $homeGraph := slice
-    (dict "@type" "Organization" "@id" "https://agent-engine-optimization.com/#organization" "name" "Agent Engine Optimization" "url" "https://agent-engine-optimization.com/" "description" "Research hub and strategy consultancy for optimizing digital presence for autonomous AI agents.")
-    (dict "@type" "WebSite" "@id" "https://agent-engine-optimization.com/#website" "url" ("/" | absLangURL) "name" "Agent Engine Optimization" "publisher" (dict "@id" "https://agent-engine-optimization.com/#organization") "inLanguage" $hLang)
+    (dict "@type" "Organization" "@id" "https://agent-engine-optimization.com/#organization" "name" "Agent Engine Optimization" "url" "https://agent-engine-optimization.com/" "description" $orgDesc "logo" (dict "@type" "ImageObject" "url" "https://agent-engine-optimization.com/images/logo-512.png" "width" 512 "height" 512) "founder" (dict "@id" "https://agent-engine-optimization.com/#peter-lietz"))
+    (dict "@type" "Person" "@id" "https://agent-engine-optimization.com/#peter-lietz" "name" "Peter Lietz" "jobTitle" $personJob "url" ("/docs/about/" | absLangURL) "worksFor" (dict "@id" "https://agent-engine-optimization.com/#organization"))
+    (dict "@type" "WebSite" "@id" "https://agent-engine-optimization.com/#website" "url" ("/" | absLangURL) "name" "Agent Engine Optimization" "description" $orgDesc "publisher" (dict "@id" "https://agent-engine-optimization.com/#organization") "inLanguage" $hLang)
     (dict "@type" "WebPage" "@id" (printf "%s#webpage" .Permalink) "url" .Permalink "name" $hTitle "isPartOf" (dict "@id" "https://agent-engine-optimization.com/#website") "about" (dict "@id" "https://agent-engine-optimization.com/#organization") "description" $hDesc "inLanguage" $hLang)
     (dict "@type" "FAQPage" "@id" (printf "%s#faq" .Permalink) "inLanguage" $hLang "isPartOf" (dict "@id" (printf "%s#webpage" .Permalink)) "mainEntity" $hFaq)
   -}}
@@ -105,6 +140,9 @@
   </script>
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {{- if eq .Language.Lang "ru" }}
+  <link rel="preload" href="/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  {{- end }}
   <link rel="stylesheet" href="/fonts/fonts.css">
   {{- $styles := resources.Get "book.scss" | resources.ExecuteAsTemplate "book.scss" . | css.Sass | resources.Minify | resources.Fingerprint }}
   <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}" crossorigin="anonymous">
@@ -123,7 +161,7 @@
           <li><a href="/ja/docs/open-source/">オープンソース</a></li>
           <li><a href="/ja/docs/audit/">リソース</a></li>
           <li><a href="/ja/docs/future-of-aeo/">リサーチ</a></li>
-          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="Search documentation" title="Search documentation (Ctrl+K)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="Toggle color theme" aria-label="Toggle color theme"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
+          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen{{ else if eq .Language.Lang "es" }}Buscar en la documentación{{ else if eq .Language.Lang "pt" }}Pesquisar na documentação{{ else if eq .Language.Lang "ja" }}ドキュメントを検索{{ else }}Search documentation{{ end }}" title="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen (Strg+K){{ else if eq .Language.Lang "es" }}Buscar en la documentación (Ctrl+K){{ else if eq .Language.Lang "pt" }}Pesquisar na documentação (Ctrl+K){{ else if eq .Language.Lang "ja" }}ドキュメントを検索 (Ctrl+K){{ else }}Search documentation (Ctrl+K){{ end }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}" aria-label="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
         </ul>
       </nav>
     </div>
@@ -136,7 +174,7 @@
           <h1>Agent Engine Optimization <span class="hero-variant">Agentic Engine Optimization</span></h1>
           <p class="hero-lede">エージェントに読める。現実世界で実行できる。</p>
           <p class="hero-copy">Agent Engine Optimization（Agentic Engine Optimizationとも呼ばれます）は、自律型AIシステムがウェブサイト、API、コンテンツを発見し、理解し、引用し、曖昧さを抑えてアクションを実行できるように整備します。</p>
-          <div class="hero-actions"><a class="text-link primary" href="/ja/docs/what-is-aeo/">フレームワークを読む <span>&rarr;</span></a><a class="text-link" href="/ja/docs/audit/">監査を見る <span>&rarr;</span></a></div>
+          <div class="hero-actions"><a class="text-link primary" href="/ja/docs/what-is-aeo/">フレームワークを読む <span>&rarr;</span></a><a class="text-link" href="/ja/docs/contact/">監査を依頼 <span>&rarr;</span></a></div>
         </div>
         <div class="protocol-panel" aria-label="エージェント対応インフラのレイヤー">
           <div class="protocol-row">
@@ -305,12 +343,12 @@
     <section><div class="wrap"><div class="section-kicker">よくある質問</div><h2 class="section-title">SEO、プロダクト、エンジニアリングチーム向けの実践的な回答。</h2><div class="faq"><details><summary>Agent Engine Optimizationとは何ですか？</summary><p>AEOは、AIエージェントがコンテンツ、データ、API、デジタルワークフローを発見、解釈、実行できるように構造化します。</p></details><details><summary>AEOはSEOやGEOとどう違いますか？</summary><p>SEOは検索結果での可視性を高めます。GEOはAI回答での引用を改善します。AEOは組織のインフラを通じてアクションを実行する能力を加えます。</p></details><details><summary>企業はまず何をすべきですか？</summary><p>重要なエンティティとポリシーを定義し、安定した情報を公開し、取引アクションを提供する前に構造化データを追加します。</p></details></div></div></section>
     <section class="cta-band"><div class="wrap cta-inner"><div><div class="section-kicker">次のステップ</div><h2 class="section-title">インフラがエージェント対応になっているか確認しましょう。</h2><p>コンテンツ、データ、アクセシビリティ、プロトコル、検証可能性の監査から始めましょう。</p></div><a class="text-link primary" href="/ja/docs/audit/">監査を開く <span>&rarr;</span></a></div></section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-row"><span>&copy; 2026 Agent Engine Optimization</span><div class="footer-links"><a href="/ja/docs/agent-security/">セキュリティ</a><a href="/ja/docs/open-source/">オープンソース</a><a href="/ja/docs/about/">概要</a><a href="/ja/docs/privacy/">プライバシー</a><a href="/ja/docs/disclaimer/">免責事項</a><a href="/sitemap.xml">サイトマップ</a></div>
+  <footer class="site-footer"><div class="wrap footer-row"><span>&copy; 2026 Agent Engine Optimization</span><div class="footer-links"><a href="/ja/docs/agent-security/">セキュリティ</a><a href="/ja/docs/open-source/">オープンソース</a><a href="/ja/docs/about/">概要</a><a href="/ja/docs/contact/">連絡</a><a href="/ja/docs/impressum/">法的表記</a><a href="/ja/docs/privacy/">プライバシー</a><a href="/ja/docs/disclaimer/">免責事項</a><a href="/sitemap.xml">サイトマップ</a></div>
       <div class="agent-readiness-bar">
         <span class="agent-tag">AEO Agent Ready</span>
-        <a href="/llms.txt">llms.txt</a>
+        <a href="/ja/llms.txt">llms.txt</a>
         <a href="/.well-known/agent-manifest.json">agent-manifest.json</a>
-        <a href="/tools/aeo-readiness-checker.html">Readiness Checker</a>
+        <a href="/ja/tools/aeo-readiness-checker.html">チェッカー</a>
         <a href="/sitemap.xml">XML Sitemap</a>
       </div>
     </div></footer>
@@ -327,7 +365,7 @@
           <li><a href="/de/docs/open-source/">Open Source</a></li>
           <li><a href="/de/docs/audit/">Ressourcen</a></li>
           <li><a href="/de/docs/future-of-aeo/">Forschung</a></li>
-          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="Search documentation" title="Search documentation (Ctrl+K)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="Toggle color theme" aria-label="Toggle color theme"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
+          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen{{ else if eq .Language.Lang "es" }}Buscar en la documentación{{ else if eq .Language.Lang "pt" }}Pesquisar na documentação{{ else if eq .Language.Lang "ja" }}ドキュメントを検索{{ else }}Search documentation{{ end }}" title="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen (Strg+K){{ else if eq .Language.Lang "es" }}Buscar en la documentación (Ctrl+K){{ else if eq .Language.Lang "pt" }}Pesquisar na documentação (Ctrl+K){{ else if eq .Language.Lang "ja" }}ドキュメントを検索 (Ctrl+K){{ else }}Search documentation (Ctrl+K){{ end }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}" aria-label="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
         </ul>
       </nav>
     </div>
@@ -340,7 +378,7 @@
           <h1>Agent Engine Optimization <span class="hero-variant">Agentic Engine Optimization</span></h1>
           <p class="hero-lede">Lesbar für Agenten. In der realen Welt nutzbar.</p>
           <p class="hero-copy">Agent Engine Optimization (auch als Agentic Engine Optimization bekannt) bereitet Websites, APIs und Inhalte darauf vor, dass autonome KI-Systeme sie entdecken, verstehen, zitieren und mit geringer Mehrdeutigkeit Aktionen ausführen können.</p>
-          <div class="hero-actions"><a class="text-link primary" href="/de/docs/what-is-aeo/">Framework lesen <span>&rarr;</span></a><a class="text-link" href="/de/docs/audit/">Audit ansehen <span>&rarr;</span></a></div>
+          <div class="hero-actions"><a class="text-link primary" href="/de/docs/what-is-aeo/">Framework lesen <span>&rarr;</span></a><a class="text-link" href="/de/docs/contact/">Audit anfragen <span>&rarr;</span></a></div>
         </div>
         <div class="protocol-panel" aria-label="Ebenen einer agentenfähigen Infrastruktur">
           <div class="protocol-row">
@@ -507,14 +545,14 @@
     </section>
 
     <section><div class="wrap"><div class="section-kicker">Häufige Fragen</div><h2 class="section-title">Praktische Antworten für SEO-, Produkt- und Engineering-Teams.</h2><div class="faq"><details><summary>Was ist Agent Engine Optimization?</summary><p>AEO strukturiert Inhalte, Daten, APIs und digitale Abläufe, damit KI-Agenten sie entdecken, interpretieren und nachvollziehbar nutzen können.</p></details><details><summary>Wie unterscheidet sich AEO von SEO und GEO?</summary><p>SEO zielt auf Sichtbarkeit in Suchergebnissen. GEO verbessert Zitate in KI-Antworten. AEO ergänzt die Fähigkeit, Aktionen über die Infrastruktur einer Organisation auszuführen.</p></details><details><summary>Was sollte ein Unternehmen zuerst tun?</summary><p>Es sollte wichtige Entitäten und Richtlinien definieren, stabile Informationen veröffentlichen und strukturierte Daten ergänzen, bevor es Transaktionsaktionen bereitstellt.</p></details></div></div></section>
-    <section class="cta-band"><div class="wrap cta-inner"><div><div class="section-kicker">Nächster Schritt</div><h2 class="section-title">Prüfen Sie, ob Ihre Infrastruktur für Agenten bereit ist.</h2><p>Beginnen Sie mit einem Audit von Inhalten, Daten, Zugänglichkeit, Protokollen und Verifizierung.</p></div><a class="text-link primary" href="/de/docs/audit/">Audit öffnen <span>&rarr;</span></a></div></section>
+    <section class="cta-band"><div class="wrap cta-inner"><div><div class="section-kicker">Nächster Schritt</div><h2 class="section-title">Prüfen Sie, ob Ihre Infrastruktur für Agenten bereit ist.</h2><p>Beginnen Sie mit einem Audit von Inhalten, Daten, Zugänglichkeit, Protokollen und Verifizierung.</p></div><a class="text-link primary" href="/de/docs/contact/">Audit anfragen <span>&rarr;</span></a></div></section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-row"><span>&copy; 2026 Agent Engine Optimization</span><div class="footer-links"><a href="/de/docs/agent-security/">Sicherheit</a><a href="/de/docs/open-source/">Open Source</a><a href="/de/docs/about/">Über uns</a><a href="/de/docs/privacy/">Datenschutz</a><a href="/de/docs/disclaimer/">Haftungsausschluss</a><a href="/sitemap.xml">Sitemap</a></div>
+  <footer class="site-footer"><div class="wrap footer-row"><span>&copy; 2026 Agent Engine Optimization</span><div class="footer-links"><a href="/de/docs/agent-security/">Sicherheit</a><a href="/de/docs/open-source/">Open-Source</a><a href="/de/docs/about/">Über uns</a><a href="/de/docs/contact/">Kontakt</a><a href="/de/docs/impressum/">Impressum</a><a href="/de/tools/aeo-readiness-checker.html">Bereitschaftstest</a><a href="/de/docs/privacy/">Datenschutz</a><a href="/de/docs/disclaimer/">Haftungsausschluss</a><a href="/sitemap.xml">Sitemap</a></div>
       <div class="agent-readiness-bar">
         <span class="agent-tag">AEO Agent Ready</span>
-        <a href="/llms.txt">llms.txt</a>
+        <a href="/de/llms.txt">llms.txt</a>
         <a href="/.well-known/agent-manifest.json">agent-manifest.json</a>
-        <a href="/tools/aeo-readiness-checker.html">Readiness Checker</a>
+        <a href="/de/tools/aeo-readiness-checker.html">Bereitschaftstest</a>
         <a href="/sitemap.xml">XML Sitemap</a>
       </div>
     </div></footer>
@@ -531,7 +569,7 @@
           <li><a href="/pt/docs/open-source/">Código Aberto</a></li>
           <li><a href="/pt/docs/audit/">Recursos</a></li>
           <li><a href="/pt/docs/future-of-aeo/">Pesquisa</a></li>
-          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="Search documentation" title="Search documentation (Ctrl+K)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="Toggle color theme" aria-label="Toggle color theme"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
+          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen{{ else if eq .Language.Lang "es" }}Buscar en la documentación{{ else if eq .Language.Lang "pt" }}Pesquisar na documentação{{ else if eq .Language.Lang "ja" }}ドキュメントを検索{{ else }}Search documentation{{ end }}" title="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen (Strg+K){{ else if eq .Language.Lang "es" }}Buscar en la documentación (Ctrl+K){{ else if eq .Language.Lang "pt" }}Pesquisar na documentação (Ctrl+K){{ else if eq .Language.Lang "ja" }}ドキュメントを検索 (Ctrl+K){{ else }}Search documentation (Ctrl+K){{ end }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}" aria-label="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
         </ul>
       </nav>
     </div>
@@ -544,7 +582,7 @@
           <h1>Otimização de Motores de Agentes <span class="hero-variant">Agentic Engine Optimization</span></h1>
           <p class="hero-lede">Legível para agentes. Utilizável no mundo real.</p>
           <p class="hero-copy">Agent Engine Optimization — também chamada de Agentic Engine Optimization — prepara sites, APIs e conteúdos para que sistemas autônomos de IA possam descobri-los, compreendê-los, citá-los e executar ações com baixa ambiguidade.</p>
-          <div class="hero-actions"><a class="text-link primary" href="/pt/docs/what-is-aeo/">Ler a estrutura <span>&rarr;</span></a><a class="text-link" href="/pt/docs/audit/">Ver a auditoria <span>&rarr;</span></a></div>
+          <div class="hero-actions"><a class="text-link primary" href="/pt/docs/what-is-aeo/">Ler a estrutura <span>&rarr;</span></a><a class="text-link" href="/pt/docs/contact/">Pedir uma auditoria <span>&rarr;</span></a></div>
         </div>
         <div class="protocol-panel" aria-label="Camadas de uma infraestrutura preparada para agentes">
           <div class="protocol-row">
@@ -713,12 +751,12 @@
     <section><div class="wrap"><div class="section-kicker">Perguntas frequentes</div><h2 class="section-title">Respostas práticas para equipes de SEO, produto e engenharia.</h2><div class="faq"><details><summary>O que é a Otimização de Motores de Agentes?</summary><p>A AEO estrutura conteúdo, dados, APIs e fluxos digitais para que agentes de IA possam descobri-los, interpretá-los e utilizá-los de forma verificável.</p></details><details><summary>Qual é a diferença em relação a SEO e GEO?</summary><p>SEO busca visibilidade nos resultados de pesquisa. GEO melhora as citações em respostas de IA. A AEO acrescenta a capacidade de executar ações por meio da infraestrutura de uma organização.</p></details><details><summary>O que uma empresa deve fazer primeiro?</summary><p>Deve definir entidades e políticas importantes, publicar informações estáveis e adicionar dados estruturados antes de expor ações transacionais.</p></details></div></div></section>
     <section class="cta-band"><div class="wrap cta-inner"><div><div class="section-kicker">Próximo passo</div><h2 class="section-title">Verifique se sua infraestrutura está pronta para agentes.</h2><p>Comece com uma auditoria de conteúdo, dados, acessibilidade, protocolos e verificação.</p></div><a class="text-link primary" href="/pt/docs/audit/">Abrir a auditoria <span>&rarr;</span></a></div></section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-row"><span>&copy; 2026 Agent Engine Optimization</span><div class="footer-links"><a href="/pt/docs/agent-security/">Segurança</a><a href="/pt/docs/open-source/">Código Aberto</a><a href="/pt/docs/about/">Sobre</a><a href="/pt/docs/privacy/">Privacidade</a><a href="/pt/docs/disclaimer/">Aviso Legal</a><a href="/sitemap.xml">Mapa do Site</a></div>
+  <footer class="site-footer"><div class="wrap footer-row"><span>&copy; 2026 Agent Engine Optimization</span><div class="footer-links"><a href="/pt/docs/agent-security/">Segurança</a><a href="/pt/docs/open-source/">Código Aberto</a><a href="/pt/docs/about/">Sobre</a><a href="/pt/docs/contact/">Contacto</a><a href="/pt/docs/impressum/">Informação legal</a><a href="/pt/docs/privacy/">Privacidade</a><a href="/pt/docs/disclaimer/">Aviso Legal</a><a href="/sitemap.xml">Mapa do Site</a></div>
       <div class="agent-readiness-bar">
         <span class="agent-tag">AEO Agent Ready</span>
-        <a href="/llms.txt">llms.txt</a>
+        <a href="/pt/llms.txt">llms.txt</a>
         <a href="/.well-known/agent-manifest.json">agent-manifest.json</a>
-        <a href="/tools/aeo-readiness-checker.html">Readiness Checker</a>
+        <a href="/pt/tools/aeo-readiness-checker.html">Teste</a>
         <a href="/sitemap.xml">XML Sitemap</a>
       </div>
     </div></footer>
@@ -735,7 +773,7 @@
           <li><a href="/es/docs/open-source/">Código Abierto</a></li>
           <li><a href="/es/docs/audit/">Recursos</a></li>
           <li><a href="/es/docs/future-of-aeo/">Investigación</a></li>
-          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="Search documentation" title="Search documentation (Ctrl+K)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="Toggle color theme" aria-label="Toggle color theme"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
+          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen{{ else if eq .Language.Lang "es" }}Buscar en la documentación{{ else if eq .Language.Lang "pt" }}Pesquisar na documentação{{ else if eq .Language.Lang "ja" }}ドキュメントを検索{{ else }}Search documentation{{ end }}" title="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen (Strg+K){{ else if eq .Language.Lang "es" }}Buscar en la documentación (Ctrl+K){{ else if eq .Language.Lang "pt" }}Pesquisar na documentação (Ctrl+K){{ else if eq .Language.Lang "ja" }}ドキュメントを検索 (Ctrl+K){{ else }}Search documentation (Ctrl+K){{ end }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}" aria-label="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
         </ul>
       </nav>
     </div>
@@ -748,7 +786,7 @@
           <h1>Optimización de Motores de Agentes <span class="hero-variant">Agentic Engine Optimization</span></h1>
           <p class="hero-lede">Legible para agentes. Utilizable en el mundo real.</p>
           <p class="hero-copy">Agent Engine Optimization — también conocida como Agentic Engine Optimization — prepara sitios web, API y contenidos para que los sistemas autónomos de IA puedan descubrirlos, comprenderlos, citarlos y ejecutar acciones con baja ambigüedad.</p>
-          <div class="hero-actions"><a class="text-link primary" href="/es/docs/what-is-aeo/">Leer el marco <span>&rarr;</span></a><a class="text-link" href="/es/docs/audit/">Ver la auditoría <span>&rarr;</span></a></div>
+          <div class="hero-actions"><a class="text-link primary" href="/es/docs/what-is-aeo/">Leer el marco <span>&rarr;</span></a><a class="text-link" href="/es/docs/contact/">Pedir una auditoría <span>&rarr;</span></a></div>
         </div>
         <div class="protocol-panel" aria-label="Capas de una infraestructura preparada para agentes">
           <div class="protocol-row">
@@ -917,12 +955,12 @@
     <section><div class="wrap"><div class="section-kicker">Preguntas frecuentes</div><h2 class="section-title">Respuestas prácticas para equipos de SEO, producto e ingeniería.</h2><div class="faq"><details><summary>¿Qué es la Optimización de Motores de Agentes?</summary><p>La AEO estructura contenido, datos, API y flujos digitales para que los agentes de IA puedan descubrirlos, interpretarlos y utilizarlos de forma verificable.</p></details><details><summary>¿En qué se diferencia de SEO y GEO?</summary><p>El SEO busca visibilidad en resultados de búsqueda. El GEO mejora las citas en respuestas de IA. La AEO añade la capacidad de ejecutar acciones mediante la infraestructura de una organización.</p></details><details><summary>¿Qué debe hacer primero una empresa?</summary><p>Debe definir las entidades y políticas importantes, publicar información estable y añadir datos estructurados antes de exponer acciones transaccionales.</p></details></div></div></section>
     <section class="cta-band"><div class="wrap cta-inner"><div><div class="section-kicker">Siguiente paso</div><h2 class="section-title">Comprueba si tu infraestructura está lista para agentes.</h2><p>Empieza con una auditoría de contenido, datos, accesibilidad, protocolos y verificación.</p></div><a class="text-link primary" href="/es/docs/audit/">Abrir la auditoría <span>&rarr;</span></a></div></section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-row"><span>&copy; 2026 Agent Engine Optimization</span><div class="footer-links"><a href="/es/docs/agent-security/">Seguridad</a><a href="/es/docs/open-source/">Código Abierto</a><a href="/es/docs/about/">Acerca de</a><a href="/es/docs/privacy/">Privacidad</a><a href="/es/docs/disclaimer/">Aviso legal</a><a href="/sitemap.xml">Mapa del sitio</a></div>
+  <footer class="site-footer"><div class="wrap footer-row"><span>&copy; 2026 Agent Engine Optimization</span><div class="footer-links"><a href="/es/docs/agent-security/">Seguridad</a><a href="/es/docs/open-source/">Código Abierto</a><a href="/es/docs/about/">Acerca de</a><a href="/es/docs/contact/">Contacto</a><a href="/es/docs/impressum/">Datos legales</a><a href="/es/docs/privacy/">Privacidad</a><a href="/es/docs/disclaimer/">Aviso legal</a><a href="/sitemap.xml">Mapa del sitio</a></div>
       <div class="agent-readiness-bar">
         <span class="agent-tag">AEO Agent Ready</span>
-        <a href="/llms.txt">llms.txt</a>
+        <a href="/es/llms.txt">llms.txt</a>
         <a href="/.well-known/agent-manifest.json">agent-manifest.json</a>
-        <a href="/tools/aeo-readiness-checker.html">Readiness Checker</a>
+        <a href="/es/tools/aeo-readiness-checker.html">Comprobador</a>
         <a href="/sitemap.xml">XML Sitemap</a>
       </div>
     </div></footer>
@@ -958,7 +996,7 @@
           <p class="hero-lede">Понятно агентам. Исполнимо в реальном мире.</p>
           <p class="hero-copy">Agent Engine Optimization (также известная как Agentic Engine Optimization) — это дисциплина, которая делает сайты, API и цифровую инфраструктуру доступными, надёжными и исполняемыми для автономных ИИ-агентов.</p>
           <div class="hero-actions">
-            <a class="text-link primary" href="/tools/aeo-readiness-checker.html">Проверить готовность <span>&rarr;</span></a>
+            <a class="text-link primary" href="/ru/tools/aeo-readiness-checker.html">Проверить готовность <span>&rarr;</span></a>
             <a class="text-link" href="/ru/docs/what-is-aeo/">Изучить фреймворк <span>&rarr;</span></a>
           </div>
         </div>
@@ -1165,8 +1203,8 @@
           <p>Запустите бесплатную проверку готовности или закажите полный аудит, чтобы узнать, могут ли автономные агенты работать с вашим сайтом.</p>
         </div>
         <div class="hero-actions">
-          <a class="text-link primary" href="/tools/aeo-readiness-checker.html">Бесплатная проверка <span>&rarr;</span></a>
-          <a class="text-link" href="/ru/docs/audit/">Заказать аудит <span>&rarr;</span></a>
+          <a class="text-link primary" href="/ru/tools/aeo-readiness-checker.html">Бесплатная проверка <span>&rarr;</span></a>
+          <a class="text-link" href="/ru/docs/contact/">Запросить аудит <span>&rarr;</span></a>
         </div>
       </div>
     </section>
@@ -1177,8 +1215,10 @@
       <span>&copy; 2026 Agent Engine Optimization</span>
       <div class="footer-links">
         <a href="/ru/docs/agent-security/">Безопасность</a>
-        <a href="/ru/docs/open-source/">Open Source</a>
+        <a href="/ru/docs/open-source/">Открытый код</a>
         <a href="/ru/docs/about/">О проекте</a>
+        <a href="/ru/docs/contact/">Контакт</a>
+        <a href="/ru/docs/impressum/">Правовая информация</a>
         <a href="/ru/docs/privacy/">Конфиденциальность</a>
         <a href="/ru/docs/disclaimer/">Отказ от ответственности</a>
         <a href="/sitemap.xml">Sitemap</a>
@@ -1187,7 +1227,7 @@
         <span class="agent-tag">AEO Agent Ready</span>
         <a href="/ru/llms.txt">llms.txt</a>
         <a href="/.well-known/agent-manifest.json">agent-manifest.json</a>
-        <a href="/tools/aeo-readiness-checker.html">Readiness Checker</a>
+        <a href="/ru/tools/aeo-readiness-checker.html">Проверка</a>
         <a href="/sitemap.xml">XML Sitemap</a>
       </div>
     </div></footer>
@@ -1204,7 +1244,7 @@
           <li><a href="/zh/docs/open-source/">开源</a></li>
           <li><a href="/zh/docs/audit/">资源</a></li>
           <li><a href="/zh/docs/future-of-aeo/">研究</a></li>
-          <li><a href="/zh/docs/aeo-readiness-checker/" class="nav-checker">检测工具</a></li>
+          <li><a href="/zh/tools/aeo-readiness-checker.html" class="nav-checker">检测工具</a></li>
           <li><a href="/zh/docs/audit/" class="nav-cta">审计</a></li>
           <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="搜索文档" title="搜索文档 (Ctrl+K)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="切换颜色主题" aria-label="切换颜色主题"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
         </ul>
@@ -1220,7 +1260,7 @@
           <h1>为自主 AI 智能体优化您的数字基础设施</h1>
           <p class="hero-copy">Agent Engine Optimization（AEO，又称 Agentic Engine Optimization）是一门让网站、API 和数字基础设施对自主 AI 系统可发现、可信且可执行的技术体系。</p>
           <div class="hero-actions">
-            <a class="text-link primary" href="/zh/docs/aeo-readiness-checker/">检测您的网站 <span>&rarr;</span></a>
+            <a class="text-link primary" href="/zh/tools/aeo-readiness-checker.html">检测您的网站 <span>&rarr;</span></a>
             <a class="text-link" href="/zh/docs/what-is-aeo/">阅读 AEO 框架 <span>&rarr;</span></a>
           </div>
           <p class="hero-meta">基于标准：<a href="/zh/docs/mcp-guide/">MCP</a> &middot; <a href="/zh/docs/universal-control-plane/">UCP</a> &middot; <a href="/zh/docs/programming-llms-txt/">llms.txt</a> &middot; <a href="/zh/docs/agent-buttons-action-schema/">Action Schema</a> &middot; <a href="/zh/docs/agent-security/">Agent Security</a></p>
@@ -1273,7 +1313,7 @@
           </div>
           <div class="panel-footer">
             <span>检测智能体就绪度</span>
-            <a href="/zh/docs/aeo-readiness-checker/">运行免费检测 &rarr;</a>
+            <a href="/zh/tools/aeo-readiness-checker.html">运行免费检测 &rarr;</a>
           </div>
         </aside>
       </div>
@@ -1423,8 +1463,8 @@
           <p class="section-intro">使用免费的就绪度检测工具扫描您的网站，或预约由专家主导的完整 AEO 基础设施审计。</p>
         </div>
         <div class="hero-actions">
-          <a class="text-link primary" href="/zh/docs/aeo-readiness-checker/">免费就绪度检测 <span>&rarr;</span></a>
-          <a class="text-link" href="/zh/docs/audit/">预约 AEO 审计 <span>&rarr;</span></a>
+          <a class="text-link primary" href="/zh/tools/aeo-readiness-checker.html">免费就绪度检测 <span>&rarr;</span></a>
+          <a class="text-link" href="/zh/docs/contact/">申请审计 <span>&rarr;</span></a>
         </div>
       </div>
     </section>
@@ -1437,6 +1477,8 @@
         <a href="/zh/docs/agent-security/">安全</a>
         <a href="/zh/docs/open-source/">开源</a>
         <a href="/zh/docs/about/">关于</a>
+        <a href="/zh/docs/contact/">联系</a>
+        <a href="/zh/docs/impressum/">法律声明</a>
         <a href="/zh/docs/privacy/">隐私</a>
         <a href="/zh/docs/disclaimer/">免责声明</a>
         <a href="/sitemap.xml">Sitemap</a>
@@ -1445,7 +1487,7 @@
         <span class="agent-tag">AEO Agent Ready</span>
         <a href="/zh/llms.txt">llms.txt</a>
         <a href="/.well-known/agent-manifest.json">agent-manifest.json</a>
-        <a href="/tools/aeo-readiness-checker.html">Readiness Checker</a>
+        <a href="/zh/tools/aeo-readiness-checker.html">检测工具</a>
         <a href="/sitemap.xml">XML Sitemap</a>
       </div>
     </div></footer>
@@ -1462,7 +1504,7 @@
           <li><a href="/pl/docs/open-source/">Open Source</a></li>
           <li><a href="/pl/docs/audit/">Zasoby</a></li>
           <li><a href="/pl/docs/future-of-aeo/">Badania</a></li>
-          <li><a href="/pl/docs/aeo-readiness-checker/" class="nav-checker">Tester</a></li>
+          <li><a href="/pl/tools/aeo-readiness-checker.html" class="nav-checker">Tester</a></li>
           <li><a href="/pl/docs/audit/" class="nav-cta">Audyt</a></li>
           <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="Szukaj w dokumentacji" title="Szukaj w dokumentacji (Ctrl+K)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="Przełącz motyw kolorystyczny" aria-label="Przełącz motyw kolorystyczny"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
         </ul>
@@ -1478,7 +1520,7 @@
           <h1>Optymalizacja infrastruktury cyfrowej dla autonomicznych agentów AI</h1>
           <p class="hero-copy">Agent Engine Optimization (AEO, znane też jako Agentic Engine Optimization) to dyscyplina projektowania stron internetowych, API i infrastruktury cyfrowej tak, aby były wykrywalne, wiarygodne i wykonywalne dla autonomicznych systemów AI.</p>
           <div class="hero-actions">
-            <a class="text-link primary" href="/pl/docs/aeo-readiness-checker/">Sprawdź swoją stronę <span>&rarr;</span></a>
+            <a class="text-link primary" href="/pl/tools/aeo-readiness-checker.html">Sprawdź swoją stronę <span>&rarr;</span></a>
             <a class="text-link" href="/pl/docs/what-is-aeo/">Przeczytaj framework AEO <span>&rarr;</span></a>
           </div>
           <p class="hero-meta">Oparte na standardach: <a href="/pl/docs/mcp-guide/">MCP</a> &middot; <a href="/pl/docs/universal-control-plane/">UCP</a> &middot; <a href="/pl/docs/programming-llms-txt/">llms.txt</a> &middot; <a href="/pl/docs/agent-buttons-action-schema/">Action Schema</a> &middot; <a href="/pl/docs/agent-security/">Agent Security</a></p>
@@ -1531,7 +1573,7 @@
           </div>
           <div class="panel-footer">
             <span>Sprawdź gotowość na agentów</span>
-            <a href="/pl/docs/aeo-readiness-checker/">Uruchom darmowy test &rarr;</a>
+            <a href="/pl/tools/aeo-readiness-checker.html">Uruchom darmowy test &rarr;</a>
           </div>
         </aside>
       </div>
@@ -1681,8 +1723,8 @@
           <p class="section-intro">Przeskanuj swoją stronę darmowym narzędziem gotowości lub zamów pełny audyt infrastruktury AEO prowadzony przez ekspertów.</p>
         </div>
         <div class="hero-actions">
-          <a class="text-link primary" href="/pl/docs/aeo-readiness-checker/">Darmowy test gotowości <span>&rarr;</span></a>
-          <a class="text-link" href="/pl/docs/audit/">Zamów audyt AEO <span>&rarr;</span></a>
+          <a class="text-link primary" href="/pl/tools/aeo-readiness-checker.html">Darmowy test gotowości <span>&rarr;</span></a>
+          <a class="text-link" href="/pl/docs/contact/">Zamów audyt <span>&rarr;</span></a>
         </div>
       </div>
     </section>
@@ -1693,8 +1735,10 @@
       <span>&copy; 2026 Agent Engine Optimization</span>
       <div class="footer-links">
         <a href="/pl/docs/agent-security/">Bezpieczeństwo</a>
-        <a href="/pl/docs/open-source/">Open Source</a>
+        <a href="/pl/docs/open-source/">Otwarte źródła</a>
         <a href="/pl/docs/about/">O nas</a>
+        <a href="/pl/docs/contact/">Kontakt</a>
+        <a href="/pl/docs/impressum/">Informacja prawna</a>
         <a href="/pl/docs/privacy/">Prywatność</a>
         <a href="/pl/docs/disclaimer/">Nota prawna</a>
         <a href="/sitemap.xml">Sitemap</a>
@@ -1703,7 +1747,7 @@
         <span class="agent-tag">AEO Agent Ready</span>
         <a href="/pl/llms.txt">llms.txt</a>
         <a href="/.well-known/agent-manifest.json">agent-manifest.json</a>
-        <a href="/tools/aeo-readiness-checker.html">Readiness Checker</a>
+        <a href="/pl/tools/aeo-readiness-checker.html">Tester</a>
         <a href="/sitemap.xml">XML Sitemap</a>
       </div>
     </div></footer>
@@ -1724,7 +1768,7 @@
           <li><a href="/docs/audit/">Resources</a></li>
           <li><a href="/docs/future-of-aeo/">Research</a></li>
           <li><a href="/docs/about/">About</a></li>
-          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="Search documentation" title="Search documentation (Ctrl+K)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="Toggle color theme" aria-label="Toggle color theme"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
+          <li class="nav-utils">{{ partial "lang-switcher.html" . }} <button class="cmd-palette-btn" type="button" aria-label="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen{{ else if eq .Language.Lang "es" }}Buscar en la documentación{{ else if eq .Language.Lang "pt" }}Pesquisar na documentação{{ else if eq .Language.Lang "ja" }}ドキュメントを検索{{ else }}Search documentation{{ end }}" title="{{ if eq .Language.Lang "de" }}Dokumentation durchsuchen (Strg+K){{ else if eq .Language.Lang "es" }}Buscar en la documentación (Ctrl+K){{ else if eq .Language.Lang "pt" }}Pesquisar na documentação (Ctrl+K){{ else if eq .Language.Lang "ja" }}ドキュメントを検索 (Ctrl+K){{ else }}Search documentation (Ctrl+K){{ end }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="cmd-k-kbd"><kbd>⌘</kbd><kbd>K</kbd></span></button> <button class="theme-toggle" type="button" title="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}" aria-label="{{ if eq .Language.Lang "de" }}Farbschema wechseln{{ else if eq .Language.Lang "es" }}Cambiar el tema de color{{ else if eq .Language.Lang "pt" }}Mudar o tema de cor{{ else if eq .Language.Lang "ja" }}配色を切り替える{{ else }}Toggle color theme{{ end }}"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li>
         </ul>
       </nav>
     </div>
@@ -1948,7 +1992,7 @@
         </div>
         <div class="hero-actions">
           <a class="text-link primary" href="/tools/aeo-readiness-checker.html">Free Readiness Checker <span>&rarr;</span></a>
-          <a class="text-link" href="/docs/audit/">Book Full Audit <span>&rarr;</span></a>
+          <a class="text-link" href="/docs/contact/">Request an audit <span>&rarr;</span></a>
         </div>
       </div>
     </section>
@@ -1961,6 +2005,8 @@
         <a href="/docs/agent-security/">Agent Security</a>
         <a href="/docs/open-source/">Open Source</a>
         <a href="/docs/about/">About</a>
+        <a href="/docs/contact/">Contact</a>
+        <a href="/docs/impressum/">Legal notice</a>
         <a href="/docs/privacy/">Privacy</a>
         <a href="/docs/disclaimer/">Disclaimer</a>
         <a href="/sitemap.xml">Sitemap</a>

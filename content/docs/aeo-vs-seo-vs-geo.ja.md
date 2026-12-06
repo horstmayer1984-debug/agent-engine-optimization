@@ -17,6 +17,8 @@ category: "Analysis"
 
 2026年後半のWeb最適化領域では、SEO、AEO、GEO、LLMO、Answer AEOなど似た略語が混在しています。GEOとAEOを同じ意味で扱うと、コンテンツ重複や技術投資の優先順位ミスにつながります。
 
+![SEO、GEO、AEOの比較：順位、引用、エージェントが完了するタスク](/images/diagrams/aeo-seo-geo.svg)
+
 本ガイドでは、**読み取り層（Read Layer）**と**実行層（Execution Layer）**に沿って4つの領域を明確に切り分けます。
 
 ---

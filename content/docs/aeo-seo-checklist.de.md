@@ -1,10 +1,11 @@
 ---
-title: "AEO-SEO-Checkliste: 25 Checks."
-metaTitle: "AEO-SEO-Checkliste: 25 fertige Checks."
+title: "AEO-SEO-Checkliste: 25 Prüfungen für agentenfähige Sichtbarkeit"
+metaTitle: "AEO-SEO-Checkliste: 25 Prüfungen"
 date: 2026-06-16
 weight: 161
 category: "Guide"
 description: "Verwenden Sie diese AEO-SEO-Checkliste, um die Crawlbarkeit, KI-Zitate, strukturierte Inhalte und interne Verlinkungen zu verbessern."
+metaDescription: "Verwenden Sie diese AEO-SEO-Checkliste, um die Crawlbarkeit, KI-Zitate, strukturierte Inhalte und interne Verlinkungen zu verbessern."
 summary: "Eine praktische 25-Punkte-AEO-SEO-Checkliste für Teams, die SEO-Sichtbarkeit in KI-Suche und Verbesserungen der Agentenbereitschaft umwandeln."
 keywords:
   - "AEO-SEO-Checkliste"
@@ -13,7 +14,7 @@ keywords:
   - "AI Search SEO-Checkliste"
   - "Checkliste für die AEO-Prüfung"
 ---
-# AEO SEO-Checkliste: 25 Checks für agentenbereite Suchsichtbarkeit
+# AEO-SEO-Checkliste: 25 Prüfungen für agentenfähige Sichtbarkeit
 
 Eine AEO-SEO-Checkliste sollte drei Ebenen abdecken: klassisches SEO, Lesbarkeit der KI-Antworten und agentenbereite Ausführung. Beginnen Sie mit crawlbaren Seiten und nützlichen Inhalten und fügen Sie dann abrufbare Antworten, strukturierte Daten, interne Links, llms.txt, Richtlinien und Aktionspfade hinzu, die autonome Agenten verstehen können.
 

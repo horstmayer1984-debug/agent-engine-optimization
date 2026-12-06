@@ -1,10 +1,11 @@
 ---
-title: "AEO-SEO-Implementierungsplan: 30 Tage ab Sichtbarkeit."
-metaTitle: "AEO SEO-Implementierungsplan: 30-Tage-Roadmap."
+title: "AEO-SEO-Implementierungsplan: 30 Tage von der Sichtbarkeit zur Agentenreife"
+metaTitle: "AEO-SEO-Plan: 30 Tage"
 date: 2026-06-16
 weight: 163
 category: "Guide"
 description: "Befolgen Sie einen 30-tägigen AEO-SEO-Implementierungsplan, der die Nachfrage der Search Console in bessere Seiten, KI-Suchsichtbarkeit und mehr umwandelt."
+metaDescription: "Befolgen Sie einen 30-tägigen AEO-SEO-Implementierungsplan, der die Nachfrage der Search Console in bessere Seiten, KI-Suchsichtbarkeit und mehr umwandelt."
 summary: "Ein 30-tägiger AEO-SEO-Implementierungsplan für Teams, die bereits Eindrücke sehen und Titel, Inhalte, interne Links, KI-Vorbereitung und Ausführungspfade verbessern möchten."
 keywords:
   - "AEO-SEO-Implementierung"
@@ -13,7 +14,7 @@ keywords:
   - "AEO Schritt für Schritt"
   - "AISearch-Implementierungsplan"
 ---
-# AEO SEO-Implementierungsplan
+# AEO-SEO-Implementierungsplan: 30 Tage von der Sichtbarkeit zur Agentenreife
 
 Ein AEO-SEO-Implementierungsplan sollte mit Seiten beginnen, die bereits Suchimpressionen haben. Verbessern Sie zunächst die Ranking-Seite und fügen Sie dann unterstützende Inhalte, interne Links, eine KI-lesbare Struktur und Signale der Ausführungsebene hinzu. Dieser 30-Tage-Plan verwandelt eine Signalanfrage in einen praktischen Optimierungssprint.
 

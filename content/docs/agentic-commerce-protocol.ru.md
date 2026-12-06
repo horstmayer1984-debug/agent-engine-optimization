@@ -1,9 +1,11 @@
 ---
 title: "Agentic Commerce Protocol (ACP): что нужно знать продавцам"
+metaTitle: "Agentic Commerce Protocol (ACP): что нужно знать продавцам"
 date: 2026-05-17
 weight: 133
 category: "Architecture"
 description: "Узнайте, что такое Agentic Commerce Protocol, какое место ACP занимает в ИИ-чекауте и как продавцам сравнивать его с более широкими коммерческими протоколами."
+metaDescription: "Узнайте, что такое Agentic Commerce Protocol, какое место ACP занимает в ИИ-чекауте и как продавцам сравнивать его с более широкими коммерческими протоколами."
 summary: "Практическое руководство по ACP для продавцов: контекстные продажи, ИИ-чекаут, область платежей и отличия ACP от UCP и MCP."
 keywords:
   - Agentic Commerce Protocol

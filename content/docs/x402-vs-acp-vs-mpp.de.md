@@ -1,10 +1,11 @@
 ---
-title: "x402 vs. ACP vs. MPP: Zahlungsschicht, Zahlungsschicht, Zahlungsschicht."
-metaTitle: "x402 vs. ACP vs. MPP: Vergleich der Protokolle."
+title: "x402 vs. ACP vs. MPP: Zahlungsschicht, Zahlungsschicht, Zahlungsschicht"
+metaTitle: "x402 vs. ACP vs. MPP: Vergleich der Protokolle"
 date: 2026-05-08
 weight: 119
 category: "Architecture"
 description: "Vergleichen Sie x402, ACP und MPP für KI-Agentenzahlungen, einschließlich HTTP-Mikrozahlungen, Agentenzahlungen, Sitzungen, Streaming, Fiat-Währungen und Stablecoins."
+metaDescription: "Vergleichen Sie x402, ACP und MPP für KI-Agentenzahlungen, einschließlich HTTP-Mikrozahlungen, Agentenzahlungen, Sitzungen, Streaming, Fiat-Währungen und"
 summary: "Ein praktischer Leitfaden zu den Unterschieden zwischen x402, ACP und MPP für Agent Commerce und automatische Zahlungen."
 keywords:
   - "x402 vs. ACP vs. MPP"
@@ -12,7 +13,7 @@ keywords:
   - "Agentenhandelsprotokoll"
   - "Mikrozahlungen für KI-Agenten"
 ---
-#x402 vs. ACP vs. MPP: Zahlungsschicht, kostenpflichtige Schicht, automatische Zahlungsschicht
+# x402 vs. ACP vs. MPP: Zahlungsschicht, Zahlungsschicht, Zahlungsschicht
 
 x402, ACP und MPP gelten oft als Konkurrenten, lösen aber unterschiedliche Zahlungsprobleme. x402 ist ein einfaches Abrechnungsmuster für HTTP-Ressourcen. ACP ist ein Händler-Zahlungsprotokoll für vom Agenten initiierte Käufe. MPP ist ein automatischer Zahlungsstandard für Sitzungen, gemessene Nutzung und laufende Agentenaktivität.
 

@@ -1,9 +1,11 @@
 ---
-title: "x402 in der Basis: die Zahlungsschicht, die jede AEO-Site benötigt."
+title: "x402 in der Basis: die Zahlungsschicht, die jede AEO-Site benötigt"
+metaTitle: "x402 in der Basis: die Zahlungsschicht, die jede AEO-Site"
 date: 2026-04-12
 weight: 72
 category: "Architecture"
 description: "Base verarbeitet 75 % des x402-Volumens mit einer Endgültigkeit von weniger als einer Sekunde und nahezu null Gebühren. Warum es die Standardkette für Mikrozahlungen ist."
+metaDescription: "Base verarbeitet 75 % des x402-Volumens mit einer Endgültigkeit von weniger als einer Sekunde und nahezu null Gebühren. Warum es die Standardkette für"
 summary: "Base ist die dominierende Kette für x402-Agentenzahlungen. Die Endgültigkeit von weniger als einer Sekunde, die Gebühren von weniger als 0,001 US-Dollar und die integrierte Infrastruktur machen Coinbase zur Standardwahl für AEO-Mikrozahlungen."
 keywords:
   - "Basis x402"

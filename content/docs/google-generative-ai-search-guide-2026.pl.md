@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 175
 category: "Guide"
 description: "Wytyczne Google z 2026 r. dotyczące wyszukiwania AI oddzielają użyteczną pracę SEO od szumu. Dowiedz się, co naprawić, co zignorować i jak przygotować treści."
+metaDescription: "Wytyczne Google z 2026 r. dotyczące wyszukiwania AI oddzielają użyteczną pracę SEO od szumu. Dowiedz się, co naprawić, co zignorować i jak przygotować treści."
 summary: "Praktyczna lektura wytycznych Google z 2026 r. dla funkcji generatywnej AI w wyszukiwarce, ze skupieniem na indeksowalności, fragmentach, jakości treści i mitach."
 keywords:
   - przewodnik Google generative AI search 2026
@@ -14,7 +15,7 @@ keywords:
   - mity Google AI SEO
 ---
 
-# Przewodnik Google Generative AI Search 2026
+# Przewodnik Google Generative AI Search 2026: Co naprawdę ma znaczenie
 
 Wytyczne Google z 2026 r. dla funkcji generatywnej AI mówią, że fundamenty nadal mają znaczenie: treści dostępne dla crawlerów, użyteczne strony, kwalifikowalność do fragmentów, przejrzystość semantyczna oraz techniczne SEO. Wskazują też, że właściciele witryn nie potrzebują specjalnych plików wyłącznie dla AI, takich jak `llms.txt`, do widoczności w wyszukiwarce Google, choć pliki te mogą pomagać innym agentom.
 

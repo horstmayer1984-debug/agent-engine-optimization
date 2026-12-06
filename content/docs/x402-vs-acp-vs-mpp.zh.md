@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 259
 category: "Architecture"
 description: "对比 x402、ACP 和 MPP 在 AI 智能体支付方面的表现，包括 HTTP 微支付、智能体结账、会话、流式支付、法币与稳定币。"
+metaDescription: "对比 x402、ACP 和 MPP 在 AI 智能体支付方面的表现，包括 HTTP 微支付、智能体结账、会话、流式支付、法币与稳定币。"
 summary: "关于 x402、ACP 和 MPP 在智能体商务与机器支付中差异的实用指南。"
 keywords:
   - x402 vs ACP vs MPP

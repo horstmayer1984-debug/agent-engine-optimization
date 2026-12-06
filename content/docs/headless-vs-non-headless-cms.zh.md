@@ -1,9 +1,11 @@
 ---
 title: "无头 CMS 与非无头 CMS：该如何选择？"
+metaTitle: "无头 CMS 与非无头 CMS：该如何选择？"
 date: 2026-05-23
 weight: 144
 category: "Guide"
 description: "从 SEO、编辑体验、性能、AI 优化、成本与长期维护等维度对比无头 CMS 与非无头 CMS 方案。"
+metaDescription: "从 SEO、编辑体验、性能、AI 优化、成本与长期维护等维度对比无头 CMS 与非无头 CMS 方案。"
 summary: "无头 CMS 与非无头 CMS 的实用选型指南，说明何时更适合耦合式 CMS，以及何时值得采用解耦架构。"
 keywords:
   - 无头 CMS vs 非无头 CMS

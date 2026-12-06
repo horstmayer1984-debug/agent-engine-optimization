@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 178
 category: "Architecture"
 description: "LangGraph jest popularny do budowy odpornych przepływów pracy agentów. Dowiedz się, jak agenty oparte na grafach zmieniają AEO, routing zadań, pamięć, zatwierdzenia i pomiary."
+metaDescription: "LangGraph jest popularny do budowy odpornych przepływów pracy agentów. Dowiedz się, jak agenty oparte na grafach zmieniają AEO, routing zadań, pamięć"
 summary: "Praktyczna analiza AEO przepływów pracy agentów w stylu LangGraph, obejmująca stany grafu, routing, zatwierdzenia, trwałość oraz projektowanie warstwy wykonawczej."
 keywords:
   - przepływy pracy agentów LangGraph
@@ -14,7 +15,7 @@ keywords:
   - przepływy warstwy wykonawczej
 ---
 
-# Przepływy pracy agentów LangGraph
+# Przepływy pracy agentów LangGraph: co oznaczają dla AEO
 
 LangGraph ma znaczenie dla AEO, ponieważ praca agentów staje się stanowa, trasowana i odzyskiwalna. Strona zoptymalizowana wyłącznie jako zbiór podstron przegapi to, jak agenty rzeczywiście działają: planują, wywołują narzędzia, rozgałęziają się, ponawiają próby, proszą o zatwierdzenie i weryfikują wyniki. AEO potrzebuje architektury przepływów pracy.
 

@@ -1,9 +1,11 @@
 ---
-title: "Die 5 Ebenen des Agentenhandels: ein Lebenszyklusmodell."
+title: "Die 5 Ebenen des Agentenhandels: ein Lebenszyklusmodell"
+metaTitle: "Die 5 Ebenen des Agentenhandels: ein Lebenszyklusmodell"
 date: 2026-05-23
 weight: 149
 category: "Framework"
 description: "Verstehen Sie die fünf Ebenen des Agentenhandels: Entdeckung, Absicht, Delegation, Warenkorb, Kasse, Richtlinie, Erfüllung und Loyalität."
+metaDescription: "Verstehen Sie die fünf Ebenen des Agentenhandels: Entdeckung, Absicht, Delegation, Warenkorb, Kasse, Richtlinie, Erfüllung und Loyalität."
 summary: "Ein Lebenszyklusmodell für die Autonomie des Agentenhandels, das zeigt, warum Zahlungen nur eine Phase sind und wie UCP, AP2, Identität, Richtlinie, Warenkorb und Erfüllung zusammenpassen."
 keywords:
   - "5 Stufen des Handelsagenten"
@@ -13,7 +15,7 @@ keywords:
   - "selbständiger Handel"
   - "Lebenszyklus des Agentenhandels"
 ---
-# Die 5 Ebenen des Agentenhandels
+# Die 5 Ebenen des Agentenhandels: ein Lebenszyklusmodell
 
 Die fünf Ebenen des Agentenhandels beschreiben, wie Einkäufe von der menschengesteuerten Zahlung zum autonomen Kauf übergehen. Wichtig ist jedoch, dass jede Phase des Handelslebenszyklus unterschiedlich schnell reift. Die Ermittlung ist möglicherweise bereits semi-agent, während für Zahlungen, Richtlinien, Compliance und Streitbeilegung noch stärkere Identitäten, Autorisierungen und Prüfprotokolle erforderlich sind.
 

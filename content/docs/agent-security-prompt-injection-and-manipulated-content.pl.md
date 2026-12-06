@@ -2,6 +2,7 @@
 title: "Prompt Injection i zmanipulowana treść: obrona warstwy odczytu agentów"
 metaTitle: "Prompt Injection w AEO: Black-Hat GEO i zatruwanie narzędzi"
 description: "Jak ukryty tekst, pośrednie wstrzykiwanie promptów i zatruwanie narzędzi MCP przekierowują autonomiczne agenty AI oraz czego nigdy nie wolno umieszczać w kodzie źródłowym."
+metaDescription: "Jak ukryty tekst, pośrednie wstrzykiwanie promptów i zatruwanie narzędzi MCP przekierowują autonomiczne agenty AI oraz czego nigdy nie wolno umieszczać w"
 summary: "Dogłębna analiza prompt injection: ustalenia Unit 42 o Black-Hat GEO, analiza zatruwania narzędzi MCP przez 1Password, badania empiryczne i IBM LLMON."
 keywords:
   - "prompt injection"

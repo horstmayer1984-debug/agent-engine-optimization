@@ -13,9 +13,14 @@ keywords:
 date: 2026-11-25
 weight: 1
 category: "Framework"
+sitemap:
+  priority: 0.9
+  changefreq: weekly
 ---
 
 Unter Agent Engine Optimization (AEO) versteht man die Strukturierung von Websites, APIs, Daten und digitalen Diensten, damit autonome KI-Agenten sie entdecken, ihre Vertrauensgrenzen prüfen, ihre Fähigkeiten verstehen und über sie Aktionen ausführen können – etwa Buchungen, Käufe, Datenabrufe, Vergleiche und mehrstufige Workflows.
+
+![Vier Schichten der Agent Engine Optimization: Leseschicht, Ausführungsschicht, Vertrauensschicht und Governance](/images/diagrams/aeo-four-layer.svg)
 
 AEO geht davon aus, dass der nächste Hauptnutzer digitaler Infrastruktur nicht ein Mensch ist, der durch eine Website klickt, sondern ein autonomer KI-Agent, der im Auftrag eines Menschen handelt.
 

@@ -1,9 +1,11 @@
 ---
-title: "AEO für Gesundheitsdienstleister: Vorbereitung."
+title: "AEO für Gesundheitsdienstleister: Vorbereitung"
+metaTitle: "AEO für Gesundheitsdienstleister: Vorbereitung"
 date: 2026-05-13
 weight: 104
 category: "Industry"
 description: "Wie Gesundheitsdienstleister Dienstleistungen, Berechtigung, Terminabläufe und Inhalte patientenorientiert gestalten können."
+metaDescription: "Wie Gesundheitsdienstleister Dienstleistungen, Berechtigung, Terminabläufe und Inhalte patientenorientiert gestalten können."
 summary: "Ein praktischer AEO-Leitfaden für Kliniken, Krankenhäuser, Telegesundheitsplattformen und Pflegenetzwerke, die von Agenten lesbare Inhalte und Arbeitsabläufe im Gesundheitswesen benötigen."
 keywords:
   - "AEO-medizinische Versorgung"
@@ -12,7 +14,7 @@ keywords:
   - "Agent Ready Healthcare-Website"
   - "API für Termine im Gesundheitswesen"
 ---
-# AEO für Gesundheitsdienstleister: Agentenvorbereitung
+# AEO für Gesundheitsdienstleister: Vorbereitung
 
 Gesundheitsdienstleister benötigen AEO, weil Patienten zunehmend KI-Assistenten bitten, Pflegeoptionen zu recherchieren, Leistungen zu vergleichen, die Berechtigung zu überprüfen, Fragen vorzubereiten und Termine zu vereinbaren. Eine Anbieterseite, die nur menschliche Seiten, PDFs und Telefonformulare verwendet, ist für Agenten schwierig zu nutzen. Das praktische Ziel besteht nicht darin, private Gesundheitsdaten preiszugeben. Ziel ist es, Versorgungseinrichtungen, Standorte, Richtlinien und erlaubte Aktionen maschinenlesbar zu machen.
 

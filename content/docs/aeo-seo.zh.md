@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 160
 category: "Guide"
 description: "了解 AEO SEO 的含义、Agent Engine Optimization 如何扩展传统 SEO，以及哪些改进能帮助页面获得排名、被引用并实现代理就绪。"
+metaDescription: "了解 AEO SEO 的含义、Agent Engine Optimization 如何扩展传统 SEO，以及哪些改进能帮助页面获得排名、被引用并实现代理就绪。"
 summary: "面向正在关注 AEO 新搜索需求的团队的实用 AEO SEO 指南：解析 SEO、AI 搜索与 Agent Engine Optimization 之间的关系。"
 keywords:
   - AEO SEO

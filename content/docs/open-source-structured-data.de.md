@@ -2,6 +2,7 @@
 title: "Schema.org- und JSON-LD-Tools im Vergleich für AEO"
 metaTitle: "Schema.org & JSON-LD Tools für KI-Agents (2026)"
 description: "Vergleich der besten Tools zur Modellierung, Validierung und Prüfung von Schema.org und JSON-LD: schemaorg, schema-dts, extruct und jsonld.js."
+metaDescription: "Vergleich der besten Tools zur Modellierung, Validierung und Prüfung von Schema.org und JSON-LD: schemaorg, schema-dts, extruct und jsonld.js."
 summary: "Praxisleitfaden für strukturierte Daten bei AEO: typisierte Schemas, Parser-Audits und Modellierung von Entitäten."
 keywords:
   - "Schema.org"

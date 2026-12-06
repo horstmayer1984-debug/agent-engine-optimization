@@ -5,6 +5,7 @@ weight: 117
 category: "Industry"
 metaTitle: "面向保险公司的最佳 AEO 工具"
 description: "对比面向保险公司、经纪商和保险科技团队的 AEO 工具，助力其准备保单数据、报价流程、理赔工作流以及 AI 智能体发现。"
+metaDescription: "对比面向保险公司、经纪商和保险科技团队的 AEO 工具，助力其准备保单数据、报价流程、理赔工作流以及 AI 智能体发现。"
 summary: "面向保险业的 AEO 工具，涵盖 Schema、保单数据、报价 API、理赔工作流、合规性以及智能体就绪度测试。"
 keywords:
   - 面向保险的最佳 AEO 工具

@@ -1,10 +1,11 @@
 ---
-title: "Agentenhandel: Erstellen einer ausführungsübergreifenden Ebene."
-metaTitle: "Leitfaden zu Agent Trade Execution Layers."
+title: "Agentenhandel: Erstellen einer ausführungsübergreifenden Ebene"
+metaTitle: "Leitfaden zu Agent Trade Execution Layers"
 date: 2026-03-22
 weight: 20
 category: "Analysis"
 description: "Warum strukturierte Produktdaten allein einen Filialmitarbeiter nicht vorbereiten. So erstellen Sie deterministische Zahlungen und Bestandssperren."
+metaDescription: "Warum strukturierte Produktdaten allein einen Filialmitarbeiter nicht vorbereiten. So erstellen Sie deterministische Zahlungen und Bestandssperren."
 summary: "Beim Agentenhandel geht es nicht um die Entdeckung von Produkten mit besseren Metadaten. Es handelt sich um eine zustandsbehaftete Ausführung. In diesem Artikel wird erläutert, wie die Ausführungsschicht für den Kauf von KI-Agenten aussehen sollte."
 keywords:
   - "Agent-Trade-Ausführungsschicht"

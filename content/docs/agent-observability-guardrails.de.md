@@ -1,10 +1,11 @@
 ---
-title: "Beobachtbarkeit, Leitplanken und KI-Sicherheit."
-metaTitle: "Beobachtbarkeit von Agenten und Leitplanken für AEO."
+title: "Observability, Leitplanken und KI-Sicherheit in der Agent Engine Optimization"
+metaTitle: "Observability und Leitplanken für AEO"
 date: 2026-04-12
 weight: 82
 category: "Architecture"
 description: "Verwandeln Sie Black-Box-Agenten in sichere, überprüfbare Systeme mit Echtzeitverfolgung, Anomalieerkennung und Richtliniendurchsetzung."
+metaDescription: "Verwandeln Sie Black-Box-Agenten in sichere, überprüfbare Systeme mit Echtzeitverfolgung, Anomalieerkennung und Richtliniendurchsetzung."
 summary: "Ohne Beobachtbarkeit sind Agentensysteme Black Boxes. OpenTelemetry-Tracking, dynamische Leitplanken und Watchdogs sorgen für die nötige Transparenz und Sicherheit für die AEO-Produktion."
 keywords:
   - "Beobachtbarkeit des Agenten"

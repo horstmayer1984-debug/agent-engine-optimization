@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 198
 category: "Analysis"
 description: "Kluczowe zmiany w AEO w listopadzie 2026: wizualni agenci komputerowi, zarządzanie crawlerami w ramach EU AI Act oraz przejście od wyszukiwania zero-click do konwersji agentów."
+metaDescription: "Kluczowe zmiany w AEO w listopadzie 2026: wizualni agenci komputerowi, zarządzanie crawlerami w ramach EU AI Act oraz przejście od wyszukiwania zero-click do"
 summary: "Analiza kamieni milowych AEO z końca 2026 r.: autonomiczni agenci przeglądarkowi (CUA), egzekwowanie zasad EU AI Act dla crawlerów po sierpniu 2026, czytelne dla maszyn opt-outy TDM oraz nowe metryki konwersji agentów."
 keywords:
   - zmiany AEO listopad 2026

@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 138
 category: "Analysis"
 description: "Google Search Live привносит голосовое взаимодействие в режиме AI Mode прямо в Поиск. Узнайте, что это значит для AEO, структуры контента и страниц."
+metaDescription: "Google Search Live привносит голосовое взаимодействие в режиме AI Mode прямо в Поиск. Узнайте, что это значит для AEO, структуры контента и страниц."
 summary: "Руководство с фокусом на AEO по Google Search Live: поведение ИИ-поиска в реальном времени, query fan-out, голосовое взаимодействие и подготовка контента."
 keywords:
   - Google Search Live

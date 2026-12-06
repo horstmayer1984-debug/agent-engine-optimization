@@ -1,9 +1,11 @@
 ---
-title: "Universal Trade Protocol (UCP): ein praktischer Leitfaden."
+title: "Universal Trade Protocol (UCP): ein praktischer Leitfaden"
+metaTitle: "Universal Trade Protocol (UCP): ein praktischer Leitfaden"
 date: 2026-05-17
 weight: 132
 category: "Architecture"
 description: "Erfahren Sie, was das Universal Trading Protocol ist, wie UCP die Arbeitsabläufe des Agentenhandels abwickelt und was Händler vorab vorbereiten sollten."
+metaDescription: "Erfahren Sie, was das Universal Trading Protocol ist, wie UCP die Arbeitsabläufe des Agentenhandels abwickelt und was Händler vorab vorbereiten sollten."
 summary: "Ein praktischer UCP-Leitfaden für Händler und Entwickler, der Kapazitätsverhandlungen, Zahlungen, Compliance, Transportflexibilität und AEO-Auswirkungen behandelt."
 keywords:
   - "Universelles Handelsprotokoll"

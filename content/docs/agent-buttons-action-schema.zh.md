@@ -1,9 +1,11 @@
 ---
 title: "面向 AEO 的代理按钮、API 与 Action Schema"
+metaTitle: "面向 AEO 的代理按钮、API 与 Action Schema"
 date: 2026-04-12
 weight: 57
 category: "Architecture"
 description: "了解代理按钮、API 和 Action Schema 如何开放安全的下一步操作，使 AI 代理能够可靠地完成报价、预订和交易。"
+metaDescription: "了解代理按钮、API 和 Action Schema 如何开放安全的下一步操作，使 AI 代理能够可靠地完成报价、预订和交易。"
 summary: "代理按钮、Action Schema 和 API 端点将静态内容页面转化为 AI 代理可执行真实业务交易的界面。以下是完整的实施指南。"
 keywords:
   - 代理按钮实施

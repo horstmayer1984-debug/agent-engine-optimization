@@ -2,6 +2,7 @@
 title: "Open Source für Agent Engine Optimization (AEO)"
 metaTitle: "Open Source AEO Tools: Repositories, Specs und Modelle"
 description: "Kuratierte Rankings und Übersicht von Open-Source-Tools, Spezifikationen, Modellen und Datensätzen für AEO. Recherchestand: 22.11.2026."
+metaDescription: "Kuratierte Rankings und Übersicht von Open-Source-Tools, Spezifikationen, Modellen und Datensätzen für AEO. Recherchestand: 22.11.2026."
 summary: "Verzeichnis der Open-Source-Tools für AEO in sechs Kategorien: llms.txt, Crawler, strukturierte Daten, MCP-Schnittstellen, Bot-Verifikation und Modelle."
 keywords:
   - "Open Source AEO"

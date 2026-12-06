@@ -1,5 +1,6 @@
 ---
 title: "ИИ-подход к AEO для ecommerce-брендов в 2026 году"
+metaTitle: "ИИ-подход к AEO для ecommerce-брендов в 2026 году"
 date: 2026-03-22
 weight: 32
 category: "Analysis"

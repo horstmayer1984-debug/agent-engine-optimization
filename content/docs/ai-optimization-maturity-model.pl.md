@@ -5,6 +5,7 @@ date: 2026-04-29
 weight: 221
 category: "Framework"
 description: "Siedem poziomów od indeksowalności do weryfikowalności. Użyj tego modelu dojrzałości, aby ocenić, jak daleko Twoja strona zaszła w drodze do pełnej gotowości na agentów."
+metaDescription: "Siedem poziomów od indeksowalności do weryfikowalności. Użyj tego modelu dojrzałości, aby ocenić, jak daleko Twoja strona zaszła w drodze do pełnej gotowości"
 summary: "Optymalizacja AI to proces, a nie pojedyncza taktyka. Siedem poziomów od indeksowalności do weryfikowalności pokazuje, gdzie znajduje się Twoja strona i co zbudować w następnej kolejności."
 keywords:
   - model dojrzałości optymalizacji AI

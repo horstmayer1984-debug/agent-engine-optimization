@@ -1,9 +1,11 @@
 ---
 title: "MCP Apps：面向智能体工作流的交互式界面"
+metaTitle: "MCP Apps：面向智能体工作流的交互式界面"
 date: 2026-05-17
 weight: 135
 category: "Architecture"
 description: "了解什么是 MCP Apps、交互式 UI 组件如何在 MCP 宿主中运行，以及网站或工具何时应当使用它们。"
+metaDescription: "了解什么是 MCP Apps、交互式 UI 组件如何在 MCP 宿主中运行，以及网站或工具何时应当使用它们。"
 summary: "MCP Apps 实用指南，涵盖内联 UI、安全渲染、适用场景，以及这一扩展如何改变面向智能体的产品设计。"
 keywords:
   - MCP Apps

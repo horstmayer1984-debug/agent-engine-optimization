@@ -1,9 +1,11 @@
 ---
 title: "Agent Buttons, APIs, and Action Schema for AEO"
+metaTitle: "Agent Buttons, APIs, and Action Schema for AEO"
 date: 2026-04-12
 weight: 57
 category: "Architecture"
 description: "Learn how agent buttons, APIs, and action schema expose safe next steps so AI agents can complete quotes, bookings, and transactions reliably."
+metaDescription: "Learn how agent buttons, APIs, and action schema expose safe next steps so AI agents can complete quotes, bookings, and transactions reliably."
 summary: "Agent buttons, action schema, and API endpoints transform static content pages into surfaces where AI agents can execute real business transactions. Here is the complete implementation guide."
 keywords:
   - agent buttons implementation

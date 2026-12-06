@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 199
 category: "Analysis"
 description: "How Agentic SEO works in practice: analyzing the NVIDIA case study by The Prompting Company, Addy Osmani's AEO framework, and industry attribution debates."
+metaDescription: "How Agentic SEO works in practice: analyzing the NVIDIA case study by The Prompting Company, Addy Osmani's AEO framework, and industry attribution debates."
 summary: "An analysis of real-world Agent Engine Optimization (AEO) in late 2026, featuring the viral NVIDIA case study, Addy Osmani's operational framework, and attribution reality checks."
 keywords:
   - Agentic SEO

@@ -1,10 +1,11 @@
 ---
-title: "Verwendung des Browsers für Webagenten: AEO-Lektionen für Websites."
-metaTitle: "Verwendung des Browsers für Webagenten und AEO."
+title: "Verwendung des Browsers für Webagenten: AEO-Lektionen für Websites"
+metaTitle: "Verwendung des Browsers für Webagenten und AEO"
 date: 2026-06-28
 weight: 177
 category: "Guide"
 description: "Der Einsatz des Browsers zeigt, wie Agenten reale Websites bedienen. Erfahren Sie mehr über die Auswirkungen von AEO auf Formulare, Etiketten, Zahlungen und Supportabläufe."
+metaDescription: "Der Einsatz des Browsers zeigt, wie Agenten reale Websites bedienen. Erfahren Sie mehr über die Auswirkungen von AEO auf Formulare, Etiketten, Zahlungen und"
 summary: "Ein praktischer AEO-Leitfaden zur Verwendung von Browsern und Browser-Agenten, der sich darauf konzentriert, Websites für Agenten einfacher zu prüfen, zu navigieren und zu verwenden."
 keywords:
   - "Browsernutzung, Webagenten"
@@ -13,7 +14,7 @@ keywords:
   - "Browser-Automatisierungs-Websites mit KI"
   - "Agentenfreundliche Websites"
 ---
-# Verwendung des Browsers für Webagenten
+# Verwendung des Browsers für Webagenten: AEO-Lektionen für Websites
 
 Die Browsernutzung ist für AEO wichtig, da sie ein schnell wachsendes Muster darstellt: Agenten verwenden echte Browser, um Webaufgaben zu erledigen. Wenn ein Browser-Agent Tags, Formulare, Fehler, Richtlinien oder Bestätigungen nicht verstehen kann, schlägt er fehl oder wählt einen anderen Pfad. Daher muss AEO das tatsächliche Verhalten der Schnittstelle abdecken, nicht nur den Textinhalt.
 

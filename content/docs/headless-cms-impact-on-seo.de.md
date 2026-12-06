@@ -1,5 +1,5 @@
 ---
-title: "Auswirkungen von Headless CMS auf SEO: Vorteile, Risiken."
+title: "Auswirkungen von Headless CMS auf SEO: Vorteile, Risiken"
 metaTitle: "Headless CMS und SEO: Auswirkungen, Risiken, Lösungen"
 date: 2026-05-23
 weight: 139
@@ -14,7 +14,7 @@ keywords:
   - "Headless SEO-Risiken"
   - "Headless CMS-Klassifizierungen"
 ---
-# Auswirkungen von Headless CMS auf SEO
+# Auswirkungen von Headless CMS auf SEO: Vorteile, Risiken
 
 Ein Headless-CMS kann SEO verbessern, wenn es schnelle, crawlbare Seiten mit sauberen Metadaten, strukturierten Inhalten und starken internen Links liefert. Es kann SEO schaden, wenn das Frontend Inhalte hinter JavaScript verbirgt, Titel und Canonicals vergisst, Vorschauen unterbricht oder Inhalte als API-Daten statt als indizierbares HTML behandelt.
 

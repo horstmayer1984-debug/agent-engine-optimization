@@ -1,6 +1,6 @@
 ---
-title: "AEO-Content-Strategie: Wie Marketingteams erstellen."
-metaTitle: "AEO-Content-Strategie für Marketingteams"
+title: "AEO-Content-Strategie: Seiten, die Marketingteams für Agenten bauen"
+metaTitle: "AEO-Content-Strategie für Agenten"
 date: 2026-03-22
 weight: 23
 category: "Guide"

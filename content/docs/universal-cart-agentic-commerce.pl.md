@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 150
 category: "Guide"
 description: "Dowiedz się, jak Universal Cart zmienia handel agentowy, co sprzedawcy powinni przygotować i dlaczego przenośność koszyka wpływa na kasę, atrybucję oraz AEO."
+metaDescription: "Dowiedz się, jak Universal Cart zmienia handel agentowy, co sprzedawcy powinni przygotować i dlaczego przenośność koszyka wpływa na kasę, atrybucję oraz AEO."
 summary: "Przewodnik dla sprzedawców po Universal Cart w handlu agentowym, obejmujący koszyki między sprzedawcami, kasę UCP, dane produktowe, atrybucję, polityki i kroki gotowości."
 keywords:
   - Universal Cart handel agentowy

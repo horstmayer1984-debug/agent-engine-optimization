@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 132
 category: "Analysis"
 description: "Fireblocks 推出了基于稳定币的智能体支付套件。了解它如何契合 x402、MPP、钱包、治理和 AEO。"
+metaDescription: "Fireblocks 推出了基于稳定币的智能体支付套件。了解它如何契合 x402、MPP、钱包、治理和 AEO。"
 summary: "关于 Fireblocks 智能体支付套件、加入 x402 基金会、智能体钱包、支付治理及对智能体商业影响的分析。"
 keywords:
   - Fireblocks 智能体支付套件

@@ -1,5 +1,6 @@
 ---
 title: "Agent Engine Optimization Use Cases for Ecommerce in 2026"
+metaTitle: "Agent Engine Optimization Use Cases for Ecommerce in 2026"
 date: 2026-03-19
 weight: 20
 category: "Guide"

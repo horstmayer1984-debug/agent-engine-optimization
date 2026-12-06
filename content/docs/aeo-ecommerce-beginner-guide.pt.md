@@ -1,10 +1,11 @@
 ---
-title: "Como implementar AEO para sites de comércio eletrônico."
-metaTitle: "AEO para comércio eletrônico: Guia de implementação."
+title: "Como implementar AEO para sites de comércio eletrônico"
+metaTitle: "AEO para comércio eletrônico: Guia de implementação"
 date: 2026-03-22
 weight: 30
 category: "Guide"
 description: "Um guia prático para iniciantes para implementar otimização de mecanismo responsivo para comércio eletrônico. Abrange auditorias de conteúdo."
+metaDescription: "Um guia prático para iniciantes para implementar otimização de mecanismo responsivo para comércio eletrônico. Abrange auditorias de conteúdo."
 summary: "AEO torna os sites de comércio eletrônico visíveis em respostas geradas por IA. Este guia percorre cada etapa, desde a auditoria de conteúdo até o rastreamento de citações, com exemplos concretos para lojas online."
 keywords:
   - "Guia para iniciantes em comércio eletrônico AEO"

@@ -1,5 +1,6 @@
 ---
-title: "AP2 vs. x402: Autorisierungsschicht versus Abrechnungsschicht."
+title: "AP2 vs. x402: Autorisierungsschicht versus Abrechnungsschicht"
+metaTitle: "AP2 vs. x402: Autorisierungsschicht versus Abrechnungsschicht"
 date: 2026-05-08
 lastmod: 2026-11-28
 weight: 120
@@ -13,7 +14,7 @@ keywords:
   - "x402-Zahlungsprotokoll"
   - "Autorisierung von KI-Agenten"
 ---
-#AP2 vs. x402: Autorisierungsschicht vs. Zahlungsabwicklungsschicht
+# AP2 vs. x402: Autorisierungsschicht versus Abrechnungsschicht
 
 AP2 und x402 ergänzen sich besser als direkte Ersatzprodukte. AP2 antwortet, ob ein Agent berechtigt war, eine Zahlung vorzunehmen. x402 antwortet, wie eine geschützte HTTP-Ressource eine Zahlung anfordern und überprüfen kann. Ein seriöser Agent-Trading-Stack benötigt möglicherweise beides.
 

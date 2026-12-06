@@ -2,6 +2,7 @@
 title: "Handel agentowy i zapobieganie oszustwom: autoryzacja prawdziwych zakupów agentów"
 metaTitle: "Bezpieczeństwo handlu agentowego: ChatGPT Wallet, KYH i oszustwa"
 description: "Dlaczego prawdziwe zakupy agentów AI wyglądają dla tradycyjnych silników ryzyka jak oszustwo, jak Know Your Human (KYH) łączy sesje i kto ponosi odpowiedzialność."
+metaDescription: "Dlaczego prawdziwe zakupy agentów AI wyglądają dla tradycyjnych silników ryzyka jak oszustwo, jak Know Your Human (KYH) łączy sesje i kto ponosi"
 summary: "Kompleksowa analiza oszustw w handlu agentowym: ChatGPT Wallet, Sardine KYH, statystyki dostawcy Forter, beta Riskified oraz szyny Visa/Mastercard."
 keywords:
   - "handel agentowy"

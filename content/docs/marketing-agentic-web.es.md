@@ -1,5 +1,6 @@
 ---
-title: "Estrategias de marketing para la Web Agentic."
+title: "Estrategias de marketing para la Web Agentic"
+metaTitle: "Estrategias de marketing para la Web Agentic"
 date: 2026-03-22
 weight: 23
 category: "Guide"
@@ -14,7 +15,7 @@ keywords:
   - Verificación de contenido de IA
   - capa de ejecución de marketing
 ---
-# Estrategias de Marketing para la Web Agentic
+# Estrategias de marketing para la Web Agentic
 
 Durante veinte años, el marketing significó conseguir que una página se clasificara para que un humano hiciera clic en ella. Ese modelo todavía funciona, pero ya no está completo.
 

@@ -1,10 +1,11 @@
 ---
-title: "Agenten-Kundenservice: Wissenswiederherstellung."
-metaTitle: "Agentischer Kundensupport: Ausführungsleitfaden."
+title: "Agentischer Kundenservice: von der Wissenssuche zur ausführbaren Lösung"
+metaTitle: "Agentischer Kundenservice"
 date: 2026-03-22
 weight: 22
 category: "Analysis"
 description: "Eine bessere Wiederherstellung hilft KI-Agenten, Supportprobleme zu verstehen. Es löst sie nicht. So erstellen Sie ausführbare Support-Workflows."
+metaDescription: "Eine bessere Wiederherstellung hilft KI-Agenten, Supportprobleme zu verstehen. Es löst sie nicht. So erstellen Sie ausführbare Support-Workflows."
 summary: "Die Agentenunterstützung beginnt, wenn das System von der Diagnose zur Aktion übergeht. In diesem Artikel wird erläutert, wie Sie Auflösungsendpunkte entwerfen, die sicher, eingeschränkt und richtlinienbewusst sind."
 keywords:
   - "Kundendienstmitarbeiter"

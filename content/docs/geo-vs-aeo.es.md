@@ -1,5 +1,6 @@
 ---
-title: "GEO vs AEO: de la visibilidad de la IA a la usabilidad."
+title: "GEO vs AEO: de la visibilidad de la IA a la usabilidad"
+metaTitle: "GEO vs AEO: de la visibilidad de la IA a la usabilidad"
 date: 2026-04-29
 weight: 122
 category: "Framework"

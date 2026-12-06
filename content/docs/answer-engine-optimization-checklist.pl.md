@@ -5,6 +5,7 @@ date: 2026-04-29
 weight: 130
 category: "Guide"
 description: "Użyj tej listy kontrolnej Answer Engine Optimization, aby Twoje treści były jaśniejsze, łatwiejsze do wyodrębnienia i bardziej użyteczne dla systemów odpowiedzi AI."
+metaDescription: "Użyj tej listy kontrolnej Answer Engine Optimization, aby Twoje treści były jaśniejsze, łatwiejsze do wyodrębnienia i bardziej użyteczne dla systemów"
 summary: "10 praktycznych kroków, dzięki którym systemy odpowiedzi AI łatwiej zrozumieją, podsumują i zacytują Twoje treści. Od struktury z odpowiedzią na początku po linkowanie wewnętrzne."
 keywords:
   - lista kontrolna answer engine optimization

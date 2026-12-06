@@ -13,8 +13,13 @@ date: 2026-11-25
 lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Quando um sistema de IA cita seu conteúdo em uma resposta gerada, essa é a camada de leitura em ação. Útil, mas passivo.
+
+![Camada de leitura face à camada de execução: citações versus ações concluídas por agentes](/images/diagrams/read-vs-execution.svg)
 
 Quando um agente de IA usa sua API para verificar o inventário em tempo real, compará-lo com as restrições orçamentárias de um usuário e concluir uma compra, essa é a camada de execução. Ativo, transacional e fundamentalmente diferente no que exige da sua infraestrutura.
 

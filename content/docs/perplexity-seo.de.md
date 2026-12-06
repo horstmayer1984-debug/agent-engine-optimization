@@ -1,9 +1,11 @@
 ---
-title: "Perplexity SEO: So erstellen Sie zitierwürdige Inhalte."
+title: "Perplexity SEO: So erstellen Sie zitierwürdige Inhalte"
+metaTitle: "Perplexity SEO: So erstellen Sie zitierwürdige Inhalte"
 date: 2026-04-29
 weight: 126
 category: "Guide"
 description: "Perplexity SEO belohnt strukturierte, klare und quellengestützte Inhalte. So erstellen Sie Seiten, auf die KI-Suchsysteme abzielen."
+metaDescription: "Perplexity SEO belohnt strukturierte, klare und quellengestützte Inhalte. So erstellen Sie Seiten, auf die KI-Suchsysteme abzielen."
 summary: "Zitierorientierte KI-Suche belohnt Seiten, die direkt, vertrauenswürdig und leicht zu überprüfen sind. Hier erfahren Sie, wie Sie zitierwürdige Inhalte auf Perplexity und ähnlichen Systemen erstellen."
 keywords:
   - "SEO-Ratlosigkeit"

@@ -1,10 +1,11 @@
 ---
-title: "Agent UX y AEO SEO: diseño de páginas para humanos, motores."
-metaTitle: "Agent UX y AEO SEO: diseño humano y de agentes."
+title: "Agent UX y AEO SEO: diseño de páginas para humanos, motores"
+metaTitle: "Agent UX y AEO SEO: diseño humano y de agentes"
 date: 2026-06-16
 weight: 164
 category: "Guide"
 description: "Descubra cómo la UX del agente afecta el SEO AEO, incluido el HTML semántico, los flujos de aprobación, los comentarios estructurados, las interfaces."
+metaDescription: "Descubra cómo la UX del agente afecta el SEO AEO, incluido el HTML semántico, los flujos de aprobación, los comentarios estructurados, las interfaces."
 summary: "Una guía práctica de UX de agente para AEO SEO, que explica cómo el diseño de páginas puede servir a los humanos, los rastreadores de búsqueda, los sistemas de respuesta de IA y los agentes autónomos."
 keywords:
   - agente UX AEO SEO
@@ -13,7 +14,7 @@ keywords:
   - diseño responsivo al agente
   - Experiencia de usuario AEO
 ---
-# Agente UX y AEO SEO
+# Agent UX y AEO SEO: diseño de páginas para humanos, motores
 
 Agent UX afecta AEO SEO porque las páginas modernas atienden a tres audiencias: humanos, rastreadores de búsqueda y agentes de inteligencia artificial. Una página puede clasificar y aun así fallar a los agentes si las acciones, políticas, formularios o confirmaciones son ambiguas. Una buena experiencia de usuario para agentes utiliza HTML semántico, datos estructurados, estados claros y aprobación humana para acciones arriesgadas.
 

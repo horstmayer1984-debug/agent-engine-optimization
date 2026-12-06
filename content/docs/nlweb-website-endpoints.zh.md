@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 173
 category: "Architecture"
 description: "NLWeb 为网站提供面向人类与 AI 智能体的自然语言端点。了解它如何利用 Schema.org、RSS、MCP 以及站点数据。"
+metaDescription: "NLWeb 为网站提供面向人类与 AI 智能体的自然语言端点。了解它如何利用 Schema.org、RSS、MCP 以及站点数据。"
 summary: "NLWeb 网站端点实用介绍，说明为什么它们对智能体可读网站至关重要，以及如何准备内容与数据。"
 keywords:
   - NLWeb 网站端点
@@ -14,7 +15,7 @@ keywords:
   - NLWeb MCP
 ---
 
-# NLWeb 网站端点
+# NLWeb 网站端点：面向智能体的机器可读接口
 
 NLWeb 是微软推出的一项开源项目，用于为网站添加自然语言接口。它对智能体就绪网站之所以重要，是因为它能将现有的站点数据（例如 Schema.org 和 RSS）转化为同时服务人类与 AI 智能体的端点，成为连接内容、搜索与 MCP 风格工具的实用桥梁。
 

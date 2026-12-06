@@ -2,6 +2,7 @@
 title: "Bezpieczne interfejsy dla agentów: wzmacnianie API, MCP i WebMCP"
 metaTitle: "Bezpieczne interfejsy agentów: bezpieczeństwo MCP i weryfikacja źródła"
 description: "MCP to mechanizm integracji, a nie granica bezpieczeństwa. Poznaj zagrożenia DNS rebinding, sprawdzanie Origin, przekazywanie tokenów i kontrole human-in-the-loop."
+metaDescription: "MCP to mechanizm integracji, a nie granica bezpieczeństwa. Poznaj zagrożenia DNS rebinding, sprawdzanie Origin, przekazywanie tokenów i kontrole"
 summary: "Wzmacnianie interfejsów agentów: CVE-2026-77359, CVE-2026-76807, badanie wydatków I-HITL, wycieki tokenów Claude Code i specyfikacje bezpieczeństwa MCP."
 keywords:
   - "bezpieczne interfejsy"

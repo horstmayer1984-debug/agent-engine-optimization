@@ -1,10 +1,12 @@
 ---
-title: "Autenticación de bots web para rastreadores de IA: una guía."
+title: "Autenticación de bots web para rastreadores de IA: una guía"
+metaTitle: "Autenticación de bots web para rastreadores de IA: una guía"
 date: 2026-05-23
 lastmod: 2026-12-03
 weight: 131
 category: "Architecture"
 description: "Web Bot Auth utiliza firmas HTTP criptográficas para verificar bots y agentes automatizados. Descubra cómo se adapta a la confianza de los rastreadores."
+metaDescription: "Web Bot Auth utiliza firmas HTTP criptográficas para verificar bots y agentes automatizados. Descubra cómo se adapta a la confianza de los rastreadores."
 summary: "Una guía práctica sobre Web Bot Auth para rastreadores de IA, agentes firmados, verificación de rastreadores y diseño de políticas para sitios web legibles por agentes."
 keywords:
   - Autenticación de bots web
@@ -13,7 +15,7 @@ keywords:
   - Firmas de mensajes HTTP
   - identidad del rastreador
 ---
-# Autenticación de bots web para rastreadores de IA: una guía práctica de AEO
+# Autenticación de bots web para rastreadores de IA: una guía
 
 Web Bot Auth es una forma para que los rastreadores y agentes automatizados demuestren su identidad con firmas HTTP criptográficas. Para AEO, es importante porque la identidad del rastreador se está convirtiendo en una capa de confianza: los propietarios de sitios deben distinguir el tráfico de búsqueda, respuesta y agente útil de la suplantación, el raspado y el abuso.
 

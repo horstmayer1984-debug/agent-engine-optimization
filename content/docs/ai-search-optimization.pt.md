@@ -1,10 +1,11 @@
 ---
-title: "Otimização de pesquisa com IA: a estrutura completa para SEO."
-metaTitle: "Otimização de pesquisa com IA: framework SEO, GEO e AEO."
+title: "Otimização de pesquisa com IA: a estrutura completa para SEO"
+metaTitle: "Otimização de pesquisa com IA: framework SEO, GEO e AEO"
 date: 2026-04-29
 weight: 123
 category: "Framework"
 description: "AI Search Optimization conecta SEO, Answer Engine Optimization, GEO e Agent Engine Optimization em uma estrutura prática. A pilha de otimização de IA."
+metaDescription: "AI Search Optimization conecta SEO, Answer Engine Optimization, GEO e Agent Engine Optimization em uma estrutura prática. A pilha de otimização de IA."
 summary: "A otimização de pesquisa com IA não é uma tática. É uma estratégia em camadas. SEO permite que você seja encontrado. AEO oferece respostas. GEO cita você. A otimização do Agent Engine faz você se acostumar."
 keywords:
   - "Otimização de pesquisa de IA"

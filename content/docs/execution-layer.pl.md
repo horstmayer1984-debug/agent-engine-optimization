@@ -13,9 +13,14 @@ date: 2026-11-25
 lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 
 Gdy system AI cytuje Twoją treść w wygenerowanej odpowiedzi, działa warstwa odczytu. Przydatne, ale pasywne.
+
+![Warstwa odczytu i warstwa wykonania: cytowania oraz dokończone działania agenta](/images/diagrams/read-vs-execution.svg)
 
 Gdy agent AI używa Twojego API, aby sprawdzić stany magazynowe w czasie rzeczywistym, dopasowuje je do ograniczeń budżetowych użytkownika i finalizuje zakup — to jest warstwa wykonawcza. Aktywna, transakcyjna i fundamentalnie różna pod względem wymagań wobec infrastruktury.
 

@@ -1,40 +1,45 @@
 ---
-title: "Informationen zur Agent Engine-Optimierung."
-metaTitle: "Über Agent Engine Optimization: Forschung und Umfang."
+title: "Über Agent Engine Optimization"
+metaTitle: "Über Peter Lietz und Agent Engine Optimization"
+description: "Peter Lietz betreibt agent-engine-optimization.com. Er hat mehr als 15 Jahre Erfahrung im Performance-Marketing und arbeitet als Praktiker für SEO, GEO und AEO."
+metaDescription: "Peter Lietz betreibt agent-engine-optimization.com. Er hat mehr als 15 Jahre Erfahrung im Performance-Marketing und arbeitet als Praktiker für SEO, GEO und AEO."
+summary: "Wer dieses Forschungszentrum verantwortet, was es abdeckt und wie man ein Audit anfragt."
+keywords:
+  - "Peter Lietz"
+  - "Agent Engine Optimization"
+  - "AEO"
+  - "Performance-Marketing"
 date: 2026-03-08
 weight: 99
 category: "Guide"
-description: "Erfahren Sie, wer hinter agent-engine-optimization.com steht, was das Forschungszentrum abdeckt, wie die Methodik funktioniert und warum Agent wichtig ist."
-summary: "Über Agent Engine Optimization, das Forschungszentrum für agentenbereite Websites, KI-Suchsichtbarkeit und autonome Agenteninfrastruktur."
-keywords:
-  - "Optimierung der Agent-Engine"
-  - "AEO-Forschungszentrum"
-  - "Agentenfähige Websites"
-  - "KI-Suche"
 ---
-Diese Website ist ein Forschungszentrum und eine strategische Ressource für Agent Engine Optimization, die Disziplin, Websites, APIs und digitale Infrastruktur für autonome KI-Agenten lesbar, zuverlässig und umsetzbar zu machen.
 
-## Was diese Seite abdeckt
+# Über Agent Engine Optimization
 
-Das Hauptaugenmerk liegt auf der Unterscheidung zwischen der Leseschicht (Inhalte, die KI-Systeme finden und zitieren können) und der [Ausführungsschicht](/de/docs/execution-layer/) (Infrastruktur, über die KI-Agenten agieren können). Das meiste, was der Markt heute als AEO bezeichnet, befasst sich mit der Leseschicht. Diese Site deckt beides ab, mit besonderem Detail auf der Ausführungsebene, die von den meisten Ressourcen ignoriert wird.
 
-Zu den Themen gehören AEO-Frameworks und -Methodik, Protokollanalyse (UCP, MCP, A2A, AP2), branchenspezifische AEO-Strategien für E-Commerce, B2B-SaaS, Support und Marketing, technische Implementierungsleitfäden und Marktanalysen für Web-Agenten.
+Peter Lietz betreibt agent-engine-optimization.com. Er hat mehr als 15 Jahre Erfahrung im Performance-Marketing und arbeitet als Praktiker für SEO, GEO und AEO.
 
-## Für wen ist das?
+Die Website ist sein Forschungszentrum und seine Strategiequelle für Agent Engine Optimization: Websites, APIs und digitale Infrastruktur so aufzubereiten, dass autonome KI-Agenten sie lesen, einordnen und für Handlungen nutzen können.
 
-SEO-Techniker und Content-Strategen, die verstehen müssen, wie KI-Agenten mit Websites interagieren. CTOs und Produktmanager bewerten die Bereitschaft der Agenten für ihre digitale Infrastruktur. E-Commerce- und SaaS-Führungskräfte bereiten sich auf freiberufliche Einkaufs- und Beschaffungsmitarbeiter vor.
+## Was diese Website abdeckt
+
+Im Mittelpunkt steht der Unterschied zwischen der Leseschicht (Inhalte, die KI-Systeme finden und zitieren können) und der [Ausführungsschicht](/de/docs/execution-layer/) (Infrastruktur, über die KI-Agenten handeln können). Was der Markt heute meist als AEO bezeichnet, bleibt bei der Leseschicht. Diese Website behandelt beide Schichten und geht bei der Ausführungsschicht in die Tiefe.
+
+Dazu gehören AEO-Frameworks und Methodik, Protokollanalysen (UCP, MCP, A2A, AP2), branchenspezifische Strategien für E-Commerce, B2B-SaaS, Support und Marketing, technische Umsetzungsleitfäden und Marktanalysen des agentischen Webs.
+
+## Für wen das ist
+
+Für Technical SEOs und Content-Strategen, die verstehen müssen, wie KI-Agenten mit Websites umgehen. Für CTOs und Produktverantwortliche, die prüfen, ob ihre Infrastruktur agentenfähig ist. Für E-Commerce- und SaaS-Führungskräfte, die sich auf autonome Einkaufs- und Beschaffungsagenten vorbereiten.
 
 ## Methodik
 
-Alle Inhalte auf dieser Website folgen dem Prinzip der operativen Spezifität gegenüber der konzeptionellen Abstraktion. Empfehlungen basieren auf veröffentlichten Protokollspezifikationen, echten Plattformankündigungen und beobachtbarem Marktverhalten und nicht auf Spekulationen.
-
-Wenn Informationen unsicher oder zukunftsgerichtet sind, werden sie als solche gekennzeichnet. Annahmen sind explizit gekennzeichnet.
+Empfehlungen stützen sich auf veröffentlichte Protokollspezifikationen, Plattformankündigungen und beobachtbares Marktverhalten. Unsichere oder vorausschauende Aussagen sind als solche gekennzeichnet. Annahmen werden explizit benannt.
 
 ## Kontakt
 
-Für Prüfungsanfragen, Zusammenarbeit oder Fragen wenden Sie sich bitte über die auf dieser Website aufgeführten Kanäle an uns.
+Für ein Audit, eine Zusammenarbeit oder eine Frage gibt es die [Kontaktseite](/de/docs/contact/). Das ist der einzige Kontaktweg auf dieser Website. Profile, die dort nicht stehen, sind keine Kanäle dieses Projekts.
 
-## Verwandte Anleitungen
+## Verwandte Leitfäden
 
-* [Agent-Handelsarchitektur](/de/docs/agentic-commerce/)
-* [Agent-Zahlungsprotokolle](/de/docs/agent-payment-protocols-compared/)
+* [Architektur des agentischen Handels](/de/docs/agentic-commerce/)
+* [Zahlungsprotokolle für Agenten](/de/docs/agent-payment-protocols-compared/)

@@ -1,10 +1,11 @@
 ---
-title: "Chrome WebMCP-Ursprungstest – Checkliste."
-metaTitle: "Checkliste für Chrome WebMCP-Ursprungstests."
+title: "Chrome WebMCP-Ursprungstest – Checkliste"
+metaTitle: "Checkliste für Chrome WebMCP-Ursprungstests"
 date: 2026-06-28
 weight: 174
 category: "Guide"
 description: "Chrome WebMCP betritt das Gebiet der Erstanbietertests. Nutzen Sie diese Vorbereitungscheckliste für Formulare, Werkzeuge und Genehmigungen."
+metaDescription: "Chrome WebMCP betritt das Gebiet der Erstanbietertests. Nutzen Sie diese Vorbereitungscheckliste für Formulare, Werkzeuge und Genehmigungen."
 summary: "Eine praktische Checkliste für Chrome WebMCP-Ursprungstests für Teams, die Websites für browserbasierte Agents und die Offenlegung strukturierter Tools vorbereiten."
 keywords:
   - "Chrome WebMCP-Ursprungstest"
@@ -13,7 +14,7 @@ keywords:
   - "Vorbereitung der Agentennavigation"
   - "WebMCP-Tools"
 ---
-#Chrome WebMCP Origin-Test-Checkliste
+# Chrome WebMCP-Ursprungstest – Checkliste
 
 Der WebMCP-Job von Chrome bietet Websites die Möglichkeit, strukturierte Tools browserbasierten Agenten zur Verfügung zu stellen. Die praktische Chance ist nicht „KI-Navigation“ als Schlagwort. Es geht darum, Formulare, Konfigurationen, Diagnosen, Warenkörbe und Arbeitsabläufe so verständlich zu machen, dass ein Agent mit weniger fragilen Klicks Maßnahmen ergreifen kann.
 

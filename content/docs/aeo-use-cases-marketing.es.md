@@ -1,6 +1,6 @@
 ---
-title: "Casos de uso de optimización de Agent Engine para marketing."
-metaTitle: "Casos de uso de AEO para equipos de marketing y búsqueda de IA."
+title: "Casos de uso de optimización de Agent Engine para marketing"
+metaTitle: "Casos de uso de AEO para equipos de marketing y búsqueda de IA"
 date: 2026-03-19
 weight: 23
 category: "Guide"

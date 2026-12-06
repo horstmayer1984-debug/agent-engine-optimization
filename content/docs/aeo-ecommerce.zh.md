@@ -1,9 +1,11 @@
 ---
 title: "电商 AEO：面向 AI 购物代理的 10 大策略"
+metaTitle: "电商 AEO：面向 AI 购物代理的 10 大策略"
 date: 2026-03-18
 weight: 11
 category: "Industry"
 description: "电商领域的十大 AEO 策略，涵盖产品数据、对比就绪度、结账路径、库存信任以及售后核验。"
+metaDescription: "电商领域的十大 AEO 策略，涵盖产品数据、对比就绪度、结账路径、库存信任以及售后核验。"
 summary: "电商是 AEO 最清晰的试金石。这十项策略帮助网店变得对 AI 代理可读、可比且可交易。"
 keywords:
   - 电商 AEO

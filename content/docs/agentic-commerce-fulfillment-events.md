@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 156
 category: "Architecture"
 description: "Learn why fulfillment events matter in agentic commerce, how agents need order status, delivery, returns, refunds, and loyalty data after checkout."
+metaDescription: "Learn why fulfillment events matter in agentic commerce, how agents need order status, delivery, returns, refunds, and loyalty data after checkout."
 summary: "A guide to post-purchase agentic commerce, covering fulfillment events, order status, returns, refunds, loyalty, UCP order lifecycle, and AEO readiness."
 keywords:
   - agentic commerce fulfillment
@@ -14,7 +15,7 @@ keywords:
   - agentic commerce loyalty
 ---
 
-# Agentic Commerce Fulfillment Events
+# Agentic Commerce Fulfillment Events: Orders, Returns, and Loyalty
 
 Agentic commerce does not end when payment is authorized. Agents also need order status, shipping events, delivery confirmation, cancellation, returns, refunds, warranty, and loyalty data. If post-purchase states are not machine-readable, the agent cannot manage the task after checkout.
 

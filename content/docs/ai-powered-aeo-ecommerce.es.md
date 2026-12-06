@@ -1,5 +1,6 @@
 ---
-title: "El enfoque AEO impulsado por IA para marcas de comercio."
+title: "El enfoque AEO impulsado por IA para marcas de comercio"
+metaTitle: "El enfoque AEO impulsado por IA para marcas de comercio"
 date: 2026-03-22
 weight: 32
 category: "Analysis"

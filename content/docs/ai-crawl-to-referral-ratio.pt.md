@@ -1,10 +1,11 @@
 ---
-title: "Relação de referência de rastreamento de IA: como medir valor."
-metaTitle: "Taxa de rastreamento de IA para referência para AEO."
+title: "Relação de referência de rastreamento de IA: como medir valor"
+metaTitle: "Taxa de rastreamento de IA para referência para AEO"
 date: 2026-07-02
 weight: 190
 category: "Guide"
 description: "O relacionamento de rastreamento para referência da IA ​​mostra se os rastreadores retornam valor. Aprenda como medir o tráfego do rastreador de IA antes de bloqueá-lo."
+metaDescription: "O relacionamento de rastreamento para referência da IA ​​mostra se os rastreadores retornam valor. Aprenda como medir o tráfego do rastreador de IA antes de"
 summary: "Um guia para medir a proporção de rastreamento por referência de IA, valor do rastreador, referências de IA e decisões de controle de acesso."
 keywords:
   - "Rastreamento de IA e relacionamento de referência"
@@ -13,7 +14,7 @@ keywords:
   - "referências de rastreador"
   - "Medição OEA"
 ---
-# Rastreamento de IA para relação de referência
+# Relação de referência de rastreamento de IA: como medir valor
 
 A proporção de rastreamento/referência de IA compara a frequência com que um rastreador de IA solicita seu conteúdo com a frequência com que o sistema de IA retorna usuários. É uma das métricas AEO mais úteis porque transforma o debate sobre os rastreadores de sentimento em evidência.
 

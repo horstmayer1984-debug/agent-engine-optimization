@@ -5,6 +5,7 @@ weight: 117
 category: "Industry"
 metaTitle: "Najlepsze narzędzia AEO dla firm ubezpieczeniowych"
 description: "Porównaj narzędzia AEO dla ubezpieczycieli, brokerów i zespołów insurtech przygotowujących dane polis, przepływy wycen, zgłaszania szkód i odkrywanie przez agentów AI."
+metaDescription: "Porównaj narzędzia AEO dla ubezpieczycieli, brokerów i zespołów insurtech przygotowujących dane polis, przepływy wycen, zgłaszania szkód i odkrywanie przez"
 summary: "Narzędzia AEO dla ubezpieczeń, obejmujące schemę, dane polis, API wycen, przepływy szkód, zgodność oraz testowanie gotowości na agentów."
 keywords:
   - najlepsze narzędzia AEO dla ubezpieczeń

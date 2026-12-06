@@ -1,5 +1,6 @@
 ---
 title: "MCP Elicitation：为更安全的智能体工作流引入人工输入"
+metaTitle: "MCP Elicitation：为更安全的智能体工作流引入人工输入"
 date: 2026-05-23
 lastmod: 2026-11-28
 weight: 134

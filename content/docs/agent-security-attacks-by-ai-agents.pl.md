@@ -2,6 +2,7 @@
 title: "Ataki agentów AI: krajobraz zagrożeń i autonomiczny pentesting"
 metaTitle: "Ataki agentów AI: ARTEX, exploity i credential stuffing"
 description: "Analiza krajobrazu zagrożeń: autonomiczne agenty hakerskie takie jak ARTEX, cele wstępnego dostępu oraz ataki credential stuffing podszywające się pod agenty."
+metaDescription: "Analiza krajobrazu zagrożeń: autonomiczne agenty hakerskie takie jak ARTEX, cele wstępnego dostępu oraz ataki credential stuffing podszywające się pod agenty."
 summary: "Zagrożenie ze strony autonomicznych ofensywnych agentów AI: ostrzeżenie FBI Flash o ARTEX, incydenty Komisji Europejskiej, efekt Hydry i ucieczki z piaskownicy WorkOS."
 keywords:
   - "ataki agentów AI"

@@ -1,9 +1,11 @@
 ---
-title: "Los 5 niveles del comercio agente: un modelo de ciclo de vida."
+title: "Los 5 niveles del comercio agente: un modelo de ciclo de vida"
+metaTitle: "Los 5 niveles del comercio agente: un modelo de ciclo de vida"
 date: 2026-05-23
 weight: 149
 category: "Framework"
 description: "Comprenda los cinco niveles del comercio de agentes: descubrimiento, intención, delegación, carrito, pago, política, cumplimiento y lealtad."
+metaDescription: "Comprenda los cinco niveles del comercio de agentes: descubrimiento, intención, delegación, carrito, pago, política, cumplimiento y lealtad."
 summary: "Un modelo de ciclo de vida para la autonomía del comercio agente, que muestra por qué los pagos son solo una etapa y cómo encajan UCP, AP2, identidad, política, carrito y cumplimiento."
 keywords:
   - 5 niveles de comercio agente
@@ -13,7 +15,7 @@ keywords:
   - comercio autónomo
   - ciclo de vida del comercio agente
 ---
-# Los 5 Niveles del Comercio Agentico
+# Los 5 niveles del comercio agente: un modelo de ciclo de vida
 
 Los cinco niveles de comercio agente describen cómo las compras pasan del pago controlado por humanos a la compra autónoma. Pero lo importante es que cada etapa del ciclo de vida del comercio madura a una velocidad diferente. Es posible que el descubrimiento ya sea semi-agente, mientras que el pago, las políticas, el cumplimiento y el manejo de disputas aún necesitan identidades, autorizaciones y pistas de auditoría más sólidas.
 

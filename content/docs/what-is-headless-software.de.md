@@ -1,10 +1,11 @@
 ---
-title: "Was ist Headless-Software? Bedeutung, Beispiele."
-metaTitle: "Was ist Headless-Software? Bedeutung und Beispiele."
+title: "Was ist Headless-Software? Bedeutung, Beispiele"
+metaTitle: "Was ist Headless-Software? Bedeutung und Beispiele"
 date: 2026-05-13
 weight: 121
 category: "Guide"
 description: "Erfahren Sie, was Headless-Software bedeutet, wie sie funktioniert, wo sie eingesetzt wird und wann Headless-Architektur Websites und Shops hilft."
+metaDescription: "Erfahren Sie, was Headless-Software bedeutet, wie sie funktioniert, wo sie eingesetzt wird und wann Headless-Architektur Websites und Shops hilft."
 summary: "Ein einfacher englischsprachiger Leitfaden für Headless-Software, der Headless-CMS, Handel, Browser-Automatisierung, UI-Komponenten, Unternehmensplattformen, SEO-Risiken und agentenbereite Architektur abdeckt."
 keywords:
   - "Was ist Headless-Software?"
@@ -14,7 +15,7 @@ keywords:
   - "kopfloser Handel"
   - "Headless-Browser"
 ---
-# Was ist Headless-Software?
+# Was ist Headless-Software? Bedeutung, Beispiele
 
 Headless-Software ist Software, deren Funktionsschicht von einer festen visuellen Schnittstelle getrennt ist. Das System speichert weiterhin Daten, führt Logik aus, stellt Inhalte bereit oder führt Aufgaben aus, wird jedoch durch APIs, Skripte, Befehlszeilentools, MCP-Tools oder andere Software anstelle eines obligatorischen Bildschirms gesteuert. Dies macht es nützlich für Websites, Apps, Automatisierung, Handel und KI-Agenten.
 

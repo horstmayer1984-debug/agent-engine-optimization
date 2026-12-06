@@ -1,5 +1,6 @@
 ---
 title: "MCP vs API: How to Build Systems That AI Agents Actually Use"
+metaTitle: "MCP vs API: How to Build Systems That AI Agents Actually Use"
 date: 2026-04-12
 weight: 61
 category: "Architecture"

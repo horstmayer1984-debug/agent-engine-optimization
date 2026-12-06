@@ -1,16 +1,18 @@
 ---
-title: "12 consejos prácticos de AEO para sitios web preparados."
+title: "12 consejos prácticos de AEO para sitios web preparados"
+metaTitle: "12 consejos prácticos de AEO para sitios web preparados"
 date: 2026-05-08
 weight: 116
 category: "Guide"
 description: "Utilice 12 consejos prácticos de AEO para facilitar que los agentes de IA descubran, comprendan, verifiquen, confíen y actúen en los sitios web mediante."
+metaDescription: "Utilice 12 consejos prácticos de AEO para facilitar que los agentes de IA descubran, comprendan, verifiquen, confíen y actúen en los sitios web mediante."
 summary: "Una lista de verificación práctica de consejos de optimización de Agent Engine para mejorar el descubrimiento, la extracción, la ejecución y la confianza."
 keywords:
   - Consejos AEO
   - Consejos para la optimización del motor de agentes
   - sitio web listo para agentes
 ---
-# 12 consejos prácticos de AEO para sitios web preparados para agentes
+# 12 consejos prácticos de AEO para sitios web preparados
 
 Los consejos de AEO ayudan a los equipos a pasar de páginas web ordinarias a una infraestructura lista para agentes. El objetivo es simple: hacer que su sitio web sea fácil de descubrir, comprender, verificar y utilizar para los agentes de IA.
 

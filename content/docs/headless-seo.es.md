@@ -1,9 +1,11 @@
 ---
-title: "SEO sin cabeza: cómo optimizar sitios web desacoplados."
+title: "SEO sin cabeza: cómo optimizar sitios web desacoplados"
+metaTitle: "SEO sin cabeza: cómo optimizar sitios web desacoplados"
 date: 2026-05-23
 weight: 141
 category: "Guide"
 description: "Headless SEO explica cómo optimizar las arquitecturas de CMS, comercio y aplicaciones web desacopladas para la rastreabilidad, los metadatos, el rendimiento."
+metaDescription: "Headless SEO explica cómo optimizar las arquitecturas de CMS, comercio y aplicaciones web desacopladas para la rastreabilidad, los metadatos, el rendimiento."
 summary: "Una guía práctica para el SEO headless en CMS, comercio y aplicaciones web, con opciones de renderizado, comprobaciones de rastreabilidad, reglas de metadatos e implicaciones de AEO."
 keywords:
   - SEO sin cabeza

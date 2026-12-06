@@ -1,9 +1,11 @@
 ---
-title: "AEO para proveedores de atención médica: preparación."
+title: "AEO para proveedores de atención médica: preparación"
+metaTitle: "AEO para proveedores de atención médica: preparación"
 date: 2026-05-13
 weight: 104
 category: "Industry"
 description: "Cómo los proveedores de atención médica pueden hacer que los servicios, la elegibilidad, los flujos de citas y el contenido orientado al paciente sean."
+metaDescription: "Cómo los proveedores de atención médica pueden hacer que los servicios, la elegibilidad, los flujos de citas y el contenido orientado al paciente sean."
 summary: "A Guía práctica de AEO para clínicas, hospitales, plataformas de telesalud y redes de atención que necesitan flujos de trabajo y contenido de atención médica legibles para los agentes."
 keywords:
   - AEO atención médica
@@ -12,7 +14,7 @@ keywords:
   - Sitio web de atención médica preparado para agentes
   - API de citas de atención médica
 ---
-# AEO para proveedores de atención médica: preparación de los agentes
+# AEO para proveedores de atención médica: preparación
 
 Los proveedores de atención médica necesitan AEO porque los pacientes pedirán cada vez más a los asistentes de IA que busquen opciones de atención, comparen servicios, verifiquen la elegibilidad, preparen preguntas y programen citas. Un sitio de proveedor que solo utiliza páginas para humanos, archivos PDF y formularios telefónicos es difícil de usar para los agentes. El objetivo práctico es no exponer datos de salud privados. Su objetivo es hacer que los servicios públicos, las ubicaciones, las políticas y las acciones permitidas sean legibles por máquina.
 

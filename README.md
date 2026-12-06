@@ -21,10 +21,13 @@ agents act on it.
 | Portuguese | `pt` | `.pt.md` | `/pt/docs/<slug>/` |
 | German | `de` | `.de.md` | `/de/docs/<slug>/` |
 | Japanese | `ja` | `.ja.md` | `/ja/docs/<slug>/` |
+| Russian | `ru` | `.ru.md` | `/ru/docs/<slug>/` |
+| Chinese (Simplified) | `zh` | `.zh.md` | `/zh/docs/<slug>/` |
+| Polish | `pl` | `.pl.md` | `/pl/docs/<slug>/` |
 
-English is the only source language. Spanish, German, Portuguese, and Japanese
-are translated from English and are equal target languages. Do not translate
-from one translation into another.
+English is the only source language. The other languages are translated from
+English and are equal target languages. Do not translate from one translation
+into another.
 
 ## Quick start
 
@@ -65,9 +68,10 @@ hugo --gc --minify `
   --destination public --cleanDestinationDir
 ```
 
-The build writes to `public/`, which is ignored by Git. A current build
-produces 977 HTML files and 6 sitemap files. The following warning is
-pre-existing and does not fail the build:
+The build writes to `public/`, which is ignored by Git. A current production
+build produces 1777 HTML files and 9 sitemap files (the index plus one sitemap
+per language). The following warning is pre-existing when search strings are
+requested and does not fail the build:
 
 ```text
 Failed to get translated string for language "pt" and ID "bookSearchConfig"
@@ -128,6 +132,15 @@ deploys `public/` to GitHub Pages. It runs on:
 There is no separate local deploy step. Do not push to `main` unless
 publication has been explicitly approved.
 
+## Security headers
+
+`markup.goldmark.renderer.unsafe` stays enabled because pages are rendered with
+it today. GitHub Pages does not let this repository set HSTS,
+`X-Content-Type-Options`, `X-Frame-Options`, or a Content-Security-Policy.
+Those headers belong on a proxy or CDN in front of the domain, not in a
+workflow change invented for this repo. `Access-Control-Allow-Origin: *` on a
+static site is not treated as a defect.
+
 ## Project layout
 
 ```text
@@ -145,7 +158,7 @@ config.toml                Languages, params, markup, sitemap
 
 - English file: `content/docs/<slug>.md`
 - Translation: `content/docs/<slug>.<lang>.md`
-- Start with the English file, then translate into all four target languages.
+- Start with the English file, then translate into every target language.
 - Required front matter: `title`, `description`, `date`, `weight`, `category`.
 - Optional SEO fields: `metaTitle`, `metaDescription`, `summary`, `keywords`.
 - If `metaDescription` is absent, the localized `description` is rendered.

@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 255
 category: "Architecture"
 description: "对比 Visa Trusted Agent Protocol 和 Mastercard Agent Pay 在 AI 智能体商务、令牌化、凭据、商家信任以及基于银行卡支付方面的表现。"
+metaDescription: "对比 Visa Trusted Agent Protocol 和 Mastercard Agent Pay 在 AI 智能体商务、令牌化、凭据、商家信任以及基于银行卡支付方面的表现。"
 summary: "关于 Visa TAP 和 Mastercard Agent Pay 作为卡组织智能体支付方案的实用对比。"
 keywords:
   - Visa Trusted Agent Protocol

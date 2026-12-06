@@ -13,8 +13,13 @@ date: 2026-11-25
 lastmod: 2026-11-28
 weight: 3
 category: "Architecture"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Cuando un sistema de inteligencia artificial cita su contenido en una respuesta generada, esa es la capa de lectura funcionando. Útil, pero pasivo.
+
+![Capa de lectura frente a capa de ejecución: citas frente a acciones completadas por agentes](/images/diagrams/read-vs-execution.svg)
 
 Cuando un agente de IA utiliza su API para verificar el inventario en tiempo real, lo compara con las restricciones presupuestarias de un usuario y completa una compra, esa es la capa de ejecución. Activo, transaccional y fundamentalmente diferente en lo que requiere de su infraestructura.
 

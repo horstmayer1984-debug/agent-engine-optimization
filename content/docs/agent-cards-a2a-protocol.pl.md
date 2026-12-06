@@ -1,9 +1,11 @@
 ---
 title: "Agent Cards i protokół A2A dla stron gotowych na agenty"
+metaTitle: "Agent Cards i protokół A2A dla stron gotowych na agenty"
 date: 2026-04-12
 weight: 63
 category: "Architecture"
 description: "Jak Agent Cards i protokół A2A pomagają autonomicznym agentom odkrywać możliwości, bezpiecznie współpracować i wchodzić w interakcje ze stronami gotowymi na agenty."
+metaDescription: "Jak Agent Cards i protokół A2A pomagają autonomicznym agentom odkrywać możliwości, bezpiecznie współpracować i wchodzić w interakcje ze stronami gotowymi na"
 summary: "Agent Cards informują inne agenty, co potrafi Twoja strona. Protokół A2A umożliwia bezpośrednią wymianę zadań między agentami. Razem sprawiają, że Twoja witryna staje się odkrywalna i gotowa do współpracy w wieloagentowych przepływach pracy."
 keywords:
   - agent card json

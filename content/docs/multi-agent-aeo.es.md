@@ -1,6 +1,6 @@
 ---
-title: "Sistemas multiagente y AEO: optimización para flujos de trabajo."
-metaTitle: "Sistemas multiagente y AEO: Guía de preparación del sitio web."
+title: "Sistemas multiagente y AEO: optimización para flujos de trabajo"
+metaTitle: "Sistemas multiagente y AEO: Guía de preparación del sitio web"
 date: 2026-03-18
 weight: 13
 category: "Architecture"

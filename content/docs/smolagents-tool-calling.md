@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 179
 category: "Guide"
 description: "Hugging Face smolagents shows how code agents and tool-calling agents work. Learn what that means for agent-readable websites."
+metaDescription: "Hugging Face smolagents shows how code agents and tool-calling agents work. Learn what that means for agent-readable websites."
 summary: "A practical guide to smolagents from an AEO perspective, covering CodeAgent, ToolCallingAgent, schemas, sandboxing, and website tools."
 keywords:
   - smolagents tool calling
@@ -14,7 +15,7 @@ keywords:
   - AI agent tool schemas
 ---
 
-# smolagents Tool Calling
+# smolagents Tool Calling: AEO Lessons from Hugging Face Agents
 
 smolagents matters for AEO because it makes the difference between code-based agents and structured tool-calling agents easy to see. Websites that expose clear tools, schemas, and safe execution paths will be easier for either style of agent to use than sites that rely on visual guessing.
 

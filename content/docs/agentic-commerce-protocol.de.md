@@ -1,9 +1,11 @@
 ---
-title: "Agent Trading Protocol (ACP): Was für Händler."
+title: "Agentic Commerce Protocol (ACP): Was Händler wissen müssen"
+metaTitle: "Agentic Commerce Protocol (ACP) für Händler"
 date: 2026-05-17
 weight: 133
 category: "Architecture"
-description: "Erfahren Sie, was das Agent Merchant Protocol ist, wo ACP in den AI-Zahlungsprozess passt und wie Händler es mit Protokollen vergleichen sollten."
+description: "Was das Agentic Commerce Protocol ist, wo ACP im KI-Checkout steht und wie Händler es mit anderen Commerce-Protokollen vergleichen."
+metaDescription: "Was das Agentic Commerce Protocol ist, wo ACP im KI-Checkout steht und wie Händler es mit anderen Commerce-Protokollen vergleichen."
 summary: "Ein praktischer ACP-Leitfaden für Händler, der Verkäufe im Kontext, KI-Zahlung, den Umfang der Zahlungen und die Unterschiede zwischen ACP und UCP und MCP behandelt."
 keywords:
   - "Agentenhandelsprotokoll"
@@ -12,7 +14,7 @@ keywords:
   - "Handelsvertreter"
   - "ChatGPT-Zahlung"
 ---
-#Agent Trading Protocol (ACP): Was Händler wissen sollten
+# Agentic Commerce Protocol (ACP): Was Händler wissen müssen
 
 Das Agentic Commerce Protocol ist die Stripe-Dokumentprotokollschicht, um den kontextbezogenen Verkauf über KI-Agenten zu ermöglichen. In der Praxis geht es bei ACP darum, die Zahlung innerhalb der Erfahrung eines Agenten durchzuführen: Ein Benutzer entdeckt ein Produkt auf einer KI-Oberfläche, hält den Kauffluss im Kontext und der Händler stellt eine Verbindung zu diesem Fluss her, ohne die gesamte Storefront um eine menschliche Browsersitzung herum neu aufzubauen.
 

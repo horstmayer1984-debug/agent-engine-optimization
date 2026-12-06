@@ -1,9 +1,11 @@
 ---
-title: "AEO für KMU: Vorbereitung von KI-Agenten für kleine Unternehmen."
+title: "AEO für KMU: Vorbereitung von KI-Agenten für kleine Unternehmen"
+metaTitle: "AEO für KMU: Vorbereitung von KI-Agenten für kleine Unternehmen"
 date: 2026-05-13
 weight: 107
 category: "Guide"
 description: "Eine praktische AEO-Checkliste für kleine Unternehmen, die möchten, dass KI-Agenten und Antwort-Engines Dienste und Preise verstehen."
+metaDescription: "Eine praktische AEO-Checkliste für kleine Unternehmen, die möchten, dass KI-Agenten und Antwort-Engines Dienste und Preise verstehen."
 summary: "Ein Angebot von AEO für kleine Unternehmen, das strukturierte Serviceseiten, lokale Vertrauenssignale, llms.txt, Gliederung, FAQ, Buchungspfade und realistische Automatisierungsschritte umfasst."
 keywords:
   - "AEO für KMU"

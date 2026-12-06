@@ -1,10 +1,11 @@
 ---
-title: "Cloudflare Search Tracker, Agents und Schulungen."
-metaTitle: "Cloudflare-Such-, Agenten- und Schulungs-Tracker."
+title: "Cloudflare-Crawler für Suche, Agenten und Training: Was AEO-Teams tun sollten"
+metaTitle: "Cloudflare-Crawler für AEO-Teams"
 date: 2026-07-02
 weight: 188
 category: "Analysis"
 description: "Cloudflare unterteilt den KI-Verkehr jetzt in Suchcrawler, Agenten und Schulungen. Finden Sie heraus, was das für AEO, robots.txt und Access bedeutet."
+metaDescription: "Cloudflare unterteilt den KI-Verkehr jetzt in Suchcrawler, Agenten und Schulungen. Finden Sie heraus, was das für AEO, robots.txt und Access bedeutet."
 summary: "Ein praktischer AEO-Leitfaden zur KI-Traffic-Taxonomie von Cloudflare vom Juli 2026 für Such-Crawler, Agenten und Schulungen."
 keywords:
   - "Cloudflare Search Agent Training Crawler"
@@ -13,7 +14,7 @@ keywords:
   - "KI-Verkehrskontrollen"
   - "AEO-Tracker-Richtlinie"
 ---
-# Cloudflare Search Tracker, Agents und Schulungen
+# Cloudflare-Crawler für Suche, Agenten und Training: Was AEO-Teams tun sollten
 
 Die KI-Verkehrskontrollen von Cloudflare vom Juli 2026 unterteilen den automatisierten KI-Verkehr in drei praktische Kategorien: Suche, Agent und Schulung. Für AEO-Teams besteht die wichtige Änderung darin, dass die Tracker-Richtlinie nicht länger eine klare Wahl zwischen „KI zulassen“ oder „KI blockieren“ sein kann. Suchsichtbarkeit, Agentenaufgabenausführung und Modellschulung erfordern jetzt separate Regeln.
 

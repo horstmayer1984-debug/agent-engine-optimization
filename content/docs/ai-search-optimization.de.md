@@ -1,10 +1,11 @@
 ---
-title: "Suchoptimierung mit KI: Das komplette Framework für SEO."
-metaTitle: "Suchoptimierung mit KI: SEO-, GEO- und AEO-Framework."
+title: "KI-Suchoptimierung: das Framework für SEO, AEO, GEO und Agentenreife"
+metaTitle: "KI-Suchoptimierung: SEO, AEO und GEO"
 date: 2026-04-29
 weight: 123
 category: "Framework"
 description: "AI Search Optimization verbindet SEO, Answer Engine Optimization, GEO und Agent Engine Optimization in einem praktischen Framework. Der KI-Optimierungsstack."
+metaDescription: "AI Search Optimization verbindet SEO, Answer Engine Optimization, GEO und Agent Engine Optimization in einem praktischen Framework. Der KI-Optimierungsstack."
 summary: "Suchoptimierung mit KI ist keine Taktik. Es handelt sich um eine mehrschichtige Strategie. Durch SEO werden Sie gefunden. AEO bietet Ihnen Antworten. GEO zitiert Sie. Mit der Agent Engine-Optimierung gewöhnen Sie sich daran."
 keywords:
   - "KI-Suchoptimierung"

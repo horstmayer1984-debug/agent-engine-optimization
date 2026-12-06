@@ -1,9 +1,11 @@
 ---
-title: "Protocolo de comercio agente (ACP): lo que los comerciantes."
+title: "Agentic Commerce Protocol (ACP): lo que los comercios deben saber"
+metaTitle: "Agentic Commerce Protocol (ACP) para comercios"
 date: 2026-05-17
 weight: 133
 category: "Architecture"
-description: "Conozca qué es el Protocolo de comercio agente, dónde encaja ACP en el proceso de pago con IA y cómo los comerciantes deben compararlo con protocolos."
+description: "Qué es el Agentic Commerce Protocol, dónde encaja ACP en el checkout con IA y cómo deben compararlo los comercios con otros protocolos."
+metaDescription: "Qué es el Agentic Commerce Protocol, dónde encaja ACP en el checkout con IA y cómo deben compararlo los comercios con otros protocolos."
 summary: "Una guía práctica de ACP para comerciantes, que cubre las ventas en contexto, el pago mediante IA, el alcance de los pagos y en qué se diferencia ACP de UCP y MCP."
 keywords:
   - Protocolo de comercio agente
@@ -12,7 +14,7 @@ keywords:
   - comercio agente
   - Pago de ChatGPT
 ---
-# Protocolo de comercio agente (ACP): lo que los comerciantes deben saber
+# Agentic Commerce Protocol (ACP): lo que los comercios deben saber
 
 El Protocolo de Comercio Agentico es la capa de protocolo de documentos Stripe para permitir la venta en contexto en agentes de IA. En términos prácticos, ACP se trata de realizar el pago dentro de la experiencia de un agente: un usuario descubre un producto en una superficie de IA, mantiene el flujo de compra en contexto y el comerciante se conecta a ese flujo sin reconstruir todo el escaparate en torno a una sesión de navegador humano.
 

@@ -1,10 +1,11 @@
 ---
-title: "Referenzrahmen und Agentenbewertung: AEO-basiert."
-metaTitle: "Benchmarks zur Agentenbewertung auf AEO-Basis."
+title: "Referenzrahmen und Agentenbewertung: AEO-basiert"
+metaTitle: "Benchmarks zur Agentenbewertung auf AEO-Basis"
 date: 2026-04-12
 weight: 84
 category: "Guide"
 description: "Frameworks zur Agentenbewertung messen Aufgabenautonomie, Genauigkeit, Kosten, Latenz und Erfolg während des gesamten Lebenszyklus. Tun."
+metaDescription: "Frameworks zur Agentenbewertung messen Aufgabenautonomie, Genauigkeit, Kosten, Latenz und Erfolg während des gesamten Lebenszyklus. Tun."
 summary: "Die Bewertung der Agentenleistung geht über die Genauigkeit hinaus. Moderne Frameworks messen Autonomie, Kosteneffizienz, Latenz und die Erledigung realer Aufgaben. Hier erfahren Sie, wie Sie eine Bewertungspraxis aufbauen."
 keywords:
   - "Frameworks zur Agentenbewertung"

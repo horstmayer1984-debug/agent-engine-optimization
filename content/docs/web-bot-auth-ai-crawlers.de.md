@@ -1,10 +1,12 @@
 ---
-title: "Webbot-Authentifizierung für KI-Crawler: Ein Leitfaden."
+title: "Webbot-Authentifizierung für KI-Crawler: Ein Leitfaden"
+metaTitle: "Webbot-Authentifizierung für KI-Crawler: Ein Leitfaden"
 date: 2026-05-23
 lastmod: 2026-12-03
 weight: 131
 category: "Architecture"
 description: "Web Bot Auth verwendet kryptografische HTTP-Signaturen, um Bots und automatisierte Agenten zu überprüfen. Finden Sie heraus, wie es mit dem Vertrauen der Tracker zusammenpasst."
+metaDescription: "Web Bot Auth verwendet kryptografische HTTP-Signaturen, um Bots und automatisierte Agenten zu überprüfen. Finden Sie heraus, wie es mit dem Vertrauen der"
 summary: "Ein praktischer Leitfaden zur Web-Bot-Authentifizierung für KI-Crawler, signierte Agenten, Crawler-Verifizierung und Richtliniendesign für von Agenten lesbare Websites."
 keywords:
   - "Webbot-Authentifizierung"
@@ -13,7 +15,7 @@ keywords:
   - "HTTP-Nachrichtensignaturen"
   - "Tracker-Identität"
 ---
-#Webbot-Authentifizierung für KI-Crawler: Ein praktischer Leitfaden von AEO
+# Webbot-Authentifizierung für KI-Crawler: Ein Leitfaden
 
 Web Bot Auth ist eine Möglichkeit für Crawler und automatisierte Agenten, ihre Identität mit kryptografischen HTTP-Signaturen nachzuweisen. Für AEO ist dies wichtig, da die Crawler-Identität zu einer Vertrauensebene wird: Websitebesitzer müssen nützlichen Such-, Antwort- und Agentenverkehr von Spoofing, Scraping und Missbrauch unterscheiden.
 

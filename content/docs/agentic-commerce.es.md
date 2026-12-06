@@ -1,6 +1,6 @@
 ---
-title: "El auge del comercio agente: por qué el AEO es esencial."
-metaTitle: "Agentic Commerce AEO: cómo los agentes de IA cambian las compras."
+title: "El auge del comercio agente: por qué el AEO es esencial"
+metaTitle: "Agentic Commerce AEO: cómo los agentes de IA cambian las compras"
 date: 2026-03-18
 weight: 12
 category: "Analysis"

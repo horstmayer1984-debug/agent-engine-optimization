@@ -1,9 +1,11 @@
 ---
 title: "Agentic Commerce Protocol Interoperability Guide"
+metaTitle: "Agentic Commerce Protocol Interoperability Guide"
 date: 2026-05-25
 weight: 159
 category: "Architecture"
 description: "Compare how UCP, AP2, MCP, A2A, x402, and card-network trust layers fit together across discovery, cart, payment, and fulfillment."
+metaDescription: "Compare how UCP, AP2, MCP, A2A, x402, and card-network trust layers fit together across discovery, cart, payment, and fulfillment."
 summary: "A practical interoperability map for agentic commerce protocols, showing how discovery, context, authorization, payment, coordination, and fulfillment differ."
 keywords:
   - agentic commerce protocol interoperability
@@ -13,7 +15,7 @@ keywords:
   - agent payment protocols
 ---
 
-# Agentic Commerce Protocol Interoperability
+# Agentic Commerce Protocol Interoperability Guide
 
 Agentic commerce will not run on one protocol. UCP helps commerce systems interoperate, AP2 handles verifiable payment authorization, MCP exposes tools and context, A2A coordinates agents, x402 handles machine-native payment requests, and card-network trust layers add identity and payment controls. The trend is interoperability, not protocol monopoly.
 

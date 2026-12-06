@@ -1,10 +1,11 @@
 ---
-title: "Como escrever llms.txt corretamente para agentes de IA."
-metaTitle: "Como escrever llms.txt para agentes de IA."
+title: "Como escrever llms.txt corretamente para agentes de IA"
+metaTitle: "Como escrever llms.txt para agentes de IA"
 date: 2026-04-12
 weight: 62
 category: "Guide"
 description: "llms.txt é o mecanismo de descoberta de agente mais simples e capaz. Estrutura exata, regras de conteúdo, geração dinâmica para sites grandes e."
+metaDescription: "llms.txt é o mecanismo de descoberta de agente mais simples e capaz. Estrutura exata, regras de conteúdo, geração dinâmica para sites grandes e."
 summary: "llms.txt informa aos agentes de IA o que seu site oferece e como interagir com ele. Este guia aborda a formatação exata, regras de conteúdo, erros comuns e como gerá-los dinamicamente para sites grandes."
 keywords:
   - "guia llms.txt"

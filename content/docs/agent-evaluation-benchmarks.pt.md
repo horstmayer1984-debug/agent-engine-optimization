@@ -1,10 +1,11 @@
 ---
-title: "Quadros de referência e avaliação de agentes: baseados em AEO."
-metaTitle: "Benchmarks de avaliação de agentes para AEO baseados."
+title: "Quadros de referência e avaliação de agentes: baseados em AEO"
+metaTitle: "Benchmarks de avaliação de agentes para AEO baseados"
 date: 2026-04-12
 weight: 84
 category: "Guide"
 description: "As estruturas de avaliação de agentes medem a autonomia, a precisão, o custo, a latência e o sucesso das tarefas ao longo do ciclo de vida. Fazer."
+metaDescription: "As estruturas de avaliação de agentes medem a autonomia, a precisão, o custo, a latência e o sucesso das tarefas ao longo do ciclo de vida. Fazer."
 summary: "Avaliar o desempenho do agente vai além da precisão. As estruturas modernas medem a autonomia, a relação custo-benefício, a latência e a conclusão de tarefas no mundo real. Veja como construir uma prática de avaliação."
 keywords:
   - "estruturas de avaliação de agentes"

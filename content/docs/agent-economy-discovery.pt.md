@@ -1,10 +1,11 @@
 ---
-title: "A economia dos agentes em números: 480 mil agentes ativos."
-metaTitle: "Descobrindo a economia do agente: como o AEO ajuda."
+title: "A economia dos agentes em números: 480 mil agentes ativos e o problema da descoberta"
+metaTitle: "Economia dos agentes: 480 mil agentes"
 date: 2026-04-19
 weight: 115
 category: "Analysis"
 description: "A economia agente já processa 165 milhões de transações no valor de US$ 50 milhões. Mas descoberta e relatórios."
+metaDescription: "A economia agente já processa 165 milhões de transações no valor de US$ 50 milhões. Mas descoberta e relatórios."
 summary: "480.000 agentes de IA ativos. 165 milhões de transações. Foram gastos 50 milhões de dólares. A economia do agente é real, mas a descoberta não funciona. O AEO resolve o problema de correspondência entre agentes que têm dinheiro para gastar e serviços que não conseguem encontrar."
 keywords:
   - "economia do agente"

@@ -1,10 +1,11 @@
 ---
-title: "Anwendungsfälle zur Agent Engine-Optimierung für den Kundenservice."
-metaTitle: "AEO-Anwendungsfälle für Supportteams."
+title: "Anwendungsfälle zur Agent Engine-Optimierung für den Kundenservice"
+metaTitle: "AEO-Anwendungsfälle für Supportteams"
 date: 2026-03-19
 weight: 22
 category: "Guide"
 description: "Wie AEO den KI-gestützten Kundenservice verbessert: autonome Ticketlösung, proaktive Problemprävention, kanalübergreifende Koordination."
+metaDescription: "Wie AEO den KI-gestützten Kundenservice verbessert: autonome Ticketlösung, proaktive Problemprävention, kanalübergreifende Koordination."
 summary: "Beim Kundenservice geht es bei AEO von der Theorie zum täglichen Betrieb. KI-Agenten lösen Tickets, verhindern Probleme und koordinieren kanalübergreifend, wenn die Support-Infrastruktur für die Interaktion mit Maschinen optimiert ist."
 keywords:
   - "AEO-Kundendienst"

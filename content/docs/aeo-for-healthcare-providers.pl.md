@@ -1,9 +1,11 @@
 ---
 title: "AEO dla placówek medycznych: gotowość na agentów"
+metaTitle: "AEO dla placówek medycznych: gotowość na agentów"
 date: 2026-05-13
 weight: 104
 category: "Industry"
 description: "Jak placówki medyczne mogą uczynić usługi, kwalifikowalność, procesy umawiania wizyt oraz treści dla pacjentów czytelnymi i użytecznymi dla agentów AI."
+metaDescription: "Jak placówki medyczne mogą uczynić usługi, kwalifikowalność, procesy umawiania wizyt oraz treści dla pacjentów czytelnymi i użytecznymi dla agentów AI."
 summary: "Praktyczny przewodnik AEO dla klinik, szpitali, platform telemedycznych i sieci opieki zdrowotnej, które potrzebują treści i procesów medycznych czytelnych dla agentów."
 keywords:
   - AEO opieka zdrowotna

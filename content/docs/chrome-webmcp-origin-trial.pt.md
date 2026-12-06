@@ -1,10 +1,11 @@
 ---
-title: "Teste de origem do Chrome WebMCP - lista de verificação."
-metaTitle: "Lista de verificação de teste de origem do Chrome WebMCP."
+title: "Teste de origem do Chrome WebMCP - lista de verificação"
+metaTitle: "Lista de verificação de teste de origem do Chrome WebMCP"
 date: 2026-06-28
 weight: 174
 category: "Guide"
 description: "O Chrome WebMCP está entrando no território de testes primários. Use esta lista de verificação de preparação para formulários, ferramentas e licenças."
+metaDescription: "O Chrome WebMCP está entrando no território de testes primários. Use esta lista de verificação de preparação para formulários, ferramentas e licenças."
 summary: "Uma lista de verificação útil de testes de origem do Chrome WebMCP para equipes que preparam sites para agentes baseados em navegador e exposição de ferramentas estruturadas."
 keywords:
   - "Teste de origem do Chrome WebMCP"
@@ -13,7 +14,7 @@ keywords:
   - "preparação de navegação do agente"
   - "Ferramentas WebMCP"
 ---
-#Lista de verificação de testes de origem do Chrome WebMCP
+# Teste de origem do Chrome WebMCP - lista de verificação
 
 O trabalho WebMCP do Chrome oferece aos sites uma maneira de expor ferramentas estruturadas a agentes baseados em navegador. A oportunidade prática não é a “navegação por IA” como palavra da moda. Trata-se de tornar formulários, configurações, diagnósticos, carrinhos e fluxos de trabalho compreensíveis o suficiente para que um agente possa agir com menos cliques frágeis.
 

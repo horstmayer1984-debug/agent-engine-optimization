@@ -1,9 +1,11 @@
 ---
 title: "MCP Sampling wyjaśnione: jak serwery żądają wyników z modeli AI"
+metaTitle: "MCP Sampling wyjaśnione: jak serwery żądają wyników z modeli AI"
 date: 2026-05-23
 weight: 246
 category: "Architecture"
 description: "MCP Sampling pozwala serwerom żądać generacji modelu za pośrednictwem klienta. Dowiedz się, jak działa, gdzie pomaga i dlaczego przegląd przez człowieka ma znaczenie."
+metaDescription: "MCP Sampling pozwala serwerom żądać generacji modelu za pośrednictwem klienta. Dowiedz się, jak działa, gdzie pomaga i dlaczego przegląd przez człowieka ma"
 summary: "Praktyczne wyjaśnienie MCP Sampling obejmujące generacje LLM żądane przez serwer, kontrolę klienta, preferencje modelu, bezpieczeństwo i implikacje dla AEO."
 keywords:
   - MCP Sampling

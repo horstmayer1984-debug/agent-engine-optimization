@@ -1,9 +1,11 @@
 ---
-title: "AEO para compañías de seguros: preparación de agentes de IA."
+title: "AEO para compañías de seguros: preparación de agentes de IA"
+metaTitle: "AEO para compañías de seguros: preparación de agentes de IA"
 date: 2026-04-14
 weight: 93
 category: "Industry"
 description: "Cómo las compañías de seguros pueden optimizar las API de suscripción, los datos de pólizas, los flujos de trabajo de reclamos y las señales de confianza."
+metaDescription: "Cómo las compañías de seguros pueden optimizar las API de suscripción, los datos de pólizas, los flujos de trabajo de reclamos y las señales de confianza."
 summary: "Las compañías de seguros que implementan AEO obtienen entre 2 y 3 veces más conversiones de pólizas iniciadas por agentes. Los transportistas sin documentación estructurada quedan excluidos silenciosamente de los flujos de recomendación de agentes. "
 keywords:
   - AEO seguros

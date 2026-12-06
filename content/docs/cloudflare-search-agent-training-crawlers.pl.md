@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 188
 category: "Analysis"
 description: "Cloudflare dzieli teraz ruch AI na crawlerów Search, Agent i Training. Dowiedz się, co to oznacza dla AEO, robots.txt i dostępu crawlerów."
+metaDescription: "Cloudflare dzieli teraz ruch AI na crawlerów Search, Agent i Training. Dowiedz się, co to oznacza dla AEO, robots.txt i dostępu crawlerów."
 summary: "Praktyczny przewodnik AEO po taksonomii ruchu AI Cloudflare z lipca 2026 r. dla crawlerów Search, Agent i Training."
 keywords:
   - Cloudflare Search Agent Training crawlers
@@ -14,7 +15,7 @@ keywords:
   - polityka crawlerów AEO
 ---
 
-# Cloudflare Search, Agent i Training Crawlers
+# Cloudflare Search, Agent i Training Crawlers: Co powinny zrobić zespoły AEO
 
 Wprowadzone przez Cloudflare w lipcu 2026 r. mechanizmy kontroli ruchu AI dzielą zautomatyzowany ruch AI na trzy praktyczne kategorie: Search, Agent oraz Training. Dla zespołów AEO kluczową zmianą jest to, że polityka wobec crawlerów nie może już być prostym wyborem „zezwól AI” albo „zablokuj AI”. Widoczność w wyszukiwarkach, wykonywanie zadań przez agentów oraz trenowanie modeli wymagają teraz osobnych reguł.
 

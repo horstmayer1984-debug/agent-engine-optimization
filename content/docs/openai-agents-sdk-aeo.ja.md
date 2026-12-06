@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 176
 category: "Architecture"
 description: "AEO、エージェント対応 Web サイト、ツール設計、ガードレール、トラッキング、SEO に関して OpenAI Agents SDK が何を言っているかを学びましょう。"
+metaDescription: "AEO、エージェント対応 Web サイト、ツール設計、ガードレール、トラッキング、SEO に関して OpenAI Agents SDK が何を言っているかを学びましょう。"
 summary: "AEO の観点から見た OpenAI Agent SDK の実践的なガイド。ツール スキーム、転送、ガードレール、クローリング、Web サイトの準備に焦点を当てています。"
 keywords:
   - "OpenAI AEO エージェント SDK"
@@ -13,7 +14,7 @@ keywords:
   - "エージェントツールの設計"
   - "実行層エージェント"
 ---
-# OpenAI エージェント SDK と AEO
+# OpenAI エージェント SDK と AEO: Web サイト チームが行うこと。
 
 OpenAI Agent SDK は、ツール、ハンドオフ、ガードレール、追跡、マルチエージェント ワークフローなど、エージェントが実際にどのように作成されるかを示すため、AEO にとって重要です。 Web サイト チームはプロジェクト間で SDK をコピーしないでください。エージェントは、デジタル サービスを操作するときにエージェントが期待するインターフェイス パターンを学習する必要があります。
 

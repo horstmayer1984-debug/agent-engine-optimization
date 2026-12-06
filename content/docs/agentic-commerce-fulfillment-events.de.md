@@ -1,10 +1,11 @@
 ---
-title: "Agentic Commerce Fulfillment-Events: Bestellungen."
-metaTitle: "Handels-Compliance-Veranstaltungen für Agenten."
+title: "Agentic Commerce Fulfillment-Events: Bestellungen"
+metaTitle: "Handels-Compliance-Veranstaltungen für Agenten"
 date: 2026-05-25
 weight: 156
 category: "Architecture"
 description: "Finden Sie heraus, warum Erfüllungsereignisse im Agentenhandel wichtig sind und wie Agenten den Bestellstatus und die Lieferung benötigen."
+metaDescription: "Finden Sie heraus, warum Erfüllungsereignisse im Agentenhandel wichtig sind und wie Agenten den Bestellstatus und die Lieferung benötigen."
 summary: "Ein Leitfaden für den Handel mit Agenten nach dem Kauf, der Erfüllungsereignisse, Bestellstatus, Rückgaben, Rückerstattungen, Treue, UCP-Auftragslebenszyklus und AEO-Bereitschaft abdeckt."
 keywords:
   - "Einhaltung der Handelsvorschriften für Agenten"
@@ -13,7 +14,7 @@ keywords:
   - "Der KI-Agent kehrt zurück"
   - "Treuehandelsagent"
 ---
-# Handelserfüllungsereignisse für Agenten
+# Agentic Commerce Fulfillment-Events: Bestellungen
 
 Der Agentenhandel endet nicht mit der Autorisierung der Zahlung. Agenten benötigen außerdem Bestellstatus, Versandereignisse, Lieferbestätigung, Stornierung, Retouren, Rückerstattungen, Garantie- und Treuedaten. Wenn die Status nach dem Kauf nicht maschinenlesbar sind, kann der Agent die Aufgabe nach der Zahlung nicht bearbeiten.
 

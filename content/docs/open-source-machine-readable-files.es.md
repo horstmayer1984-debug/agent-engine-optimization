@@ -2,6 +2,7 @@
 title: "Las mejores herramientas de código abierto para llms.txt: Comparativa"
 metaTitle: "Mejores herramientas llms.txt Open Source (2026)"
 description: "Ranking de herramientas open source para generar, auditar e indexar archivos llms.txt según utilidad AEO, actividad y estrellas de GitHub."
+metaDescription: "Ranking de herramientas open source para generar, auditar e indexar archivos llms.txt según utilidad AEO, actividad y estrellas de GitHub."
 summary: "Comparativa de herramientas para llms.txt: claude-seo, OpenGSO, especificación de referencia, plugins de VitePress y Starlight."
 keywords:
   - "llms.txt"

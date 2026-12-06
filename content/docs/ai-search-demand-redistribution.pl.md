@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 196
 category: "Analysis"
 description: "Wyszukiwanie AI dokonuje redystrybucji popytu między typami zapytań i branżami. Dowiedz się, co zespoły SEO i AEO powinny mierzyć poza pozycjami."
+metaDescription: "Wyszukiwanie AI dokonuje redystrybucji popytu między typami zapytań i branżami. Dowiedz się, co zespoły SEO i AEO powinny mierzyć poza pozycjami."
 summary: "Praktyczna analiza redystrybucji popytu w wyszukiwaniu AI, malejących i rosnących pul zapytań oraz tego, co zespoły AEO powinny śledzić w dalszej kolejności."
 keywords:
   - redystrybucja popytu w wyszukiwaniu AI
@@ -14,7 +15,7 @@ keywords:
   - pomiar AEO
 ---
 
-# Redystrybucja popytu w wyszukiwaniu AI
+# Redystrybucja popytu w wyszukiwaniu AI: Dlaczego ruch się przemieszcza, a nie po prostu znika
 
 Wyszukiwanie AI nie tylko zmniejsza liczbę kliknięć. Dokonuje redystrybucji popytu między typami zapytań, powierzchniami i branżami. Dla zespołów AEO praktyczną odpowiedzią jest zaprzestanie traktowania „spadku ruchu” jako jednego problemu i rozpoczęcie mierzenia, dokąd przeniósł się popyt, które zapytania się zmieniły i które odpowiedzi zastępują teraz kliknięcia.
 

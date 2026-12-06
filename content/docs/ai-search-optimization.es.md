@@ -1,6 +1,6 @@
 ---
-title: "Optimización de búsqueda con IA: el marco completo para SEO."
-metaTitle: "Optimización de búsqueda con IA: marco SEO, GEO y AEO."
+title: "Optimización de búsqueda con IA: el marco completo para SEO, AEO, GEO y preparación para agentes"
+metaTitle: "Optimización de búsqueda con IA"
 date: 2026-04-29
 weight: 123
 category: "Framework"

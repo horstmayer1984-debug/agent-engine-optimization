@@ -1,6 +1,6 @@
 ---
-title: "Fundación, gobernanza y seguridad x402: lo que todo constructor."
-metaTitle: "Gobernanza y seguridad x402 para pagos de agentes."
+title: "Fundación, gobernanza y seguridad x402: lo que todo constructor"
+metaTitle: "Gobernanza y seguridad x402 para pagos de agentes"
 date: 2026-04-12
 weight: 73
 category: "Architecture"

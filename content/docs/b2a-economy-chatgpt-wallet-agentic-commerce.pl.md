@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 200
 category: "Analysis"
 description: "Analiza strategiczna gospodarki B2A (Business-to-Agent), ChatGPT Wallet od OpenAI, kasy UCP od Google oraz agentowych szyn płatniczych Visa-Mastercard pod koniec 2026 roku."
+metaDescription: "Analiza strategiczna gospodarki B2A (Business-to-Agent), ChatGPT Wallet od OpenAI, kasy UCP od Google oraz agentowych szyn płatniczych Visa-Mastercard pod"
 summary: "Dogłębny raport o wzroście gospodarki Business-to-Agent (B2A) pod koniec 2026 roku, analizujący ChatGPT Wallet od OpenAI, Web Bot Auth, Google Universal Cart oraz dane o ruchu agentowym w przedsiębiorstwach."
 keywords:
   - gospodarka B2A

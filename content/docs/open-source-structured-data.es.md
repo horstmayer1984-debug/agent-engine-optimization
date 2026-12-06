@@ -2,6 +2,7 @@
 title: "Herramientas Schema.org y JSON-LD para AEO: Comparativa"
 metaTitle: "Herramientas Schema.org y JSON-LD para Agentes IA"
 description: "Comparativa de herramientas para modelar y auditar Schema.org y JSON-LD ante agentes: schemaorg, schema-dts, extruct y jsonld.js."
+metaDescription: "Comparativa de herramientas para modelar y auditar Schema.org y JSON-LD ante agentes: schemaorg, schema-dts, extruct y jsonld.js."
 summary: "Guía práctica de datos estructurados para AEO: tipado estricto, auditorías de parsers y modelado de entidades."
 keywords:
   - "Schema.org"

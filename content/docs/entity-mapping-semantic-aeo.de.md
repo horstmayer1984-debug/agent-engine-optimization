@@ -1,10 +1,11 @@
 ---
-title: "Entity-Mapping und semantische Klarheit: So erhöhen Sie die Raten."
-metaTitle: "Entitätszuordnung für AEO-Zitatwachstum."
+title: "Entity-Mapping und semantische Klarheit: So erhöhen Sie die Raten"
+metaTitle: "Entitätszuordnung für AEO-Zitatwachstum"
 date: 2026-04-12
 weight: 83
 category: "Guide"
 description: "Entity Mapping erstellt maschinenlesbare Beziehungen zwischen Ihrer Marke, Ihren Produkten und Themen, sodass Agenten Ihre Autorität verstehen und Sie zitieren können."
+metaDescription: "Entity Mapping erstellt maschinenlesbare Beziehungen zwischen Ihrer Marke, Ihren Produkten und Themen, sodass Agenten Ihre Autorität verstehen und Sie"
 summary: "Die Agenten zitieren Quellen, die sie eindeutig verstehen. Entity Mapping erstellt explizite, maschinenlesbare Beziehungen zwischen Ihrer Marke, Ihren Produkten und Ihrem Erlebnis, sodass KI-Systeme Anfragen präzise an Sie weiterleiten können."
 keywords:
   - "AEO-Entitätszuordnung"

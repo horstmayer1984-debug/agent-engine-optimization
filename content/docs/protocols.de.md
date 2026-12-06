@@ -1,10 +1,11 @@
 ---
-title: "KI-Agent-Protokolle zur Engine-Optimierung."
-metaTitle: "KI-Agent-Protokolle für AEO: MCP, A2A, x402, UCP."
+title: "KI-Agent-Protokolle zur Engine-Optimierung"
+metaTitle: "KI-Agent-Protokolle für AEO: MCP, A2A, x402, UCP"
 date: 2026-05-08
 weight: 115
 category: "Architecture"
 description: "Vergleichen Sie MCP, A2A, x402, UCP, OpenAPI und agentenbereite APIs, um zu verstehen, welche Protokolle die Agent Engine Optimization-Infrastruktur unterstützen."
+metaDescription: "Vergleichen Sie MCP, A2A, x402, UCP, OpenAPI und agentenbereite APIs, um zu verstehen, welche Protokolle die Agent Engine Optimization-Infrastruktur"
 summary: "Protokollzentrum für die Agent Engine-Optimierung, das MCP, A2A, x402, UCP, OpenAPI und maschinenlesbare Erkennung abdeckt."
 keywords:
   - "KI-Agentenprotokolle"
@@ -12,7 +13,7 @@ keywords:
   - "Zahlungen x402"
   - "Agentenbereite APIs"
 ---
-# KI-Agentenprotokolle zur Optimierung der Agenten-Engine
+# KI-Agent-Protokolle zur Engine-Optimierung
 
 KI-Agentenprotokolle definieren, wie autonome Systeme Fähigkeiten entdecken, Kontext austauschen, Aktionen anfordern, Zahlungen abwickeln und Ergebnisse überprüfen. Zur Agent Engine-Optimierung verbinden Protokolle lesbare Inhalte mit der ausführbaren Infrastruktur.
 

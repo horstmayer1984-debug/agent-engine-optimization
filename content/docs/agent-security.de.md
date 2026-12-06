@@ -2,6 +2,7 @@
 title: "Agent Security: Websites im Zeitalter autonomer KI-Agenten schützen"
 metaTitle: "Agent Security Überblick: Websites für KI-Agenten absichern"
 description: "Überblick über Agent Security für Agent Engine Optimization. Erfahren Sie, wie Sie legitime Agents verifizieren, Angriffe abwehren und Schnittstellen sichern."
+metaDescription: "Überblick über Agent Security für Agent Engine Optimization. Erfahren Sie, wie Sie legitime Agents verifizieren, Angriffe abwehren und Schnittstellen sichern."
 summary: "Eine umfassende Einführung in Agent Security: Verifikation guter Bots, Bedrohungslage, Prompt Injection, sichere Schnittstellen und Betrugsschutz."
 keywords:
   - "Agent Security"

@@ -1,9 +1,11 @@
 ---
 title: "Headless CMS w optymalizacji AI: Tradycyjny vs Headless"
+metaTitle: "Headless CMS w optymalizacji AI: Tradycyjny vs Headless"
 date: 2026-05-23
 weight: 143
 category: "Analysis"
 description: "Dowiedz się, czym różnią się architektury headless CMS i tradycyjnego CMS pod kątem optymalizacji AI, wyszukiwania AI, treści ustrukturyzowanych i witryn czytelnych dla agentów."
+metaDescription: "Dowiedz się, czym różnią się architektury headless CMS i tradycyjnego CMS pod kątem optymalizacji AI, wyszukiwania AI, treści ustrukturyzowanych i witryn"
 summary: "Praktyczny przewodnik po różnicach między architekturą headless CMS a tradycyjnym CMS dla optymalizacji AI i AEO."
 keywords:
   - różnica między headless CMS a tradycyjnym CMS w optymalizacji AI

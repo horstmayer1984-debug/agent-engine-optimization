@@ -2,6 +2,7 @@
 title: "Agentic Commerce und Betrugsschutz: Echte Agent-Käufe sicher autorisieren"
 metaTitle: "Agentic Commerce Sicherheit: ChatGPT Wallet, KYH und Betrug"
 description: "Warum echte Agent-Käufe wie Betrug wirken, wie Know Your Human (KYH) Nutzersignale koppelt und wer bei Fehlkäufen haftet."
+metaDescription: "Warum echte Agent-Käufe wie Betrug wirken, wie Know Your Human (KYH) Nutzersignale koppelt und wer bei Fehlkäufen haftet."
 summary: "Umfassende Analyse zu Betrugsschutz im Agentic Commerce: ChatGPT Wallet, Sardine KYH, Forter-Statistiken und Visa/Mastercard-Netze."
 keywords:
   - "Agentic Commerce"

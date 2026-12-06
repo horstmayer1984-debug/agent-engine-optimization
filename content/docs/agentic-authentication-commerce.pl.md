@@ -16,7 +16,7 @@ keywords:
   - tożsamość agentów handel
 ---
 
-# Uwierzytelnianie agentowe dla handlu
+# Uwierzytelnianie agentowe dla handlu: FIDO, AP2 i Verifiable Intent
 
 Uwierzytelnianie agentowe to warstwa zaufania, która dowodzi, że użytkownik upoważnił agenta AI do działania. Ma znaczenie, ponieważ w handlu krążą prawdziwe pieniądze, zapasy, lojalność i odpowiedzialność. AP2, Verifiable Intent oraz prace FIDO nad uwierzytelnianiem agentowym zbiegają się wokół jednej kluczowej potrzeby: uczynienia delegowanej intencji jawną, weryfikowalną, prywatną i audytowalną.
 

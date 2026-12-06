@@ -1,9 +1,11 @@
 ---
 title: "MCP Resources против Tools против Prompts: практическая разница"
+metaTitle: "MCP Resources против Tools против Prompts: практическая разница"
 date: 2026-05-23
 weight: 244
 category: "Guide"
 description: "Сравнение ресурсов (resources), инструментов (tools) и промптов (prompts) в MCP: что делает каждая функция, когда её использовать и как проектировать более понятные интеграции агентов."
+metaDescription: "Сравнение ресурсов (resources), инструментов (tools) и промптов (prompts) в MCP: что делает каждая функция, когда её использовать и как проектировать более"
 summary: "Практическое сравнение MCP resources, tools и prompts для разработчиков, создающих системы, понятные агентам, и интеграции на базе Model Context Protocol."
 keywords:
   - MCP resources

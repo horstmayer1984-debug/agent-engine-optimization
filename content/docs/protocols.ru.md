@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 251
 category: "Architecture"
 description: "Сравнение MCP, A2A, x402, UCP, OpenAPI и готовых к агентам API для понимания того, какие протоколы лежат в основе инфраструктуры Agent Engine Optimization."
+metaDescription: "Сравнение MCP, A2A, x402, UCP, OpenAPI и готовых к агентам API для понимания того, какие протоколы лежат в основе инфраструктуры Agent Engine Optimization."
 summary: "Справочный центр по протоколам для Agent Engine Optimization: MCP, A2A, x402, UCP, OpenAPI и машиночитаемое обнаружение."
 keywords:
   - протоколы ИИ-агентов

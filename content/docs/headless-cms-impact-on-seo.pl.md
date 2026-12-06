@@ -1,9 +1,11 @@
 ---
 title: "Wpływ Headless CMS na SEO: Korzyści, ryzyka i rozwiązania"
+metaTitle: "Wpływ Headless CMS na SEO: Korzyści, ryzyka i rozwiązania"
 date: 2026-05-23
 weight: 139
 category: "Guide"
 description: "Dowiedz się, jak headless CMS wpływa na SEO, gdzie pozycje mogą wzrosnąć, jakie ryzyka techniczne szkodzą widoczności oraz jak wdrożyć go bez utraty ruchu."
+metaDescription: "Dowiedz się, jak headless CMS wpływa na SEO, gdzie pozycje mogą wzrosnąć, jakie ryzyka techniczne szkodzą widoczności oraz jak wdrożyć go bez utraty ruchu."
 summary: "Praktyczny przewodnik po wpływie architektury headless CMS na SEO, obejmujący renderowanie, metadane, linki wewnętrzne, obrazy, wydajność i gotowość na wyszukiwanie AI."
 keywords:
   - wpływ headless CMS na SEO
@@ -13,7 +15,7 @@ keywords:
   - pozycje headless CMS
 ---
 
-# Wpływ Headless CMS na SEO
+# Wpływ Headless CMS na SEO: Korzyści, ryzyka i rozwiązania
 
 Headless CMS może poprawić SEO, gdy dostarcza szybkie, dostępne dla crawlerów strony z czystymi metadanymi, ustrukturyzowaną treścią i silnymi linkami wewnętrznymi. Może zaszkodzić SEO, gdy frontend ukrywa treść za JavaScriptem, pomija tytuły i tagi canonical, psuje podglądy lub traktuje treść jako dane API zamiast indeksowalnego HTML.
 

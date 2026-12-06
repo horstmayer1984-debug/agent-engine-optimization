@@ -1,10 +1,11 @@
 ---
-title: "AEO für CEOs: 90 Executive Roadmap."
-metaTitle: "AEO für CEOs: 90-Tage-Roadmap."
+title: "AEO für CEOs: Die 90-Tage-Roadmap zur agentenfähigen Infrastruktur"
+metaTitle: "AEO für CEOs: 90-Tage-Roadmap"
 date: 2026-04-14
 weight: 96
 category: "Guide"
 description: "Eine CEO-Roadmap für die Agent-Engine-Optimierung, die Budget, Teamausrichtung und KPIs abdeckt."
+metaDescription: "Eine CEO-Roadmap für die Agent-Engine-Optimierung, die Budget, Teamausrichtung und KPIs abdeckt."
 summary: "AEO ist keine technische Aufgabe. Es handelt sich um einen strategischen Burggraben. Diese 90-Tage-Roadmap umfasst die Ausrichtung des Vorstands, die Budgetzuweisung, organisatorische Vorgaben und die Messung für Führungskräfte."
 keywords:
   - "AEO-CEO-Roadmap"
@@ -13,7 +14,9 @@ keywords:
   - "Agentenbereite Organisation"
   - "AEOFührungsstrategie"
 ---
-Agent Engine Optimization ist keine technische Initiative, die Sie an das SEO-Team delegieren. Es ist eine strategische Entscheidung, die darüber entscheidet, ob Ihr Unternehmen zum Standard-Backend für Tausende von freiberuflichen Agenten wird oder stillschweigend vom am schnellsten wachsenden Vertriebskanal seit einem Jahrzehnt ausgeschlossen wird.
+Agent Engine Optimization ist keine technische Initiative, die Sie an das SEO-Team delegieren. Es ist eine strategische Entscheidung, die darüber entscheidet, ob Ihr Unternehmen zum Standard-Backend für Tausende von autonomen Agenten wird oder stillschweigend vom am schnellsten wachsenden Vertriebskanal seit einem Jahrzehnt ausgeschlossen wird.
+
+![90-Tage-Roadmap für die Geschäftsleitung: Leseschicht, Ausführungsschicht, dann Messung und Governance](/images/diagrams/executive-roadmap.svg)
 
 Diese 90-Tage-Roadmap richtet sich an Führungskräfte, die diese Entscheidung treffen. Siehe [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/).
 

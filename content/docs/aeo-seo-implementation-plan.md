@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 163
 category: "Guide"
 description: "Follow a 30-day AEO SEO implementation plan that turns Search Console demand into better pages, AI-search visibility, and agent-ready infrastructure."
+metaDescription: "Follow a 30-day AEO SEO implementation plan that turns Search Console demand into better pages, AI-search visibility, and agent-ready infrastructure."
 summary: "A 30-day AEO SEO implementation plan for teams that already see impressions and want to improve titles, content, internal links, AI readiness, and execution paths."
 keywords:
   - AEO SEO implementation
@@ -14,7 +15,7 @@ keywords:
   - AI search implementation plan
 ---
 
-# AEO SEO Implementation Plan
+# AEO SEO Implementation Plan: 30 Days From Search Visibility to Agent Readiness
 
 An AEO SEO implementation plan should start with pages that already have search impressions. Improve the ranking page first, then add support content, internal links, AI-readable structure, and execution-layer signals. This 30-day plan turns a query signal into a practical optimization sprint.
 

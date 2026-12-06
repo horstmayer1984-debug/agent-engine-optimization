@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 153
 category: "Architecture"
 description: "Learn how agentic wallets, spend limits, tokenization, audit trails, and policy controls make AI-agent payments safer for merchants and users."
+metaDescription: "Learn how agentic wallets, spend limits, tokenization, audit trails, and policy controls make AI-agent payments safer for merchants and users."
 summary: "A practical guide to agentic wallets and spend governance, including Fireblocks, AP2, Mastercard Agent Pay, delegated authority, stablecoins, and audit controls."
 keywords:
   - agentic wallets
@@ -14,7 +15,7 @@ keywords:
   - agentic payment controls
 ---
 
-# Agentic Wallets and Spend Governance
+# Agentic Wallets and Spend Governance: How AI Agents Pay Safely
 
 Agentic wallets let AI agents pay within rules set by a user or organization. Spend governance is the control layer: budgets, merchant limits, token scopes, audit logs, compliance checks, and revocation. Without those controls, agentic payments are too risky for routine commerce.
 

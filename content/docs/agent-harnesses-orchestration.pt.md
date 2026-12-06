@@ -1,10 +1,11 @@
 ---
-title: "Arreios de agentes: por que 2026 é o ano da orquestração."
-metaTitle: "Equipamentos de agente para orquestração de produção."
+title: "Arreios de agentes: por que 2026 é o ano da orquestração"
+metaTitle: "Equipamentos de agente para orquestração de produção"
 date: 2026-04-12
 weight: 81
 category: "Architecture"
 description: "Saiba como o agente aproveita ferramentas de orquestração, memória, aprovações, novas tentativas e observabilidade para alcançar fluxos."
+metaDescription: "Saiba como o agente aproveita ferramentas de orquestração, memória, aprovações, novas tentativas e observabilidade para alcançar fluxos."
 summary: "Agentes individuais eram demonstrações. Os aproveitamentos os transformam em sistemas de produção confiáveis, gerenciando ciclos de vida, aprovações humanas, delegação de subagentes, novas tentativas e estado persistente."
 keywords:
   - "chicotes de agente"

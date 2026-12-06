@@ -1,9 +1,11 @@
 ---
-title: "AEO für deutsche Unternehmen: KI-Bereitschaft in der EU."
+title: "AEO für deutsche Unternehmen: KI-Bereitschaft in der EU"
+metaTitle: "AEO für deutsche Unternehmen: KI-Bereitschaft in der EU"
 date: 2026-05-13
 weight: 106
 category: "Guide"
 description: "AEO-Praxisleitfaden für deutsche Unternehmen, die Websites, Daten, APIs und Vertrauenssignale für KI-Agenten gemäß den EU-Erwartungen vorbereiten."
+metaDescription: "AEO-Praxisleitfaden für deutsche Unternehmen, die Websites, Daten, APIs und Vertrauenssignale für KI-Agenten gemäß den EU-Erwartungen vorbereiten."
 summary: "Wie deutsche Unternehmen von Agenten lesbare Websites, strukturierte Daten, llms.txt und kontrollierte Ausführungsschicht-Workflows für Such- und KI-Agenten vorbereiten können."
 keywords:
   - "AEO Deutschland"
@@ -12,7 +14,7 @@ keywords:
   - "Vorbereitung der Website zum EU-KI-Gesetz"
   - "Agenten-Website bereit für Deutschland"
 ---
-# AEO für deutsche Unternehmen: Vorbereitung auf KI in der EU
+# AEO für deutsche Unternehmen: KI-Bereitschaft in der EU
 
 Deutsche Unternehmen brauchen AEO, weil KI-Agenten zunehmend Lieferanten entdecken, Angebote vergleichen, Informationen anfordern und Geschäftsabläufe auf Websites und APIs aktivieren. Für deutsche und EU-Organisationen sind Chancen mit Vertrauen verbunden: klare Identität, genaue Daten, transparente Richtlinien und kontrollierte Agentenaktionen. AEO soll das Unternehmen verständlicher machen, ohne die Compliance oder Sicherheit zu beeinträchtigen.
 

@@ -1,9 +1,11 @@
 ---
-title: "Headless SEO CMS: lista de verificação técnica completa."
+title: "Headless SEO CMS: lista de verificação técnica completa"
+metaTitle: "Headless SEO CMS: lista de verificação técnica completa"
 date: 2026-05-23
 weight: 140
 category: "Guide"
 description: "Use esta lista de verificação de SEO do Headless CMS para controlar metadados, renderização, canônicos, mapas de sites, links internos, esquemas."
+metaDescription: "Use esta lista de verificação de SEO do Headless CMS para controlar metadados, renderização, canônicos, mapas de sites, links internos, esquemas."
 summary: "Uma lista de verificação técnica de SEO para projetos de CMS headless, cobrindo requisitos de lançamento, modelagem de conteúdo, opções de renderização, rastreabilidade e manutenção."
 keywords:
   - "CMS SEO sem cabeça"
@@ -12,7 +14,7 @@ keywords:
   - "Lista de verificação de CMS sem cabeça"
   - "CMS técnico de SEO sem cabeça"
 ---
-#Headless SEO CMS: lista de verificação técnica completa
+# Headless SEO CMS: lista de verificação técnica completa
 
 Headless CMS SEO funciona quando o modelo de conteúdo do CMS e a camada de renderização de frontend compartilham responsabilidades. O CMS deve armazenar campos de SEO, relacionamentos estruturados, metadados de imagens e status de publicação. A interface deve representar HTML rastreável, metadados válidos, URLs canônicos, esquemas, links internos e mapas de sites.
 

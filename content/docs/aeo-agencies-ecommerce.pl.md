@@ -1,5 +1,6 @@
 ---
 title: "Najlepsze agencje i firmy AEO dla e-commerce w 2026 roku"
+metaTitle: "Najlepsze agencje i firmy AEO dla e-commerce w 2026 roku"
 date: 2026-04-19
 weight: 110
 category: "Guide"

@@ -1,10 +1,11 @@
 ---
-title: "Rastreadores de búsqueda, agentes y capacitación de Cloudflare."
-metaTitle: "Búsqueda de Cloudflare, agente y rastreadores de capacitación."
+title: "Rastreadores de búsqueda, agentes y capacitación de Cloudflare"
+metaTitle: "Búsqueda de Cloudflare, agente y rastreadores de capacitación"
 date: 2026-07-02
 weight: 188
 category: "Analysis"
 description: "Cloudflare ahora separa el tráfico de IA en rastreadores de búsqueda, agentes y capacitación. Descubra lo que esto significa para AEO, robots.txt y acceso."
+metaDescription: "Cloudflare ahora separa el tráfico de IA en rastreadores de búsqueda, agentes y capacitación. Descubra lo que esto significa para AEO, robots.txt y acceso."
 summary: "Una guía práctica de AEO para la taxonomía de tráfico de IA de Cloudflare de julio de 2026 para rastreadores de búsqueda, agentes y capacitación."
 keywords:
   - Rastreadores de capacitación del agente de búsqueda de Cloudflare

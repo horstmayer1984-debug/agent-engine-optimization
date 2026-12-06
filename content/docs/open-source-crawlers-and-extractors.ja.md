@@ -2,6 +2,7 @@
 title: "エージェントの視界を検証：オープンソースクローラー徹底ランキング"
 metaTitle: "AIエージェント向けクローラーランキング（2026年）"
 description: "HTMLをクリーンなMarkdownへ変換する主要オープンソースクローラーランキング：Firecrawl、Crawl4AI、Jina Readerなど。"
+metaDescription: "HTMLをクリーンなMarkdownへ変換する主要オープンソースクローラーランキング：Firecrawl、Crawl4AI、Jina Readerなど。"
 summary: "AEO向けWebクローラーの比較検証：ライセンス要件（AGPL-3.0とApache-2.0の違い）、抽出速度、Markdown精度。"
 keywords:
   - "オープンソースクローラー"

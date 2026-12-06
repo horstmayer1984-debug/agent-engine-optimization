@@ -1,5 +1,6 @@
 ---
 title: "GEO vs AEO: From AI Visibility to Agent Usability"
+metaTitle: "GEO vs AEO: From AI Visibility to Agent Usability"
 date: 2026-04-29
 weight: 122
 category: "Framework"

@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 228
 category: "Guide"
 description: "Cloudflare AI Crawl Control помогает управлять доступом ИИ-краулеров, оплатой за обход и сигналами контента. Узнайте компромиссы AEO для издателей."
+metaDescription: "Cloudflare AI Crawl Control помогает управлять доступом ИИ-краулеров, оплатой за обход и сигналами контента. Узнайте компромиссы AEO для издателей."
 summary: "Руководство по Cloudflare AI Crawl Control, Content Signals Policy, Pay Per Crawl, видимости краулеров и влиянию правил доступа на AEO."
 keywords:
   - Cloudflare AI Crawl Control

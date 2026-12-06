@@ -1,10 +1,11 @@
 ---
-title: "Anwendungsfälle zur Agent Engine-Optimierung für das Marketing."
-metaTitle: "AEO-Anwendungsfälle für KI-Marketing- und Suchteams."
+title: "Anwendungsfälle zur Agent Engine-Optimierung für das Marketing"
+metaTitle: "AEO-Anwendungsfälle für KI-Marketing- und Suchteams"
 date: 2026-03-19
 weight: 23
 category: "Guide"
 description: "Wie AEO das Marketing gestaltet: KI-Agenten kuratieren Inhalte, qualifizieren Leads, vergleichen Lösungen und fördern die Entdeckung."
+metaDescription: "Wie AEO das Marketing gestaltet: KI-Agenten kuratieren Inhalte, qualifizieren Leads, vergleichen Lösungen und fördern die Entdeckung."
 summary: "KI-Agenten konsumieren Marketinginhalte, bevor sie den Menschen erreichen. AEO stellt sicher, dass Ihre Inhalte kuratiert, zitiert und in agentenvermittelten Erkennungsworkflows angewendet werden."
 keywords:
   - "AEO-Marketing"

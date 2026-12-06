@@ -1,5 +1,6 @@
 ---
 title: "The AI-Powered AEO Approach for Ecommerce Brands in 2026"
+metaTitle: "The AI-Powered AEO Approach for Ecommerce Brands in 2026"
 date: 2026-03-22
 weight: 32
 category: "Analysis"

@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 193
 category: "Architecture"
 description: "Google Genkit Agents API pokazuje, jak aplikacje agentowe zarządzają narzędziami, stanem, streamingiem i zatwierdzeniami. Poznaj konsekwencje dla AEO."
+metaDescription: "Google Genkit Agents API pokazuje, jak aplikacje agentowe zarządzają narzędziami, stanem, streamingiem i zatwierdzeniami. Poznaj konsekwencje dla AEO."
 summary: "Praktyczny przewodnik AEO po Google Genkit Agents API, pętlach narzędzi, zatwierdzaniu przez człowieka, stanie, streamingu i witrynach gotowych na agentów."
 keywords:
   - Google Genkit Agents API
@@ -14,7 +15,7 @@ keywords:
   - przewodnik programisty AEO
 ---
 
-# Google Genkit Agents API
+# Google Genkit Agents API: Czego powinny nauczyć się zespoły witryn gotowych na agentów
 
 Google Genkit Agents API ma znaczenie dla AEO, ponieważ pokazuje, jak konstruowane są produkcyjne aplikacje agentowe: wywołania narzędzi, stan, streaming, trwałość, protokoły frontendowe i zatwierdzanie przez człowieka. Zespoły webowe powinny traktować to jako sygnał, że agenci potrzebują jawnych powierzchni zadań, a nie tylko czytelnych stron.
 

@@ -2,6 +2,7 @@
 title: "面向智能体引擎优化的 Schema.org 与 JSON-LD 工具"
 metaTitle: "2026 年面向 AI 智能体的 Schema.org 与 JSON-LD 工具"
 description: "用于校验、建模与解析 Schema.org 和 JSON-LD 的工具排行：schemaorg、schema-dts、extruct 与 jsonld.js。"
+metaDescription: "用于校验、建模与解析 Schema.org 和 JSON-LD 的工具排行：schemaorg、schema-dts、extruct 与 jsonld.js。"
 summary: "面向 AEO 结构化数据的对比指南：强类型 Schema 定义、解析审计以及核心实体建模（Organization、Article、Product）。"
 keywords:
   - Schema.org

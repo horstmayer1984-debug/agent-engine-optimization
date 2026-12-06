@@ -1,9 +1,11 @@
 ---
 title: "Headless CMS Impact on SEO: Benefits, Risks, and Fixes"
+metaTitle: "Headless CMS Impact on SEO: Benefits, Risks, and Fixes"
 date: 2026-05-23
 weight: 139
 category: "Guide"
 description: "Learn how a headless CMS affects SEO, where rankings can improve, which technical risks hurt visibility, and how to launch without losing traffic."
+metaDescription: "Learn how a headless CMS affects SEO, where rankings can improve, which technical risks hurt visibility, and how to launch without losing traffic."
 summary: "A practical guide to the SEO impact of headless CMS architecture, covering rendering, metadata, internal links, images, performance, and AI search readiness."
 keywords:
   - headless CMS impact on SEO
@@ -13,7 +15,7 @@ keywords:
   - headless CMS rankings
 ---
 
-# Headless CMS Impact on SEO
+# Headless CMS Impact on SEO: Benefits, Risks, and Fixes
 
 A headless CMS can improve SEO when it delivers fast, crawlable pages with clean metadata, structured content, and strong internal links. It can hurt SEO when the frontend hides content behind JavaScript, forgets titles and canonicals, breaks previews, or treats content as API data instead of indexable HTML.
 

@@ -1,10 +1,11 @@
 ---
-title: "Como programar sites para agentes de IA: 5 elementos."
-metaTitle: "Como programar sites para agentes de IA."
+title: "Como programar sites para agentes de IA: 5 elementos"
+metaTitle: "Como programar sites para agentes de IA"
 date: 2026-04-12
 weight: 60
 category: "Architecture"
 description: "Prepare seu site para agentes com llms.txt, especificações OpenAPI, endpoints MCP, HTML semântico e cartões de agente. Inclui sandbox."
+metaDescription: "Prepare seu site para agentes com llms.txt, especificações OpenAPI, endpoints MCP, HTML semântico e cartões de agente. Inclui sandbox."
 summary: "Os sites estão prontos para agentes adicionando llms.txt para descoberta, especificações OpenAPI com descrições amigáveis ​​para agentes, servidores MCP para acesso dinâmico a ferramentas, HTML semântico para extração e cartões de agente para colaboração A2A."
 keywords:
   - "Programação de sites para agentes de IA."

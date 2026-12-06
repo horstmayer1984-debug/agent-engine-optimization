@@ -1,10 +1,11 @@
 ---
-title: "A otimização do mecanismo do agente é muito cedo ou."
+title: "A otimização do mecanismo do agente é muito cedo ou"
 metaTitle: "A otimização do Agent Engine é muito cedo?"
 date: 2026-04-12
 weight: 55
 category: "Analysis"
 description: "A avaliação honesta: AEO não é nem muito cedo nem muito complexo em abril de 2026. Veja por que é o momento certo e como as empresas não o fazem."
+metaDescription: "A avaliação honesta: AEO não é nem muito cedo nem muito complexo em abril de 2026. Veja por que é o momento certo e como as empresas não o fazem."
 summary: "O AEO parece complexo porque a terminologia é nova. O verdadeiro trabalho começa com a reestruturação do conteúdo e a marcação do esquema, coisas que qualquer empresa pode fazer hoje. As camadas técnicas vêm depois."
 keywords:
   - "AEO é muito cedo"

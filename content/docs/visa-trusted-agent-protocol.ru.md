@@ -1,9 +1,11 @@
 ---
 title: "Visa Trusted Agent Protocol: что это значит для ИИ-коммерции"
+metaTitle: "Visa Trusted Agent Protocol: что это значит для ИИ-коммерции"
 date: 2026-05-17
 weight: 256
 category: "Architecture"
 description: "Узнайте, что такое Visa Trusted Agent Protocol, почему идентификация доверенных агентов важна в ИИ-коммерции и что продавцы должны подготовить к этому."
+metaDescription: "Узнайте, что такое Visa Trusted Agent Protocol, почему идентификация доверенных агентов важна в ИИ-коммерции и что продавцы должны подготовить к этому."
 summary: "Практическое руководство по Visa Trusted Agent Protocol: идентификация доверенных агентов, последствия для продавцов и место TAP в агентной коммерции."
 keywords:
   - Visa Trusted Agent Protocol

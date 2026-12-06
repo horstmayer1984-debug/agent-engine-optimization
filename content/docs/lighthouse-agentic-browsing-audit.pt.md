@@ -1,10 +1,11 @@
 ---
-title: "Guia de auditoria de navegação do Lighthouse Agentic."
-metaTitle: "Auditoria de navegação agente do Lighthouse: Guia AEO."
+title: "Guia de auditoria de navegação do Lighthouse Agentic"
+metaTitle: "Auditoria de navegação agente do Lighthouse: Guia AEO"
 date: 2026-05-17
 weight: 110
 category: "Guide"
 description: "O Chrome Lighthouse agora inclui verificações experimentais de navegação do agente. Descubra o que significam llms.txt, WebMCP e auditorias."
+metaDescription: "O Chrome Lighthouse agora inclui verificações experimentais de navegação do agente. Descubra o que significam llms.txt, WebMCP e auditorias."
 summary: "Um guia prático para auditorias de navegação do agente Chrome Lighthouse, incluindo verificações de llms.txt, visibilidade da ferramenta WebMCP, pontuação e próximas etapas do AEO."
 keywords:
   - "Navegação do agente Lighthouse"
@@ -13,7 +14,7 @@ keywords:
   - "Navegação do agente SEO"
   - "Auditoria AEO"
 ---
-#Guia de auditoria de navegação Agentic do Lighthouse
+# Guia de auditoria de navegação do Lighthouse Agentic
 
 A categoria de navegação do agente do Chrome Lighthouse é importante porque incorpora verificações de prontidão do agente em um fluxo de trabalho convencional de auditoria do desenvolvedor. Os testes atuais são experimentais, mas indicam o rumo que a web está tomando: os agentes de IA precisam de resumos legíveis por máquina, ferramentas detectáveis ​​e superfícies de interação determinísticas.
 

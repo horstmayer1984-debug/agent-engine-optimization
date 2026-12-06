@@ -1,5 +1,6 @@
 ---
-title: "Como o x402 altera a otimização do Agent Engine em 2026."
+title: "Como o x402 altera a otimização do Agent Engine em 2026"
+metaTitle: "Como o x402 altera a otimização do Agent Engine em 2026"
 date: 2026-04-12
 lastmod: 2026-11-28
 weight: 70

@@ -1,10 +1,11 @@
 ---
-title: "Agenten-KI im Sport: Wie vertikale Plattformen."
-metaTitle: "Agent-KI im Sport: Plattform-Leitfaden."
+title: "Agentic AI im Sport: wie vertikale Plattformen Betrieb, Fans und Leistung verändern"
+metaTitle: "Agentic AI im Sport"
 date: 2026-03-22
 weight: 44
 category: "Industry"
 description: "Sportorganisationen nutzen Agenten-KI für dynamische Preisgestaltung, Fan-Engagement, Scouting und Betrieb. Wie die Plattformen."
+metaDescription: "Sportorganisationen nutzen Agenten-KI für dynamische Preisgestaltung, Fan-Engagement, Scouting und Betrieb. Wie die Plattformen."
 summary: "Agenten-KI im Sport geht über Analyse-Dashboards hinaus. Vertikale Plattformen integrieren autonome Agenten in Preis-, Marketing-, Explorations- und Betriebsabläufe für die Entscheidungsfindung in Echtzeit."
 keywords:
   - "KI-Sportagenten"

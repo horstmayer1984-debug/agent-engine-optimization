@@ -1,9 +1,11 @@
 ---
 title: "Visa Trusted Agent Protocol: What It Means for AI Commerce"
+metaTitle: "Visa Trusted Agent Protocol: What It Means for AI Commerce"
 date: 2026-05-17
 weight: 134
 category: "Architecture"
 description: "Learn what Visa Trusted Agent Protocol is, why trusted-agent identity matters in AI commerce, and what merchants should prepare around it."
+metaDescription: "Learn what Visa Trusted Agent Protocol is, why trusted-agent identity matters in AI commerce, and what merchants should prepare around it."
 summary: "A practical guide to Visa Trusted Agent Protocol, covering trusted-agent identification, merchant implications, and where TAP fits in agentic commerce."
 keywords:
   - Visa Trusted Agent Protocol

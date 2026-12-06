@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 195
 category: "Analysis"
 description: "ChatGPT 思考モードでは、軽量モードとは異なるソースを引用できます。 SEO チームと AEO チームがどのようにテストを行うべきかを確認してください。"
+metaDescription: "ChatGPT 思考モードでは、軽量モードとは異なるソースを引用できます。 SEO チームと AEO チームがどのようにテストを行うべきかを確認してください。"
 summary: "ChatGPT ソースの重複と引用動作に関する 2026 年 7 月の分析に基づいた、推論モードでの引用テストの実践的なガイド。"
 keywords:
   - "ChatGPT 思考モードの名言"
@@ -13,7 +14,7 @@ keywords:
   - "AI 可視性テスト"
   - "AEO引用"
 ---
-# ChatGPT 思考モードの引用
+# ChatGPT 思考モードの引用 – SEO チームとは。
 
 ChatGPT 思考モードは、より軽い応答モードとは異なる発見面として動作できます。 Semrush と Kevin Indig の分析に関する 2026 年 7 月の Search Engine Land の要約では、最小限の推論応答と高度な推論応答の間にソースの重複が少ないことがわかりました。 SEO チームと AEO チームは、推論モードの可視性を個別にテストする必要があります。
 

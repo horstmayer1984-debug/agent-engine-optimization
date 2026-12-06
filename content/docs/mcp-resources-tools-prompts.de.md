@@ -1,9 +1,11 @@
 ---
-title: "MCP-Ressourcen vs. Tools vs. Eingabeaufforderungen."
+title: "MCP-Ressourcen vs. Tools vs. Eingabeaufforderungen"
+metaTitle: "MCP-Ressourcen vs. Tools vs. Eingabeaufforderungen"
 date: 2026-05-23
 weight: 135
 category: "Guide"
 description: "Vergleichen Sie MCP-Ressourcen, Tools und Eingabeaufforderungen. Erfahren Sie, was die einzelnen Funktionen bewirken, wann Sie sie verwenden und wie Sie klarere Agentenintegrationen entwerfen."
+metaDescription: "Vergleichen Sie MCP-Ressourcen, Tools und Eingabeaufforderungen. Erfahren Sie, was die einzelnen Funktionen bewirken, wann Sie sie verwenden und wie Sie"
 summary: "Ein praktischer Vergleich von MCP-Ressourcen, Tools und Eingabeaufforderungen für Entwickler, die agentenlesbare Systeme erstellen und Kontextprotokollintegrationen modellieren."
 keywords:
   - "PCM-Ressourcen"
@@ -12,7 +14,7 @@ keywords:
   - "Funktionen des Modellkontextprotokolls"
   - "Agentenintegrationen"
 ---
-# CCM-Ressourcen vs. Tools vs. Eingabeaufforderungen: Der praktische Unterschied
+# MCP-Ressourcen vs. Tools vs. Eingabeaufforderungen
 
 MCP-Ressourcen stellen Kontext bereit, Tools führen Aktionen aus und Eingabeaufforderungen stellen wiederverwendbare Anweisungen bereit. Der Unterschied ist wichtig, weil ein schlechtes MCP-Design Agenten nicht vertrauenswürdig macht: Daten sollten nicht als Aktion offengelegt werden, Aktionen sollten nicht in Eingabeaufforderungen ausgeblendet werden und Eingabeaufforderungen sollten strukturierte Fähigkeitsdefinitionen nicht ersetzen.
 

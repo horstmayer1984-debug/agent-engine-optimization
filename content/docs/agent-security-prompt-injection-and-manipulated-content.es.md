@@ -2,6 +2,7 @@
 title: "Prompt Injection y Contenido Manipulado: Defensa de la capa de lectura"
 metaTitle: "Prompt Injection en AEO: Black-Hat GEO y Tool Poisoning"
 description: "Cómo el texto oculto, la inyección indirecta de instrucciones y el envenenamiento de herramientas desvían agentes de IA."
+metaDescription: "Cómo el texto oculto, la inyección indirecta de instrucciones y el envenenamiento de herramientas desvían agentes de IA."
 summary: "Análisis de prompt injection: hallazgos de Unit 42 sobre Black-Hat GEO, análisis de 1Password sobre MCP e investigación de IBM LLMON."
 keywords:
   - "prompt injection"

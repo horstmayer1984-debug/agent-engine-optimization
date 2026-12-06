@@ -1,9 +1,11 @@
 ---
-title: "OpenAI-Codex und agentenbereite Repositorys."
+title: "OpenAI-Codex und agentenbereite Repositorys"
+metaTitle: "OpenAI-Codex und agentenbereite Repositorys"
 date: 2026-05-23
 weight: 136
 category: "Guide"
 description: "OpenAI Codex fungiert als Cloud-Coding-Agent. Informieren Sie sich über die Struktur des Repositorys, Dokumente, Tests und Anweisungen."
+metaDescription: "OpenAI Codex fungiert als Cloud-Coding-Agent. Informieren Sie sich über die Struktur des Repositorys, Dokumente, Tests und Anweisungen."
 summary: "Ein praktischer Leitfaden zur Vorbereitung von Repositorys für OpenAI Codex und ähnliche Coding-Agenten, mit Lektionen für agentenlesbare Dokumentation und SEO auf der Laufzeitebene."
 keywords:
   - "OpenAI Codex Coding Agent"

@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 156
 category: "Architecture"
 description: "Dowiedz się, dlaczego zdarzenia realizacji mają znaczenie w handlu agentowym, jak agenty potrzebują statusu zamówienia, dostawy, zwrotów i danych lojalnościowych po kasie."
+metaDescription: "Dowiedz się, dlaczego zdarzenia realizacji mają znaczenie w handlu agentowym, jak agenty potrzebują statusu zamówienia, dostawy, zwrotów i danych"
 summary: "Przewodnik po handlu agentowym po zakupie, obejmujący zdarzenia realizacji, status zamówienia, zwroty, refundacje, lojalność, cykl życia zamówienia UCP i gotowość AEO."
 keywords:
   - realizacja w handlu agentowym
@@ -14,7 +15,7 @@ keywords:
   - lojalność w handlu agentowym
 ---
 
-# Zdarzenia realizacji w handlu agentowym
+# Zdarzenia realizacji w handlu agentowym: zamówienia, zwroty i lojalność
 
 Handel agentowy nie kończy się w chwili autoryzacji płatności. Agenty potrzebują również statusu zamówienia, zdarzeń wysyłkowych, potwierdzenia dostawy, anulowania, zwrotów towaru, zwrotów pieniędzy, gwarancji i danych lojalnościowych. Jeśli stany posprzedażowe nie są czytelne maszynowo, agent nie może zarządzać zadaniem po przejściu przez kasę.
 

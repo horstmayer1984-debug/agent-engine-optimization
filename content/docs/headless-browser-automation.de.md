@@ -1,10 +1,11 @@
 ---
-title: "Headless Browser-Automatisierung – So funktioniert es."
-metaTitle: "Headless-Browser-Automatisierung für KI-Agenten."
+title: "Headless Browser-Automatisierung – So funktioniert es"
+metaTitle: "Headless-Browser-Automatisierung für KI-Agenten"
 date: 2026-05-13
 weight: 124
 category: "Architecture"
 description: "Erfahren Sie, wie die Headless-Browser-Automatisierung funktioniert, warum KI-Agenten sie verwenden und wie Playwright und Puppeteer sie unterstützen."
+metaDescription: "Erfahren Sie, wie die Headless-Browser-Automatisierung funktioniert, warum KI-Agenten sie verwenden und wie Playwright und Puppeteer sie unterstützen."
 summary: "Ein praktischer Leitfaden zur Headless-Browser-Automatisierung für KI-Agenten, SEO-Teams, QA-Workflows, E-Commerce-Überwachung und verantwortungsvolle Web-Interaktion."
 keywords:
   - "Headless-Browser-Automatisierung"
@@ -14,7 +15,7 @@ keywords:
   - "KI-Browser-Agent"
   - "Browser-Automatisierung für SEO"
 ---
-# Headless Browser-Automatisierung
+# Headless Browser-Automatisierung – So funktioniert es
 
 Headless-Browser-Automatisierung bedeutet, einen echten Browser zu steuern, ohne ein sichtbares Fenster zu öffnen. Der Browser kann Seiten laden, JavaScript ausführen, auf Schaltflächen klicken, Formulare ausfüllen, gerendertes HTML überprüfen und im Hintergrund Screenshots machen. Dies macht es nützlich für SEO-Audits, QS-Tests, E-Commerce-Überwachung und KI-Agenten, die mit Websites interagieren müssen.
 

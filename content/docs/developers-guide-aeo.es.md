@@ -1,6 +1,6 @@
 ---
-title: "Cómo los desarrolladores pueden crear sitios web."
-metaTitle: "Guía para desarrolladores de sitios listos para agentes y AEO."
+title: "Cómo los desarrolladores pueden crear sitios web"
+metaTitle: "Guía para desarrolladores de sitios listos para agentes y AEO"
 date: 2026-03-22
 weight: 20
 category: "Guide"
@@ -15,7 +15,7 @@ keywords:
   - Diseño de API para agentes.
   - Desarrollo del servidor MCP
 ---
-# Cómo los desarrolladores pueden crear sitios web para la optimización del motor de agentes
+# Cómo los desarrolladores pueden crear sitios web
 
 La mayoría de los sitios web están diseñados para humanos. Una persona lee un título, escanea un párrafo, hace clic en un botón, completa un formulario. Ese modelo funcionó durante dos décadas. No funciona para agentes de IA autónomos.
 

@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 222
 category: "Architecture"
 description: "Arazzo 在 OpenAPI 之上定义了机器可读的 API 工作流。了解它为何对 AI 智能体、MCP 和执行层 SEO 至关重要。"
+metaDescription: "Arazzo 在 OpenAPI 之上定义了机器可读的 API 工作流。了解它为何对 AI 智能体、MCP 和执行层 SEO 至关重要。"
 summary: "面向 AI 智能体的 Arazzo 实用指南，解释工作流描述、OpenAPI 编排、成功标准以及 AEO 实施模式。"
 keywords:
   - Arazzo 规范

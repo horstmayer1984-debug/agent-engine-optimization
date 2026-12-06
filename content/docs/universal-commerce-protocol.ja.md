@@ -1,9 +1,11 @@
 ---
 title: "Universal Trade Protocol (UCP): 実践的なガイド。"
+metaTitle: "Universal Trade Protocol (UCP): 実践的なガイド。"
 date: 2026-05-17
 weight: 132
 category: "Architecture"
 description: "Universal Trading Protocolとは何か、UCPがエージェント取引ワークフローをどのように処理するか、販売者が事前に何を準備する必要があるかを学びます。"
+metaDescription: "Universal Trading Protocolとは何か、UCPがエージェント取引ワークフローをどのように処理するか、販売者が事前に何を準備する必要があるかを学びます。"
 summary: "販売者と開発者のための UCP の実践的なガイド。容量交渉、支払い、コンプライアンス、輸送の柔軟性、AEO への影響をカバーします。"
 keywords:
   - "ユニバーサル取引プロトコル"
@@ -12,7 +14,7 @@ keywords:
   - "エージェント取引プロトコル"
   - "エージェント向けコマース"
 ---
-# Universal Trade Protocol (UCP): 実用的なガイド
+# Universal Trade Protocol (UCP): 実践的なガイド。
 
 ユニバーサル コマース プロトコルは、エージェント主導のショッピングのために Shopify と Google が共同開発したオープン コマース標準です。これは、販売業者や代理店が、新しい AI サーフェスごとにカスタム統合を再構築することなく、機能を取引し、標準化された業務運営を処理し、発見、支払い、注文、購入後などのワークフローを実行できるように設計されています。
 

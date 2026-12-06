@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 193
 category: "Architecture"
 description: "Google's Genkit Agents API shows how agentic apps manage tools, state, streaming, and approvals. Learn the AEO implications."
+metaDescription: "Google's Genkit Agents API shows how agentic apps manage tools, state, streaming, and approvals. Learn the AEO implications."
 summary: "A practical AEO guide to Google's Genkit Agents API, tool loops, human approval, state, streaming, and agent-ready websites."
 keywords:
   - Google Genkit Agents API
@@ -14,7 +15,7 @@ keywords:
   - AEO developer guide
 ---
 
-# Google Genkit Agents API
+# Google Genkit Agents API: What Agent-Ready Website Teams Should Learn
 
 Google's Genkit Agents API matters for AEO because it shows how production agentic apps are being structured: tool calls, state, streaming, persistence, frontend protocols, and human approval. Website teams should treat it as a signal that agents need explicit task surfaces, not just readable pages.
 

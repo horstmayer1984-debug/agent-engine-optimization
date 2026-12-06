@@ -1,5 +1,6 @@
 ---
 title: "AP2 vs x402：授权层 vs 支付结算层"
+metaTitle: "AP2 vs x402：授权层 vs 支付结算层"
 date: 2026-05-08
 lastmod: 2026-11-28
 weight: 221

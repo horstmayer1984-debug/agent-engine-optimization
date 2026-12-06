@@ -2,6 +2,7 @@
 title: "安全なエージェントインターフェース：API、MCP、WebMCPの堅牢化"
 metaTitle: "安全なエージェントインターフェース：MCPセキュリティとOrigin検証"
 description: "MCPは統合レイヤーでありセキュリティ境界ではありません。DNSリバインディング、Origin検証、人間による承認設計を解説。"
+metaDescription: "MCPは統合レイヤーでありセキュリティ境界ではありません。DNSリバインディング、Origin検証、人間による承認設計を解説。"
 summary: "エージェントインターフェースの堅牢化：MCP関連CVE、I-HITL研究による制限回避、MCPセキュリティ仕様。"
 keywords:
   - "安全なインターフェース"

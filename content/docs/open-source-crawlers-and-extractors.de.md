@@ -2,6 +2,7 @@
 title: "Sehen, was Agents sehen: Die besten Open-Source-Crawler im Ranking"
 metaTitle: "Beste Open-Source-Crawler für KI-Agents (2026)"
 description: "Ranking der besten Open-Source-Crawler zur Erzeugung von agent-tauglichem Markdown: Firecrawl, Crawl4AI, Jina Reader, Trafilatura und Readability."
+metaDescription: "Ranking der besten Open-Source-Crawler zur Erzeugung von agent-tauglichem Markdown: Firecrawl, Crawl4AI, Jina Reader, Trafilatura und Readability."
 summary: "Vergleichender Benchmark von Web-Crawlern für AEO: Lizenzierungsfragen (AGPL-3.0 vs. Apache), Geschwindigkeit und Markdown-Qualität."
 keywords:
   - "Open Source Crawler"

@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 240
 category: "Guide"
 description: "IndexNow pomaga wyszukiwarkom szybciej odkrywać aktualizacje. Dowiedz się, dlaczego aktualność treści ma znaczenie dla odpowiedzi AI, GEO i procesów AEO."
+metaDescription: "IndexNow pomaga wyszukiwarkom szybciej odkrywać aktualizacje. Dowiedz się, dlaczego aktualność treści ma znaczenie dla odpowiedzi AI, GEO i procesów AEO."
 summary: "Przewodnik po IndexNow dla widoczności w wyszukiwaniu AI, obejmujący aktualność treści, cytowania AI, Bing Webmaster Tools, aktualizacje treści i procesy AEO."
 keywords:
   - IndexNow wyszukiwanie AI

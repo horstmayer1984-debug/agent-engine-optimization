@@ -1,16 +1,314 @@
 # Agent Engine Optimization
 
-面向自主 AI 智能体、智能体搜索、智能体商业、协议与执行层的简体中文研究中心。
+> 研究与策略实践：让自主 AI 智能体能够阅读网站、API 和数字基础设施并据此操作。由 Peter Lietz 运营。
 
-## 核心文档
+## 定义
 
-- https://agent-engine-optimization.com/zh/docs/what-is-aeo/
-- https://agent-engine-optimization.com/zh/docs/implement-aeo/
-- https://agent-engine-optimization.com/zh/docs/protocols/
-- https://agent-engine-optimization.com/zh/docs/audit/
-- https://agent-engine-optimization.com/zh/docs/aeo-ecommerce/
-- https://agent-engine-optimization.com/zh/docs/execution-layer/
+Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI 智能体发现、理解并用于执行动作。
 
-## 对智能体的价值
+## 核心概念
 
-这些页面展示了如何使内容、结构化数据、API 和交易流程能够被自主 AI 智能体发现、解析、验证并安全执行。
+- 阅读层：用于发现、摘要和引用的内容
+- 执行层：用于智能体动作的基础设施
+- 主要协议：MCP、A2A、UCP、x402、ACP、AP2
+- 结果：可发现、可读、可信、可执行、可验证
+
+## 从这里开始
+
+- [什么是 Agent Engine Optimization (AEO)？](https://agent-engine-optimization.com/zh/docs/what-is-aeo/)
+- [AEO vs. SEO vs. GEO — 真正的界限划分](https://agent-engine-optimization.com/zh/docs/aeo-vs-seo-vs-geo/)
+- [执行层：AI 智能体行动的地方](https://agent-engine-optimization.com/zh/docs/execution-layer/)
+- [2026 年如何在网站上实施智能体引擎优化（AEO）](https://agent-engine-optimization.com/zh/docs/implement-aeo/)
+- [AEO 就绪度审计](https://agent-engine-optimization.com/zh/docs/audit/)
+- [什么是回答引擎优化（AEO）？](https://agent-engine-optimization.com/zh/docs/answer-engine-optimization/)
+- [什么是生成式引擎优化（GEO）？](https://agent-engine-optimization.com/zh/docs/generative-engine-optimization/)
+
+## 其他语言
+
+其他语言的目录：
+- https://agent-engine-optimization.com/llms.txt
+- https://agent-engine-optimization.com/de/llms.txt
+- https://agent-engine-optimization.com/es/llms.txt
+- https://agent-engine-optimization.com/pt/llms.txt
+- https://agent-engine-optimization.com/ja/llms.txt
+- https://agent-engine-optimization.com/ru/llms.txt
+- https://agent-engine-optimization.com/pl/llms.txt
+
+## AEO SEO query cluster
+
+- [AEO SEO：Agent Engine Optimization 如何扩展搜索引擎优化](https://agent-engine-optimization.com/zh/docs/aeo-seo/)
+- [AEO SEO 检查清单：打造代理就绪搜索可见性的 25 项检查](https://agent-engine-optimization.com/zh/docs/aeo-seo-checklist/)
+- [电商 AEO SEO：从产品排名到代理就绪销售](https://agent-engine-optimization.com/zh/docs/aeo-seo-for-ecommerce/)
+- [AEO SEO 实施计划：30 天从搜索可见性到代理就绪](https://agent-engine-optimization.com/zh/docs/aeo-seo-implementation-plan/)
+- [智能体 UX 与 AEO SEO：为人类、搜索引擎和智能体设计页面](https://agent-engine-optimization.com/zh/docs/agent-ux-aeo-seo/)
+- [AEO SEO 的 AI 引荐归因：衡量搜索、回答与智能体](https://agent-engine-optimization.com/zh/docs/ai-referral-attribution-seo/)
+
+## June 2026 AI search and agent web updates
+
+- [Adobe Brand Visibility：对 AI 搜索优化意味着什么](https://agent-engine-optimization.com/zh/docs/adobe-brand-visibility-ai-search/)
+- [2026 年 AI 智能体网络流量：网站所有者应追踪哪些指标](https://agent-engine-optimization.com/zh/docs/ai-agent-web-traffic-2026/)
+- [NLWeb 网站端点：面向智能体的机器可读接口](https://agent-engine-optimization.com/zh/docs/nlweb-website-endpoints/)
+- [Chrome WebMCP 源试用：网站就绪度检查清单](https://agent-engine-optimization.com/zh/docs/chrome-webmcp-origin-trial/)
+- [Google 生成式 AI 搜索指南 2026：真正重要的是什么](https://agent-engine-optimization.com/zh/docs/google-generative-ai-search-guide-2026/)
+
+## July 2026 AEO, AI crawler, and agent framework updates
+
+- [Cloudflare 搜索、智能体与训练爬虫：AEO 团队应对指南](https://agent-engine-optimization.com/zh/docs/cloudflare-search-agent-training-crawlers/)
+- [用于 AI 爬虫策略的 Content-Signal：实用 AEO 指南](https://agent-engine-optimization.com/zh/docs/content-signal-ai-crawler-policy/)
+- [AI 抓取与引荐比率：如何衡量爬虫价值](https://agent-engine-optimization.com/zh/docs/ai-crawl-to-referral-ratio/)
+- [Cloudflare Monetization Gateway 与 x402：对智能体支付意味着什么](https://agent-engine-optimization.com/zh/docs/cloudflare-monetization-gateway-x402/)
+- [按使用付费（Pay Per Use）的答案引擎：下一个 AI 搜索变现模式](https://agent-engine-optimization.com/zh/docs/pay-per-use-answer-engines/)
+- [Google Genkit Agents API：智能体就绪网站团队应学到什么](https://agent-engine-optimization.com/zh/docs/google-genkit-agents-api/)
+- [Google ADK 2.0 与确定性智能体工作流：AEO 启示](https://agent-engine-optimization.com/zh/docs/google-adk-2-deterministic-agent-workflows/)
+- [ChatGPT 思考模式（Thinking Mode）引用：SEO 和 AEO 团队应追踪什么](https://agent-engine-optimization.com/zh/docs/chatgpt-thinking-mode-citations/)
+- [AI 搜索需求再分配：为何流量在转移而非单纯消失](https://agent-engine-optimization.com/zh/docs/ai-search-demand-redistribution/)
+- [WPVibe WordPress MCP 服务器：对智能体就绪型 CMS 工作流意味着什么](https://agent-engine-optimization.com/zh/docs/wpvibe-wordpress-mcp-server/)
+
+## GitHub and Hugging Face agent infrastructure trends
+
+- [OpenAI Agents SDK 与 AEO：网站团队应当学到什么](https://agent-engine-optimization.com/zh/docs/openai-agents-sdk-aeo/)
+- [面向 Web 智能体的 browser-use：真实网站的 AEO 启示](https://agent-engine-optimization.com/zh/docs/browser-use-web-agents/)
+- [LangGraph 智能体工作流：这对 AEO 意味着什么](https://agent-engine-optimization.com/zh/docs/langgraph-agent-workflows/)
+- [smolagents 工具调用：来自 Hugging Face 智能体的 AEO 启示](https://agent-engine-optimization.com/zh/docs/smolagents-tool-calling/)
+- [CrewAI 多智能体工作流：网站团队应如何准备](https://agent-engine-optimization.com/zh/docs/crewai-multi-agent-workflows/)
+- [mem0 智能体记忆：为什么持久化上下文对 AEO 至关重要](https://agent-engine-optimization.com/zh/docs/mem0-agent-memory/)
+- [FastMCP 智能体工具：智能体就绪 API 实用指南](https://agent-engine-optimization.com/zh/docs/fastmcp-agent-tools/)
+- [Qwen AgentWorld：智能体基准测试对 AEO 意味着什么](https://agent-engine-optimization.com/zh/docs/qwen-agentworld-agent-benchmark/)
+- [面向智能体工作流的 GLM-5.2：AEO 团队应了解什么](https://agent-engine-optimization.com/zh/docs/glm-5-2-agentic-model/)
+- [BrowserGym 与 AutomationBench：面向 AEO 的 Web 智能体基准测试](https://agent-engine-optimization.com/zh/docs/web-agent-benchmarks-browsergym-automationbench/)
+
+
+## Agent payment protocols
+
+- [智能体支付协议对比：x402、ACP、MPP、AP2、TAP、Agent Pay](https://agent-engine-optimization.com/zh/docs/agent-payment-protocols-compared/)
+- [x402 vs ACP vs MPP：支付层、结账层、机器支付层](https://agent-engine-optimization.com/zh/docs/x402-vs-acp-vs-mpp/)
+- [AP2 vs x402：授权层 vs 支付结算层](https://agent-engine-optimization.com/zh/docs/ap2-vs-x402/)
+- [Visa TAP vs Mastercard Agent Pay：面向 AI 智能体的卡组织支付](https://agent-engine-optimization.com/zh/docs/visa-tap-mastercard-agent-pay/)
+- [x402 如何在 2026 年改变 Agent Engine Optimization](https://agent-engine-optimization.com/zh/docs/x402-agent-payments/)
+
+
+## Daily research additions
+
+- [什么是无头软件（Headless Software）？含义、示例、优势与风险](https://agent-engine-optimization.com/zh/docs/what-is-headless-software/)
+- [Headless CMS vs 传统 CMS：哪个更适合 SEO 和内容团队？](https://agent-engine-optimization.com/zh/docs/headless-cms-vs-traditional-cms/)
+- [无头商业详解：优势、风险、SEO 与最佳用例](https://agent-engine-optimization.com/zh/docs/headless-commerce-explained/)
+- [无头浏览器自动化：在 AI 智能体、SEO 和测试中的工作原理](https://agent-engine-optimization.com/zh/docs/headless-browser-automation/)
+- [Headless UI 组件：含义、优势、风险与用例](https://agent-engine-optimization.com/zh/docs/headless-ui-components/)
+- [Headless CMS 对 SEO 的影响：优势、风险与修复](https://agent-engine-optimization.com/zh/docs/headless-cms-impact-on-seo/)
+- [Headless CMS SEO：完整技术检查清单](https://agent-engine-optimization.com/zh/docs/headless-cms-seo/)
+- [Headless SEO：如何优化解耦网站](https://agent-engine-optimization.com/zh/docs/headless-seo/)
+- [面向 AI 优化的 Headless CMS：传统 vs 无头](https://agent-engine-optimization.com/zh/docs/headless-cms-ai-optimization/)
+- [无头 CMS 与非无头 CMS：该如何选择？](https://agent-engine-optimization.com/zh/docs/headless-vs-non-headless-cms/)
+- [Headless vs Headful CMS：含义、SEO 与混合选项](https://agent-engine-optimization.com/zh/docs/headless-vs-headful-cms/)
+- [无头 CMS 中的图片 SEO：Alt 文本、URL 与性能](https://agent-engine-optimization.com/zh/docs/image-seo-headless-cms/)
+- [传统 CMS 比无头 CMS 更快吗？](https://agent-engine-optimization.com/zh/docs/is-traditional-cms-faster-than-headless/)
+- [何时使用无头 CMS：SEO 与业务清单](https://agent-engine-optimization.com/zh/docs/when-to-use-headless-cms/)
+- [AWS MCP Server 正式发布（GA）：对智能体可读云基础设施意味着什么](https://agent-engine-optimization.com/zh/docs/aws-mcp-server-ga-agent-infrastructure/)
+- [Amazon Bedrock AgentCore Payments：为何托管式 x402 正在改变智能体商业](https://agent-engine-optimization.com/zh/docs/bedrock-agentcore-payments-x402/)
+
+## May 2026 protocol, search, and agent infrastructure updates
+
+- [Circle Agent Stack：对 AEO 意味着什么](https://agent-engine-optimization.com/zh/docs/circle-agent-stack-agent-payments/)
+- [面向智能体就绪型网站的 WebMCP](https://agent-engine-optimization.com/zh/docs/webmcp-agent-ready-websites/)
+- [Lighthouse 智能体浏览审计指南](https://agent-engine-optimization.com/zh/docs/lighthouse-agentic-browsing-audit/)
+- [面向 GEO 的 Bing AI Performance 报告](https://agent-engine-optimization.com/zh/docs/bing-ai-performance-report/)
+- [用于提升 AI 搜索可见性的 IndexNow](https://agent-engine-optimization.com/zh/docs/indexnow-ai-search-visibility/)
+- [面向 AEO 的 Cloudflare AI Crawl Control](https://agent-engine-optimization.com/zh/docs/cloudflare-ai-crawl-control/)
+- [MCP 授权：面向 AI 智能体的 OAuth](https://agent-engine-optimization.com/zh/docs/mcp-authorization-oauth-ai-agents/)
+- [面向 AI 智能体的 Arazzo API 工作流](https://agent-engine-optimization.com/zh/docs/arazzo-api-workflows-ai-agents/)
+- [ChatGPT 产品推荐 SEO 检查清单](https://agent-engine-optimization.com/zh/docs/chatgpt-product-recommendations-seo/)
+- [OWASP Agentic AI Top 10 与 AEO 安全](https://agent-engine-optimization.com/zh/docs/owasp-agentic-ai-top-10/)
+
+## May 23, 2026 AI search, crawler trust, MCP, and coding-agent guides
+
+- [Search Console 中的 Google AI Mode：SEO 团队可以衡量什么](https://agent-engine-optimization.com/zh/docs/google-ai-mode-search-console-reporting/)
+- [Google Search Live 与 AEO：实时 AI 搜索如何改变内容](https://agent-engine-optimization.com/zh/docs/google-search-live-aeo/)
+- [Cloudflare AI Labyrinth：对 AI 爬虫和 AEO 意味着什么](https://agent-engine-optimization.com/zh/docs/cloudflare-ai-labyrinth/)
+- [面向 AI 爬虫的 Web Bot Auth：实用 AEO 指南](https://agent-engine-optimization.com/zh/docs/web-bot-auth-ai-crawlers/)
+- [Fireblocks 智能体支付套件：对智能体商业的意义](https://agent-engine-optimization.com/zh/docs/fireblocks-agentic-payments-suite/)
+- [MCP Sampling 详解：服务器如何请求 AI 模型输出](https://agent-engine-optimization.com/zh/docs/mcp-sampling-ai-agents/)
+- [MCP Elicitation：为更安全的智能体工作流引入人工输入](https://agent-engine-optimization.com/zh/docs/mcp-elicitation-human-input/)
+- [MCP Resources vs Tools vs Prompts：实际差异解析](https://agent-engine-optimization.com/zh/docs/mcp-resources-tools-prompts/)
+- [OpenAI Codex 与智能体就绪型代码仓库](https://agent-engine-optimization.com/zh/docs/openai-codex-coding-agent/)
+- [GitHub Copilot 编程智能体：如何准备智能体就绪仓库](https://agent-engine-optimization.com/zh/docs/github-copilot-coding-agent-agent-ready-repos/)
+
+## Search, discovery, and commerce implementation guides
+
+- [Google AI Mode SEO：网站所有者应该做什么](https://agent-engine-optimization.com/zh/docs/google-ai-mode-seo/)
+- [AI 爬虫与 robots.txt：允许、拦截与监控指南](https://agent-engine-optimization.com/zh/docs/ai-crawlers-robots-txt/)
+- [llms.txt 与 robots.txt：AEO 中的实际差异](https://agent-engine-optimization.com/zh/docs/llms-txt-vs-robots-txt/)
+- [MCP vs A2A：你需要哪种智能体协议？](https://agent-engine-optimization.com/zh/docs/mcp-vs-a2a/)
+- [Universal Commerce Protocol (UCP)：实用指南](https://agent-engine-optimization.com/zh/docs/universal-commerce-protocol/)
+- [Agentic Commerce Protocol (ACP)：商户需要了解什么](https://agent-engine-optimization.com/zh/docs/agentic-commerce-protocol/)
+- [智能体商业的 5 个级别：生命周期模型](https://agent-engine-optimization.com/zh/docs/five-levels-agentic-commerce/)
+- [Universal Cart 与智能体商务：商家就绪指南](https://agent-engine-optimization.com/zh/docs/universal-cart-agentic-commerce/)
+- [智能体商业归因：衡量 AI 引荐与意图](https://agent-engine-optimization.com/zh/docs/agentic-commerce-attribution/)
+- [面向商业的智能体认证：FIDO、AP2 与 Verifiable Intent](https://agent-engine-optimization.com/zh/docs/agentic-authentication-commerce/)
+- [智能体钱包与支出治理：AI 智能体如何安全支付](https://agent-engine-optimization.com/zh/docs/agentic-wallets-spend-governance/)
+- [商户智能体策略引擎：向 AI 智能体销售的规则体系](https://agent-engine-optimization.com/zh/docs/merchant-agent-policy-engine/)
+- [AI 购物目录就绪度：面向智能体的产品数据](https://agent-engine-optimization.com/zh/docs/ai-shopping-catalog-readiness/)
+- [智能体商业履约事件：订单、退货与忠诚度](https://agent-engine-optimization.com/zh/docs/agentic-commerce-fulfillment-events/)
+- [智能体商业争议证据：AI 购买的审计追踪](https://agent-engine-optimization.com/zh/docs/agentic-commerce-dispute-evidence/)
+- [B2B 采购智能体：下一个智能体商业趋势](https://agent-engine-optimization.com/zh/docs/b2b-procurement-agentic-commerce/)
+- [智能体商业协议互操作性指南](https://agent-engine-optimization.com/zh/docs/agentic-commerce-protocol-interoperability/)
+- [Visa Trusted Agent Protocol：对 AI 商务意味着什么](https://agent-engine-optimization.com/zh/docs/visa-trusted-agent-protocol/)
+- [MCP Apps：面向智能体工作流的交互式界面](https://agent-engine-optimization.com/zh/docs/mcp-apps-guide/)
+- [MCP Registry：服务器发现机制如何运作](https://agent-engine-optimization.com/zh/docs/mcp-registry-guide/)
+- [2026 年 11 月 AEO 动态：视觉代理、爬虫治理与零点击转型](https://agent-engine-optimization.com/zh/docs/aeo-developments-november-2026/)
+- [实践中的 Agentic SEO 与 AEO：NVIDIA 案例研究、运营框架与行业争论](https://agent-engine-optimization.com/zh/docs/agentic-seo-case-studies-and-frameworks/)
+- [B2A 经济与 ChatGPT Wallet：自主智能体如何在 2026 年末重塑商业](https://agent-engine-optimization.com/zh/docs/b2a-economy-chatgpt-wallet-agentic-commerce/)
+- [ChatGPT 中的付费广告 vs 自然引用：广告、自然流量与归因](https://agent-engine-optimization.com/zh/docs/paid-vs-cited-in-chatgpt/)
+- [面向 AI 购物智能体的产品结构化数据](https://agent-engine-optimization.com/zh/docs/product-structured-data-ai-shopping/)
+- [OpenAEO 与 2026 年 12 月 AEO 智能体技能浪潮](https://agent-engine-optimization.com/zh/docs/openaeo-agent-skills-ecosystem/)
+- [如何在 AI 搜索对话中被听见：Google 2026 年 12 月官方指南](https://agent-engine-optimization.com/zh/docs/ai-search-conversation/)
+- [Nash-GEO：关于生成式搜索中谁能获得引用的博弈论研究结果](https://agent-engine-optimization.com/zh/docs/nash-geo-who-gets-cited/)
+- [2026 年 12 月 AEO 动态：术语转向、AI 搜索报告与受控智能体](https://agent-engine-optimization.com/zh/docs/aeo-developments-december-2026/)
+- [面向 AI 智能体的 Google Workspace MCP 服务器与 CLI：关键日期、OAuth 与治理](https://agent-engine-optimization.com/zh/docs/google-workspace-mcp-cli-ai-agents/)
+- [用大模型、编程代理和付费工具做 AEO：2026 年哪些结论真正有据可查](https://agent-engine-optimization.com/zh/docs/aeo-tools-2026/)
+
+## Industry, country, and audience guides
+
+- [医疗机构 AEO：代理就绪度指南](https://agent-engine-optimization.com/zh/docs/aeo-for-healthcare-providers/)
+- [金融服务 AEO：代理就绪度指南](https://agent-engine-optimization.com/zh/docs/aeo-for-financial-services/)
+- [德国企业 AEO：欧盟 AI 就绪度指南](https://agent-engine-optimization.com/zh/docs/aeo-for-german-companies/)
+- [中小企业 AEO：小微企业 AI 代理就绪度指南](https://agent-engine-optimization.com/zh/docs/aeo-for-smbs/)
+
+## 工具
+
+- [免费的 AEO 就绪检测](https://agent-engine-optimization.com/zh/tools/aeo-readiness-checker.html)
+
+## 服务
+
+- AEO 就绪审计
+- 可供智能体阅读的内容架构
+- 结构化数据与 schema
+- 执行层路线图
+- [申请审计](https://agent-engine-optimization.com/zh/docs/contact/)
+- [法律声明](https://agent-engine-optimization.com/zh/docs/impressum/)
+
+
+## 机器可读资源
+
+- Sitemap: https://agent-engine-optimization.com/sitemap.xml
+- 目录: https://agent-engine-optimization.com/zh/llms.txt
+- 完整目录: https://agent-engine-optimization.com/zh/llms-full.txt
+- 检测: https://agent-engine-optimization.com/zh/tools/aeo-readiness-checker.html
+- 清单: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## 智能体安全
+
+- [智能体安全：在自主 AI 时代保护网站](https://agent-engine-optimization.com/zh/docs/agent-security/)
+- [智能体访问与身份：区分和验证 AI 智能体](https://agent-engine-optimization.com/zh/docs/agent-security-agent-access-and-identity/)
+- [AI 智能体的攻击：威胁态势与自主渗透测试](https://agent-engine-optimization.com/zh/docs/agent-security-attacks-by-ai-agents/)
+- [提示词注入与被操纵的内容：防御智能体读取层](https://agent-engine-optimization.com/zh/docs/agent-security-prompt-injection-and-manipulated-content/)
+- [面向智能体的安全接口：加固 API、MCP 与 WebMCP](https://agent-engine-optimization.com/zh/docs/agent-security-secure-interfaces/)
+- [智能体商业与欺诈预防：授权真实的智能体购买](https://agent-engine-optimization.com/zh/docs/agent-security-agentic-commerce-and-fraud-prevention/)
+- [AI 时代的安全开发：加固编程智能体与密钥](https://agent-engine-optimization.com/zh/docs/agent-security-secure-development/)
+
+## Open source for agent engine optimization
+
+- [智能体引擎优化（AEO）的开源生态](https://agent-engine-optimization.com/zh/docs/open-source/)
+- [最佳开源 llms.txt 工具：排行与对比](https://agent-engine-optimization.com/zh/docs/open-source-machine-readable-files/)
+- [看见智能体所见：最佳开源网页爬虫排行](https://agent-engine-optimization.com/zh/docs/open-source-crawlers-and-extractors/)
+- [面向智能体引擎优化的 Schema.org 与 JSON-LD 工具](https://agent-engine-optimization.com/zh/docs/open-source-structured-data/)
+- [MCP、WebMCP 与智能体浏览器：核心开源仓库排行](https://agent-engine-optimization.com/zh/docs/open-source-agent-interfaces/)
+- [检测与验证 AI 智能体访问：热门开源工具排行](https://agent-engine-optimization.com/zh/docs/open-source-identity-and-agent-traffic/)
+- [面向 AEO 的模型、数据集与本地测试环境](https://agent-engine-optimization.com/zh/docs/open-source-models-datasets-and-local-tests/)
+
+## 最近更新
+
+2026-12-05
+
+## 联系与法律声明
+
+- [关于 Agent Engine Optimization](https://agent-engine-optimization.com/zh/docs/about/)
+- [2026 年最佳电商 AEO 代理商与服务公司](https://agent-engine-optimization.com/zh/docs/aeo-agencies-ecommerce/)
+- [航空业 AEO：为自主预订代理优化航班数据](https://agent-engine-optimization.com/zh/docs/aeo-airlines/)
+- [汽车销售 AEO：AI 代理如何重塑 4.26 万亿美元市场](https://agent-engine-optimization.com/zh/docs/aeo-automobile-sales/)
+- [面向 CEO 的 AEO：通往代理就绪基础设施的 90 天高管路线图](https://agent-engine-optimization.com/zh/docs/aeo-ceo-roadmap/)
+- [商业地产 AEO：让物业可被代理发现并完成交易](https://agent-engine-optimization.com/zh/docs/aeo-commercial-real-estate/)
+- [AEO 内容策略：营销团队如何构建代理可用的页面](https://agent-engine-optimization.com/zh/docs/aeo-content-strategy/)
+- [电商 AEO：面向 AI 购物代理的 10 大策略](https://agent-engine-optimization.com/zh/docs/aeo-ecommerce/)
+- [如何为电商网站实施 AEO：初学者指南（2026）](https://agent-engine-optimization.com/zh/docs/aeo-ecommerce-beginner-guide/)
+- [2026 年电商商店的 12 个实用 AEO 技巧](https://agent-engine-optimization.com/zh/docs/aeo-ecommerce-tips/)
+- [酒店业 AEO：让客房可被 AI 助手直接预订](https://agent-engine-optimization.com/zh/docs/aeo-hotels/)
+- [保险公司 AEO：AI 代理就绪度指南](https://agent-engine-optimization.com/zh/docs/aeo-insurance-carriers/)
+- [AEO KPI：如何衡量 Agent Engine Optimization 成效](https://agent-engine-optimization.com/zh/docs/aeo-kpis-measurement/)
+- [Agent Engine Optimization 在实践中如何运作？完整分步指南](https://agent-engine-optimization.com/zh/docs/aeo-step-by-step-guide/)
+- [2026 年面向电商、DTC 品牌与企业的 AEO 策略](https://agent-engine-optimization.com/zh/docs/aeo-strategy-ecommerce-dtc-enterprise/)
+- [打造代理就绪网站的 12 个实用 AEO 技巧](https://agent-engine-optimization.com/zh/docs/aeo-tips/)
+- [旅游与预订 AEO：行业如何为 AI 代理重构基础设施](https://agent-engine-optimization.com/zh/docs/aeo-travel-booking/)
+- [2026 年 B2B SaaS 的 Agent Engine Optimization 用例](https://agent-engine-optimization.com/zh/docs/aeo-use-cases-b2b-saas/)
+- [2026 年面向开发者与代码自动化的 Agent Engine Optimization 用例](https://agent-engine-optimization.com/zh/docs/aeo-use-cases-developers/)
+- [2026 年电商领域的 Agent Engine Optimization 用例](https://agent-engine-optimization.com/zh/docs/aeo-use-cases-ecommerce/)
+- [2026 年面向营销与内容发现的 Agent Engine Optimization 用例](https://agent-engine-optimization.com/zh/docs/aeo-use-cases-marketing/)
+- [2026 年面向客户支持的 Agent Engine Optimization 用例](https://agent-engine-optimization.com/zh/docs/aeo-use-cases-support/)
+- [面向 AEO 的代理按钮、API 与 Action Schema](https://agent-engine-optimization.com/zh/docs/agent-buttons-action-schema/)
+- [面向智能体就绪网站的 Agent Cards 与 A2A 协议](https://agent-engine-optimization.com/zh/docs/agent-cards-a2a-protocol/)
+- [2026 年 AI 智能体成本优化与可持续扩展](https://agent-engine-optimization.com/zh/docs/agent-cost-optimization/)
+- [确定性决策树：AI 智能体在采取行动前如何评估您的网站](https://agent-engine-optimization.com/zh/docs/agent-decision-trees/)
+- [数字中的智能体经济：48 万活跃智能体与 AEO 解决的发现难题](https://agent-engine-optimization.com/zh/docs/agent-economy-discovery/)
+- [面向电商的 Agent Engine Optimization 与 Answer Engine Optimization 对比](https://agent-engine-optimization.com/zh/docs/agent-engine-vs-answer-engine-ecommerce/)
+- [智能体评估与基准测试框架：2026 年数据驱动的 AEO](https://agent-engine-optimization.com/zh/docs/agent-evaluation-benchmarks/)
+- [如何为 AI 智能体构建反馈循环：让您的 AEO 实现自我改进](https://agent-engine-optimization.com/zh/docs/agent-feedback-loops/)
+- [Agent Harnesses：为什么 2026 年是生产级多智能体编排之年](https://agent-engine-optimization.com/zh/docs/agent-harnesses-orchestration/)
+- [智能体原生商业模式：机器对机器经济如何取代基于点击的收入](https://agent-engine-optimization.com/zh/docs/agent-native-business-models/)
+- [构建智能体原生营销平台：2026 年技术栈指南](https://agent-engine-optimization.com/zh/docs/agent-native-marketing-stack/)
+- [Agent Engine Optimization 中的可观测性、护栏与 AI 安全](https://agent-engine-optimization.com/zh/docs/agent-observability-guardrails/)
+- [如何让 Web 应用具备智能体就绪能力：2026 年完整开发者清单](https://agent-engine-optimization.com/zh/docs/agent-ready-web-apps/)
+- [智能体 UX 与人在回路设计：构建兼顾人类与智能体的界面](https://agent-engine-optimization.com/zh/docs/agent-ux-human-in-the-loop/)
+- [体育领域中的智能体 AI：垂直平台如何变革运营、球迷互动与竞技表现](https://agent-engine-optimization.com/zh/docs/agentic-ai-sports/)
+- [智能体商业的崛起：为什么 AEO 对 2026 年的品牌至关重要](https://agent-engine-optimization.com/zh/docs/agentic-commerce/)
+- [智能体商业：构建 AI 能够真正完成购买的执行层](https://agent-engine-optimization.com/zh/docs/agentic-commerce-execution/)
+- [2026 年 RAG 如何为 AI 智能体演进：全新检索技术栈](https://agent-engine-optimization.com/zh/docs/agentic-rag-evolution/)
+- [智能体客户支持：从知识检索到可执行解决](https://agent-engine-optimization.com/zh/docs/agentic-support/)
+- [AI 引用策略：如何成为值得引用的信息源](https://agent-engine-optimization.com/zh/docs/ai-citation-strategy/)
+- [AI 优化成熟度模型：从 SEO 到智能体就绪](https://agent-engine-optimization.com/zh/docs/ai-optimization-maturity-model/)
+- [2026 年电商品牌的 AI 驱动 AEO 方法](https://agent-engine-optimization.com/zh/docs/ai-powered-aeo-ecommerce/)
+- [AI 搜索优化：涵盖 SEO、AEO、GEO 与智能体就绪的完整框架](https://agent-engine-optimization.com/zh/docs/ai-search-optimization/)
+- [回答引擎优化检查清单：提升 AI 回答质量的 10 个步骤](https://agent-engine-optimization.com/zh/docs/answer-engine-optimization-checklist/)
+- [优化 B2B SaaS 平台以实现 AI 智能体发现与选择](https://agent-engine-optimization.com/zh/docs/b2b-saas-aeo/)
+- [B2B SaaS 采购：如何让您的软件被 AI 购买智能体选中](https://agent-engine-optimization.com/zh/docs/b2b-saas-procurement/)
+- [2026 年电商品牌最佳 AEO 平台与工具](https://agent-engine-optimization.com/zh/docs/best-aeo-platforms-ecommerce/)
+- [2026 年 7 款最佳 Agent Engine Optimization 工具](https://agent-engine-optimization.com/zh/docs/best-aeo-tools-2026/)
+- [面向保险公司的最佳 AEO 工具](https://agent-engine-optimization.com/zh/docs/best-aeo-tools-insurance/)
+- [如何组建 AEO 团队：角色、技能与组织架构](https://agent-engine-optimization.com/zh/docs/building-aeo-team/)
+- [ChatGPT SEO：如何让您的内容在 AI 对话中更容易被引用](https://agent-engine-optimization.com/zh/docs/chatgpt-seo/)
+- [联系](https://agent-engine-optimization.com/zh/docs/contact/)
+- [什么是智能体引擎优化中的上下文工程？](https://agent-engine-optimization.com/zh/docs/context-engineering-aeo/)
+- [委派经济：商业中智能体自主性的五个级别](https://agent-engine-optimization.com/zh/docs/delegation-economy-agent-autonomy/)
+- [开发者如何为智能体引擎优化构建网站](https://agent-engine-optimization.com/zh/docs/developers-guide-aeo/)
+- [法律免责声明](https://agent-engine-optimization.com/zh/docs/disclaimer/)
+- [电商智能体购买与优化指南](https://agent-engine-optimization.com/zh/docs/ecommerce-agentic-buying/)
+- [实体映射与语义清晰度：如何提升 AEO 引用率](https://agent-engine-optimization.com/zh/docs/entity-mapping-semantic-aeo/)
+- [从答案到行动：AI 搜索的下一次转变](https://agent-engine-optimization.com/zh/docs/from-answers-to-actions/)
+- [AEO 的未来：2026 年之后智能体引擎优化的演变](https://agent-engine-optimization.com/zh/docs/future-of-aeo/)
+- [GEO vs AEO：从 AI 可见性到智能体可用性](https://agent-engine-optimization.com/zh/docs/geo-vs-aeo/)
+- [Google AI Overviews 优化：网站所有者真正应该做什么](https://agent-engine-optimization.com/zh/docs/google-ai-overviews-optimization/)
+- [HubSpot 与 Webflow 发布 AEO 工具：这对智能体引擎优化意味着什么](https://agent-engine-optimization.com/zh/docs/hubspot-webflow-aeo-launch/)
+- [如何在网站或 API 上实施 x402 以实现智能体支付](https://agent-engine-optimization.com/zh/docs/implementing-x402/)
+- [法律声明](https://agent-engine-optimization.com/zh/docs/impressum/)
+- [现在做智能体引擎优化（AEO）对你的企业来说太早或太复杂了吗？](https://agent-engine-optimization.com/zh/docs/is-aeo-too-early/)
+- [LLM SEO：如何让语言模型更容易理解你的内容](https://agent-engine-optimization.com/zh/docs/llm-seo/)
+- [如何管理多个 AI 智能体而不失控](https://agent-engine-optimization.com/zh/docs/managing-multiple-ai-agents/)
+- [智能体网络时代的营销策略](https://agent-engine-optimization.com/zh/docs/marketing-agentic-web/)
+- [MCP vs API：如何构建 AI 智能体真正能用的系统](https://agent-engine-optimization.com/zh/docs/mcp-vs-api-for-agents/)
+- [多智能体系统与 AEO：面向编排式 AI 工作流的优化](https://agent-engine-optimization.com/zh/docs/multi-agent-aeo/)
+- [Perplexity SEO：如何创作值得引用的内容](https://agent-engine-optimization.com/zh/docs/perplexity-seo/)
+- [为智能体 AI 时代做好准备：面向企业与专业人士的 2026 年路线图](https://agent-engine-optimization.com/zh/docs/preparing-for-agentic-era/)
+- [隐私政策](https://agent-engine-optimization.com/zh/docs/privacy/)
+- [如何正确编写 llms.txt 让 AI 智能体瞬间找到你的网站](https://agent-engine-optimization.com/zh/docs/programming-llms-txt/)
+- [如何为 AI 智能体编程网站：2026 年的 5 项技术要素](https://agent-engine-optimization.com/zh/docs/programming-websites-for-ai-agents/)
+- [面向 Agent Engine Optimization 的 AI 智能体协议](https://agent-engine-optimization.com/zh/docs/protocols/)
+- [SEO vs GEO vs 答案引擎优化 vs 智能体引擎优化：2026 年完整对比](https://agent-engine-optimization.com/zh/docs/seo-vs-geo-vs-answer-aeo-vs-agent-aeo/)
+- [利用智能体工作流转型客户支持](https://agent-engine-optimization.com/zh/docs/support-agentic-workflows/)
+- [UCP vs ACP vs MCP：2026 年驱动 Agent Engine Optimization 的三大协议](https://agent-engine-optimization.com/zh/docs/ucp-vs-acp-vs-mcp/)
+- [Universal Control Plane：执行层的治理](https://agent-engine-optimization.com/zh/docs/universal-control-plane/)
+- [2026 年垂直智能体平台：AI 如何变革房地产、金融、营销、旅游与体育](https://agent-engine-optimization.com/zh/docs/vertical-agent-platforms/)
+- [为什么电商品牌需要 AEO：2026 年战略与实施](https://agent-engine-optimization.com/zh/docs/why-ecommerce-needs-aeo/)
+- [Base 上的 x402：2026 年每个 AEO 网站都需要的支付层](https://agent-engine-optimization.com/zh/docs/x402-base-payment-layer/)
+- [x402 Foundation、治理与安全：每位 AEO 构建者必须了解的内容](https://agent-engine-optimization.com/zh/docs/x402-governance-security/)
+- [x402 + MCP + A2A：2026 年完整的 Agent Engine Optimization 技术栈](https://agent-engine-optimization.com/zh/docs/x402-mcp-a2a-full-stack/)
+
+- Full catalog: https://agent-engine-optimization.com/llms-full.txt
+- Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json

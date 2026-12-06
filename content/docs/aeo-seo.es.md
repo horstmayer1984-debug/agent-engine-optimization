@@ -1,10 +1,11 @@
 ---
-title: "AEO SEO: cómo la optimización de Agent Engine extiende."
-metaTitle: "AEO SEO: cómo la optimización de Agent Engine extiende el SEO."
+title: "AEO SEO: cómo la optimización de Agent Engine extiende"
+metaTitle: "AEO SEO: cómo la optimización de Agent Engine extiende el SEO"
 date: 2026-06-16
 weight: 160
 category: "Guide"
 description: "Aprenda qué significa AEO SEO, cómo la optimización de Agent Engine extiende el SEO tradicional y qué correcciones ayudan a que las páginas se clasifiquen."
+metaDescription: "Aprenda qué significa AEO SEO, cómo la optimización de Agent Engine extiende el SEO tradicional y qué correcciones ayudan a que las páginas se clasifiquen."
 summary: "A guía práctica para AEO SEO: la relación entre SEO, búsqueda de IA y optimización de Agent Engine para equipos que ven nuevas demanda de búsqueda en torno a AEO."
 keywords:
   - AEO SEO
@@ -13,7 +14,7 @@ keywords:
   - SEO para agentes de IA
   - SEO listo para agentes
 ---
-# AEO SEO: cómo la optimización del motor de agentes extiende la optimización del motor de búsqueda
+# AEO SEO: cómo la optimización de Agent Engine extiende
 
 AEO SEO significa utilizar el SEO tradicional como base de descubrimiento y luego agregar capas de búsqueda de IA y preparación de agentes. El SEO ayuda a los motores de búsqueda a encontrar y clasificar sus páginas. Agent Engine Optimization ayuda a los sistemas de inteligencia artificial a comprender, citar, comparar y, eventualmente, actuar a través de su contenido, API, políticas y flujos de trabajo.
 

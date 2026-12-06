@@ -2,6 +2,7 @@
 title: "AEO検証のためのモデル、データセット、ローカル実行環境"
 metaTitle: "AEOローカル検証向けモデル・データセット（2026年）"
 description: "AEO検証用オープンソース埋め込み、リランカー、ローカルLLM（Qwen3、MLX、llama.cpp）、学術ベンチマーク（GEO-bench、Mind2Web）の解説。"
+metaDescription: "AEO検証用オープンソース埋め込み、リランカー、ローカルLLM（Qwen3、MLX、llama.cpp）、学術ベンチマーク（GEO-bench、Mind2Web）の解説。"
 summary: "AEOローカル検証環境の構築：多言語埋め込み、ニューラルリランカー、Apple Silicon向け量子化モデル、評価データセット。"
 keywords:
   - "AEOモデル"

@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 115
 category: "Architecture"
 description: "Compare MCP, A2A, x402, UCP, OpenAPI, and agent-ready APIs to understand which protocols power Agent Engine Optimization infrastructure."
+metaDescription: "Compare MCP, A2A, x402, UCP, OpenAPI, and agent-ready APIs to understand which protocols power Agent Engine Optimization infrastructure."
 summary: "Protocol hub for Agent Engine Optimization, covering MCP, A2A, x402, UCP, OpenAPI, and machine-readable discovery."
 keywords:
   - AI agent protocols

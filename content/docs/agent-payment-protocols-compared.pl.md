@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 118
 category: "Architecture"
 description: "Praktyczne porównanie x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP oraz Nevermined dla płatności agentów AI."
+metaDescription: "Praktyczne porównanie x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP oraz Nevermined dla płatności agentów AI."
 summary: "Przewodnik porównawczy po protokołach płatności agentów w 2026 roku, obejmujący rozliczenia, proces kasy, autoryzację, karty, sesje i infrastrukturę agentową."
 keywords:
   - protokoły płatności agentów

@@ -1,10 +1,11 @@
 ---
-title: "Arazzo-API-Workflows für KI-Agenten."
-metaTitle: "Arazzo API-Workflows für KI-Agenten: Leitfaden."
+title: "Arazzo-API-Workflows für KI-Agenten"
+metaTitle: "Arazzo API-Workflows für KI-Agenten: Leitfaden"
 date: 2026-05-17
 weight: 115
 category: "Architecture"
 description: "Arazzo definiert maschinenlesbare API-Workflows auf Basis von OpenAPI. Finden Sie heraus, warum es für KI-, MCP- und SEO-Agenten auf der Ebene wichtig ist."
+metaDescription: "Arazzo definiert maschinenlesbare API-Workflows auf Basis von OpenAPI. Finden Sie heraus, warum es für KI-, MCP- und SEO-Agenten auf der Ebene wichtig ist."
 summary: "Ein praktischer Leitfaden von Arazzo für KI-Agenten, der Workflow-Beschreibungen, OpenAPI-Sequenzierung, Erfolgskriterien und AEO-Bereitstellungsmuster erläutert."
 keywords:
   - "Arazzo-Spezifikation"
@@ -13,7 +14,7 @@ keywords:
   - "Agentenbereite APIs"
   - "SEO-Ausführungsebene"
 ---
-# Arazzo API-Workflows für KI-Agenten
+# Arazzo-API-Workflows für KI-Agenten
 
 Arazzo ist für AEO wichtig, da OpenAPI einzelne API-Operationen beschreibt, Agenten jedoch häufig Workflows benötigen. Für eine Buchungs-, Angebots-, Zahlungs- oder Onboarding-Aufgabe sind möglicherweise mehrere API-Aufrufe in der richtigen Reihenfolge erforderlich. Arazzo bietet Teams eine maschinenlesbare Möglichkeit, diese Sequenzen zu beschreiben.
 

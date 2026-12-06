@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 190
 category: "Guide"
 description: "Wskaźnik AI crawl-to-referral pokazuje, czy crawlery zwracają wartość. Dowiedz się, jak mierzyć ruch crawlerów AI przed jego zablokowaniem lub monetyzacją."
+metaDescription: "Wskaźnik AI crawl-to-referral pokazuje, czy crawlery zwracają wartość. Dowiedz się, jak mierzyć ruch crawlerów AI przed jego zablokowaniem lub monetyzacją."
 summary: "Przewodnik pomiarowy dla wskaźnika AI crawl-to-referral, wartości crawlera, odesłań AI oraz decyzji dotyczących kontroli dostępu."
 keywords:
   - wskaźnik AI crawl-to-referral
@@ -14,7 +15,7 @@ keywords:
   - pomiar AEO
 ---
 
-# Wskaźnik AI Crawl-to-Referral
+# Wskaźnik AI Crawl-to-Referral: Jak mierzyć wartość crawlera
 
 Wskaźnik AI crawl-to-referral porównuje, jak często crawler AI żąda Twoich treści, z tym, jak często ten system AI odsyła użytkowników z powrotem. Jest to jedna z najbardziej użytecznych metryk AEO, ponieważ zamienia debatę o crawlerach z opinii w dowody.
 

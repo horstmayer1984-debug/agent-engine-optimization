@@ -1,10 +1,11 @@
 ---
-title: "Checkliste zur Motoroptimierung."
-metaTitle: "Checkliste zur Antwort-Engine-Optimierung."
+title: "Checkliste für Answer Engine Optimization: 10 Schritte zu besseren KI-Antworten"
+metaTitle: "Checkliste für Answer Engine Optimization"
 date: 2026-04-29
 weight: 130
 category: "Guide"
 description: "Verwenden Sie diese Checkliste zur Optimierung der Response-Engine, um Ihre Inhalte klarer, besser extrahierbar und für Systeme nützlicher zu machen."
+metaDescription: "Verwenden Sie diese Checkliste zur Optimierung der Response-Engine, um Ihre Inhalte klarer, besser extrahierbar und für Systeme nützlicher zu machen."
 summary: "Zehn praktische Schritte, um Ihre Inhalte für KI-Antwortsysteme leichter verständlich, zusammenzufassen und zu zitieren. Von der Response-First-Struktur bis hin zu internen Links."
 keywords:
   - "Antwort-Checkliste zur Suchmaschinenoptimierung"

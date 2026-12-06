@@ -1,6 +1,6 @@
 ---
-title: "Autenticación agente para el comercio: FIDO, AP2 e intención."
-metaTitle: "Autenticación Agentica para Comercio."
+title: "Autenticación agente para el comercio: FIDO, AP2 e intención"
+metaTitle: "Autenticación Agentica para Comercio"
 date: 2026-05-25
 lastmod: 2026-11-28
 weight: 152
@@ -15,7 +15,7 @@ keywords:
   - Pagos de agentes AP2
   - comercio de identidad del agente
 ---
-# Autenticación Agentic para Comercio
+# Autenticación agente para el comercio: FIDO, AP2 e intención
 
 La autenticación agente es la capa de confianza que demuestra que un usuario autorizó a un agente de IA a actuar. Es importante porque el comercio mueve dinero real, inventario, lealtad y responsabilidad. AP2, Verifiable Intent y el trabajo de autenticación agente de FIDO convergen en torno a una necesidad central: hacer que la intención delegada sea explícita, verificable, privada y auditable.
 

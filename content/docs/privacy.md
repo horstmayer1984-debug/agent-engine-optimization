@@ -2,6 +2,7 @@
 title: "Privacy Policy"
 metaTitle: "Privacy Policy for AEO Website Visitors"
 description: "Review how Agent Engine Optimization handles privacy, analytics, contact requests, and site data for visitors and business inquiries."
+metaDescription: "Review how Agent Engine Optimization handles privacy, analytics, contact requests, and site data for visitors and business inquiries."
 summary: "Privacy policy for Agent Engine Optimization, covering basic website data, analytics context, and user privacy expectations."
 keywords:
   - privacy policy

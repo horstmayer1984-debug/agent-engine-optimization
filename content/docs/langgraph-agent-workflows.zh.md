@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 178
 category: "Architecture"
 description: "LangGraph 是构建弹性智能体工作流的热门框架。了解基于图的智能体如何改变 AEO、任务路由、记忆、审批与效果衡量。"
+metaDescription: "LangGraph 是构建弹性智能体工作流的热门框架。了解基于图的智能体如何改变 AEO、任务路由、记忆、审批与效果衡量。"
 summary: "面向 LangGraph 风格智能体工作流的实用 AEO 分析，涵盖图状态、路由、人工审批、持久化以及执行层设计。"
 keywords:
   - LangGraph 智能体工作流
@@ -14,7 +15,7 @@ keywords:
   - 执行层工作流
 ---
 
-# LangGraph 智能体工作流
+# LangGraph 智能体工作流：这对 AEO 意味着什么
 
 LangGraph 对 AEO 之所以重要，是因为智能体的工作方式正在变得有状态、可路由且可恢复。如果一个网站只按“页面集合”来优化，就会错过智能体真实的工作方式：它们会规划、调用工具、分支跳转、重试、请求审批并验证结果。AEO 需要工作流架构思维。
 

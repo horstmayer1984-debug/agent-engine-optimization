@@ -2,6 +2,7 @@
 title: "Comercio Agéntico y Prevención del Fraude: Autorización de compras por agentes"
 metaTitle: "Seguridad en Comercio Agéntico: ChatGPT Wallet y Know Your Human"
 description: "Por qué las compras legítimas de agentes parecen fraude, cómo Know Your Human vincula sesiones y quién asume la responsabilidad."
+metaDescription: "Por qué las compras legítimas de agentes parecen fraude, cómo Know Your Human vincula sesiones y quién asume la responsabilidad."
 summary: "Análisis de prevención de fraude en comercio de agentes: ChatGPT Wallet, Sardine KYH, estadísticas de Forter y redes Visa/Mastercard."
 keywords:
   - "comercio agéntico"

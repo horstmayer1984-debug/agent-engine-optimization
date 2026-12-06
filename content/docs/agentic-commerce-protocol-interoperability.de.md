@@ -1,9 +1,11 @@
 ---
-title: "Leitfaden zur Interoperabilität des Agent Trading Protocol."
+title: "Interoperabilität des Agentic Commerce Protocol: UCP, AP2, MCP, A2A und x402"
+metaTitle: "Interoperabilität des Agentic Commerce Protocol"
 date: 2026-05-25
 weight: 159
 category: "Architecture"
 description: "Vergleichen Sie, wie UCP-, AP2-, MCP-, A2A-, x402- und Kartennetzwerk-Vertrauensschichten bei Erkennung, Warenkorb, Kasse und Erfüllung zusammenpassen."
+metaDescription: "Vergleichen Sie, wie UCP-, AP2-, MCP-, A2A-, x402- und Kartennetzwerk-Vertrauensschichten bei Erkennung, Warenkorb, Kasse und Erfüllung zusammenpassen."
 summary: "Eine praktische Interoperabilitätskarte für Agent-Commerce-Protokolle, die zeigt, wie sich Erkennung, Kontext, Autorisierung, Zahlung, Koordination und Compliance unterscheiden."
 keywords:
   - "Interoperabilität des Agentenhandelsprotokolls"
@@ -12,7 +14,7 @@ keywords:
   - "KI-Handelsarchitektur"
   - "Zahlungsprotokolle für Agenten"
 ---
-# Interoperabilität des Agentenhandelsprotokolls
+# Interoperabilität des Agentic Commerce Protocol: UCP, AP2, MCP, A2A und x402
 
 Der Agentenhandel läuft nicht über ein einziges Protokoll. UCP unterstützt die Zusammenarbeit von Geschäftssystemen, AP2 übernimmt die überprüfbare Zahlungsautorisierung, MCP stellt Tools und Kontext bereit, A2A koordiniert Agenten, x402 verarbeitet maschinennative Zahlungsanfragen und Kartennetzwerk-Vertrauensschichten fügen Identitäts- und Zahlungskontrollen hinzu. Der Trend geht zur Interoperabilität, nicht zum Protokollmonopol.
 

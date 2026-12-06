@@ -1,5 +1,6 @@
 ---
-title: "AEO para hoteles: hacer que los asistentes de IA puedan reservar."
+title: "AEO para hoteles: hacer que los asistentes de IA puedan reservar"
+metaTitle: "AEO para hoteles: hacer que los asistentes de IA puedan reservar"
 date: 2026-04-14
 weight: 101
 category: "Industry"

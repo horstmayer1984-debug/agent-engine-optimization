@@ -1,6 +1,6 @@
 ---
-title: "Estrategia de citas de IA: cómo convertirse en una fuente."
-metaTitle: "Estrategia de citas de IA: obtenga menciones en respuestas de IA."
+title: "Estrategia de citas de IA: cómo convertirse en una fuente"
+metaTitle: "Estrategia de citas de IA: obtenga menciones en respuestas de IA"
 date: 2026-04-29
 weight: 131
 category: "Guide"

@@ -1,10 +1,11 @@
 ---
-title: "Google Search Live und AEO: So suchen Sie mit KI in Echtzeit."
-metaTitle: "Google Search Live AEO: Leitfaden für die Echtzeit-KI-Suche."
+title: "Google Search Live und AEO: Wie Echtzeit-KI-Suche Inhalte verändert"
+metaTitle: "Google Search Live und AEO"
 date: 2026-05-23
 weight: 138
 category: "Analysis"
 description: "Google Search Live bringt sprachgesteuerte KI-Interaktionen in die Suche. Finden Sie heraus, was es für AEO, Inhaltsstruktur und Absicht bedeutet."
+metaDescription: "Google Search Live bringt sprachgesteuerte KI-Interaktionen in die Suche. Finden Sie heraus, was es für AEO, Inhaltsstruktur und Absicht bedeutet."
 summary: "Ein auf AEO ausgerichteter Leitfaden für Google Search Live, Echtzeit-KI-Suchverhalten, Abfrageverteilung, Sprachinteraktionen und wie Websites Inhalte vorbereiten sollten."
 keywords:
   - "Google-Suche live"
@@ -13,7 +14,7 @@ keywords:
   - "Echtzeit-KI-Suche"
   - "Optimierung der Konversationssuche"
 ---
-# Google Search Live und AEO: Wie die KI-Suche in Echtzeit Inhalte verändert
+# Google Search Live und AEO: Wie Echtzeit-KI-Suche Inhalte verändert
 
 Google Search Live treibt die Suche in Richtung bidirektionaler, gesprochener Erkundung voran. Für AEO ist die Lektion klar: Inhalte sollten Folgefragen beantworten und nicht nur ein eingegebenes Schlüsselwort. Seiten, die Entitäten definieren, Optionen vergleichen, Einschränkungen offenlegen und auf tiefere Schritte verweisen, eignen sich besser für KI-Suchreisen als isolierte Schlüsselwortseiten.
 

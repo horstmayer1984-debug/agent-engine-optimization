@@ -1,9 +1,11 @@
 ---
-title: "Perplexity SEO: como criar conteúdo digno de menção."
+title: "Perplexity SEO: como criar conteúdo digno de menção"
+metaTitle: "Perplexity SEO: como criar conteúdo digno de menção"
 date: 2026-04-29
 weight: 126
 category: "Guide"
 description: "Perplexity SEO recompensa conteúdo estruturado, claro e baseado na fonte. Como criar páginas direcionadas aos sistemas de pesquisa de IA."
+metaDescription: "Perplexity SEO recompensa conteúdo estruturado, claro e baseado na fonte. Como criar páginas direcionadas aos sistemas de pesquisa de IA."
 summary: "A pesquisa de IA orientada a citações recompensa páginas que são diretas, confiáveis ​​e fáceis de verificar. Veja como criar conteúdo digno de citação no Perplexity e sistemas semelhantes."
 keywords:
   - "Perplexidade de SEO"

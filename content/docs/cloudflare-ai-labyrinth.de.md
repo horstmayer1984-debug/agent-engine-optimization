@@ -1,10 +1,11 @@
 ---
-title: "Cloudflare AI Maze: Was es bedeutet."
-metaTitle: "Cloudflare AI und AEO Maze."
+title: "Cloudflare AI Labyrinth: Was es für KI-Crawler und AEO bedeutet"
+metaTitle: "Cloudflare AI Labyrinth und AEO"
 date: 2026-05-23
 weight: 130
 category: "Analysis"
 description: "Cloudflare AI Labyrinth nutzt KI-generierte Lockrouten gegen unerwünschte Tracker. Erfahren Sie, wann es hilft, wo es AEO schaden kann und wie man es nutzt."
+metaDescription: "Cloudflare AI Labyrinth nutzt KI-generierte Lockrouten gegen unerwünschte Tracker. Erfahren Sie, wann es hilft, wo es AEO schaden kann und wie man es nutzt."
 summary: "Eine AEO-fokussierte Erklärung des Cloudflare AI Labyrinth, einschließlich Kompromissen zwischen Tracker-Kontrolle, SEO-Risiken, Auswirkungen der Bot-Erkennung und Publisher-Empfehlungen."
 keywords:
   - "Cloudflare KI-Labyrinth"
@@ -13,7 +14,7 @@ keywords:
   - "AEO-Gleissteuerung"
   - "KI-Kratzverteidigung"
 ---
-#Cloudflare AI Maze: Was es für KI-Tracker und AEOs bedeutet
+# Cloudflare AI Labyrinth: Was es für KI-Crawler und AEO bedeutet
 
 Cloudflare AI Labyrinth ist eine Bot-Abwehrfunktion, die mutmaßliche Spam-KI-Crawler an KI-generierte Honeypot-Seiten sendet, anstatt sie einfach zu blockieren. Für AEO ist das Hauptproblem die Politik: Labyrinth kann Inhalte vor missbräuchlichem Scraping schützen, aber Verlage müssen vermeiden, Crawler und Suchsysteme in die Falle zu locken, die eigentlich wollen, dass sie ihre öffentlichen Seiten erreichen.
 

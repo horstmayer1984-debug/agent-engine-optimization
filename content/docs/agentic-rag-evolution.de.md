@@ -1,10 +1,11 @@
 ---
-title: "Wie sich RAG für KI-Agenten im Jahr 2026 entwickelt hat."
-metaTitle: "Agentic RAG im Jahr 2026: Recovery Stack Guide."
+title: "Wie sich RAG für KI-Agenten im Jahr 2026 entwickelt hat"
+metaTitle: "Agentic RAG im Jahr 2026: Recovery Stack Guide"
 date: 2026-04-12
 weight: 85
 category: "Architecture"
 description: "Der moderne RAG-Agent ist modular, multi-hop und selbstkorrigierend. Acht Architekturmuster, von der einfachen Wiederherstellung bis hin zu Hybrid und RAG-basiert."
+metaDescription: "Der moderne RAG-Agent ist modular, multi-hop und selbstkorrigierend. Acht Architekturmuster, von der einfachen Wiederherstellung bis hin zu Hybrid und"
 summary: "RAG im Jahr 2026 hat sich weit über die einfache Vektorsuche hinaus entwickelt. Agentic RAG, Graph RAG und Hybridansätze bieten Agenten einen selbstkorrigierenden Multi-Hop-Abruf, der die Extraktionsgenauigkeit erheblich verbessert."
 keywords:
   - "RAG-Agent 2026"

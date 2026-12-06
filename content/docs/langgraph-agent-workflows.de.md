@@ -1,10 +1,11 @@
 ---
-title: "LangGraph-Agent-Workflows: Was sie für AEO bedeuten."
-metaTitle: "LangGraph- und AEO-Agenten-Workflows."
+title: "LangGraph-Agent-Workflows: Was sie für AEO bedeuten"
+metaTitle: "LangGraph- und AEO-Agenten-Workflows"
 date: 2026-06-28
 weight: 178
 category: "Architecture"
 description: "LangGraph ist beliebt für robuste Agenten-Workflows. Entdecken Sie, wie diagrammbasierte Agenten AEO und Routing verändern."
+metaDescription: "LangGraph ist beliebt für robuste Agenten-Workflows. Entdecken Sie, wie diagrammbasierte Agenten AEO und Routing verändern."
 summary: "Eine praktische AEO-Analyse von Agent-Workflows im LangGraph-Stil, einschließlich Diagrammstatus, Routing, Genehmigungen, Persistenz und Ausführungsebenenlayout."
 keywords:
   - "LangGraph-Agent-Workflows"
@@ -13,7 +14,7 @@ keywords:
   - "Orchestrierung des Agenten-Workflows"
   - "Workflows auf der Ausführungsebene"
 ---
-# LangGraph Agent-Workflows
+# LangGraph-Agent-Workflows: Was sie für AEO bedeuten
 
 LangGraph ist für AEO wichtig, da die Agentenarbeit zustandsbehaftet, weitergeleitet und wiederherstellbar wird. Einer Website, die nur als eine Reihe von Seiten optimiert ist, fehlt die tatsächliche Arbeitsweise der Agenten: Sie planen, rufen Tools auf, verzweigen, versuchen es erneut, fordern Genehmigung an und überprüfen Ergebnisse. AEO benötigt eine Workflow-Architektur.
 

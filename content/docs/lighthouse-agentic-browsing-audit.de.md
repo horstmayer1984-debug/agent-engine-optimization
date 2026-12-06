@@ -1,10 +1,11 @@
 ---
-title: "Lighthouse Agent Navigation Audit Guide."
-metaTitle: "Lighthouse Agentic Navigation Audit: AEO-Leitfaden."
+title: "Lighthouse Agent Navigation Audit Guide"
+metaTitle: "Lighthouse Agentic Navigation Audit: AEO-Leitfaden"
 date: 2026-05-17
 weight: 110
 category: "Guide"
 description: "Chrome Lighthouse umfasst jetzt experimentelle Agent-Navigationsprüfungen. Finden Sie heraus, was llms.txt, WebMCP und Audits bedeuten."
+metaDescription: "Chrome Lighthouse umfasst jetzt experimentelle Agent-Navigationsprüfungen. Finden Sie heraus, was llms.txt, WebMCP und Audits bedeuten."
 summary: "Ein praktischer Leitfaden für Chrome Lighthouse-Agentennavigation-Audits, einschließlich llms.txt-Prüfungen, WebMCP-Tool-Sichtbarkeit, Bewertung und nächster AEO-Schritte."
 keywords:
   - "Leuchtturm-Agent-Navigation"
@@ -13,7 +14,7 @@ keywords:
   - "Navigation durch SEO-Agenten"
   - "AEO-Prüfung"
 ---
-#Lighthouse Agent Navigation Audit Guide
+# Lighthouse Agent Navigation Audit Guide
 
 Die Agenten-Navigationskategorie von Chrome Lighthouse ist wichtig, da sie Überprüfungen der Agentenbereitschaft in einen herkömmlichen Entwickler-Audit-Workflow integriert. Die aktuellen Tests sind experimentell, zeigen aber, wohin die Reise geht: KI-Agenten benötigen maschinenlesbare Zusammenfassungen, auffindbare Tools und deterministische Interaktionsoberflächen.
 

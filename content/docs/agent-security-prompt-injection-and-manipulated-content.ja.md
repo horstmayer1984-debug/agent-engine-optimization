@@ -2,6 +2,7 @@
 title: "プロンプトインジェクションと改ざんコンテンツ：エージェント読み取りレイヤーの防衛"
 metaTitle: "AEOにおけるプロンプトインジェクション：Black-Hat GEOとツール汚染"
 description: "不可視テキストや間接的インジェクション、MCPツール汚染がAIエージェントを誤誘導する手口とコード上の対策。"
+metaDescription: "不可視テキストや間接的インジェクション、MCPツール汚染がAIエージェントを誤誘導する手口とコード上の対策。"
 summary: "プロンプトインジェクションの深層分析：Unit 42のBlack-Hat GEO調査、1PasswordのMCP検証、IBM LLMONの成果。"
 keywords:
   - "プロンプトインジェクション"

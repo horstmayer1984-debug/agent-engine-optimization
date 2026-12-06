@@ -1,9 +1,11 @@
 ---
-title: "Guia de interoperabilidade do protocolo de negociação de agentes."
+title: "Guia de interoperabilidade do protocolo de negociação de agentes"
+metaTitle: "Guia de interoperabilidade do protocolo de negociação de agentes"
 date: 2026-05-25
 weight: 159
 category: "Architecture"
 description: "Compare como as camadas de confiança da rede UCP, AP2, MCP, A2A, x402 e de cartão se encaixam na descoberta, no carrinho, no checkout e no atendimento."
+metaDescription: "Compare como as camadas de confiança da rede UCP, AP2, MCP, A2A, x402 e de cartão se encaixam na descoberta, no carrinho, no checkout e no atendimento."
 summary: "Um mapa prático de interoperabilidade para protocolos de comércio de agentes, mostrando como a descoberta, o contexto, a autorização, o pagamento, a coordenação e a conformidade diferem."
 keywords:
   - "interoperabilidade do protocolo de negociação de agentes"
@@ -12,7 +14,7 @@ keywords:
   - "Arquitetura de negociação de IA"
   - "protocolos de pagamento de agentes"
 ---
-# Interoperabilidade do protocolo de negociação do agente
+# Guia de interoperabilidade do protocolo de negociação de agentes
 
 A negociação de agentes não será executada em um único protocolo. O UCP ajuda os sistemas de negócios a interoperar, o AP2 lida com autorizações de pagamento verificáveis, o MCP expõe ferramentas e contexto, o A2A coordena agentes, o x402 lida com solicitações de pagamento nativas da máquina e as camadas de confiança da rede de cartões adicionam controles de identidade e pagamento. A tendência é a interoperabilidade e não o monopólio de protocolos.
 

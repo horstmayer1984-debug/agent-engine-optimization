@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 179
 category: "Guide"
 description: "Hugging Face smolagents pokazuje, jak działają agenty oparte na kodzie i agenty wywołujące narzędzia. Dowiedz się, co to oznacza dla stron internetowych czytelnych dla agentów."
+metaDescription: "Hugging Face smolagents pokazuje, jak działają agenty oparte na kodzie i agenty wywołujące narzędzia. Dowiedz się, co to oznacza dla stron internetowych"
 summary: "Praktyczny przewodnik po smolagents z perspektywy AEO, obejmujący CodeAgent, ToolCallingAgent, schematy, piaskownice oraz narzędzia na stronach internetowych."
 keywords:
   - wywoływanie narzędzi smolagents
@@ -14,7 +15,7 @@ keywords:
   - schematy narzędzi agentów AI
 ---
 
-# Wywoływanie narzędzi w smolagents
+# Wywoływanie narzędzi w smolagents: lekcje AEO od agentów Hugging Face
 
 smolagents ma znaczenie dla AEO, ponieważ wyraźnie pokazuje różnicę między agentami opartymi na kodzie a agentami wywołującymi ustrukturyzowane narzędzia. Strony internetowe, które udostępniają jasne narzędzia, schematy i bezpieczne ścieżki wykonania, będą łatwiejsze w obsłudze dla obu typów agentów niż strony opierające się na wizualnym zgadywaniu.
 

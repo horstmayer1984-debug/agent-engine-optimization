@@ -17,6 +17,8 @@ keywords:
 
 Agent Engine Optimization nie jest inicjatywą techniczną, którą deleguje się zespołowi SEO. To decyzja strategiczna przesądzająca o tym, czy Twoja firma stanie się domyślnym zapleczem dla tysięcy autonomicznych agentów, czy zostanie po cichu wykluczona z najszybciej rosnącego kanału dystrybucji od dekady.
 
+![90-dniowa mapa dla zarządu: warstwa odczytu, warstwa wykonania, potem pomiar i nadzór](/images/diagrams/executive-roadmap.svg)
+
 Ta 90-dniowa mapa drogowa jest przeznaczona dla liderów, którzy podejmują tę decyzję. Zobacz [przewodnik wdrożenia AEO](/pl/docs/implement-aeo/).
 
 ## Dni od 1 do 30: wyrównanie na poziomie zarządu i budżet

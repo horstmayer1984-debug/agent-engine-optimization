@@ -1,10 +1,11 @@
 ---
-title: "NLWeb-Website-Endpunkte: Lesbare Schnittstellen."
-metaTitle: "NLWeb-Website-Endpunkte für Agenten."
+title: "NLWeb-Website-Endpunkte: Lesbare Schnittstellen"
+metaTitle: "NLWeb-Website-Endpunkte für Agenten"
 date: 2026-06-28
 weight: 173
 category: "Architecture"
 description: "NLWeb stellt Websites mit Endpunkten in natürlicher Sprache für Menschen und KI-Agenten bereit. Finden Sie heraus, wie Schema.org-, RSS-, MCP- und Site-Daten verwendet werden."
+metaDescription: "NLWeb stellt Websites mit Endpunkten in natürlicher Sprache für Menschen und KI-Agenten bereit. Finden Sie heraus, wie Schema.org-, RSS-, MCP- und Site-Daten"
 summary: "Eine praktische Einführung in NLWeb-Website-Endpunkte, warum sie für von Agenten lesbare Websites wichtig sind und wie Inhalte und Daten vorbereitet werden."
 keywords:
   - "NLWeb-Website-Endpunkte"
@@ -13,7 +14,7 @@ keywords:
   - "Web-API für natürliche Sprache"
   - "NL Web MCP"
 ---
-# NLWeb-Website-Endpunkte
+# NLWeb-Website-Endpunkte: Lesbare Schnittstellen
 
 NLWeb ist ein Open-Source-Microsoft-Projekt zum Hinzufügen natürlichsprachlicher Schnittstellen zu Websites. Dies ist wichtig für agentenbereite Websites, da es vorhandene Websitedaten wie Schema.org und RSS in Endpunkte umwandelt, die Menschen und KI-Agenten bedienen können. Es ist eine praktische Brücke zwischen Inhalt, Suche und Tools im MCP-Stil.
 

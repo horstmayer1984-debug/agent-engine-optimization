@@ -1,6 +1,6 @@
 ---
-title: "Optimización de costos y escalamiento sostenible para agentes."
-metaTitle: "Guía de optimización de costos de agentes de IA."
+title: "Optimización de costos y escalamiento sostenible para agentes"
+metaTitle: "Guía de optimización de costos de agentes de IA"
 date: 2026-04-12
 weight: 87
 category: "Guide"

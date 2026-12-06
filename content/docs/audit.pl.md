@@ -2,6 +2,7 @@
 title: "Audyt gotowości AEO"
 metaTitle: "Audyt gotowości AEO: Ocena strony, API i wykonania"
 description: "Przeprowadź audyt swojej strony internetowej, API, danych strukturalnych, llms.txt i gotowości warstwy wykonania dla agentów AI, silników odpowiedzi i agentic commerce."
+metaDescription: "Przeprowadź audyt swojej strony internetowej, API, danych strukturalnych, llms.txt i gotowości warstwy wykonania dla agentów AI, silników odpowiedzi i"
 summary: "Praktyczny framework audytu AEO obejmujący wykrywalność przez AI, treści ustrukturyzowane, gotowość protokołów, determinizm danych oraz zdolność do akcji."
 keywords:
   - audyt AEO
@@ -11,6 +12,9 @@ keywords:
 date: 2026-11-25
 weight: 10
 category: "Tool"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 
 Systematyczna ocena Twojej infrastruktury cyfrowej w dwóch warstwach:

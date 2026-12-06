@@ -1,9 +1,11 @@
 ---
 title: "Od odpowiedzi do działań: Kolejna zmiana w wyszukiwaniu AI"
+metaTitle: "Od odpowiedzi do działań: Kolejna zmiana w wyszukiwaniu AI"
 date: 2026-04-29
 weight: 128
 category: "Analysis"
 description: "Wyszukiwanie AI przechodzi od odpowiadania na pytania do wykonywania zadań. Dlaczego Agent Engine Optimization to kolejna warstwa po SEO, Answer Engine Optimization i GEO."
+metaDescription: "Wyszukiwanie AI przechodzi od odpowiadania na pytania do wykonywania zadań. Dlaczego Agent Engine Optimization to kolejna warstwa po SEO, Answer Engine"
 summary: "Użytkownicy nie będą już prosić AI tylko o wyjaśnienia. Poproszą o porównanie, rezerwację, zakup i zarządzanie. To zmienia to, czym muszą być witryny. Oto jak przebiega ta zmiana."
 keywords:
   - od odpowiedzi do działań

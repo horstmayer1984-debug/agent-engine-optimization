@@ -1,9 +1,11 @@
 ---
-title: "Aplicativos MCP: Interfaces interativas para fluxos de trabalho."
+title: "Aplicativos MCP: Interfaces interativas para fluxos de trabalho"
+metaTitle: "Aplicativos MCP: Interfaces interativas para fluxos de trabalho"
 date: 2026-05-17
 weight: 135
 category: "Architecture"
 description: "Descubra o que são aplicativos MCP, como os componentes interativos da interface do usuário funcionam nos hosts MCP e quando são os sites."
+metaDescription: "Descubra o que são aplicativos MCP, como os componentes interativos da interface do usuário funcionam nos hosts MCP e quando são os sites."
 summary: "Um guia prático para aplicativos MCP que abrange interface de usuário on-line, renderização segura, casos de uso e como a extensão altera o design do produto orientado ao agente."
 keywords:
   - "Aplicativos MCP"
@@ -12,7 +14,7 @@ keywords:
   - "Aplicativos de protocolo de contexto de modelo"
   - "IU de fluxos de trabalho do agente"
 ---
-# Aplicativos MCP: interfaces interativas para fluxos de trabalho de agentes
+# Aplicativos MCP: Interfaces interativas para fluxos de trabalho
 
 Os aplicativos MCP são uma extensão oficial do Model Context Protocol que permite que as ferramentas retornem interfaces de usuário interativas, não apenas texto ou dados estruturados. Isso é importante porque alguns fluxos de trabalho de agentes exigem gráficos, formulários de aprovação, painéis ou controles de várias etapas na própria conversa. Os aplicativos MCP mantêm o fluxo de trabalho contextualizado e, ao mesmo tempo, fornecem aos usuários uma interface mais rica quando o texto simples não é suficiente.
 

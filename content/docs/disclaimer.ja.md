@@ -5,6 +5,7 @@ date: 2026-03-08
 weight: 101
 category: "Guide"
 description: "Agent-engine-optimization.com 上の暗号通貨、財務情報、支払い関連コンテンツを対象とする法的免責条項。"
+metaDescription: "Agent-engine-optimization.com 上の暗号通貨、財務情報、支払い関連コンテンツを対象とする法的免責条項。"
 summary: "編集範囲、情報利用、プロトコル制限および市場分析を含む、エージェント エンジン最適化に関する免責事項。"
 keywords:
   - "AEO免責事項"

@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 129
 category: "Guide"
 description: "Узнайте, как robots.txt влияет на ИИ-краулеров, почему OAI-SearchBot важен для ChatGPT Search и как издателям выбрать практичную политику краулинга."
+metaDescription: "Узнайте, как robots.txt влияет на ИИ-краулеров, почему OAI-SearchBot важен для ChatGPT Search и как издателям выбрать практичную политику краулинга."
 summary: "Практическое руководство по ИИ-краулерам и robots.txt: управление доступом, OAI-SearchBot, поисковая видимость, проверки CDN и компромиссы для издателей."
 keywords:
   - ИИ-краулеры robots.txt

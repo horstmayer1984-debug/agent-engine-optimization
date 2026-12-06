@@ -1,10 +1,11 @@
 ---
-title: "Pay-as-you-go-Anrufbeantworter: Das nächste Modell."
-metaTitle: "Pay-as-you-go für Response-Engines und AEO."
+title: "Pay-as-you-go-Anrufbeantworter: Das nächste Modell"
+metaTitle: "Pay-as-you-go für Response-Engines und AEO"
 date: 2026-07-02
 weight: 192
 category: "Analysis"
 description: "Pay-as-you-go könnte die Art und Weise verändern, wie Antwortmaschinen Verlage entlohnen. Erfahren Sie, was Cloudflare-Experimente bedeuten."
+metaDescription: "Pay-as-you-go könnte die Art und Weise verändern, wie Antwortmaschinen Verlage entlohnen. Erfahren Sie, was Cloudflare-Experimente bedeuten."
 summary: "Eine Analyse der Pay-as-you-go-Response-Engines, der KI-Suchexperimente von Cloudflare und wie Verlage Inhalte für die kostenpflichtige Nutzung vorbereiten können."
 keywords:
   - "Pay-per-Use-Response-Engines"
@@ -13,7 +14,7 @@ keywords:
   - "reaktionsmotorische Kompensation"
   - "AEO-Monetarisierung"
 ---
-# Pay-as-you-go für Response-Engines
+# Pay-as-you-go-Anrufbeantworter: Das nächste Modell
 
 Pay-as-you-go ist die Idee, dass eine Antwortmaschine den Inhaltseigentümer entschädigt, wenn bestimmte Inhalte zur Erzeugung einer Antwort beitragen, und nicht nur, wenn ein Crawler nach einer Seite sucht. Die KI-Suchexperimente von Cloudflare im Juli 2026 machen dies zu einem ernsten AEO-Thema, da Vorladung, Rückforderung und Entschädigung allmählich zusammenwachsen.
 

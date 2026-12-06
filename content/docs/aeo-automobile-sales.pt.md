@@ -1,10 +1,11 @@
 ---
-title: "AEO para vendas de automóveis: como estão os agentes de IA."
-metaTitle: "AEO para vendas de automóveis: Guia de preparação do agente."
+title: "AEO para a venda de automóveis: como os agentes de IA transformam o mercado"
+metaTitle: "AEO para a venda de automóveis"
 date: 2026-04-14
 weight: 95
 category: "Industry"
 description: "Os Agentes de IA agora criam listas de 100 veículos em segundos. Como OEMs e revendedores devem estruturar os dados do configurador."
+metaDescription: "Os Agentes de IA agora criam listas de 100 veículos em segundos. Como OEMs e revendedores devem estruturar os dados do configurador."
 summary: "Os OEMs que adotam o AEO capturam de 3 a 5 vezes mais leads gerados por agentes. Agentes de configuração, robôs de aquisição de frotas e agentes de serviço pós-venda precisam de dados estruturados de veículos e terminais de pedidos determinísticos."
 keywords:
   - "Vendas de carros AEO"

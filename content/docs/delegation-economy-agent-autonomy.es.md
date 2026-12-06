@@ -1,6 +1,6 @@
 ---
-title: "La economía de la delegación: cinco niveles de autonomía."
-metaTitle: "Economía de delegación y autonomía del agente."
+title: "La economía de la delegación: cinco niveles de autonomía"
+metaTitle: "Economía de delegación y autonomía del agente"
 date: 2026-04-14
 weight: 91
 category: "Framework"

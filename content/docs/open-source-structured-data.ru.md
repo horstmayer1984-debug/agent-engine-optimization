@@ -2,6 +2,7 @@
 title: "Инструменты Schema.org и JSON-LD для Agent Engine Optimization"
 metaTitle: "Инструменты Schema.org и JSON-LD для AI-агентов (2026)"
 description: "Рейтинг инструментов для валидации, моделирования и парсинга Schema.org и JSON-LD: schemaorg, schema-dts, extruct и jsonld.js."
+metaDescription: "Рейтинг инструментов для валидации, моделирования и парсинга Schema.org и JSON-LD: schemaorg, schema-dts, extruct и jsonld.js."
 summary: "Сравнительное руководство по структурированным данным в AEO: типизированные определения схем, аудит парсинга и моделирование ключевых сущностей (Organization, Article, Product)."
 keywords:
   - "Schema.org"

@@ -1,10 +1,11 @@
 ---
-title: "Política de sinal de conteúdo para rastreador de IA: um guia."
-metaTitle: "Sinal de conteúdo para rastreadores AI e AEO."
+title: "Política de sinal de conteúdo para rastreador de IA: um guia"
+metaTitle: "Sinal de conteúdo para rastreadores AI e AEO"
 date: 2026-07-02
 weight: 189
 category: "Guide"
 description: "Content-Signal fornece aos sites uma maneira legível por máquina para expressar preferências de uso de conteúdo de IA. Descubra como isso se encaixa."
+metaDescription: "Content-Signal fornece aos sites uma maneira legível por máquina para expressar preferências de uso de conteúdo de IA. Descubra como isso se encaixa."
 summary: "Um guia para Content-Signal, o parâmetro de uso do Cloudflare de julho de 2026 e como os sites podem expressar as preferências do rastreador de IA."
 keywords:
   - "Rastreadores de IA de sinais de conteúdo"
@@ -13,7 +14,7 @@ keywords:
   - "use rastreadores de IA de referência"
   - "Sinais de pista AEO"
 ---
-#Content sinal para política de rastreador de IA
+# Política de sinal de conteúdo para rastreador de IA: um guia
 
 Content-Signal é uma forma legível por máquina para os sites expressarem como desejam que os sistemas automatizados usem seu conteúdo. Em julho de 2026, a Cloudflare começou a testar uma extensão `use` para sinais de conteúdo em robots.txt, tornando o sinal mais relevante para AEO, pesquisa de IA e políticas de acesso de agentes.
 

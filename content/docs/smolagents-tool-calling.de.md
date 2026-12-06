@@ -1,10 +1,11 @@
 ---
-title: "Smolagents-Tool-Aufruf: AEO-Leitfaden."
-metaTitle: "Smolagents Tool Calling: AEO-Leitfaden für Agenten."
+title: "smolagents Tool Calling: AEO-Lektionen aus Hugging-Face-Agenten"
+metaTitle: "smolagents Tool Calling und AEO"
 date: 2026-06-28
 weight: 179
 category: "Guide"
 description: "Hugging Face Smolagents zeigen, wie Code-Agenten und Tool-Call-Agenten funktionieren. Finden Sie heraus, was das bedeutet."
+metaDescription: "Hugging Face Smolagents zeigen, wie Code-Agenten und Tool-Call-Agenten funktionieren. Finden Sie heraus, was das bedeutet."
 summary: "Ein praktischer Leitfaden zu Smolagenten aus der AEO-Perspektive, der CodeAgent, ToolCallingAgent, Schemata, Sandboxing und Website-Tools abdeckt."
 keywords:
   - "Smolagents-Tool-Aufruf"
@@ -13,7 +14,7 @@ keywords:
   - "AEO-Agent-Tools"
   - "KI-Agent-Tool-Schemata"
 ---
-# Smolagents-Tool-Aufrufe
+# smolagents Tool Calling: AEO-Lektionen aus Hugging-Face-Agenten
 
 Smolagents sind für AEO wichtig, weil sie es leicht machen, den Unterschied zwischen codebasierten Agenten und strukturierten Tool-Calling-Agenten zu erkennen. Websites, die klare Tools, Schemata und sichere Ausführungspfade bereitstellen, sind für alle Agentenstile einfacher zu verwenden als Websites, die auf visuellen Vermutungen basieren.
 

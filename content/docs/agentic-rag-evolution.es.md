@@ -1,6 +1,6 @@
 ---
-title: "Cómo ha evolucionado RAG para los agentes de IA en 2026."
-metaTitle: "Agentic RAG en 2026: Guía de pila de recuperación."
+title: "Cómo ha evolucionado RAG para los agentes de IA en 2026"
+metaTitle: "Agentic RAG en 2026: Guía de pila de recuperación"
 date: 2026-04-12
 weight: 85
 category: "Architecture"

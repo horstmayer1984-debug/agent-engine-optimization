@@ -1,10 +1,11 @@
 ---
-title: "Kostenoptimierung und nachhaltige Skalierung für Agenten."
-metaTitle: "Leitfaden zur Kostenoptimierung für KI-Agenten."
+title: "Kostenoptimierung und nachhaltige Skalierung für Agenten"
+metaTitle: "Leitfaden zur Kostenoptimierung für KI-Agenten"
 date: 2026-04-12
 weight: 87
 category: "Guide"
 description: "Reduzieren Sie die Kosten für KI-Agenten durch Modellrouting, Tool-Limits, Caching, Beobachtbarkeit und klare Budgets."
+metaDescription: "Reduzieren Sie die Kosten für KI-Agenten durch Modellrouting, Tool-Limits, Caching, Beobachtbarkeit und klare Budgets."
 summary: "Agentensysteme werden ohne Kostenkontrolle schnell teuer. Caching, Modellrouting, Quotenverwaltung und Abrechnung pro Agent verwandeln experimentellen Agentenverkehr in nachhaltige Einnahmen."
 keywords:
   - "Optimierung der Maklerkosten"

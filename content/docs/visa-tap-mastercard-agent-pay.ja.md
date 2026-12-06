@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 121
 category: "Architecture"
 description: "AI エージェントの取引、トークン化、資格情報、信頼について、Visa Trusted Agent Protocol と Mastercard Agent Pay を比較します。"
+metaDescription: "AI エージェントの取引、トークン化、資格情報、信頼について、Visa Trusted Agent Protocol と Mastercard Agent Pay を比較します。"
 summary: "カードネットワークによる代理支払いへのアプローチとしての Visa TAP と Mastercard Agent Pay の実際的な比較。"
 keywords:
   - "Visa Trusted Agent プロトコル"
@@ -12,7 +13,7 @@ keywords:
   - "カードベースのエージェント支払い"
   - "AIエージェント取引"
 ---
-# Visa TAP と Mastercard Agent Pay: AI エージェント向けのカード ネットワーク支払い
+# Visa TAP と Mastercard Agent Pay: カード ネットワーク支払い。
 
 Visa TAP と Mastercard Agent Pay は、既存のカード ネットワーク インフラストラクチャにエージェント支払いを追加します。 x402とは機能が異なります。彼らは、暗号ネイティブの契約よりも、信頼できるエージェント、トークン化された資格情報、販売者の信頼、および使い慣れた支払い経路内の不正行為の制御に重点を置いています。
 

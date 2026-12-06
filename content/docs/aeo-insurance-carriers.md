@@ -1,9 +1,11 @@
 ---
 title: "AEO for Insurance Carriers: AI Agent Readiness"
+metaTitle: "AEO for Insurance Carriers: AI Agent Readiness"
 date: 2026-04-14
 weight: 93
 category: "Industry"
 description: "How insurance carriers can optimize underwriting APIs, policy data, claims workflows, and trust signals for autonomous AI agents."
+metaDescription: "How insurance carriers can optimize underwriting APIs, policy data, claims workflows, and trust signals for autonomous AI agents."
 summary: "Insurance carriers that implement AEO see 2-3x higher agent-initiated policy conversions. Carriers without structured documentation get silently excluded from agent recommendation flows."
 keywords:
   - AEO insurance

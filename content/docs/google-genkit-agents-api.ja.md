@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 193
 category: "Architecture"
 description: "Google の Genkit Agents API は、エージェント アプリがツール、ステータス、ストリーミング、承認をどのように管理するかを示します。その影響を知ってください。"
+metaDescription: "Google の Genkit Agents API は、エージェント アプリがツール、ステータス、ストリーミング、承認をどのように管理するかを示します。その影響を知ってください。"
 summary: "Google の Genkit Agents API、ツール ループ、人間による承認、ステータス、ストリーミング、エージェント対応 Web サイトに関する実践的な AEO ガイド。"
 keywords:
   - "Google Genkit エージェント API"
@@ -13,7 +14,7 @@ keywords:
   - "エージェント対応の Web サイト"
   - "AEO 開発者ガイド"
 ---
-# Google Genkit エージェント API
+# Google Genkit Agent API: 学習する必要があるもの。
 
 Google の Genkit Agents API は、ツール呼び出し、状態、ストリーミング、永続性、インターフェイス プロトコル、人間による承認など、実稼働エージェント アプリケーションがどのように構成されているかを示すため、AEO にとって重要です。 Web サイト チームは、これを、エージェントが単に読みやすいページだけでなく、明示的なタスク サーフェイスを必要としているという信号として扱う必要があります。
 

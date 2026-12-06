@@ -2,6 +2,7 @@
 title: "AEOのためのSchema.orgおよびJSON-LDツール比較ランキング"
 metaTitle: "AIエージェント向けSchema.org・JSON-LDツール（2026年）"
 description: "Schema.orgおよびJSON-LDの型定義・抽出・検証ツールランキング：schemaorg、schema-dts、extruct、jsonld.js。"
+metaDescription: "Schema.orgおよびJSON-LDの型定義・抽出・検証ツールランキング：schemaorg、schema-dts、extruct、jsonld.js。"
 summary: "AEOにおける構造化データ実践：厳密な型付け、パーサー検証、主要エンティティのモデル化。"
 keywords:
   - "Schema.org"

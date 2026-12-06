@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 198
 category: "Analysis"
 description: "Principais avanços de AEO em novembro de 2026: agentes visuais (CUA), governança de rastreadores com a Lei de IA da UE e conversão de agentes."
+metaDescription: "Principais avanços de AEO em novembro de 2026: agentes visuais (CUA), governança de rastreadores com a Lei de IA da UE e conversão de agentes."
 summary: "Análise dos marcos de AEO no final de 2026: agentes autônomos de navegação, cumprimento legal de rastreadores na UE, opções de TDM e novas métricas."
 keywords:
   - evolucao AEO novembro 2026

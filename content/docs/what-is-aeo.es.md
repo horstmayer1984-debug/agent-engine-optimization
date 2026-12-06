@@ -13,9 +13,14 @@ keywords:
 date: 2026-11-25
 weight: 1
 category: "Framework"
+sitemap:
+  priority: 0.9
+  changefreq: weekly
 ---
 
 Agent Engine Optimization (AEO) es la práctica de estructurar sitios web, API, datos y servicios digitales para que los agentes autónomos de IA puedan descubrirlos, verificar sus límites de confianza, comprender sus capacidades y ejecutar acciones a través de ellos, como reservas, compras, recuperación de datos, comparaciones y flujos de trabajo.
+
+![Cuatro capas de Agent Engine Optimization: capa de lectura, capa de ejecución, capa de confianza y gobernanza](/images/diagrams/aeo-four-layer.svg)
 
 AEO parte de la premisa de que el próximo usuario principal de la infraestructura digital no es una persona navegando un sitio web, sino un agente de IA actuando en nombre de un usuario.
 

@@ -1,9 +1,11 @@
 ---
 title: "Przyciski agentowe (Agent Buttons), API i schematy akcji dla AEO"
+metaTitle: "Przyciski agentowe (Agent Buttons), API i schematy akcji dla AEO"
 date: 2026-04-12
 weight: 57
 category: "Architecture"
 description: "Dowiedz się, jak przyciski agentowe, interfejsy API oraz schematy akcji udostępniają bezpieczne kolejne kroki, aby agenci AI mogli niezawodnie realizować wyceny, rezerwacje i transakcje."
+metaDescription: "Dowiedz się, jak przyciski agentowe, interfejsy API oraz schematy akcji udostępniają bezpieczne kolejne kroki, aby agenci AI mogli niezawodnie realizować"
 summary: "Przyciski agentowe, schematy akcji i punkty końcowe API przekształcają statyczne strony z treścią w powierzchnie, na których agenci AI mogą realizować rzeczywiste transakcje biznesowe. Oto kompletny przewodnik wdrożenia."
 keywords:
   - wdrożenie przycisków agentowych

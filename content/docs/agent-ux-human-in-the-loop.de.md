@@ -1,10 +1,11 @@
 ---
-title: "Agent UX und Human-in-the-Loop-Design: Schnittstellenerstellung."
-metaTitle: "Agent UX und Human-in-The-Loop-Design."
+title: "Agent UX und Human-in-the-Loop-Design: Schnittstellenerstellung"
+metaTitle: "Agent UX und Human-in-The-Loop-Design"
 date: 2026-04-12
 weight: 86
 category: "Guide"
 description: "Entwerfen Sie Agent UX mit klaren Genehmigungen, Vorschauen, Reversibilität und Status-Feedback, damit Mitarbeiter Aktionen überwachen können."
+metaDescription: "Entwerfen Sie Agent UX mit klaren Genehmigungen, Vorschauen, Reversibilität und Status-Feedback, damit Mitarbeiter Aktionen überwachen können."
 summary: "Moderne Schnittstellen müssen zwei Zielgruppen gleichzeitig bedienen: menschliche Benutzer und KI-Agenten. Das responsive Design des Agenten nutzt semantisches HTML, strukturierte Endpunkte und Feedbackschleifen, um beides zu erfüllen."
 keywords:
   - "Agenten-UX-Design"

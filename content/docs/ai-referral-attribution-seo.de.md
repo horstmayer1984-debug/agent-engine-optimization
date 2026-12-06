@@ -1,6 +1,6 @@
 ---
-title: "KI-Empfehlungsattribution für AEO SEO: Messung."
-metaTitle: "KI-Empfehlungsattribution für AEO SEO."
+title: "KI-Referral-Attribution für AEO-SEO: Suche, Antworten und Agenten messen"
+metaTitle: "KI-Referral-Attribution für AEO-SEO"
 date: 2026-06-16
 lastmod: 2026-11-28
 weight: 165
@@ -15,7 +15,7 @@ keywords:
   - "Agenten-Attribution SEO"
   - "AEO-Suchkonsole"
 ---
-# KI-Empfehlungszuordnung für AEO SEO
+# KI-Referral-Attribution für AEO-SEO: Suche, Antworten und Agenten messen
 
 Die KI-Empfehlungszuordnung für AEO SEO verbindet drei Signale: Suchimpressionen, KI-gestützte Entdeckung und Aktionen zur Agentengewinnung. Die Search Console zeigt die Abfragenachfrage und die Seitenleistung an. Analytics kann KI-Referenzen anzeigen. Protokolle der Ausführungsschicht zeigen, ob Agenten tatsächlich Aufgaben abgeschlossen haben.
 

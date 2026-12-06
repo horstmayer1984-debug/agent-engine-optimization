@@ -1,9 +1,11 @@
 ---
 title: "Agent Trading Protocol (ACP): どのトレーダーか。"
+metaTitle: "Agent Trading Protocol (ACP): どのトレーダーか。"
 date: 2026-05-17
 weight: 133
 category: "Architecture"
 description: "Agent Merchant Protocol とは何か、ACP が AI 決済プロセスに適合する場所、および販売者が ACP をプロトコルとどのように比較する必要があるかを学びます。"
+metaDescription: "Agent Merchant Protocol とは何か、ACP が AI 決済プロセスに適合する場所、および販売者が ACP をプロトコルとどのように比較する必要があるかを学びます。"
 summary: "販売者向けの ACP の実践的なガイド。状況に応じた販売、AI 支払い、支払いの範囲、ACP と UCP および MCP の違いについて説明します。"
 keywords:
   - "エージェント取引プロトコル"
@@ -12,7 +14,7 @@ keywords:
   - "貿易代理店"
   - "チャットGPT支払い"
 ---
-#エージェント取引プロトコル (ACP): トレーダーが知っておくべきこと
+# Agent Trading Protocol (ACP): どのトレーダーか。
 
 Agentic Commerce Protocol は、AI エージェントでのコンテキスト内販売を可能にする Stripe ドキュメント プロトコル層です。実際的に言えば、ACP はエージェントのエクスペリエンス内で支払いを行うことを目的としています。つまり、ユーザーは AI サーフェス上で商品を発見し、購入フローをコンテキストに保ち、販売者は人間のブラウザ セッションを中心に店頭全体を再構築することなく、そのフローに接続します。
 

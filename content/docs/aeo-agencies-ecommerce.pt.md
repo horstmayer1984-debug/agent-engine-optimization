@@ -1,9 +1,11 @@
 ---
-title: "As melhores agências e empresas OEA para e-commerce."
+title: "As melhores agências e empresas OEA para e-commerce"
+metaTitle: "As melhores agências e empresas OEA para e-commerce"
 date: 2026-04-19
 weight: 110
 category: "Guide"
 description: "Como avaliar agências OEA para comércio eletrônico. O que procurar, o que evitar e como distinguir a experiência real no Agent Engine Optimization."
+metaDescription: "Como avaliar agências OEA para comércio eletrônico. O que procurar, o que evitar e como distinguir a experiência real no Agent Engine Optimization."
 summary: "A maioria das agências que vendem AEO oferece GEO reembalado. A otimização do Real Agent Engine para comércio eletrônico requer experiência na camada de execução. Veja como avaliar agências e o que esperar."
 keywords:
   - "agência de comércio eletrônico aeo"

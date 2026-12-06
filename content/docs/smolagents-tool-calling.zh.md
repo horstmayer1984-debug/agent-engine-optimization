@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 179
 category: "Guide"
 description: "Hugging Face smolagents 展示了代码智能体与工具调用智能体的工作原理。了解这对智能体可读网站意味着什么。"
+metaDescription: "Hugging Face smolagents 展示了代码智能体与工具调用智能体的工作原理。了解这对智能体可读网站意味着什么。"
 summary: "从 AEO 视角出发的 smolagents 实用指南，涵盖 CodeAgent、ToolCallingAgent、schema、沙箱隔离与网站工具。"
 keywords:
   - smolagents 工具调用
@@ -14,7 +15,7 @@ keywords:
   - AI 智能体工具 schema
 ---
 
-# smolagents 工具调用
+# smolagents 工具调用：来自 Hugging Face 智能体的 AEO 启示
 
 smolagents 对 AEO 至关重要，因为它清晰地展示了基于代码的智能体与结构化工具调用智能体之间的区别。暴露清晰工具、schema 和安全执行路径的网站，对于这两种风格的智能体来说都会比依赖视觉猜测的网站更容易使用。
 

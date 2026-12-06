@@ -34,10 +34,11 @@ https://github.com/alex-shpak/hugo-book
 {{- $pageTitle := or .Params.metaTitle .Params.seoTitle (partial "docs/title" .) -}}
 {{- $pageTitle = $pageTitle | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle | plainify | htmlUnescape }}{{ end }}</title>
-{{ partial "docs/html-head-favicon" . }}
-
-{{- $manifest := resources.Get "manifest.json" | resources.ExecuteAsTemplate "manifest.json" . }}
-<link rel="manifest" href="{{ $manifest.RelPermalink }}">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/manifest.json">
 <link rel="canonical" href="{{ .Permalink }}">
 
 {{ partial "hreflang.html" . }}

@@ -17,6 +17,8 @@ category: "Analysis"
 
 Krajobraz wyszukiwania i optymalizacji pod AI pod koniec 2026 roku jest pełen nakładających się akronimów: SEO, AEO, GEO, LLMO oraz Answer AEO. Wiele zespołów traktuje GEO i AEO jako zamienne modne hasła, co prowadzi do błędnych priorytetów inżynierskich i treściowych.
 
+![Porównanie SEO, GEO i AEO: pozycje, cytowania i ukończone zadania agenta](/images/diagrams/aeo-seo-geo.svg)
+
 Ten przewodnik wprowadza przejrzysty czteroczęściowy podział w ramach **warstwy odczytu** i **warstwy wykonawczej**.
 
 ---

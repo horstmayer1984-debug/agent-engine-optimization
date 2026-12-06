@@ -2,6 +2,7 @@
 title: "Видеть то, что видят агенты: рейтинг лучших open-source веб-краулеров"
 metaTitle: "Лучшие open-source краулеры для AI-агентов (2026)"
 description: "Рейтинг open-source краулеров, преобразующих HTML в готовый для агентов Markdown: Firecrawl, Crawl4AI, Jina Reader, Trafilatura и Readability."
+metaDescription: "Рейтинг open-source краулеров, преобразующих HTML в готовый для агентов Markdown: Firecrawl, Crawl4AI, Jina Reader, Trafilatura и Readability."
 summary: "Сравнительный бенчмарк веб-экстракторов и скраперов для пайплайнов AEO: особенности лицензий (AGPL-3.0 против Apache), скорость и сохранение токенов."
 keywords:
   - "open source краулеры"

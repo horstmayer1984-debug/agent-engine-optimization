@@ -1,9 +1,11 @@
 ---
 title: "医疗机构 AEO：代理就绪度指南"
+metaTitle: "医疗机构 AEO：代理就绪度指南"
 date: 2026-05-13
 weight: 104
 category: "Industry"
 description: "医疗机构如何让服务、资格条件、预约流程和面向患者的内容对 AI 代理可读且可用。"
+metaDescription: "医疗机构如何让服务、资格条件、预约流程和面向患者的内容对 AI 代理可读且可用。"
 summary: "面向诊所、医院、远程医疗平台和护理网络的实用 AEO 指南，帮助构建代理可读的医疗内容与工作流。"
 keywords:
   - 医疗机构 AEO

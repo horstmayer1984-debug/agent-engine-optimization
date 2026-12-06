@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 240
 category: "Guide"
 description: "Chrome Lighthouse 现已包含实验性的智能体浏览检查项。了解 llms.txt、WebMCP 与智能体就绪度审计的含义。"
+metaDescription: "Chrome Lighthouse 现已包含实验性的智能体浏览检查项。了解 llms.txt、WebMCP 与智能体就绪度审计的含义。"
 summary: "Chrome Lighthouse 智能体浏览审计实用指南，涵盖 llms.txt 检查、WebMCP 工具可见性、评分机制与 AEO 下一步行动。"
 keywords:
   - Lighthouse 智能体浏览

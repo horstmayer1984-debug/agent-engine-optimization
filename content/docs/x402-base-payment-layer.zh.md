@@ -1,9 +1,11 @@
 ---
 title: "Base 上的 x402：2026 年每个 AEO 网站都需要的支付层"
+metaTitle: "Base 上的 x402：2026 年每个 AEO 网站都需要的支付层"
 date: 2026-04-12
 weight: 72
 category: "Architecture"
 description: "Base 以亚秒级最终确认和近乎为零的手续费处理了 75% 的 x402 交易量。为什么它是智能体微支付的默认链以及如何集成它。"
+metaDescription: "Base 以亚秒级最终确认和近乎为零的手续费处理了 75% 的 x402 交易量。为什么它是智能体微支付的默认链以及如何集成它。"
 summary: "Base 是 x402 智能体支付的主导链。亚秒级最终确认、低于 0.001 美元的手续费以及内置的 Coinbase 基础设施使其成为 AEO 微支付的默认选择。"
 keywords:
   - x402 Base

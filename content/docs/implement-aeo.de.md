@@ -1,10 +1,11 @@
 ---
-title: "So implementieren Sie die Agent Engine-Optimierung auf Ihrer Website."
-metaTitle: "So implementieren Sie die Agent-Engine-Optimierung."
+title: "So implementieren Sie die Agent Engine-Optimierung auf Ihrer Website"
+metaTitle: "So implementieren Sie die Agent-Engine-Optimierung"
 date: 2026-03-18
 weight: 10
 category: "Guide"
 description: "Eine praktische Schritt-für-Schritt-Anleitung, um Ihre Website für autonome KI-Agenten lesbar und umsetzbar zu machen. Deckt die Struktur des Inhalts ab."
+metaDescription: "Eine praktische Schritt-für-Schritt-Anleitung, um Ihre Website für autonome KI-Agenten lesbar und umsetzbar zu machen. Deckt die Struktur des Inhalts ab."
 summary: "Agent Engine Optimization geht über SEO und GEO hinaus. In diesem Leitfaden wird erläutert, wie Sie Ihre Website für KI-Agenten, die lesen, entscheiden und handeln müssen, lesbar und bedienbar machen."
 keywords:
   - "Optimierung der Agent-Engine"
@@ -14,8 +15,13 @@ keywords:
   - "Ausführungsschicht"
   - "mcp-Server"
   - "Strukturierte Daten für Agenten"
+sitemap:
+  priority: 0.8
+  changefreq: weekly
 ---
 Agent Engine Optimization ist die praktische Sichtbarkeitsebene für eine Website, die aus autonomen Systemen besteht. Die Suchmaschinenoptimierung half beim Ranking der Seiten. Durch die generative Engine-Optimierung wurden Seiten in synthetisierten Antworten zitiert. AEO geht noch einen Schritt weiter. Es hilft KI-Agenten zu verstehen, was Ihre Website leisten kann, zu entscheiden, ob sie sicher und nützlich ist, und eine Aufgabe reibungslos zu erledigen.
+
+![Umsetzungsreihenfolge für Agent Engine Optimization über Lese-, Ausführungs-, Vertrauensschicht und Governance](/images/diagrams/aeo-four-layer.svg)
 
 Diese Änderung ist wichtig, da Agenten nicht wie Menschen navigieren. Ein Mensch toleriert Unordnung, träge Navigation und inkonsistente Abläufe. Ein Agent kann das nicht. Sie benötigen eine klare Struktur, stabile Endpunkte, explizite Funktionen, maschinenlesbare Inhalte und vorhersehbare Ergebnisse. Wenn Ihre Website schwer zu analysieren oder darauf zu reagieren ist, erhalten Sie möglicherweise immer noch menschlichen Datenverkehr, der jedoch in agentengesteuerten Arbeitsabläufen unsichtbar ist.
 

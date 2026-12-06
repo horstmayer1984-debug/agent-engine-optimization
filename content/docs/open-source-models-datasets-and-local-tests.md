@@ -2,6 +2,7 @@
 title: "Models, Datasets, and Local Testing Environments for AEO"
 metaTitle: "Open Source Models, Datasets & Local AEO Testing (2026)"
 description: "Curated guide to open-source embeddings, rerankers, local LLMs (Qwen3, MLX, llama.cpp), and academic benchmarks (GEO-bench, Mind2Web) for AEO testing."
+metaDescription: "Curated guide to open-source embeddings, rerankers, local LLMs (Qwen3, MLX, llama.cpp), and academic benchmarks (GEO-bench, Mind2Web) for AEO testing."
 summary: "Guide to building local AEO test benches: multilingual embeddings, neural rerankers, quantized local models on Apple Silicon, and evaluation datasets."
 keywords:
   - "AEO models"

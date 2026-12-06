@@ -1,10 +1,12 @@
 ---
 title: "Web Bot Auth dla robotów AI: praktyczny przewodnik AEO"
+metaTitle: "Web Bot Auth dla robotów AI: praktyczny przewodnik AEO"
 date: 2026-05-23
 lastmod: 2026-12-03
 weight: 258
 category: "Architecture"
 description: "Web Bot Auth wykorzystuje kryptograficzne podpisy HTTP do weryfikacji zautomatyzowanych botów i agentów. Dowiedz się, jak wpisuje się w zaufanie do robotów, wyszukiwanie AI i AEO."
+metaDescription: "Web Bot Auth wykorzystuje kryptograficzne podpisy HTTP do weryfikacji zautomatyzowanych botów i agentów. Dowiedz się, jak wpisuje się w zaufanie do robotów"
 summary: "Praktyczny przewodnik po Web Bot Auth dla robotów AI, podpisanych agentów, weryfikacji robotów i projektowania polityk dla stron czytelnych dla agentów."
 keywords:
   - Web Bot Auth

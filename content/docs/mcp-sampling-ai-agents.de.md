@@ -1,9 +1,11 @@
 ---
-title: "MCP-Sampling erklärt: Wie Server Anfragen stellen."
+title: "MCP-Sampling erklärt: Wie Server Anfragen stellen"
+metaTitle: "MCP-Sampling erklärt: Wie Server Anfragen stellen"
 date: 2026-05-23
 weight: 133
 category: "Architecture"
 description: "Mit MCP Sampling können Server Modellgenerationen über einen Client anfordern. Erfahren Sie, wie es funktioniert, wo es hilft und warum es wichtig ist."
+metaDescription: "Mit MCP Sampling können Server Modellgenerationen über einen Client anfordern. Erfahren Sie, wie es funktioniert, wo es hilft und warum es wichtig ist."
 summary: "Eine praktische Erklärung für MCP Sampling, die vom Server angeforderte LLM-Generationen, Client-Steuerung, Modellpräferenzen, Sicherheit und AEO-Auswirkungen abdeckt."
 keywords:
   - "MCP-Probenahme"
@@ -12,7 +14,7 @@ keywords:
   - "KI-Agentenarchitektur"
   - "MCP-Server"
 ---
-# MCP-Sampling erklärt: Wie Server die Ausgabe von KI-Modellen anfordern
+# MCP-Sampling erklärt: Wie Server Anfragen stellen
 
 Mit MCP Sampling kann ein MCP-Server den Client auffordern, während eines Workflows Modellergebnisse zu generieren. Der Server benötigt keinen eigenen Modell-API-Schlüssel. Der Kunde behält die Kontrolle über Modellzugriff, Berechtigungen, Überprüfung und endgültige Lieferung. Dies macht die Stichprobenentnahme für Agenten-Workflows nützlich, aber riskant, wenn die generierten Eingabeaufforderungen und Ergebnisse dem Benutzer nicht klar angezeigt werden.
 

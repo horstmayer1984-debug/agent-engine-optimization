@@ -2,6 +2,7 @@
 title: "智能体商业与欺诈预防：授权真实的智能体购买"
 metaTitle: "智能体商业安全：ChatGPT Wallet、KYH 与欺诈预防"
 description: "为什么真实的 AI 智能体购买在传统风险引擎看来像欺诈、Know Your Human (KYH) 如何连接会话，以及由谁承担责任。"
+metaDescription: "为什么真实的 AI 智能体购买在传统风险引擎看来像欺诈、Know Your Human (KYH) 如何连接会话，以及由谁承担责任。"
 summary: "智能体商业欺诈综合分析：ChatGPT Wallet、Sardine KYH、Forter 厂商统计数据、Riskified 测试版以及 Visa/Mastercard 轨道。"
 keywords:
   - "智能体商业"

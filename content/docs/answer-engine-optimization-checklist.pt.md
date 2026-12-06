@@ -1,10 +1,11 @@
 ---
-title: "Checklist para otimização do motor."
-metaTitle: "Lista de verificação de otimização do mecanismo de resposta."
+title: "Lista de verificação de Answer Engine Optimization: 10 passos para melhores respostas de IA"
+metaTitle: "Lista de Answer Engine Optimization"
 date: 2026-04-29
 weight: 130
 category: "Guide"
 description: "Use esta lista de verificação de otimização do mecanismo de resposta para tornar seu conteúdo mais claro, mais extraível e mais útil para os sistemas."
+metaDescription: "Use esta lista de verificação de otimização do mecanismo de resposta para tornar seu conteúdo mais claro, mais extraível e mais útil para os sistemas."
 summary: "Dez etapas práticas para tornar seu conteúdo mais fácil de entender, resumir e citar para sistemas de resposta de IA. Da estrutura de resposta inicial aos links internos."
 keywords:
   - "lista de verificação de otimização do mecanismo de resposta"

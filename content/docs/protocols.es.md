@@ -1,10 +1,11 @@
 ---
-title: "Protocolos de agentes de IA para la optimización del motor."
-metaTitle: "Protocolos de agentes de IA para AEO: MCP, A2A, x402, UCP."
+title: "Protocolos de agentes de IA para la optimización del motor"
+metaTitle: "Protocolos de agentes de IA para AEO: MCP, A2A, x402, UCP"
 date: 2026-05-08
 weight: 115
 category: "Architecture"
 description: "Compare MCP, A2A, x402, UCP, OpenAPI y API listas para agentes para comprender qué protocolos potencian la infraestructura de Agent Engine Optimization."
+metaDescription: "Compare MCP, A2A, x402, UCP, OpenAPI y API listas para agentes para comprender qué protocolos potencian la infraestructura de Agent Engine Optimization."
 summary: "Centro de protocolos para la optimización de Agent Engine, que cubre MCP, A2A, x402, UCP, OpenAPI y descubrimiento legible por máquina."
 keywords:
   - Protocolos de agentes de IA
@@ -12,7 +13,7 @@ keywords:
   - pagos x402
   - API listas para agentes
 ---
-# Protocolos de agentes de IA para la optimización del motor de agentes
+# Protocolos de agentes de IA para la optimización del motor
 
 Los protocolos de agentes de IA definen cómo los sistemas autónomos descubren capacidades, intercambian contexto, solicitan acciones, manejan pagos y verifican resultados. Para Agent Engine Optimization, los protocolos conectan contenido legible con infraestructura ejecutable.
 

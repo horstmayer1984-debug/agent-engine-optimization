@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 174
 category: "Guide"
 description: "Chrome WebMCP wkracza w fazę origin trial. Użyj tej listy kontrolnej gotowości dla formularzy, narzędzi, uprawnień, analityki i UX bezpiecznego dla agentów."
+metaDescription: "Chrome WebMCP wkracza w fazę origin trial. Użyj tej listy kontrolnej gotowości dla formularzy, narzędzi, uprawnień, analityki i UX bezpiecznego dla agentów."
 summary: "Praktyczna lista kontrolna Chrome WebMCP origin-trial dla zespołów przygotowujących strony internetowe dla agentów przeglądarkowych i ustrukturyzowanego udostępniania narzędzi."
 keywords:
   - Chrome WebMCP origin trial
@@ -14,7 +15,7 @@ keywords:
   - narzędzia WebMCP
 ---
 
-# Lista kontrolna Chrome WebMCP Origin Trial
+# Chrome WebMCP Origin Trial: Lista kontrolna gotowości strony
 
 Prace Chrome nad WebMCP dają stronom internetowym sposób na udostępnianie ustrukturyzowanych narzędzi dla agentów przeglądarkowych. Praktyczną szansą nie jest „przeglądanie AI” jako modne hasło. Jest nią uczynienie formularzy, ustawień, diagnostyki, koszyków i przepływów pracy na tyle zrozumiałymi, aby agent mógł działać przy mniejszej liczbie kruchych kliknięć.
 

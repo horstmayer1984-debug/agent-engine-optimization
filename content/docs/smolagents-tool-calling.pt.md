@@ -1,10 +1,11 @@
 ---
-title: "chamada de ferramenta de smolagents: guia AEO."
-metaTitle: "Smolagents Tool Calling: Guia AEO para agentes."
+title: "chamada de ferramenta de smolagents: guia AEO"
+metaTitle: "Smolagents Tool Calling: Guia AEO para agentes"
 date: 2026-06-28
 weight: 179
 category: "Guide"
 description: "Os smolagents Hugging Face mostram como funcionam os agentes de código e os agentes de chamada de ferramenta. Descubra o que isso significa."
+metaDescription: "Os smolagents Hugging Face mostram como funcionam os agentes de código e os agentes de chamada de ferramenta. Descubra o que isso significa."
 summary: "Um guia prático para smolagents de uma perspectiva AEO, cobrindo CodeAgent, ToolCallingAgent, esquemas, sandboxing e ferramentas de site."
 keywords:
   - "chamada de ferramenta de smolagents"
@@ -13,7 +14,7 @@ keywords:
   - "Ferramentas do agente AEO"
   - "Esquemas de ferramentas do agente AI"
 ---
-# chamadas de ferramenta de smolagents
+# chamada de ferramenta de smolagents: guia AEO
 
 Os smolagentes são importantes para o AEO porque tornam mais fácil ver a diferença entre agentes baseados em código e agentes estruturados de chamada de ferramentas. Sites que apresentam ferramentas, esquemas e caminhos de execução seguros claros serão mais fáceis de usar para qualquer um dos estilos de agente do que sites que dependem de suposições visuais.
 

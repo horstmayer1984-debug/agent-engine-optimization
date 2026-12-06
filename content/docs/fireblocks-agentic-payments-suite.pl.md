@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 132
 category: "Analysis"
 description: "Fireblocks uruchomiło Agentic Payments Suite dla płatności agentowych opartych na stablecoinach. Dowiedz się, jak łączy się z x402, MPP, portfelami, ładem i AEO."
+metaDescription: "Fireblocks uruchomiło Agentic Payments Suite dla płatności agentowych opartych na stablecoinach. Dowiedz się, jak łączy się z x402, MPP, portfelami, ładem i"
 summary: "Analiza Fireblocks Agentic Payments Suite, udziału w x402 Foundation, portfeli agentowych, ładu płatniczego oraz konsekwencji dla handlu agentowego."
 keywords:
   - Fireblocks Agentic Payments Suite

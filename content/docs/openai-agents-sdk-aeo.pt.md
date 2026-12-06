@@ -1,10 +1,11 @@
 ---
-title: "OpenAI Agent SDK e AEO: o que as equipes de sites fazem."
-metaTitle: "Guia AEO e OpenAI Agent SDK."
+title: "OpenAI Agent SDK e AEO: o que as equipes de sites fazem"
+metaTitle: "Guia AEO e OpenAI Agent SDK"
 date: 2026-06-28
 weight: 176
 category: "Architecture"
 description: "Saiba o que o OpenAI Agents SDK diz sobre AEO, sites prontos para agentes, design de ferramentas, proteções, rastreamento e SEO."
+metaDescription: "Saiba o que o OpenAI Agents SDK diz sobre AEO, sites prontos para agentes, design de ferramentas, proteções, rastreamento e SEO."
 summary: "Um guia prático para o OpenAI Agent SDK a partir de uma perspectiva AEO, com foco em esquemas de ferramentas, transferências, proteções, rastreamento e preparação de sites."
 keywords:
   - "SDK do agente OpenAI AEO"
@@ -13,7 +14,7 @@ keywords:
   - "design de ferramenta de agente"
   - "agentes da camada de execução"
 ---
-# SDK do agente OpenAI e AEO
+# OpenAI Agent SDK e AEO: o que as equipes de sites fazem
 
 O OpenAI Agent SDK é importante para AEO porque mostra como os agentes são criados na prática: ferramentas, transferências, proteções, rastreamento e fluxos de trabalho multiagentes. As equipes do site não devem copiar o SDK entre projetos. Eles devem aprender o padrão de interface que os agentes esperam quando atuam em serviços digitais.
 

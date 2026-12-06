@@ -1,10 +1,11 @@
 ---
-title: "AEO SEO para comercio electrónico: desde clasificaciones."
-metaTitle: "AEO SEO para comercio electrónico: páginas de productos listas."
+title: "AEO SEO para comercio electrónico: desde clasificaciones"
+metaTitle: "AEO SEO para comercio electrónico: páginas de productos listas"
 date: 2026-06-16
 weight: 162
 category: "Guide"
 description: "Aprenda cómo los equipos de comercio electrónico pueden combinar SEO y AEO para mejorar el descubrimiento de productos, la visibilidad de compras con IA."
+metaDescription: "Aprenda cómo los equipos de comercio electrónico pueden combinar SEO y AEO para mejorar el descubrimiento de productos, la visibilidad de compras con IA."
 summary: "A Guía práctica de SEO AEO de comercio electrónico para páginas de productos, datos estructurados, agentes de compras con IA, políticas comerciales, atribución y preparación para el comercio agente."
 keywords:
   - AEO SEO comercio electrónico
@@ -13,7 +14,7 @@ keywords:
   - AI compras SEO
   - páginas de productos listas para agentes
 ---
-# AEO SEO para comercio electrónico: desde clasificaciones de productos hasta ventas listas para agentes
+# AEO SEO para comercio electrónico: desde clasificaciones
 
 AEO SEO para comercio electrónico significa que las páginas de productos deben clasificarse en las búsquedas, aparecer claramente en las respuestas de IA y proporcionar suficientes datos estructurados para que los agentes de compras comparen, filtren, agreguen al carrito y verifiquen los resultados. Comienza con el SEO del producto, pero se extiende a los datos del catálogo, las políticas, la atribución y la preparación para el pago.
 

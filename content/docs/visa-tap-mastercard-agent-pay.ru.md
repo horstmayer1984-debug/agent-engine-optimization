@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 255
 category: "Architecture"
 description: "Сравнение Visa Trusted Agent Protocol и Mastercard Agent Pay для коммерции ИИ-агентов: токенизация, учётные данные, доверие продавцов и карточные платежи."
+metaDescription: "Сравнение Visa Trusted Agent Protocol и Mastercard Agent Pay для коммерции ИИ-агентов: токенизация, учётные данные, доверие продавцов и карточные платежи."
 summary: "Практическое сравнение Visa TAP и Mastercard Agent Pay как подходов карточных сетей к агентным платежам."
 keywords:
   - Visa Trusted Agent Protocol

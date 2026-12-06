@@ -1,9 +1,11 @@
 ---
 title: "Przypadki użycia Agent Engine Optimization dla B2B SaaS w 2026 roku"
+metaTitle: "Przypadki użycia Agent Engine Optimization dla B2B SaaS w"
 date: 2026-03-19
 weight: 21
 category: "Guide"
 description: "Jak firmy B2B SaaS korzystają z AEO: agenci AI badają dostawców, porównują funkcje, weryfikują zgodność i autonomicznie inicjują wersje demo."
+metaDescription: "Jak firmy B2B SaaS korzystają z AEO: agenci AI badają dostawców, porównują funkcje, weryfikują zgodność i autonomicznie inicjują wersje demo."
 summary: "B2B SaaS to obszar, w którym AEO spotyka się z długimi cyklami sprzedaży. Agenci AI badają dziś dostawców, porównują funkcje, sprawdzają zgodność i rezerwują demo, zanim człowiek w ogóle wejdzie do rozmowy."
 keywords:
   - AEO B2B SaaS

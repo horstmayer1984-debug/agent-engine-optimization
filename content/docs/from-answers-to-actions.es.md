@@ -1,9 +1,11 @@
 ---
-title: "De las respuestas a las acciones: el próximo cambio."
+title: "De las respuestas a las acciones: el próximo cambio"
+metaTitle: "De las respuestas a las acciones: el próximo cambio"
 date: 2026-04-29
 weight: 128
 category: "Analysis"
 description: "La búsqueda con IA está pasando de responder preguntas a completar tareas. Por qué Agent Engine Optimization es la siguiente capa después de SEO, Answer."
+metaDescription: "La búsqueda con IA está pasando de responder preguntas a completar tareas. Por qué Agent Engine Optimization es la siguiente capa después de SEO, Answer."
 summary: "Los usuarios no sólo le pedirán a la IA que se explique. Le pedirán que compare, reserve, compre y gestione. Eso cambia lo que deben ser los sitios web. Así es como se desarrolla el cambio."
 keywords:
   - de las respuestas a las acciones

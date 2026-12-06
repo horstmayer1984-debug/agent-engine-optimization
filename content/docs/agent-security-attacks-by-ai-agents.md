@@ -2,6 +2,7 @@
 title: "Attacks by AI Agents: Threat Landscapes and Autonomous Pentesting"
 metaTitle: "Attacks by AI Agents: ARTEX, Exploits, and Credential Stuffing"
 description: "Analysis of the threat landscape: autonomous hacking agents like ARTEX, initial access targets, and credential stuffing impersonating agents."
+metaDescription: "Analysis of the threat landscape: autonomous hacking agents like ARTEX, initial access targets, and credential stuffing impersonating agents."
 summary: "The threat posed by autonomous offensive AI agents: FBI Flash on ARTEX, EU Commission incidents, Hydra effects, and WorkOS sandbox escapes."
 keywords:
   - "AI agent attacks"

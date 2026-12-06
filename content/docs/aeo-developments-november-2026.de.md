@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 198
 category: "Analysis"
 description: "Zentrale AEO-Entwicklungen im November 2026: visuelle Computer-Using-Agents, EU AI Act Crawler-Regeln und der Wandel von Zero-Click-Suche zu Agent Conversion."
+metaDescription: "Zentrale AEO-Entwicklungen im November 2026: visuelle Computer-Using-Agents, EU AI Act Crawler-Regeln und der Wandel von Zero-Click-Suche zu Agent Conversion."
 summary: "Eine Analyse der AEO-Meilensteine im Spätjahr 2026: autonome Browser-Agenten (CUA), durchgesetzte EU-AI-Act-Regeln, maschinenlesbare TDM-Opt-outs und neue Kennzahlen."
 keywords:
   - AEO-Entwicklungen November 2026

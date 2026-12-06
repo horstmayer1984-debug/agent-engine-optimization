@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 196
 category: "Analysis"
 description: "AI search is redistributing demand across query types and industries. Learn what SEO and AEO teams should measure beyond rankings."
+metaDescription: "AI search is redistributing demand across query types and industries. Learn what SEO and AEO teams should measure beyond rankings."
 summary: "A practical analysis of AI search demand redistribution, declining and growing query pools, and what AEO teams should track next."
 keywords:
   - AI search demand redistribution
@@ -14,7 +15,7 @@ keywords:
   - AEO measurement
 ---
 
-# AI Search Demand Redistribution
+# AI Search Demand Redistribution: Why Traffic Is Moving, Not Simply Disappearing
 
 AI search is not only reducing clicks. It is redistributing demand across query types, surfaces, and industries. For AEO teams, the practical response is to stop treating "traffic down" as one problem and start measuring where demand moved, which queries changed, and which answers now replace clicks.
 

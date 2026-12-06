@@ -5,6 +5,7 @@ date: 2026-05-08
 weight: 251
 category: "Architecture"
 description: "对比 MCP、A2A、x402、UCP、OpenAPI 和智能体就绪型 API，了解哪些协议支撑着 Agent Engine Optimization 基础设施。"
+metaDescription: "对比 MCP、A2A、x402、UCP、OpenAPI 和智能体就绪型 API，了解哪些协议支撑着 Agent Engine Optimization 基础设施。"
 summary: "Agent Engine Optimization 的协议枢纽，涵盖 MCP、A2A、x402、UCP、OpenAPI 以及机器可读发现机制。"
 keywords:
   - AI 智能体协议

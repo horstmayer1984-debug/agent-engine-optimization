@@ -1,10 +1,12 @@
 ---
 title: "面向 AI 爬虫的 Web Bot Auth：实用 AEO 指南"
+metaTitle: "面向 AI 爬虫的 Web Bot Auth：实用 AEO 指南"
 date: 2026-05-23
 lastmod: 2026-12-03
 weight: 257
 category: "Architecture"
 description: "Web Bot Auth 使用加密 HTTP 签名来验证自动化机器人和智能体。了解它如何融入爬虫信任、AI 搜索与 AEO。"
+metaDescription: "Web Bot Auth 使用加密 HTTP 签名来验证自动化机器人和智能体。了解它如何融入爬虫信任、AI 搜索与 AEO。"
 summary: "面向 AI 爬虫的 Web Bot Auth 实用指南，涵盖签名智能体、爬虫验证以及智能体可读网站的策略设计。"
 keywords:
   - Web Bot Auth

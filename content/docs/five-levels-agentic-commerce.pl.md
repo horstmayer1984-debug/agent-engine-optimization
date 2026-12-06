@@ -1,9 +1,11 @@
 ---
 title: "5 poziomów handlu agentowego: Model cyklu życia"
+metaTitle: "5 poziomów handlu agentowego: Model cyklu życia"
 date: 2026-05-23
 weight: 149
 category: "Framework"
 description: "Zrozum pięć poziomów handlu agentowego w zakresie odkrywania, intencji, delegacji, koszyka, płatności, polityki, realizacji i lojalności."
+metaDescription: "Zrozum pięć poziomów handlu agentowego w zakresie odkrywania, intencji, delegacji, koszyka, płatności, polityki, realizacji i lojalności."
 summary: "Model cyklu życia dla autonomii handlu agentowego, pokazujący, dlaczego płatności to tylko jeden etap oraz jak łączą się UCP, AP2, tożsamość, polityka, koszyk i realizacja."
 keywords:
   - 5 poziomów handlu agentowego
@@ -14,7 +16,7 @@ keywords:
   - cykl życia handlu agentowego
 ---
 
-# 5 poziomów handlu agentowego
+# 5 poziomów handlu agentowego: Model cyklu życia
 
 Pięć poziomów handlu agentowego opisuje, jak zakupy przechodzą od checkoutu kontrolowanego przez człowieka do autonomicznego kupowania. Kluczowe jest jednak to, że każdy etap cyklu życia handlu dojrzewa w innym tempie. Odkrywanie może być już półagentowe, podczas gdy płatności, polityki, realizacja i obsługa sporów nadal wymagają silniejszej tożsamości, autoryzacji i ścieżek audytu.
 

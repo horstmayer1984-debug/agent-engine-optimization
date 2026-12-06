@@ -1,9 +1,11 @@
 ---
 title: "传统 CMS 比无头 CMS 更快吗？"
+metaTitle: "传统 CMS 比无头 CMS 更快吗？"
 date: 2026-05-23
 weight: 147
 category: "Analysis"
 description: "从缓存、静态生成、服务端渲染、JavaScript、图片优化及真实表现等维度对比传统 CMS 与无头 CMS 的 SEO 性能。"
+metaDescription: "从缓存、静态生成、服务端渲染、JavaScript、图片优化及真实表现等维度对比传统 CMS 与无头 CMS 的 SEO 性能。"
 summary: "传统 CMS 与无头 CMS 架构的实用性能对比，说明各自在什么情况下更快，以及 SEO 团队应当测试哪些指标。"
 keywords:
   - 传统 CMS 比无头 CMS 快吗

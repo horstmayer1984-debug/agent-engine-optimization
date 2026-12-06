@@ -1,10 +1,11 @@
 ---
-title: "Aquisição de SaaS B2B: como formar agentes de compras."
-metaTitle: "Aquisição de SaaS B2B para agentes de compras de IA."
+title: "Compras de SaaS B2B: como tornar o software selecionável por agentes de compra"
+metaTitle: "Compras de SaaS B2B por agentes"
 date: 2026-03-22
 weight: 21
 category: "Industry"
 description: "Sites SaaS criados para comitês de compras humanos reprovam os agentes de compras de IA. Como expor recursos legíveis por máquina."
+metaDescription: "Sites SaaS criados para comitês de compras humanos reprovam os agentes de compras de IA. Como expor recursos legíveis por máquina."
 summary: "Os agentes de compras de IA comparam a cobertura de recursos, a lógica de preços, a postura de conformidade e os caminhos de execução. Os provedores de SaaS que declaram isso claramente são pré-selecionados. O resto é eliminado antes que as vendas entrem na conversa."
 keywords:
   - "Aquisição de SaaS B2B AEO"

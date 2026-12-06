@@ -1,9 +1,11 @@
 ---
-title: "SEO CMS sin cabeza: lista de verificación técnica completa."
+title: "SEO CMS sin cabeza: lista de verificación técnica completa"
+metaTitle: "SEO CMS sin cabeza: lista de verificación técnica completa"
 date: 2026-05-23
 weight: 140
 category: "Guide"
 description: "Utilice esta lista de verificación de SEO de CMS sin cabeza para controlar metadatos, renderizado, canónicos, mapas de sitio, enlaces internos, esquemas."
+metaDescription: "Utilice esta lista de verificación de SEO de CMS sin cabeza para controlar metadatos, renderizado, canónicos, mapas de sitio, enlaces internos, esquemas."
 summary: "Una lista de verificación técnica de SEO para proyectos de CMS sin cabeza, que cubre los requisitos de lanzamiento, el modelado de contenido, las opciones de renderizado, la capacidad de rastreo y el mantenimiento."
 keywords:
   - SEO CMS sin cabeza

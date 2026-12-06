@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 161
 category: "Guide"
 description: "Skorzystaj z tej listy kontrolnej AEO SEO, aby poprawić możliwość indeksowania, cytowania AI, treści strukturalne, linki wewnętrzne, czytelność dla agentów i gotowość warstwy wykonawczej."
+metaDescription: "Skorzystaj z tej listy kontrolnej AEO SEO, aby poprawić możliwość indeksowania, cytowania AI, treści strukturalne, linki wewnętrzne, czytelność dla agentów i"
 summary: "Praktyczna 25-punktowa lista kontrolna AEO SEO dla zespołów przekuwających widoczność SEO na poprawę wyszukiwania AI i gotowości na agentów."
 keywords:
   - lista kontrolna AEO SEO

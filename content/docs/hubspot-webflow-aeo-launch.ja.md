@@ -5,6 +5,7 @@ date: 2026-04-14
 weight: 103
 category: "Analysis"
 description: "HubSpot と Webflow AEO の機能、その制限、および AI の可視性やエージェントのアクセスのためにチームが引き続き必要とするものを確認します。"
+metaDescription: "HubSpot と Webflow AEO の機能、その制限、および AI の可視性やエージェントのアクセスのためにチームが引き続き必要とするものを確認します。"
 summary: "2026 年 4 月 14 日、HubSpot は CRM ベースのラピッド インテリジェンスを備えた AEO を開始し、Webflow は CMS のエージェント最適化を備えた AEO を開始しました。どちらも、エージェントの最適化が理論からプラットフォーム機能に移行していることに注目しています。"
 keywords:
   - "HubSpot AEO の開始"

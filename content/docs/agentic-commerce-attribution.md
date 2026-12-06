@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 151
 category: "Guide"
 description: "Learn how agentic commerce changes attribution, why AI referrals are harder to measure, and what merchants should log across discovery, cart, and checkout."
+metaDescription: "Learn how agentic commerce changes attribution, why AI referrals are harder to measure, and what merchants should log across discovery, cart, and checkout."
 summary: "A practical guide to agentic commerce attribution, covering AI referrals, UCP context, agent-origin sessions, intent data, analytics gaps, and AEO metrics."
 keywords:
   - agentic commerce attribution

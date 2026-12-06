@@ -1,9 +1,11 @@
 ---
-title: "Erstellung des Einkaufskatalogs mit KI: Produktdaten."
+title: "Erstellung des Einkaufskatalogs mit KI: Produktdaten"
+metaTitle: "Erstellung des Einkaufskatalogs mit KI: Produktdaten"
 date: 2026-05-25
 weight: 155
 category: "Guide"
 description: "Erfahren Sie, wie Sie Produktkataloge für KI-Einkäufer mit strukturierten Daten, Feeds, Varianten, Verfügbarkeit, Richtlinien und Signalen vorbereiten."
+metaDescription: "Erfahren Sie, wie Sie Produktkataloge für KI-Einkäufer mit strukturierten Daten, Feeds, Varianten, Verfügbarkeit, Richtlinien und Signalen vorbereiten."
 summary: "Ein Leitfaden zur Katalogvorbereitung für KI-Einkäufer, der Produkt-Feeds, Schemata, UCP-Katalogfunktionen, Varianten, Preise, Lagerbestand, Richtlinien und AEO abdeckt."
 keywords:
   - "Erstellung des KI-Einkaufskatalogs"
@@ -12,7 +14,7 @@ keywords:
   - "Maschinenlesbarer Produktkatalog"
   - "Shopping-SEO mit KI"
 ---
-# Erstellung von KI-Einkaufskatalogen: Produktdaten für Agenten
+# Erstellung des Einkaufskatalogs mit KI: Produktdaten
 
 Durch die Erstellung von KI-Einkaufskatalogen können KI-Systeme Ihre Produkte finden, vergleichen, ihnen vertrauen und sie in den Warenkorb legen. Ein lesbarer Katalog ist mehr als eine Produktübersicht. Sie benötigen stabile IDs, Varianten, Preis- und Bestandsstatus, Versandregeln, Rückgaberichtlinien, Bilder, Bewertungen und genügend Struktur, damit die Agenten nicht raten müssen.
 

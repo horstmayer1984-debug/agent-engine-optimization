@@ -1,9 +1,11 @@
 ---
 title: "Agenci zakupowi B2B: Kolejny trend Agentic Commerce"
+metaTitle: "Agenci zakupowi B2B: Kolejny trend Agentic Commerce"
 date: 2026-05-25
 weight: 158
 category: "Industry"
 description: "Dowiedz się, jak agenci zakupowi B2B zmieniają pozyskiwanie, wybór dostawców, akceptacje, płatności i zgodność oraz jak dostawcy powinni się przygotować."
+metaDescription: "Dowiedz się, jak agenci zakupowi B2B zmieniają pozyskiwanie, wybór dostawców, akceptacje, płatności i zgodność oraz jak dostawcy powinni się przygotować."
 summary: "Przewodnik po agentach zakupowych B2B w agentic commerce, obejmujący katalogi, akceptacje, politykę dostawców, AP2, UCP, kontrolę wydatków, realizację i gotowość AEO."
 keywords:
   - agenci zakupowi B2B

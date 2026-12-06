@@ -1,9 +1,11 @@
 ---
 title: "Circle Agent Stack: What It Means for AEO"
+metaTitle: "Circle Agent Stack: What It Means for AEO"
 date: 2026-05-17
 weight: 108
 category: "Analysis"
 description: "Circle Agent Stack gives AI agents wallets, x402 payments, CLI tools, and marketplaces. Learn what it changes for AEO and agent commerce."
+metaDescription: "Circle Agent Stack gives AI agents wallets, x402 payments, CLI tools, and marketplaces. Learn what it changes for AEO and agent commerce."
 summary: "A practical analysis of Circle Agent Stack, Agent Wallets, Circle CLI, Agent Marketplace, Nanopayments, x402, and the AEO implications for agent commerce."
 keywords:
   - Circle Agent Stack

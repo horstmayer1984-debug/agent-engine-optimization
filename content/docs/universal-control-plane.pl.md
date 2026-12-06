@@ -1,5 +1,6 @@
 ---
 title: "Universal Control Plane: zarządzanie warstwą wykonawczą"
+metaTitle: "Universal Control Plane: zarządzanie warstwą wykonawczą"
 date: 2026-03-22
 weight: 255
 category: "Architecture"

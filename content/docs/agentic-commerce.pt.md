@@ -1,10 +1,11 @@
 ---
-title: "A ascensão da negociação de agentes: por que o AEO é essencial."
-metaTitle: "Agentic Commerce AEO: como os agentes de IA mudam as compras."
+title: "A ascensão da negociação de agentes: por que o AEO é essencial"
+metaTitle: "Agentic Commerce AEO: como os agentes de IA mudam as compras"
 date: 2026-03-18
 weight: 12
 category: "Analysis"
 description: "Descubra como o comércio do agente muda a descoberta, a construção do carrinho, a finalização da compra, o atendimento e a prontidão comercial dos agentes."
+metaDescription: "Descubra como o comércio do agente muda a descoberta, a construção do carrinho, a finalização da compra, o atendimento e a prontidão comercial dos agentes."
 summary: "O comércio está entrando em uma nova camada de interface. A negociação de agentes transfere a concorrência da persuasão para a negociabilidade. AEO é a disciplina que alinha as marcas a essa realidade."
 keywords:
   - "agente comercial"

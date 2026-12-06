@@ -1,9 +1,11 @@
 ---
-title: "SEO sem cabeça: como otimizar sites desacoplados."
+title: "SEO sem cabeça: como otimizar sites desacoplados"
+metaTitle: "SEO sem cabeça: como otimizar sites desacoplados"
 date: 2026-05-23
 weight: 141
 category: "Guide"
 description: "Headless SEO explica como otimizar CMS, comércio e arquiteturas de aplicativos da web dissociadas para rastreabilidade, metadados e desempenho."
+metaDescription: "Headless SEO explica como otimizar CMS, comércio e arquiteturas de aplicativos da web dissociadas para rastreabilidade, metadados e desempenho."
 summary: "Um guia prático para SEO headless em CMS, comércio e aplicações web, com opções de renderização, verificações de rastreabilidade, regras de metadados e implicações de AEO."
 keywords:
   - "SEO sem cabeça"
@@ -12,7 +14,7 @@ keywords:
   - "CMS SEO sem cabeça"
   - "SEO de arquitetura sem cabeça"
 ---
-# Headless SEO: como otimizar sites desacoplados
+# SEO sem cabeça: como otimizar sites desacoplados
 
 Headless SEO é a prática de tornar sites desacoplados rastreáveis, indexáveis, rápidos e compreensíveis. Aplica-se quando o back-end de conteúdo ou comércio é separado do front-end. A regra principal é simples: a interface deve entregar um documento completo e pesquisável, e não apenas um aplicativo que busca conteúdo após o carregamento.
 

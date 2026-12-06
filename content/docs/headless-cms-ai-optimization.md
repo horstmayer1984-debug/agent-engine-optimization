@@ -1,9 +1,11 @@
 ---
 title: "Headless CMS for AI Optimization: Traditional vs Headless"
+metaTitle: "Headless CMS for AI Optimization: Traditional vs Headless"
 date: 2026-05-23
 weight: 143
 category: "Analysis"
 description: "Learn how headless CMS and traditional CMS architectures differ for AI optimization, AI search, structured content, and agent-readable websites."
+metaDescription: "Learn how headless CMS and traditional CMS architectures differ for AI optimization, AI search, structured content, and agent-readable websites."
 summary: "A practical guide to the difference between headless CMS architecture and traditional CMS architecture for AI optimization and AEO."
 keywords:
   - what is the difference between headless CMS architectures and traditional CMS for AI optimization

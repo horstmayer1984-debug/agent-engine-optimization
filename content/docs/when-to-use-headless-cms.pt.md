@@ -1,9 +1,11 @@
 ---
-title: "Quando usar um CMS headless: SEO e lista de verificação."
+title: "Quando usar um CMS headless: SEO e lista de verificação"
+metaTitle: "Quando usar um CMS headless: SEO e lista de verificação"
 date: 2026-05-23
 weight: 148
 category: "Guide"
 description: "Aprenda quando usar um CMS headless, quando evitá-lo e como custa SEO, otimização de IA, editores, desenvolvedores."
+metaDescription: "Aprenda quando usar um CMS headless, quando evitá-lo e como custa SEO, otimização de IA, editores, desenvolvedores."
 summary: "Um guia de decisão sobre quando usar um CMS headless, com critérios de SEO, AEO, fluxo de trabalho editorial, capacidade do desenvolvedor, desempenho e manutenção."
 keywords:
   - "quando usar CMS sem cabeça"
@@ -12,7 +14,7 @@ keywords:
   - "CMS SEO sem cabeça"
   - "CMS sem cabeça vs tradicional"
 ---
-# Quando usar um CMS sem cabeça
+# Quando usar um CMS headless: SEO e lista de verificação
 
 Use um CMS headless quando conteúdo estruturado, publicação multicanal, controle de interface personalizada ou entrega de conteúdo legível por IA criarem valor comercial claro. Evite isso quando um site simples, fluxo de trabalho de edição padrão e baixa manutenção forem mais importantes do que flexibilidade arquitetônica.
 

@@ -1,10 +1,11 @@
 ---
-title: "Rastreadores de pesquisa, agentes e treinamento da Cloudflare."
-metaTitle: "Pesquisa Cloudflare, agentes e rastreadores de treinamento."
+title: "Rastreadores de pesquisa, agentes e treinamento da Cloudflare"
+metaTitle: "Pesquisa Cloudflare, agentes e rastreadores de treinamento"
 date: 2026-07-02
 weight: 188
 category: "Analysis"
 description: "A Cloudflare agora separa o tráfego de IA em rastreadores de pesquisa, agentes e treinamento. Descubra o que isso significa para AEO, robots.txt e acesso."
+metaDescription: "A Cloudflare agora separa o tráfego de IA em rastreadores de pesquisa, agentes e treinamento. Descubra o que isso significa para AEO, robots.txt e acesso."
 summary: "Um guia prático de AEO para a taxonomia de tráfego de IA da Cloudflare de julho de 2026 para rastreadores de pesquisa, agentes e treinamento."
 keywords:
   - "Rastreadores de treinamento de agentes de pesquisa da Cloudflare"

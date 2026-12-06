@@ -1,10 +1,11 @@
 ---
-title: "Rechtlicher Hinweis."
-metaTitle: "Haftungsausschluss für Forschung."
+title: "Rechtlicher Hinweis"
+metaTitle: "Haftungsausschluss für Forschung"
 date: 2026-03-08
 weight: 101
 category: "Guide"
 description: "Rechtlicher Haftungsausschluss für Kryptowährungen, Finanzinformationen und zahlungsbezogene Inhalte auf agent-engine-optimization.com."
+metaDescription: "Rechtlicher Haftungsausschluss für Kryptowährungen, Finanzinformationen und zahlungsbezogene Inhalte auf agent-engine-optimization.com."
 summary: "Haftungsausschluss zur Agent-Engine-Optimierung, einschließlich redaktionellem Umfang, Informationsnutzung, Protokollbeschränkungen und Marktanalyse."
 keywords:
   - "AEO-Haftungsausschluss"

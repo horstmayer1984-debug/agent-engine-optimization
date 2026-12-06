@@ -1,5 +1,5 @@
 ---
-title: "Impacto do CMS Headless no SEO: benefícios, riscos."
+title: "Impacto do CMS Headless no SEO: benefícios, riscos"
 metaTitle: "Impacto do headless CMS no SEO: benefícios e riscos"
 date: 2026-05-23
 weight: 139
@@ -14,7 +14,7 @@ keywords:
   - "Riscos de SEO sem cabeça"
   - "Classificações de CMS sem cabeça"
 ---
-# Impacto do CMS Headless no SEO
+# Impacto do CMS Headless no SEO: benefícios, riscos
 
 Um CMS headless pode melhorar o SEO quando fornece páginas rápidas e rastreáveis com metadados limpos, conteúdo estruturado e links internos fortes. Pode prejudicar o SEO quando o front-end oculta o conteúdo atrás do JavaScript, esquece títulos e canônicos, quebra as visualizações ou trata o conteúdo como dados de API em vez de HTML indexável.
 

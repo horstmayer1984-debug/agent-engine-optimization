@@ -1,10 +1,11 @@
 ---
-title: "AEO für Gewerbeimmobilien: Immobilien erstellen."
-metaTitle: "AEO für Gewerbeimmobilien: Vorbereitungsleitfaden."
+title: "AEO für Gewerbeimmobilien: Objekte auffindbar und transaktionsfähig machen"
+metaTitle: "AEO für Gewerbeimmobilien"
 date: 2026-04-14
 weight: 94
 category: "Industry"
 description: "Entdecken Sie, wie Gewerbeimmobilien-Websites Angebote, Verfügbarkeit, Preise, Dokumente und Anfrage-Workflows strukturieren können."
+metaDescription: "Entdecken Sie, wie Gewerbeimmobilien-Websites Angebote, Verfügbarkeit, Preise, Dokumente und Anfrage-Workflows strukturieren können."
 summary: "KI-Systeme komprimieren 60 Tage Due-Diligence-Prüfung in Stunden. Bei Gewerbeimmobilienunternehmen, die AEO-strukturierte Immobiliendaten veröffentlichen, stammen 40 bis 60 % der institutionellen Anfragen aus Agenten-Workflows."
 keywords:
   - "AEO-Gewerbeimmobilien"

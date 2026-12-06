@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 110
 category: "Guide"
 description: "Chrome Lighthouse には、試験的なエージェント ナビゲーション チェックが含まれるようになりました。 llms.txt、WebMCP、および監査の意味を調べてください。"
+metaDescription: "Chrome Lighthouse には、試験的なエージェント ナビゲーション チェックが含まれるようになりました。 llms.txt、WebMCP、および監査の意味を調べてください。"
 summary: "llms.txt チェック、WebMCP ツールの可視性、スコアリング、AEO の次のステップなど、Chrome Lighthouse エージェントのナビゲーション監査に関する実用的なガイドです。"
 keywords:
   - "Lighthouse エージェントのナビゲーション"
@@ -13,7 +14,7 @@ keywords:
   - "SEOエージェントのナビゲーション"
   - "AEO監査"
 ---
-#Lighthouse Agentic Navigation 監査ガイド
+# Lighthouse Agentic Navigation 監査ガイド。
 
 Chrome Lighthouse エージェント ナビゲーション カテゴリは、従来の開発者監査ワークフローにエージェントの準備状況チェックを組み込むため、重要です。現在のテストは実験的なものですが、Web がどこに向かっているのかを示しています。AI エージェントには、機械可読な概要、検出可能なツール、決定論的な対話面が必要です。
 

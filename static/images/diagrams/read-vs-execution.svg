@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img">
+  <title>Read layer compared with the execution layer</title>
+  <rect width="960" height="420" fill="#f8fafc"/>
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <text x="48" y="52" fill="#090d16" font-size="22" font-weight="650">Read layer and execution layer</text>
+    <rect x="48" y="84" width="410" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="72" y="124" fill="#2563eb" font-size="16" font-weight="700">READ</text>
+    <text x="72" y="164" fill="#090d16" font-size="16">Find the page</text>
+    <text x="72" y="196" fill="#090d16" font-size="16">Quote the answer</text>
+    <text x="72" y="228" fill="#090d16" font-size="16">Summarize the policy</text>
+    <text x="72" y="280" fill="#475569" font-size="14">SEO and GEO stop here.</text>
+    <text x="72" y="306" fill="#475569" font-size="14">The agent still cannot act.</text>
+    <rect x="502" y="84" width="410" height="292" rx="14" fill="#0f172a"/>
+    <text x="526" y="124" fill="#38bdf8" font-size="16" font-weight="700">EXECUTION</text>
+    <text x="526" y="164" fill="#f8fafc" font-size="16">Call a documented API</text>
+    <text x="526" y="196" fill="#f8fafc" font-size="16">Check live price or inventory</text>
+    <text x="526" y="228" fill="#f8fafc" font-size="16">Complete the task</text>
+    <text x="526" y="280" fill="#94a3b8" font-size="14">AEO adds this layer:</text>
+    <text x="526" y="306" fill="#94a3b8" font-size="14">actions, not only citations.</text>
+  </g>
+</svg>

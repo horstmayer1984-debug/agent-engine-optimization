@@ -1,10 +1,11 @@
 ---
-title: "Google Generative AI Search Guide 2026: lo."
-metaTitle: "Google Generative AI Search Guide 2026."
+title: "Google Generative AI Search Guide 2026: Was wirklich zählt"
+metaTitle: "Google Generative AI Search Guide 2026"
 date: 2026-06-28
 weight: 175
 category: "Guide"
 description: "Der KI-Suchleitfaden von Google für 2026 trennt nützliche SEO-Arbeit vom Hype. Erfahren Sie, was Sie beheben, was Sie ignorieren und wie Sie sich vorbereiten müssen."
+metaDescription: "Der KI-Suchleitfaden von Google für 2026 trennt nützliche SEO-Arbeit vom Hype. Erfahren Sie, was Sie beheben, was Sie ignorieren und wie Sie sich vorbereiten"
 summary: "Eine praktische Lektüre der Google-Roadmap 2026 für generative KI-Funktionen in der Suche mit Schwerpunkt auf Crawlbarkeit, Snippets, Inhaltsqualität und Mythen."
 keywords:
   - "Google Generative AI Search Guide 2026"
@@ -13,7 +14,7 @@ keywords:
   - "SEO-Leitfaden im KI-Modus"
   - "Google AI SEO-Mythen"
 ---
-#Google Generative AI Search Guide 2026
+# Google Generative AI Search Guide 2026: Was wirklich zählt
 
 In den Leitlinien von Google für generative KI-Funktionen aus dem Jahr 2026 heißt es, dass die Grundlagen immer noch wichtig sind: crawlbarer Inhalt, nützliche Seiten, Snippet-Berechtigung, semantische Klarheit und technisches SEO. Darin heißt es auch, dass Websitebesitzer keine speziellen, reinen KI-Dateien wie „llms.txt“ für die Sichtbarkeit in der Google-Suche benötigen, obwohl diese Dateien anderen Agenten helfen können.
 

@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 194
 category: "Architecture"
 description: "Google ADK 2.0 kładzie nacisk na deterministyczne przepływy pracy dla niezawodnych agentów. Dowiedz się, co to oznacza dla AEO, ścieżek wykonania i zatwierdzeń."
+metaDescription: "Google ADK 2.0 kładzie nacisk na deterministyczne przepływy pracy dla niezawodnych agentów. Dowiedz się, co to oznacza dla AEO, ścieżek wykonania i"
 summary: "Przewodnik AEO po Google ADK 2.0, deterministycznych przepływach pracy, orkiestracji opartej na grafach, kontroli human-in-the-loop i niezawodnych akcjach agentów."
 keywords:
   - Google ADK 2.0
@@ -14,7 +15,7 @@ keywords:
   - warstwa wykonawcza AEO
 ---
 
-# Google ADK 2.0 i deterministyczne przepływy pracy agentów
+# Google ADK 2.0 i deterministyczne przepływy pracy agentów: Lekcje AEO
 
 Google ADK 2.0 ma znaczenie dla AEO, ponieważ kieruje projektowanie agentów w stronę deterministycznych przepływów pracy, w których ścieżka jest znana, obserwowalna i odzyskiwalna. Dokładnie tego potrzebują witryny, gdy agenci przechodzą od czytania stron do realizacji rezerwacji, zakupów, zgłoszeń wsparcia i procesów biznesowych.
 

@@ -17,6 +17,8 @@ keywords:
 
 Agent Engine Optimization 不是一项可以简单外包给 SEO 团队的技术举措。它是一项战略决策，决定了你的公司是成为成千上万自主代理的默认后端，还是在过去十年增长最快的分发渠道中被悄然排除。
 
+![90 天管理层路线图：阅读层、执行层，然后是度量与治理](/images/diagrams/executive-roadmap.svg)
+
 这份 90 天路线图专为掌握该决策权的高管打造。参见 [AEO 实施指南](/zh/docs/implement-aeo/)。
 
 ## 第 1 至 30 天：高管对齐与预算

@@ -1,6 +1,6 @@
 ---
-title: "Agentenauthentifizierung für den Handel: FIDO, AP2 und Absicht."
-metaTitle: "Agentenauthentifizierung für den Handel."
+title: "Agentenauthentifizierung für den Handel: FIDO, AP2 und Absicht"
+metaTitle: "Agentenauthentifizierung für den Handel"
 date: 2026-05-25
 lastmod: 2026-11-28
 weight: 152
@@ -15,7 +15,7 @@ keywords:
   - "AP2-Agentenzahlungen"
   - "Handel mit Agentenidentitäten"
 ---
-# Agentische Authentifizierung für den Handel
+# Agentenauthentifizierung für den Handel: FIDO, AP2 und Absicht
 
 Die Agentenauthentifizierung ist die Vertrauensebene, die zeigt, dass ein Benutzer einen KI-Agenten zum Handeln autorisiert hat. Das ist wichtig, weil der Handel echtes Geld, Lagerbestände, Loyalität und Verantwortung bewegt. AP2-, Verifiable Intent- und FIDO-Agent-Authentifizierungsarbeiten konzentrieren sich auf ein Kernanliegen: Delegierte Absichten explizit, überprüfbar, privat und überprüfbar zu machen.
 

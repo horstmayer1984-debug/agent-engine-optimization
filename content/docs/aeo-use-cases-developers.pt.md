@@ -1,10 +1,11 @@
 ---
-title: "Casos de uso de otimização do Agent Engine."
-metaTitle: "Casos de uso de AEO para desenvolvedores e fluxos de trabalho."
+title: "Casos de uso de Agent Engine Optimization para programadores e automação de código em 2026"
+metaTitle: "Casos de uso de AEO para programadores"
 date: 2026-03-19
 weight: 24
 category: "Guide"
 description: "Como os desenvolvedores se beneficiam do AEO: os agentes de IA navegam na documentação, geram código, depuram problemas e organizam fluxos."
+metaDescription: "Como os desenvolvedores se beneficiam do AEO: os agentes de IA navegam na documentação, geram código, depuram problemas e organizam fluxos."
 summary: "Ferramentas de desenvolvimento e documentação são território privilegiado para AEO. Quando repositórios, documentos e APIs são otimizados para interação com agentes, os agentes de codificação tornam-se dramaticamente mais eficazes."
 keywords:
   - "Desenvolvedores AEO"

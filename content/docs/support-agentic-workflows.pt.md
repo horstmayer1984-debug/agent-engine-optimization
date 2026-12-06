@@ -1,9 +1,11 @@
 ---
-title: "Transformando o atendimento ao cliente com fluxos de trabalho."
+title: "Transformando o atendimento ao cliente com fluxos de trabalho"
+metaTitle: "Transformando o atendimento ao cliente com fluxos de trabalho"
 date: 2026-03-22
 weight: 24
 category: "Industry"
 description: "Como estruturar bases de conhecimento, pontos de extremidade de resolução, caminhos de escalonamento e suporte entre canais para que os agentes de IA possam fazer isso."
+metaDescription: "Como estruturar bases de conhecimento, pontos de extremidade de resolução, caminhos de escalonamento e suporte entre canais para que os agentes de IA possam"
 summary: "O suporte ao cliente torna-se invisível quando os agentes de IA podem acessar bases de conhecimento estruturadas, acionar ações de resolução e escalar com contexto completo. Veja como construir esse sistema."
 keywords:
   - "agente de atendimento ao cliente"
@@ -13,7 +15,7 @@ keywords:
   - "API de escalada"
   - "suporte de IA multicanal"
 ---
-# Transformando o atendimento ao cliente com fluxos de trabalho de agentes
+# Transformando o atendimento ao cliente com fluxos de trabalho
 
 A maioria das interações de atendimento ao cliente são repetitivas: redefinições de senha, verificações de status de entrega, solicitações de reembolso, explicações de recursos. Um agente humano cuida deles em 5 a 15 minutos. Um agente de IA poderia resolvê-los em segundos, se a infraestrutura de suporte fosse projetada para interação com máquinas.
 

@@ -1,9 +1,11 @@
 ---
 title: "AEO dla niemieckich firm: gotowość na AI w UE"
+metaTitle: "AEO dla niemieckich firm: gotowość na AI w UE"
 date: 2026-05-13
 weight: 106
 category: "Guide"
 description: "Praktyczny przewodnik AEO dla niemieckich firm przygotowujących witryny, dane, interfejsy API oraz sygnały zaufania dla agentów AI zgodnie z oczekiwaniami UE."
+metaDescription: "Praktyczny przewodnik AEO dla niemieckich firm przygotowujących witryny, dane, interfejsy API oraz sygnały zaufania dla agentów AI zgodnie z oczekiwaniami UE."
 summary: "Jak niemieckie firmy mogą przygotować witryny czytelne dla agentów, dane strukturalne, llms.txt oraz kontrolowane procesy warstwy wykonawczej dla wyszukiwania AI i agentów."
 keywords:
   - AEO Niemcy

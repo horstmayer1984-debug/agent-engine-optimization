@@ -1,10 +1,11 @@
 ---
-title: "Vorbereitung auf das Zeitalter der Agenten-KI: eine Roadmap."
-metaTitle: "Vorbereitung auf das Zeitalter der Agenten-KI: AEO-Roadmap."
+title: "Vorbereitung auf das Zeitalter der Agenten-KI: eine Roadmap"
+metaTitle: "Vorbereitung auf das Zeitalter der Agenten-KI: AEO-Roadmap"
 date: 2026-03-22
 weight: 42
 category: "Guide"
 description: "Bereiten Sie sich mit praktischen Updates zu Fähigkeiten, Geschäftsmodellen, Governance, Arbeitsabläufen und Bereitschaft auf das Agenturzeitalter vor."
+metaDescription: "Bereiten Sie sich mit praktischen Updates zu Fähigkeiten, Geschäftsmodellen, Governance, Arbeitsabläufen und Bereitschaft auf das Agenturzeitalter vor."
 summary: "Das Zeitalter der Agenten erfordert eine Verlagerung von der Aufgabenausführung zur Agenten-Orchestrierung. Diese Roadmap deckt die Fähigkeiten, Geschäftsmodellübergänge und betrieblichen Änderungen ab, die in den nächsten 12 Monaten erforderlich sind."
 keywords:
   - "Vorbereitung auf die Agenten-KI"

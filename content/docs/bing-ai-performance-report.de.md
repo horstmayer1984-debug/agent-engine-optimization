@@ -1,10 +1,11 @@
 ---
-title: "Bing AI-Leistungsbericht für GEO."
-metaTitle: "Bing AI-Leistungsbericht: GEO- und AEO-Leitfaden."
+title: "Bing AI-Leistungsbericht für GEO"
+metaTitle: "Bing AI-Leistungsbericht: GEO- und AEO-Leitfaden"
 date: 2026-05-17
 weight: 111
 category: "Guide"
 description: "Bing Webmaster Tools AI Performance zeigt AI-Zitate, unterstützte Abfragen und zitierte Seiten an. Erfahren Sie, wie Sie es für GEO und AEO verwenden."
+metaDescription: "Bing Webmaster Tools AI Performance zeigt AI-Zitate, unterstützte Abfragen und zitierte Seiten an. Erfahren Sie, wie Sie es für GEO und AEO verwenden."
 summary: "Ein praktischer Leitfaden zur Bing-KI-Leistung in den Google Webmaster-Tools, einschließlich KI-Zitaten, fundierten Abfragen, zitierten Seiten, Aktualität und Inhaltsaktionen."
 keywords:
   - "Bing-KI-Leistung"

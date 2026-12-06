@@ -1,10 +1,11 @@
 ---
-title: "x402 + MCP + A2A: Der komplette Agent-Optimierungs-Stack."
-metaTitle: "x402 + MCP + A2A: Full-Stack-AEO-Architektur."
+title: "x402 + MCP + A2A: Der komplette Agent-Optimierungs-Stack"
+metaTitle: "x402 + MCP + A2A: Full-Stack-AEO-Architektur"
 date: 2026-04-12
 weight: 74
 category: "Framework"
 description: "x402 vervollständigt den AEO-Stack, indem es Zahlungen zu MCP-Tool-Anrufen und A2A-Agentenzusammenarbeit hinzufügt. Die vierschichtige Architektur für einen Agenten."
+metaDescription: "x402 vervollständigt den AEO-Stack, indem es Zahlungen zu MCP-Tool-Anrufen und A2A-Agentenzusammenarbeit hinzufügt. Die vierschichtige Architektur für einen"
 summary: "Erkennung mit llms.txt, Tool-Ausführung mit MCP, Zusammenarbeit mit A2A, Zahlung mit x402. Zusammen bilden sie den kompletten AEO-Stack für vollständig autonome Agenteninteraktionen."
 keywords:
   - "x402 MCP A2A-Akku"

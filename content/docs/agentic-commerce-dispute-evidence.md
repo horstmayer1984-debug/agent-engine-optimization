@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 157
 category: "Analysis"
 description: "Learn why agentic commerce needs better dispute evidence, how AP2 and Verifiable Intent create audit trails, and what merchants should log."
+metaDescription: "Learn why agentic commerce needs better dispute evidence, how AP2 and Verifiable Intent create audit trails, and what merchants should log."
 summary: "A guide to dispute evidence in agentic commerce, covering audit trails, verifiable intent, mandates, chargebacks, merchant logs, and user control."
 keywords:
   - agentic commerce dispute evidence
@@ -14,7 +15,7 @@ keywords:
   - agent payment evidence
 ---
 
-# Agentic Commerce Dispute Evidence
+# Agentic Commerce Dispute Evidence: Audit Trails for AI Purchases
 
 Agentic commerce dispute evidence is the record proving what the user authorized, what the agent requested, what the merchant returned, what payment was approved, and what was fulfilled. As agents gain buying authority, merchants and payment providers need audit trails that explain transactions without relying on guesswork.
 

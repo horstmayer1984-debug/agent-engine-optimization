@@ -1,6 +1,6 @@
 ---
-title: "AEO para bienes raíces comerciales: hacer que las propiedades."
-metaTitle: "AEO para bienes raíces comerciales: Guía de preparación."
+title: "AEO para bienes raíces comerciales: hacer que las propiedades"
+metaTitle: "AEO para bienes raíces comerciales: Guía de preparación"
 date: 2026-04-14
 weight: 94
 category: "Industry"

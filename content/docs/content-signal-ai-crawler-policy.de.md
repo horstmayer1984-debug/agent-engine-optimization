@@ -1,10 +1,11 @@
 ---
-title: "Content-Signal für die AI-Tracker-Richtlinie: Ein Leitfaden."
-metaTitle: "Inhaltssignal für KI- und AEO-Crawler."
+title: "Content-Signal für die AI-Tracker-Richtlinie: Ein Leitfaden"
+metaTitle: "Inhaltssignal für KI- und AEO-Crawler"
 date: 2026-07-02
 weight: 189
 category: "Guide"
 description: "Content-Signal bietet Websites eine maschinenlesbare Möglichkeit, Präferenzen für die Nutzung von KI-Inhalten auszudrücken. Finden Sie heraus, wie es passt."
+metaDescription: "Content-Signal bietet Websites eine maschinenlesbare Möglichkeit, Präferenzen für die Nutzung von KI-Inhalten auszudrücken. Finden Sie heraus, wie es passt."
 summary: "Ein Leitfaden zu Content-Signal, dem Cloudflare-Nutzungsparameter vom Juli 2026, und wie Websites KI-Crawler-Präferenzen ausdrücken können."
 keywords:
   - "Inhaltssignale KI-Tracker"
@@ -13,7 +14,7 @@ keywords:
   - "Verwenden Sie Referenz-KI-Tracker"
   - "AEO-Gleisschilder"
 ---
-#Content-Signal für die AI-Tracker-Richtlinie
+# Content-Signal für die AI-Tracker-Richtlinie: Ein Leitfaden
 
 Content-Signal ist eine maschinenlesbare Möglichkeit für Websites, auszudrücken, wie automatisierte Systeme ihre Inhalte nutzen sollen. Im Juli 2026 begann Cloudflare mit dem Testen einer „Use“-Erweiterung für Inhaltssignale in robots.txt, wodurch das Signal für AEO, KI-Suche und Agentenzugriffsrichtlinien relevanter wird.
 

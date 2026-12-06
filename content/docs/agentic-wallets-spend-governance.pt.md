@@ -1,10 +1,11 @@
 ---
-title: "Portfólios de Agentes e Governança de Gastos: Como Agentes de IA."
-metaTitle: "Carteiras de agentes e governança de gastos."
+title: "Portfólios de Agentes e Governança de Gastos: Como Agentes de IA"
+metaTitle: "Carteiras de agentes e governança de gastos"
 date: 2026-05-25
 weight: 153
 category: "Architecture"
 description: "Saiba como carteiras de agentes, limites de gastos, tokenização, registros de auditoria e controles de políticas fazem com que os pagamentos aconteçam."
+metaDescription: "Saiba como carteiras de agentes, limites de gastos, tokenização, registros de auditoria e controles de políticas fazem com que os pagamentos aconteçam."
 summary: "Um guia prático para carteiras de agentes e gerenciamento de despesas, incluindo Fireblocks, AP2, Mastercard Agent Pay, autoridade delegada, stablecoins e controles de auditoria."
 keywords:
   - "portfólios de agentes"
@@ -13,7 +14,7 @@ keywords:
   - "carteiras delegadas"
   - "controles de pagamento do agente"
 ---
-# Carteiras de agentes e governança de gastos
+# Portfólios de Agentes e Governança de Gastos: Como Agentes de IA
 
 As carteiras dos agentes permitem que os agentes de IA paguem dentro das regras definidas por um usuário ou organização. A governança de gastos é a camada de controle: orçamentos, limites de negociação, escopos de tokens, registros de auditoria, verificações de conformidade e revogação. Sem esses controlos, os pagamentos dos agentes são demasiado arriscados para o comércio de rotina.
 

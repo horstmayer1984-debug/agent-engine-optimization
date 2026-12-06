@@ -1,6 +1,6 @@
 ---
-title: "El futuro de AEO: cómo será la optimización del motor de agentes."
-metaTitle: "El futuro de la optimización del motor de agentes."
+title: "El futuro de AEO: cómo será la optimización del motor de agentes"
+metaTitle: "El futuro de la optimización del motor de agentes"
 date: 2026-03-18
 weight: 14
 category: "Analysis"

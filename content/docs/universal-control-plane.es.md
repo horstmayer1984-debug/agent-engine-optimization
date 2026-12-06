@@ -1,5 +1,6 @@
 ---
-title: "Plano de control universal: gobernanza para la capa de ejecución."
+title: "Plano de control universal: gobernanza para la capa de ejecución"
+metaTitle: "Plano de control universal: gobernanza para la capa de ejecución"
 date: 2026-03-22
 weight: 24
 category: "Architecture"

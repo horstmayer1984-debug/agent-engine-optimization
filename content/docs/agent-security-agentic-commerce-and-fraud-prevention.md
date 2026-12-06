@@ -2,6 +2,7 @@
 title: "Agentic Commerce and Fraud Prevention: Authorizing Real Agent Purchases"
 metaTitle: "Agentic Commerce Security: ChatGPT Wallet, KYH, and Fraud"
 description: "Why genuine AI agent purchases appear like fraud to traditional risk engines, how Know Your Human (KYH) connects sessions, and who bears liability."
+metaDescription: "Why genuine AI agent purchases appear like fraud to traditional risk engines, how Know Your Human (KYH) connects sessions, and who bears liability."
 summary: "Comprehensive analysis of agentic commerce fraud: ChatGPT Wallet, Sardine KYH, Forter vendor statistics, Riskified beta, and Visa/Mastercard rails."
 keywords:
   - "agentic commerce"

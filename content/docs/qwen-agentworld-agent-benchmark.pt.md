@@ -1,10 +1,11 @@
 ---
-title: "Qwen AgentWorld: O que significam os pontos de referência."
-metaTitle: "Qwen AgentWorld e referência AEO."
+title: "Qwen AgentWorld: O que significam os pontos de referência"
+metaTitle: "Qwen AgentWorld e referência AEO"
 date: 2026-06-28
 weight: 183
 category: "Analysis"
 description: "Qwen AgentWorld é um modelo de tendência Hugging Face para simulação de agentes. Descubra o que AgentWorldBench significa para sites."
+metaDescription: "Qwen AgentWorld é um modelo de tendência Hugging Face para simulação de agentes. Descubra o que AgentWorldBench significa para sites."
 summary: "Uma análise prática de AEO do Qwen AgentWorld, AgentWorldBench, simulação de ambiente e por que os sites precisam de fluxos de trabalho de agentes testáveis."
 keywords:
   - "Mundo do Agente Qwen"
@@ -13,7 +14,7 @@ keywords:
   - "simulação de ambiente de agente"
   - "Modelo de agente Qwen"
 ---
-#Qwen AgentWorld e AEO
+# Qwen AgentWorld: O que significam os pontos de referência
 
 Qwen AgentWorld é importante para o AEO porque aponta para uma mudança na avaliação dos agentes: os modelos são treinados e julgados em ambientes simulados, não apenas em tarefas de texto. Os sites devem esperar que os agentes avaliem ações, transições de estado e resultados, portanto, as páginas e ferramentas devem ser testáveis.
 

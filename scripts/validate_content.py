@@ -560,7 +560,7 @@ def main(argv: list[str] | None = None) -> int:
         fixed,
         args.max_details,
     )
-    if not baseline_entries:
+    if not baseline_path.exists():
         print(f"No baseline found. Create it with: --baseline {baseline_path.as_posix()} --update-baseline")
         return 1
     if new:

@@ -1,10 +1,11 @@
 ---
-title: "O futuro do AEO: como será a otimização do mecanismo do agente."
-metaTitle: "O futuro da otimização do mecanismo do agente."
+title: "O futuro do AEO: como será a otimização do mecanismo do agente"
+metaTitle: "O futuro da otimização do mecanismo do agente"
 date: 2026-03-18
 weight: 14
 category: "Analysis"
 description: "AEO ainda é cedo, mas a direção é clara. Esta análise mostra como o Agent Engine Optimization evoluirá de uma tática de nicho para."
+metaDescription: "AEO ainda é cedo, mas a direção é clara. Esta análise mostra como o Agent Engine Optimization evoluirá de uma tática de nicho para."
 summary: "O AEO além de 2026 concentra-se menos em táticas de conteúdo e mais em saber se uma empresa pode se apresentar como um sistema executável e confiável para os agentes de IA."
 keywords:
   - "futuro da AEO"

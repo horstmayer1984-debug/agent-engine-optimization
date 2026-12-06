@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 194
 category: "Architecture"
 description: "Google ADK 2.0 emphasizes deterministic workflows for reliable agents. Learn what it means for AEO, execution paths, and approvals."
+metaDescription: "Google ADK 2.0 emphasizes deterministic workflows for reliable agents. Learn what it means for AEO, execution paths, and approvals."
 summary: "An AEO guide to Google ADK 2.0, deterministic workflows, graph-based orchestration, human-in-the-loop controls, and reliable agent actions."
 keywords:
   - Google ADK 2.0
@@ -14,7 +15,7 @@ keywords:
   - AEO execution layer
 ---
 
-# Google ADK 2.0 and Deterministic Agent Workflows
+# Google ADK 2.0 and Deterministic Agent Workflows: AEO Lessons
 
 Google ADK 2.0 matters for AEO because it pushes agent design toward deterministic workflows where the path is known, observable, and recoverable. That is exactly what websites need when agents move from reading pages to completing bookings, purchases, support requests, and business processes.
 

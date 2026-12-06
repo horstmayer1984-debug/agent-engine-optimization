@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 129
 category: "Guide"
 description: "Learn how robots.txt affects AI crawlers, why OAI-SearchBot matters for ChatGPT Search, and how publishers can choose a practical crawl policy."
+metaDescription: "Learn how robots.txt affects AI crawlers, why OAI-SearchBot matters for ChatGPT Search, and how publishers can choose a practical crawl policy."
 summary: "A practical guide to AI crawlers and robots.txt, covering crawl access, OAI-SearchBot, search visibility, CDN checks, and publisher tradeoffs."
 keywords:
   - AI crawlers robots.txt

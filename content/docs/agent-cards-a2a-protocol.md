@@ -1,9 +1,11 @@
 ---
 title: "Agent Cards and A2A Protocol for Agent-Ready Sites"
+metaTitle: "Agent Cards and A2A Protocol for Agent-Ready Sites"
 date: 2026-04-12
 weight: 63
 category: "Architecture"
 description: "How Agent Cards and A2A help autonomous agents discover capabilities, collaborate safely, and interact with agent-ready websites."
+metaDescription: "How Agent Cards and A2A help autonomous agents discover capabilities, collaborate safely, and interact with agent-ready websites."
 summary: "Agent Cards tell other agents what your site can do. The A2A protocol enables direct agent-to-agent task exchange. Together they make your site discoverable and collaborative in multi-agent workflows."
 keywords:
   - agent card json

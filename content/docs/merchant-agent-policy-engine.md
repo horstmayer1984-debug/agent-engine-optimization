@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 154
 category: "Guide"
 description: "Learn why merchants need policy engines for AI agents, what rules to define, and how agent policy connects to cart, payment, fulfillment, and AEO."
+metaDescription: "Learn why merchants need policy engines for AI agents, what rules to define, and how agent policy connects to cart, payment, fulfillment, and AEO."
 summary: "A practical guide to merchant policy engines for agentic commerce, including product eligibility, risk rules, spending limits, identity, fulfillment, and dispute readiness."
 keywords:
   - merchant agent policy engine

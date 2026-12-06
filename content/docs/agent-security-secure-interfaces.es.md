@@ -2,6 +2,7 @@
 title: "Interfaces Seguras para Agentes: Protección de API, MCP y WebMCP"
 metaTitle: "Interfaces Seguras: Seguridad en MCP y Validación de Origen"
 description: "MCP es un mecanismo de integración, no una frontera de seguridad. Aprenda sobre riesgos de DNS rebinding, verificación de origen y control humano."
+metaDescription: "MCP es un mecanismo de integración, no una frontera de seguridad. Aprenda sobre riesgos de DNS rebinding, verificación de origen y control humano."
 summary: "Protección de interfaces de agentes: vulnerabilidades CVE, estudio I-HITL de evasión de límites y directrices de seguridad MCP."
 keywords:
   - "interfaces seguras"

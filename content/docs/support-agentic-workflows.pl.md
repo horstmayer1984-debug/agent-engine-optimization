@@ -1,9 +1,11 @@
 ---
 title: "Transformacja obsługi klienta dzięki przepływom agentowym"
+metaTitle: "Transformacja obsługi klienta dzięki przepływom agentowym"
 date: 2026-03-22
 weight: 253
 category: "Industry"
 description: "Jak ustrukturyzować bazy wiedzy, punkty końcowe rozwiązywania problemów, ścieżki eskalacji i wsparcie wielokanałowe, aby agenty AI mogły autonomicznie rozwiązywać problemy klientów."
+metaDescription: "Jak ustrukturyzować bazy wiedzy, punkty końcowe rozwiązywania problemów, ścieżki eskalacji i wsparcie wielokanałowe, aby agenty AI mogły autonomicznie"
 summary: "Obsługa klienta staje się niewidoczna, gdy agenty AI mają dostęp do ustrukturyzowanych baz wiedzy, mogą uruchamiać akcje naprawcze i eskalować sprawy z pełnym kontekstem. Oto jak zbudować taki system."
 keywords:
   - agentowa obsługa klienta

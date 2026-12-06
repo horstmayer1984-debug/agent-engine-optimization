@@ -1,9 +1,11 @@
 ---
 title: "AEO for Healthcare Providers: Agent Readiness"
+metaTitle: "AEO for Healthcare Providers: Agent Readiness"
 date: 2026-05-13
 weight: 104
 category: "Industry"
 description: "How healthcare providers can make services, eligibility, appointment flows, and patient-facing content readable and usable for AI agents."
+metaDescription: "How healthcare providers can make services, eligibility, appointment flows, and patient-facing content readable and usable for AI agents."
 summary: "A practical AEO guide for clinics, hospitals, telehealth platforms, and care networks that need agent-readable healthcare content and workflows."
 keywords:
   - AEO healthcare

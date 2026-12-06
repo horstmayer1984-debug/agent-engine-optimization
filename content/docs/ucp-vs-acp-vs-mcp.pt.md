@@ -1,11 +1,12 @@
 ---
-title: "UCP, ACP e MCP: os três protocolos que irão promover."
-metaTitle: "UCP vs ACP vs MCP: comparação de protocolos."
+title: "UCP, ACP e MCP: os três protocolos que sustentam a Agent Engine Optimization em 2026"
+metaTitle: "UCP, ACP e MCP em 2026"
 date: 2026-04-14
 lastmod: 2026-11-28
 weight: 90
 category: "Framework"
 description: "O MCP fornece contexto, o UCP lida com os ciclos de vida do comércio, o ACP permite o checkout nativo do ChatGPT. Como os três protocolos diferem."
+metaDescription: "O MCP fornece contexto, o UCP lida com os ciclos de vida do comércio, o ACP permite o checkout nativo do ChatGPT. Como os três protocolos diferem."
 summary: "Três protocolos dominarão a infraestrutura dos agentes em 2026. O MCP conecta os agentes aos dados. O UCP cuida de todo o ciclo de vida do comércio. ACP permite pagamento dentro do ChatGPT. Veja quando usar cada um."
 keywords:
   - "UCP x ACP x MCP"
@@ -16,6 +17,8 @@ keywords:
   - "pilha de protocolos do agente 2026"
 ---
 Três protocolos dominam a camada de infraestrutura do Agent Engine Optimization em 2026. Cada um resolve um problema diferente. Escolher o errado desperdiça tempo de desenvolvimento. A escolha da combinação certa oferece aos agentes um caminho completo, desde o acesso aos dados até a conclusão da transação.
+
+![MCP, UCP e ACP em comparação: ferramentas e contexto, ciclo comercial e checkout agêntico](/images/diagrams/protocol-comparison.svg)
 
 MCP (Model Context Protocol) conecta agentes aos seus dados. UCP (Protocolo de Comércio Universal) lida com todo o ciclo de vida do comércio. ACP (Agent Commerce Protocol) permite o pagamento direto dentro do ChatGPT sem que o comprador visite seu site.
 

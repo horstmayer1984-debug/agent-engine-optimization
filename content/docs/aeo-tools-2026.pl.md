@@ -5,6 +5,7 @@ date: 2026-12-05
 weight: 266
 category: "Guide"
 description: "Które narzędzia naprawdę działają w Agent Engine Optimization (AEO), co potwierdzają dane i praktyczny proces dla Hugo na GitHub Pages (stan na 5 grudnia 2026)."
+metaDescription: "Które narzędzia naprawdę działają w Agent Engine Optimization (AEO), co potwierdzają dane i praktyczny proces dla Hugo na GitHub Pages (stan na 5 grudnia"
 summary: "Które narzędzia naprawdę działają w Agent Engine Optimization (AEO), co potwierdzają dane i praktyczny proces dla Hugo na GitHub Pages (stan na 5 grudnia 2026)."
 keywords:
   - "narzędzia AEO 2026"

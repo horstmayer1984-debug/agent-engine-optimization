@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 162
 category: "Guide"
 description: "Learn how ecommerce teams can combine SEO and AEO to improve product discovery, AI shopping visibility, cart readiness, and agentic commerce conversion."
+metaDescription: "Learn how ecommerce teams can combine SEO and AEO to improve product discovery, AI shopping visibility, cart readiness, and agentic commerce conversion."
 summary: "A practical ecommerce AEO SEO guide for product pages, structured data, AI shopping agents, merchant policies, attribution, and agentic commerce readiness."
 keywords:
   - AEO SEO ecommerce

@@ -1,9 +1,11 @@
 ---
-title: "MCP-Anwendungen: Interaktive Schnittstellen für Workflows."
+title: "MCP-Anwendungen: Interaktive Schnittstellen für Workflows"
+metaTitle: "MCP-Anwendungen: Interaktive Schnittstellen für Workflows"
 date: 2026-05-17
 weight: 135
 category: "Architecture"
 description: "Entdecken Sie, was MCP-Anwendungen sind, wie interaktive Benutzeroberflächenkomponenten in MCP-Hosts funktionieren und wann Websites."
+metaDescription: "Entdecken Sie, was MCP-Anwendungen sind, wie interaktive Benutzeroberflächenkomponenten in MCP-Hosts funktionieren und wann Websites."
 summary: "Ein praktischer Leitfaden für MCP-Anwendungen, der Online-Benutzeroberfläche, sicheres Rendering, Anwendungsfälle und die Art und Weise, wie die Erweiterung das agentenorientierte Produktdesign verändert, abdeckt."
 keywords:
   - "MCP-Anwendungen"
@@ -12,7 +14,7 @@ keywords:
   - "Modellkontextprotokollanwendungen"
   - "Benutzeroberfläche für Agenten-Workflows"
 ---
-# MCP-Anwendungen: Interaktive Schnittstellen für Agenten-Workflows
+# MCP-Anwendungen: Interaktive Schnittstellen für Workflows
 
 MCP-Anwendungen sind eine offizielle Erweiterung des Model Context Protocol, die es Tools ermöglicht, interaktive Benutzeroberflächen und nicht nur Text oder strukturierte Daten zurückzugeben. Dies ist wichtig, da einige Arbeitsabläufe von Agenten Diagramme, Genehmigungsformulare, Dashboards oder mehrstufige Kontrollen innerhalb der Konversation selbst erfordern. MCP-Anwendungen halten den Workflow im Kontext und bieten Benutzern gleichzeitig eine umfangreichere Benutzeroberfläche, wenn einfacher Text nicht ausreicht.
 

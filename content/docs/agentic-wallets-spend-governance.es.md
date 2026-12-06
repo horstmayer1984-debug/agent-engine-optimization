@@ -1,10 +1,11 @@
 ---
-title: "Carteras agentes y gobernanza del gasto: cómo los agentes de IA."
-metaTitle: "Carteras agentes y gobernanza del gasto."
+title: "Carteras agentes y gobernanza del gasto: cómo los agentes de IA"
+metaTitle: "Carteras agentes y gobernanza del gasto"
 date: 2026-05-25
 weight: 153
 category: "Architecture"
 description: "Descubra cómo las carteras de agentes, los límites de gasto, la tokenización, los registros de auditoría y los controles de políticas hacen que los pagos."
+metaDescription: "Descubra cómo las carteras de agentes, los límites de gasto, la tokenización, los registros de auditoría y los controles de políticas hacen que los pagos."
 summary: "Una guía práctica para billeteras agentes y gestión de gastos, que incluye Fireblocks, AP2, Mastercard Agent Pay, autoridad delegada, monedas estables y controles de auditoría."
 keywords:
   - carteras agentes
@@ -13,7 +14,7 @@ keywords:
   - billeteras delegadas
   - controles de pago agentes
 ---
-# Carteras agentes y gobernanza del gasto
+# Carteras agentes y gobernanza del gasto: cómo los agentes de IA
 
 Las billeteras agentes permiten a los agentes de IA pagar dentro de las reglas establecidas por un usuario u organización. La gobernanza del gasto es la capa de control: presupuestos, límites comerciales, alcances de tokens, registros de auditoría, comprobaciones de cumplimiento y revocación. Sin esos controles, los pagos agentes son demasiado riesgosos para el comercio rutinario.
 

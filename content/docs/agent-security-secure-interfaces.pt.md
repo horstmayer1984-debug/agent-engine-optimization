@@ -2,6 +2,7 @@
 title: "Interfaces Seguras para Agentes: Protegendo APIs, MCP e WebMCP"
 metaTitle: "Interfaces Seguras: Segurança MCP e Validação de Origem"
 description: "MCP é camada de integração, não barreira de segurança. Proteja-se contra DNS rebinding, tokens repassados e falhas no human-in-the-loop."
+metaDescription: "MCP é camada de integração, não barreira de segurança. Proteja-se contra DNS rebinding, tokens repassados e falhas no human-in-the-loop."
 summary: "Proteção de interfaces de agentes: CVEs em servidores MCP, estudo I-HITL e melhores práticas de segurança MCP."
 keywords:
   - "interfaces seguras"

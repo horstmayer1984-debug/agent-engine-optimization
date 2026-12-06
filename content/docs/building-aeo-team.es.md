@@ -1,6 +1,6 @@
 ---
-title: "Cómo crear un equipo AEO: funciones, habilidades y estructura."
-metaTitle: "Cómo crear un equipo AEO para agentes y búsqueda de IA."
+title: "Cómo crear un equipo AEO: funciones, habilidades y estructura"
+metaTitle: "Cómo crear un equipo AEO para agentes y búsqueda de IA"
 date: 2026-04-19
 weight: 113
 category: "Guide"

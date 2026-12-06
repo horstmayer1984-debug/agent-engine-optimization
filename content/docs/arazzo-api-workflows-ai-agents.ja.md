@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 115
 category: "Architecture"
 description: "Arazzo は、OpenAPI 上で機械可読な API ワークフローを定義します。これがレイヤーの AI、MCP、SEO エージェントにとって重要である理由を確認してください。"
+metaDescription: "Arazzo は、OpenAPI 上で機械可読な API ワークフローを定義します。これがレイヤーの AI、MCP、SEO エージェントにとって重要である理由を確認してください。"
 summary: "Arazzo による AI エージェント向けの実践的なガイド。ワークフローの説明、OpenAPI シーケンス、成功基準、AEO 導入パターンについて説明しています。"
 keywords:
   - "アラッツォ仕様"
@@ -13,7 +14,7 @@ keywords:
   - "エージェント対応 API"
   - "SEO実行層"
 ---
-# AI エージェント向けの Arazzo API ワークフロー
+# AI エージェント用の Arazzo API ワークフロー。
 
 OpenAPI は個々の API 操作を記述しているため、Arazzo は AEO にとって重要ですが、エージェントは多くの場合ワークフローを必要とします。予約、見積もり、支払い、またはオンボーディングのタスクでは、正しい順序で複数の API 呼び出しが必要になる場合があります。 Arazzo は、これらのシーケンスを記述するための機械可読な方法をチームに提供します。
 

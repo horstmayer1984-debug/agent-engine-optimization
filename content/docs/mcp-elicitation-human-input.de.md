@@ -1,5 +1,6 @@
 ---
-title: "Einholen von MCP: menschlicher Input für Arbeitsabläufe."
+title: "Einholen von MCP: menschlicher Input für Arbeitsabläufe"
+metaTitle: "Einholen von MCP: menschlicher Input für Arbeitsabläufe"
 date: 2026-05-23
 lastmod: 2026-11-28
 weight: 134
@@ -14,7 +15,7 @@ keywords:
   - "MCP-Benutzereingabe"
   - "Sicherheit des Agenten-Workflows"
 ---
-# Einholen von MCP: Menschlicher Input für sicherere Agenten-Workflows
+# Einholen von MCP: menschlicher Input für Arbeitsabläufe
 
 Mit MCP Elicitation kann ein MCP-Server während der Ausführung eines Workflows strukturierte Informationen vom Benutzer über den Client anfordern. Dies ist nützlich, wenn ein Agent fehlende Details benötigt, sollte aber nicht für vertrauliche Informationen verwendet werden. Ein gutes Get-Design macht Agenten-Workflows sicherer, da Benutzer Anfragen annehmen, ablehnen oder stornieren können, anstatt eine versteckte Automatisierung durchlaufen zu müssen.
 

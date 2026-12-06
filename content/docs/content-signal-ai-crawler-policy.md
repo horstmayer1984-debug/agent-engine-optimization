@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 189
 category: "Guide"
 description: "Content-Signal gives websites a machine-readable way to express AI content-use preferences. Learn how it fits robots.txt and AEO."
+metaDescription: "Content-Signal gives websites a machine-readable way to express AI content-use preferences. Learn how it fits robots.txt and AEO."
 summary: "A guide to Content-Signal, Cloudflare's July 2026 use parameter, and how websites can express AI crawler preferences."
 keywords:
   - Content-Signal AI crawlers
@@ -14,7 +15,7 @@ keywords:
   - AEO crawler signals
 ---
 
-# Content-Signal for AI Crawler Policy
+# Content-Signal for AI Crawler Policy: A Practical AEO Guide
 
 Content-Signal is a machine-readable way for websites to express how they want automated systems to use their content. In July 2026, Cloudflare began testing a `use` extension for Content Signals in robots.txt, making the signal more relevant for AEO, AI search, and agent access policy.
 

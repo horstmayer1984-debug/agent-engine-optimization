@@ -1,9 +1,11 @@
 ---
 title: "Headless CMS 对 SEO 的影响：优势、风险与修复"
+metaTitle: "Headless CMS 对 SEO 的影响：优势、风险与修复"
 date: 2026-05-23
 weight: 139
 category: "Guide"
 description: "了解 Headless CMS 如何影响 SEO、排名在哪些方面可以提升、哪些技术风险会损害可见性，以及如何在不损失流量的情况下上线。"
+metaDescription: "了解 Headless CMS 如何影响 SEO、排名在哪些方面可以提升、哪些技术风险会损害可见性，以及如何在不损失流量的情况下上线。"
 summary: "关于 Headless CMS 架构对 SEO 影响的实用指南，涵盖渲染、元数据、内部链接、图片、性能以及 AI 搜索就绪度。"
 keywords:
   - headless CMS 对 SEO 的影响
@@ -13,7 +15,7 @@ keywords:
   - headless CMS 排名
 ---
 
-# Headless CMS 对 SEO 的影响
+# Headless CMS 对 SEO 的影响：优势、风险与修复
 
 当 Headless CMS 能够交付快速、可抓取、带有清晰元数据、结构化内容和强大内部链接的页面时，它可以提升 SEO。而当客户端隐藏内容在 JavaScript 之后、遗漏标题和规范标签、破坏预览，或将内容仅视为 API 数据而非可索引 HTML 时，它会损害 SEO。
 

@@ -1,9 +1,11 @@
 ---
-title: "Recursos MCP versus ferramentas versus prompts."
+title: "Recursos MCP versus ferramentas versus prompts"
+metaTitle: "Recursos MCP versus ferramentas versus prompts"
 date: 2026-05-23
 weight: 135
 category: "Guide"
 description: "Compare recursos, ferramentas e prompts do MCP. Descubra o que cada recurso faz, quando usá-lo e como projetar integrações de agentes mais claras."
+metaDescription: "Compare recursos, ferramentas e prompts do MCP. Descubra o que cada recurso faz, quando usá-lo e como projetar integrações de agentes mais claras."
 summary: "Uma comparação prática de recursos, ferramentas e prompts do MCP para desenvolvedores que criam sistemas legíveis por agentes e modelam integrações de protocolo de contexto."
 keywords:
   - "Recursos PCM"
@@ -12,7 +14,7 @@ keywords:
   - "Recursos do protocolo de contexto do modelo"
   - "integrações de agentes"
 ---
-# Recursos CCM vs. Ferramentas vs. Prompts: A Diferença Prática
+# Recursos MCP versus ferramentas versus prompts
 
 Os recursos do MCP fornecem contexto, as ferramentas executam ações e os prompts fornecem instruções reutilizáveis. A diferença é importante porque o mau design do MCP torna os agentes não confiáveis: os dados não devem ser expostos como uma ação, as ações não devem ser ocultadas em prompts e os prompts não devem substituir definições de capacidade estruturadas.
 

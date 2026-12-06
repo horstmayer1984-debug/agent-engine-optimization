@@ -2,6 +2,7 @@
 title: "面向智能体的安全接口：加固 API、MCP 与 WebMCP"
 metaTitle: "安全智能体接口：MCP 安全与来源验证"
 description: "MCP 是集成机制，而非安全边界。了解 DNS 重绑定风险、Origin 检查、令牌透传以及人在回路控制。"
+metaDescription: "MCP 是集成机制，而非安全边界。了解 DNS 重绑定风险、Origin 检查、令牌透传以及人在回路控制。"
 summary: "加固智能体接口：CVE-2026-77359、CVE-2026-76807、I-HITL 支出研究、Claude Code 令牌泄漏以及 MCP 安全规范。"
 keywords:
   - "安全接口"

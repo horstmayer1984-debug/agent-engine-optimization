@@ -1853,3 +1853,18 @@ details p {
 
 /* --- P2.3 Hover-Bewegung auf häufigen Elementen entfernen (motion.md › avoid motion on frequent interactions) --- */
 .text-link:hover, .site-nav .cta:hover, .subpage-nav a:hover { transform: none; }
+
+/* CJK and Cyrillic: Latin webfonts stay for Latin glyphs. Missing scripts use an explicit system stack. */
+html[lang="ru"] {
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+html[lang="ja"] {
+  --font-display: "Plus Jakarta Sans", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+  --font-body: "Inter", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+}
+html[lang="zh-CN"] {
+  --font-display: "Plus Jakarta Sans", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-body: "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}

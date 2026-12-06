@@ -1,10 +1,11 @@
 ---
-title: "Casos de uso de otimização do Agent Engine para marketing."
-metaTitle: "Casos de uso de AEO para equipes de marketing e pesquisa de IA."
+title: "Casos de uso de otimização do Agent Engine para marketing"
+metaTitle: "Casos de uso de AEO para equipes de marketing e pesquisa de IA"
 date: 2026-03-19
 weight: 23
 category: "Guide"
 description: "Como o AEO molda o marketing: os agentes de IA selecionam conteúdo, qualificam leads, comparam soluções e impulsionam a descoberta."
+metaDescription: "Como o AEO molda o marketing: os agentes de IA selecionam conteúdo, qualificam leads, comparam soluções e impulsionam a descoberta."
 summary: "Os agentes de IA consomem conteúdo de marketing antes que ele chegue aos humanos. AEO garante que seu conteúdo seja selecionado, citado e aplicado em fluxos de trabalho de descoberta mediados por agentes."
 keywords:
   - "Marketing AEO"

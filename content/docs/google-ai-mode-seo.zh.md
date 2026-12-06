@@ -1,9 +1,11 @@
 ---
 title: "Google AI Mode SEO：网站所有者应该做什么"
+metaTitle: "Google AI Mode SEO：网站所有者应该做什么"
 date: 2026-05-17
 weight: 234
 category: "Guide"
 description: "了解 Google AI Mode 的工作原理、查询扇出带来的变化，以及哪些 SEO 实践有助于页面保持资格、实用性和易引用性。"
+metaDescription: "了解 Google AI Mode 的工作原理、查询扇出带来的变化，以及哪些 SEO 实践有助于页面保持资格、实用性和易引用性。"
 summary: "Google AI Mode SEO 实用指南，涵盖查询扇出、Search Console 报告、内容结构以及网站所有者实际应做的改变。"
 keywords:
   - Google AI Mode SEO

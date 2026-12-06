@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 180
 category: "Architecture"
 description: "CrewAI is a popular multi-agent framework. Learn what role-based agent workflows mean for AEO, content structure, approvals, and measurement."
+metaDescription: "CrewAI is a popular multi-agent framework. Learn what role-based agent workflows mean for AEO, content structure, approvals, and measurement."
 summary: "A practical AEO guide to CrewAI-style multi-agent workflows, with implications for task design, handoffs, policies, and website readiness."
 keywords:
   - CrewAI multi-agent workflows
@@ -14,7 +15,7 @@ keywords:
   - autonomous agent workflows
 ---
 
-# CrewAI Multi-Agent Workflows
+# CrewAI Multi-Agent Workflows: What Website Teams Should Prepare
 
 CrewAI matters for AEO because it shows how agent work can be split across roles. One agent may research, another may compare, another may draft, and another may execute. Websites should prepare for coordinated agent workflows, not only single-agent visits.
 

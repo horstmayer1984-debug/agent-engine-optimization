@@ -1,9 +1,11 @@
 ---
-title: "AEO für Versicherungsunternehmen: Vorbereitung von KI-Agenten."
+title: "AEO für Versicherungsunternehmen: Vorbereitung von KI-Agenten"
+metaTitle: "AEO für Versicherungsunternehmen: Vorbereitung von KI-Agenten"
 date: 2026-04-14
 weight: 93
 category: "Industry"
 description: "Wie Versicherungsunternehmen Underwriting-APIs, Versicherungsdaten, Schadensabläufe und Vertrauenssignale optimieren können."
+metaDescription: "Wie Versicherungsunternehmen Underwriting-APIs, Versicherungsdaten, Schadensabläufe und Vertrauenssignale optimieren können."
 summary: "Versicherungsunternehmen, die AEO implementieren, verzeichnen zwei- bis dreimal mehr von Agenten initiierte Policenumwandlungen. Spediteure ohne strukturierte Dokumentation werden stillschweigend von den Agentenempfehlungsflüssen ausgeschlossen."
 keywords:
   - "AEO-Versicherung"

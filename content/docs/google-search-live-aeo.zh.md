@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 138
 category: "Analysis"
 description: "Google Search Live 将语音主导的 AI Mode 交互引入搜索。了解这对 AEO、内容结构、本地意图和答案友好页面的意义。"
+metaDescription: "Google Search Live 将语音主导的 AI Mode 交互引入搜索。了解这对 AEO、内容结构、本地意图和答案友好页面的意义。"
 summary: "以 AEO 为核心的 Google Search Live 指南，涵盖实时 AI 搜索行为、查询扇出、语音交互以及网站应如何准备内容。"
 keywords:
   - Google Search Live

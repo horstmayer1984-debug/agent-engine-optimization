@@ -1,6 +1,6 @@
 ---
-title: "Cómo programar sitios web para agentes de IA: 5 elementos."
-metaTitle: "Cómo programar sitios web para agentes de IA."
+title: "Cómo programar sitios web para agentes de IA: 5 elementos"
+metaTitle: "Cómo programar sitios web para agentes de IA"
 date: 2026-04-12
 weight: 60
 category: "Architecture"

@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 163
 category: "Guide"
 description: "遵循这份 30 天 AEO SEO 实施计划，将 Search Console 需求转化为更优质的页面、AI 搜索可见性以及代理就绪的基础设施。"
+metaDescription: "遵循这份 30 天 AEO SEO 实施计划，将 Search Console 需求转化为更优质的页面、AI 搜索可见性以及代理就绪的基础设施。"
 summary: "面向已获得展示量、希望改进标题、内容、内链、AI 就绪度和执行路径的团队的 30 天 AEO SEO 实施计划。"
 keywords:
   - AEO SEO 实施
@@ -14,7 +15,7 @@ keywords:
   - AI 搜索实施计划
 ---
 
-# AEO SEO 实施计划
+# AEO SEO 实施计划：30 天从搜索可见性到代理就绪
 
 AEO SEO 实施计划应从已经获得搜索展示量的页面开始。先优化已有排名的页面，然后再添加支撑内容、内链、AI 可读结构以及执行层信号。这份 30 天计划将查询信号转化为切实的优化冲刺。
 

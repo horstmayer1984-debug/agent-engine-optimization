@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 191
 category: "Analysis"
 description: "Cloudflare 的 Monetization Gateway 使用 x402 为页面、API、数据集和 MCP 工具收费。了解其对 AEO 和智能体支付的影响。"
+metaDescription: "Cloudflare 的 Monetization Gateway 使用 x402 为页面、API、数据集和 MCP 工具收费。了解其对 AEO 和智能体支付的影响。"
 summary: "关于 Cloudflare 的 Monetization Gateway、x402 支付、付费 MCP 工具以及智能体可读货币化的 AEO 分析。"
 keywords:
   - Cloudflare Monetization Gateway
@@ -14,7 +15,7 @@ keywords:
   - 智能体货币化
 ---
 
-# Cloudflare Monetization Gateway 与 x402
+# Cloudflare Monetization Gateway 与 x402：对智能体支付意味着什么
 
 Cloudflare 的 Monetization Gateway 是 2026 年 7 月发布的一项官方公告，它指向了一种实用的智能体支付模式：在 HTTP 层为资源收费，并通过 x402 进行支付结算。对于 AEO 而言，这很重要，因为智能体可读的内容和工具很快可能需要机器可读的定价、访问权限和支付凭证。
 

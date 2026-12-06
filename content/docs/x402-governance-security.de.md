@@ -1,10 +1,11 @@
 ---
-title: "Grundlage, Governance und Sicherheit x402: Was jeder Builder braucht."
-metaTitle: "Governance und Sicherheit x402 für Agentenzahlungen."
+title: "Grundlage, Governance und Sicherheit x402: Was jeder Builder braucht"
+metaTitle: "Governance und Sicherheit x402 für Agentenzahlungen"
 date: 2026-04-12
 weight: 73
 category: "Architecture"
 description: "Die x402 Foundation unter der Linux Foundation bietet neutrale Sicherheits- und Governance-Standards für Agentenzahlungen. Best Practices."
+metaDescription: "Die x402 Foundation unter der Linux Foundation bietet neutrale Sicherheits- und Governance-Standards für Agentenzahlungen. Best Practices."
 summary: "Die x402 Foundation stellt sicher, dass kein Unternehmen die Zahlungen der Agenten kontrolliert. Offene Spezifikationen, Gründungsmitglieder wie Google, Stripe und Visa sowie klare Sicherheitsstandards für den Produktionseinsatz."
 keywords:
   - "x402-Stiftung"

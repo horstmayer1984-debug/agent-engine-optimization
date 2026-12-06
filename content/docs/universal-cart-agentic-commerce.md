@@ -5,6 +5,7 @@ date: 2026-05-25
 weight: 150
 category: "Guide"
 description: "Learn how Universal Cart changes agentic commerce, what merchants should prepare, and why cart portability affects checkout, attribution, and AEO."
+metaDescription: "Learn how Universal Cart changes agentic commerce, what merchants should prepare, and why cart portability affects checkout, attribution, and AEO."
 summary: "A merchant guide to Universal Cart in agentic commerce, covering cross-retailer carts, UCP checkout, product data, attribution, policy, and readiness steps."
 keywords:
   - Universal Cart agentic commerce

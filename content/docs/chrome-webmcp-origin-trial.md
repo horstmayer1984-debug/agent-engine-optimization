@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 174
 category: "Guide"
 description: "Chrome WebMCP is entering origin-trial territory. Use this readiness checklist for forms, tools, permissions, analytics, and agent-safe UX."
+metaDescription: "Chrome WebMCP is entering origin-trial territory. Use this readiness checklist for forms, tools, permissions, analytics, and agent-safe UX."
 summary: "A practical Chrome WebMCP origin-trial checklist for teams preparing websites for browser-based agents and structured tool exposure."
 keywords:
   - Chrome WebMCP origin trial
@@ -14,7 +15,7 @@ keywords:
   - WebMCP tools
 ---
 
-# Chrome WebMCP Origin Trial Checklist
+# Chrome WebMCP Origin Trial: Website Readiness Checklist
 
 Chrome's WebMCP work gives websites a way to expose structured tools for browser-based agents. The practical opportunity is not "AI browsing" as a buzzword. It is making forms, settings, diagnostics, carts, and workflows understandable enough that an agent can act with fewer brittle clicks.
 

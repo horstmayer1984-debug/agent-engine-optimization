@@ -1,10 +1,11 @@
 ---
-title: "IndexNow para visibilidade de pesquisa de IA."
-metaTitle: "IndexNow para visibilidade de pesquisa de IA: Guia AEO."
+title: "IndexNow para visibilidade de pesquisa de IA"
+metaTitle: "IndexNow para visibilidade de pesquisa de IA: Guia AEO"
 date: 2026-05-17
 weight: 112
 category: "Guide"
 description: "IndexNow ajuda os mecanismos de pesquisa a descobrir atualizações com mais rapidez. Descubra por que a atualização é importante para as respostas de IA."
+metaDescription: "IndexNow ajuda os mecanismos de pesquisa a descobrir atualizações com mais rapidez. Descubra por que a atualização é importante para as respostas de IA."
 summary: "Um guia IndexNow para visibilidade de pesquisa de IA, cobrindo assuntos atuais, citações de IA, ferramentas para webmasters do Bing, atualizações de conteúdo e fluxos de trabalho AEO."
 keywords:
   - "Pesquisa de IA no IndexNow"

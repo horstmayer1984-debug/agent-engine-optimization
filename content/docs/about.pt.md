@@ -1,40 +1,45 @@
 ---
-title: "Sobre a otimização do Agent Engine."
-metaTitle: "Sobre Agent Engine Optimization: Pesquisa e Escopo."
+title: "Sobre a Agent Engine Optimization"
+metaTitle: "Sobre Peter Lietz e a Agent Engine Optimization"
+description: "Peter Lietz é responsável por agent-engine-optimization.com. Tem mais de 15 anos de experiência em marketing de performance e atua como praticante de SEO, GEO e AEO."
+metaDescription: "Peter Lietz é responsável por agent-engine-optimization.com. Tem mais de 15 anos de experiência em marketing de performance e atua como praticante de SEO, GEO e AEO."
+summary: "Quem responde por este centro de pesquisa, o que ele cobre e como pedir uma auditoria."
+keywords:
+  - "Peter Lietz"
+  - "Agent Engine Optimization"
+  - "AEO"
+  - "marketing de performance"
 date: 2026-03-08
 weight: 99
 category: "Guide"
-description: "Saiba quem está por trás do agent-engine-optimization.com, o que o centro de pesquisa cobre, como a metodologia funciona e por que o Agent é importante."
-summary: "Sobre o Agent Engine Optimization, o centro de pesquisa para sites prontos para agentes, visibilidade de pesquisa de IA e infraestrutura de agentes autônomos."
-keywords:
-  - "Otimização do mecanismo do agente"
-  - "Centro de Pesquisa AEO"
-  - "Sites prontos para agentes"
-  - "Pesquisa de IA"
 ---
-Este site é um centro de pesquisa e recurso estratégico para Agent Engine Optimization, a disciplina de tornar sites, APIs e infraestrutura digital legíveis, confiáveis ​​e acionáveis ​​para agentes autônomos de IA.
 
-## O que este site cobre
+# Sobre a Agent Engine Optimization
 
-O foco principal é a distinção entre a camada de leitura (conteúdo que os sistemas de IA podem encontrar e citar) e a [camada de execução](/pt/docs/execution-layer/) (infraestrutura através da qual os agentes de IA podem atuar). A maior parte do que o mercado chama hoje de AEO aborda a camada de leitura. Este site cobre ambos, com particular profundidade na camada de execução que a maioria dos recursos ignora.
 
-Os tópicos incluem estruturas e metodologia AEO, análise de protocolo (UCP, MCP, A2A, AP2), estratégias AEO específicas do setor para comércio eletrônico, SaaS B2B, suporte e marketing, guias de implementação técnica e análise de mercado de agentes web.
+Peter Lietz é responsável por agent-engine-optimization.com. Tem mais de 15 anos de experiência em marketing de performance e atua como praticante de SEO, GEO e AEO.
 
-## Para quem é isso?
+Este sítio é o seu centro de pesquisa e o seu recurso de estratégia para Agent Engine Optimization: preparar sites, APIs e infraestrutura digital para que agentes de IA autónomos os leiam, avaliem e usem para agir.
 
-Técnicos de SEO e estrategistas de conteúdo que precisam entender como os agentes de IA interagem com os sites. CTOs e gerentes de produto avaliam a preparação dos agentes para sua infraestrutura digital. Líderes de comércio eletrônico e SaaS se preparando para agentes autônomos de compras e compras.
+## O que este sítio cobre
+
+O eixo é a diferença entre a camada de leitura (conteúdo que os sistemas de IA encontram e citam) e a [camada de execução](/pt/docs/execution-layer/) (infraestrutura pela qual os agentes agem). Grande parte do que o mercado chama de AEO fica na camada de leitura. Este sítio cobre as duas e aprofunda a camada de execução.
+
+Os temas incluem frameworks e metodologia de AEO, análise de protocolos (UCP, MCP, A2A, AP2), estratégias por setor para comércio eletrónico, SaaS B2B, suporte e marketing, guias de implementação e análise do mercado da web agêntica.
+
+## Para quem é
+
+Para SEO técnico e estrategas de conteúdo que precisam de perceber como os agentes de IA interagem com um site. Para CTOs e gestores de produto que avaliam se a infraestrutura está pronta para agentes. Para lideranças de comércio eletrónico e SaaS que se preparam para agentes autónomos de compra e procurement.
 
 ## Metodologia
 
-Todo o conteúdo deste site segue um princípio de especificidade operacional sobre abstração conceitual. As recomendações são baseadas em especificações de protocolo publicadas, anúncios reais de plataformas e comportamento observável do mercado, e não em especulação.
+As recomendações assentam em especificações de protocolo publicadas, anúncios de plataformas e comportamento de mercado observável. O que é incerto ou prospetivo fica marcado como tal. Os pressupostos são nomeados.
 
-Quando a informação é incerta ou prospectiva, ela é marcada como tal. As suposições são explicitamente rotuladas.
+## Contacto
 
-## Contato
-
-Para consultas de auditoria, colaboração ou dúvidas, entre em contato através dos canais listados neste site.
+Para uma auditoria, uma colaboração ou uma pergunta, use a [página de contacto](/pt/docs/contact/). É o único caminho de contacto deste sítio. Perfis que não estejam lá não são canais deste projeto.
 
 ## Guias relacionados
 
-* [arquitetura de negociação do agente](/pt/docs/agentic-commerce/)
-* [protocolos de pagamento do agente](/pt/docs/agent-payment-protocols-compared/)
+* [Arquitetura do comércio agêntico](/pt/docs/agentic-commerce/)
+* [Protocolos de pagamento para agentes](/pt/docs/agent-payment-protocols-compared/)

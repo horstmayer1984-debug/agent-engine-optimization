@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 164
 category: "Guide"
 description: "Dowiedz się, jak Agent UX wpływa na AEO SEO, w tym semantyczny HTML, przepływy zatwierdzania, ustrukturyzowaną informację zwrotną, dostępne interfejsy i akcje czytelne maszynowo."
+metaDescription: "Dowiedz się, jak Agent UX wpływa na AEO SEO, w tym semantyczny HTML, przepływy zatwierdzania, ustrukturyzowaną informację zwrotną, dostępne interfejsy i"
 summary: "Praktyczny przewodnik po Agent UX dla AEO SEO, wyjaśniający, jak projekt strony może służyć ludziom, crawlerom wyszukiwarek, systemom odpowiedzi AI i autonomicznym agentom."
 keywords:
   - agent UX AEO SEO
@@ -14,7 +15,7 @@ keywords:
   - doświadczenie użytkownika AEO
 ---
 
-# Agent UX i AEO SEO
+# Agent UX i AEO SEO: projektowanie stron dla ludzi, wyszukiwarek i agentów
 
 Agent UX wpływa na AEO SEO, ponieważ nowoczesne strony obsługują trzy grupy odbiorców: ludzi, crawlery wyszukiwarek oraz agenty AI. Strona może zajmować wysokie pozycje w rankingu, a mimo to zawodzić agenty, jeśli akcje, polityki, formularze lub potwierdzenia są niejednoznaczne. Dobry Agent UX wykorzystuje semantyczny HTML, dane strukturalne, jasne stany oraz zatwierdzanie przez człowieka w przypadku ryzykownych działań.
 

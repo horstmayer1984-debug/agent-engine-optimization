@@ -1,6 +1,6 @@
 ---
-title: "Atribuição de referência de IA para AEO SEO: medição."
-metaTitle: "Atribuição de referência de IA para AEO SEO."
+title: "Atribuição de referências de IA para AEO SEO: medir busca, respostas e agentes"
+metaTitle: "Atribuição de referências de IA para AEO"
 date: 2026-06-16
 lastmod: 2026-11-28
 weight: 165
@@ -15,7 +15,7 @@ keywords:
   - "SEO de atribuição de agente"
   - "Console de pesquisa AEO"
 ---
-# Atribuição de referência de IA para AEO SEO
+# Atribuição de referências de IA para AEO SEO: medir busca, respostas e agentes
 
 A atribuição de referência de IA para AEO SEO conecta três sinais: impressões de pesquisa, descoberta assistida por IA e ações de origem do agente. O Search Console exibe a demanda de consulta e o desempenho da página. Analytics pode mostrar referências de IA. Os logs da camada de execução mostram se os agentes realmente concluíram as tarefas.
 

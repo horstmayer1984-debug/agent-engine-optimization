@@ -1,9 +1,11 @@
 ---
 title: "Visa Trusted Agent Protocol：对 AI 商务意味着什么"
+metaTitle: "Visa Trusted Agent Protocol：对 AI 商务意味着什么"
 date: 2026-05-17
 weight: 256
 category: "Architecture"
 description: "了解什么是 Visa Trusted Agent Protocol，为什么受信任的智能体身份在 AI 商务中至关重要，以及商家应围绕它准备什么。"
+metaDescription: "了解什么是 Visa Trusted Agent Protocol，为什么受信任的智能体身份在 AI 商务中至关重要，以及商家应围绕它准备什么。"
 summary: "Visa Trusted Agent Protocol 实用指南，涵盖受信任智能体识别、商家启示以及 TAP 在智能体商务中的定位。"
 keywords:
   - Visa Trusted Agent Protocol

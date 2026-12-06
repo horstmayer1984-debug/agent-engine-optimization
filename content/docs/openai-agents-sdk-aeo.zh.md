@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 176
 category: "Architecture"
 description: "了解 OpenAI Agents SDK 对 AEO、智能体就绪网站、工具设计、护栏、链路追踪以及执行层 SEO 的启示。"
+metaDescription: "了解 OpenAI Agents SDK 对 AEO、智能体就绪网站、工具设计、护栏、链路追踪以及执行层 SEO 的启示。"
 summary: "从 AEO 视角解读 OpenAI Agents SDK 的实用指南，聚焦工具 Schema、任务交接、护栏、链路追踪与网站就绪度。"
 keywords:
   - OpenAI Agents SDK AEO
@@ -14,7 +15,7 @@ keywords:
   - 执行层智能体
 ---
 
-# OpenAI Agents SDK 与 AEO
+# OpenAI Agents SDK 与 AEO：网站团队应当学到什么
 
 OpenAI Agents SDK 对 AEO 之所以重要，是因为它展示了智能体在实践中的构建方式：工具（tools）、交接（handoffs）、护栏（guardrails）、链路追踪（tracing）以及多智能体工作流。网站团队不应把 SDK 直接照搬进每个项目，而应当从中学习智能体在操作数字服务时所期望的接口模式。
 

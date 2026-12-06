@@ -1,7 +1,8 @@
 ---
-title: "política de privacidad."
-metaTitle: "Política de privacidad para visitantes del sitio web AEO."
+title: "política de privacidad"
+metaTitle: "Política de privacidad para visitantes del sitio web AEO"
 description: "Revise cómo Agent Engine Optimization maneja la privacidad, los análisis, las solicitudes de contacto y los datos del sitio para visitantes y consultas."
+metaDescription: "Revise cómo Agent Engine Optimization maneja la privacidad, los análisis, las solicitudes de contacto y los datos del sitio para visitantes y consultas."
 summary: "Política de privacidad para Agent Engine Optimization, que cubre datos básicos del sitio web, contexto analítico y expectativas de privacidad del usuario."
 keywords:
   - política de privacidad

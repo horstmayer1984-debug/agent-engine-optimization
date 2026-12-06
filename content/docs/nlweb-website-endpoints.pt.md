@@ -1,10 +1,11 @@
 ---
-title: "Endpoints do site NLWeb: interfaces legíveis."
-metaTitle: "Endpoints do site NLWeb para agentes."
+title: "Endpoints NLWeb: interfaces legíveis por máquina para agentes"
+metaTitle: "Endpoints NLWeb para agentes"
 date: 2026-06-28
 weight: 173
 category: "Architecture"
 description: "NLWeb fornece sites com terminais de linguagem natural para humanos e agentes de IA. Descubra como ele usa Schema.org, RSS, MCP e dados do site."
+metaDescription: "NLWeb fornece sites com terminais de linguagem natural para humanos e agentes de IA. Descubra como ele usa Schema.org, RSS, MCP e dados do site."
 summary: "Uma introdução prática aos endpoints de sites NLWeb, por que eles são importantes para sites legíveis por agentes e como preparar conteúdo e dados."
 keywords:
   - "Terminais do site NLWeb"
@@ -13,7 +14,7 @@ keywords:
   - "API Web de linguagem natural"
   - "NL Web MCP"
 ---
-# endpoints do site NLWeb
+# Endpoints NLWeb: interfaces legíveis por máquina para agentes
 
 NLWeb é um projeto de código aberto da Microsoft para adicionar interfaces de linguagem natural a sites. É importante para sites prontos para agentes porque transforma dados de sites existentes, como Schema.org e RSS, em endpoints que podem servir humanos e agentes de IA. É uma ponte útil entre conteúdo, pesquisa e ferramentas estilo MCP.
 

@@ -1,10 +1,11 @@
 ---
-title: "Servidor MCP de WordPress de WPVibe: qué significa."
-metaTitle: "Servidor MCP de WordPress WPVibe y AEO."
+title: "Servidor MCP de WordPress de WPVibe: qué significa para flujos CMS listos para agentes"
+metaTitle: "Servidor MCP de WPVibe para WordPress"
 date: 2026-07-02
 weight: 197
 category: "Tool"
 description: "WPVibe conecta WordPress a clientes de IA compatibles con MCP. Conozca lo que significa para las operaciones, aprobaciones y AEO de CMS listos para agentes."
+metaDescription: "WPVibe conecta WordPress a clientes de IA compatibles con MCP. Conozca lo que significa para las operaciones, aprobaciones y AEO de CMS listos para agentes."
 summary: "Una guía práctica de AEO para WPVibe, el complemento Vibe AI de WordPress, acceso a MCP, aprobaciones de IA, acciones de la API REST de WordPress y flujos de trabajo seguros de CMS."
 keywords:
   - WPVibe WordPress MCP
@@ -13,7 +14,7 @@ keywords:
   - Agentes de IA de WordPress
   - CMS listo para agentes
 ---
-# Servidor MCP de WordPress de WPVibe
+# Servidor MCP de WordPress de WPVibe: qué significa para flujos CMS listos para agentes
 
 WPVibe es un servidor MCP de WordPress que conecta sitios de WordPress autohospedados con clientes de IA compatibles con MCP, como Claude, ChatGPT, Cursor y Claude Code. Para AEO, lo importante no es la herramienta en sí. Es el cambio más amplio de las páginas CMS que los humanos editan a los flujos de trabajo CMS que los agentes pueden operar con aprobaciones.
 

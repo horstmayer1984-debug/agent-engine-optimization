@@ -1,9 +1,11 @@
 ---
 title: "Agentic Commerce Protocol (ACP)：商户需要了解什么"
+metaTitle: "Agentic Commerce Protocol (ACP)：商户需要了解什么"
 date: 2026-05-17
 weight: 133
 category: "Architecture"
 description: "了解什么是 Agentic Commerce Protocol、ACP 在 AI 结账中的位置，以及商户应如何将其与更广泛的商业协议进行对比。"
+metaDescription: "了解什么是 Agentic Commerce Protocol、ACP 在 AI 结账中的位置，以及商户应如何将其与更广泛的商业协议进行对比。"
 summary: "面向商户的实用 ACP 指南，涵盖上下文内销售、AI 结账、支付范围以及 ACP 与 UCP 和 MCP 的区别。"
 keywords:
   - Agentic Commerce Protocol

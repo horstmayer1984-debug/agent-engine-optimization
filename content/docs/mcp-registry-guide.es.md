@@ -1,9 +1,11 @@
 ---
-title: "Registro MCP: cómo funciona el descubrimiento de servidores."
+title: "Registro MCP: cómo funciona el descubrimiento de servidores"
+metaTitle: "Registro MCP: cómo funciona el descubrimiento de servidores"
 date: 2026-05-17
 weight: 136
 category: "Architecture"
 description: "Conozca qué es el Registro MCP oficial, cómo funcionan los metadatos del servidor y por qué la preparación del registro es importante para las herramientas."
+metaDescription: "Conozca qué es el Registro MCP oficial, cómo funcionan los metadatos del servidor y por qué la preparación del registro es importante para las herramientas."
 summary: "Una guía práctica de Registro MCP que cubre el estado de la vista previa, los metadatos del servidor, los campos de descubrimiento y cómo encaja en la infraestructura lista para agentes."
 keywords:
   - Registro MCP

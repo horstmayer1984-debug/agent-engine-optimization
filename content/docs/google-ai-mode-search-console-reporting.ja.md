@@ -1,9 +1,11 @@
 ---
 title: "Search Console の Google AI モード: 測定できるもの。"
+metaTitle: "Search Console の Google AI モード: 測定できるもの。"
 date: 2026-12-03
 weight: 129
 category: "Guide"
 description: "2026年12月のアップデート後、Google AI モードと AI による概要が Search Console でどう表示されるか（クリック数、CTR、クエリグループ、インプレッションシェア、プラットフォームプロパティ）を解説します。"
+metaDescription: "2026年12月のアップデート後、Google AI モードと AI による概要が Search Console でどう表示されるか（クリック数、CTR、クエリグループ、インプレッションシェア、プラットフォームプロパティ）を解説します。"
 summary: "Google AI モードと AI による概要に関する最新 Search Console レポートガイド：クリック数、CTR、5段階のインプレッションシェア、プラットフォームプロパティ、プロパティグループ対応。"
 keywords:
   - "Google AIモードサーチコンソール"
@@ -12,7 +14,7 @@ keywords:
   - "AI検索計測"
   - "AEO メトリクス"
 ---
-# Search Console の Google AI モード: SEO チームが測定できるもの
+# Search Console の Google AI モード: 測定できるもの。
 
 Search Console における生成 AI 検索の可視性は、もはや分離されないウェブ全体の平均値だけにとどまりません。2026年前半（本ガイドの2026年5月公開時）には、AI による概要や AI モードのリンクは通常のパフォーマンスレポート内の「ウェブ」検索タイプに含まれ、専用のクリック数やクエリグループ指標は公開されていませんでした。しかし 2026年の Search Console 機能拡充、特に [2026年12月1日の Search generative AI insights 発表](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) により、インプレッションに加えてクリック数・平均 CTR を備えた専用の検索生成 AI パフォーマンスレポートや、段階的ロールアウト中の Search Console Insights クエリグループおよびインプレッションシェアを確認できるようになりました。
 

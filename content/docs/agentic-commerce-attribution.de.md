@@ -1,10 +1,11 @@
 ---
-title: "Attribution des Agentenhandels: Messung von Empfehlungen."
-metaTitle: "Leitfaden zur Namensnennung des Agentenhandels."
+title: "Attribution des Agentenhandels: Messung von Empfehlungen"
+metaTitle: "Leitfaden zur Namensnennung des Agentenhandels"
 date: 2026-05-25
 weight: 151
 category: "Guide"
 description: "Erfahren Sie, wie Agent Trading die Attribution verändert, warum KI-Benchmarks schwieriger zu messen sind und was Händler aufzeichnen sollten."
+metaDescription: "Erfahren Sie, wie Agent Trading die Attribution verändert, warum KI-Benchmarks schwieriger zu messen sind und was Händler aufzeichnen sollten."
 summary: "Ein praktischer Leitfaden zur Agent-Commerce-Attribution, der KI-Benchmarks, UCP-Kontext, Agent-Quellensitzungen, Absichtsdaten, Analyselücken und AEO-Metriken abdeckt."
 keywords:
   - "Zuschreibung des Agentenhandels"
@@ -13,7 +14,7 @@ keywords:
   - "Analyse des Agentenhandels"
   - "KI-Kaufzuordnung"
 ---
-# Agent Commerce Attribution: Messung von Empfehlungen und KI-Absicht
+# Attribution des Agentenhandels: Messung von Empfehlungen
 
 Bei der Agent-Commerce-Attribution handelt es sich um die Praxis, eine Empfehlung, einen Warenkorb oder eine KI-gestützte Checkout-Sitzung mit dem Agenten, der Oberfläche, der Benutzerabsicht und dem Händlerergebnis zu verknüpfen. Es ist schwieriger als das klassische Empfehlungs-Tracking, da die Entscheidung des Benutzers bereits vor einem normalen Besuch der Website innerhalb eines Systems künstlicher Intelligenz getroffen werden kann.
 

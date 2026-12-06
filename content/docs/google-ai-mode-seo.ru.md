@@ -1,9 +1,11 @@
 ---
 title: "SEO для Google AI Mode: что делать владельцам сайтов"
+metaTitle: "SEO для Google AI Mode: что делать владельцам сайтов"
 date: 2026-05-17
 weight: 234
 category: "Guide"
 description: "Узнайте, как работает Google AI Mode, что меняет веерное расширение запросов (query fan-out) и какие SEO-практики помогают страницам оставаться видимыми и цитируемыми."
+metaDescription: "Узнайте, как работает Google AI Mode, что меняет веерное расширение запросов (query fan-out) и какие SEO-практики помогают страницам оставаться видимыми и"
 summary: "Практическое руководство по SEO для Google AI Mode: query fan-out, отчётность Search Console, структура контента и реальные изменения для владельцев сайтов."
 keywords:
   - Google AI Mode SEO

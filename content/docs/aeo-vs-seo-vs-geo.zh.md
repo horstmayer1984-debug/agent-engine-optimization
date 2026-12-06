@@ -17,6 +17,8 @@ category: "Analysis"
 
 2026 年末的搜索与 AI 优化领域充斥着相互重叠的缩写词：SEO、AEO、GEO、LLMO 和 Answer AEO。许多团队将 GEO 和 AEO 视为可互换的流行词，这导致工程和内容优先级出现错配。
 
+![SEO、GEO 与 AEO 对比：排名、引用，以及智能体完成的任务](/images/diagrams/aeo-seo-geo.svg)
+
 本指南在**读取层（Read Layer）**与**执行层（Execution Layer）**之间建立清晰的四分法界限。
 
 ---

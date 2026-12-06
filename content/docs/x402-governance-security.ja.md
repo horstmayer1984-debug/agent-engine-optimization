@@ -5,6 +5,7 @@ date: 2026-04-12
 weight: 73
 category: "Architecture"
 description: "Linux Foundation の下にある x402 Foundation は、エージェントの支払いに対する中立的なセキュリティとガバナンスの標準を提供します。ベストプラクティス。"
+metaDescription: "Linux Foundation の下にある x402 Foundation は、エージェントの支払いに対する中立的なセキュリティとガバナンスの標準を提供します。ベストプラクティス。"
 summary: "x402 Foundation は、いかなる企業も代理店への支払いを管理しないことを保証します。オープンな仕様、Google、Stripe、Visa などの創設メンバー、および運用環境の導入のための明確なセキュリティ標準。"
 keywords:
   - "x402財団"

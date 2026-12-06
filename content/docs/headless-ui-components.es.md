@@ -1,5 +1,5 @@
 ---
-title: "Componentes de la interfaz de usuario sin cabeza: significado."
+title: "Componentes de la interfaz de usuario sin cabeza: significado"
 metaTitle: "¿Qué es Headless UI? Significado, componentes y usos"
 date: 2026-05-13
 weight: 125
@@ -14,7 +14,7 @@ keywords:
   - componentes de interfaz de usuario accesibles
   - componentes del sistema de diseño
 ---
-# Componentes de interfaz de usuario sin cabeza
+# Componentes de la interfaz de usuario sin cabeza: significado
 
 Los componentes de la interfaz de usuario sin cabeza proporcionan comportamiento sin forzar un diseño visual. Manejan la lógica de interacción como el estado abierto, la navegación con el teclado, la gestión del enfoque, los atributos ARIA y el comportamiento de selección, mientras que los desarrolladores controlan el estilo. Esto es útil para productos SaaS, paneles de control, sistemas de diseño personalizados y arquitectura front-end accesible.
 

@@ -5,6 +5,7 @@ date: 2026-06-28
 weight: 177
 category: "Guide"
 description: "browser-use 展示了智能体如何操作真实网站。了解其对表单、标签、结账、支持流程和分析的 AEO 启示。"
+metaDescription: "browser-use 展示了智能体如何操作真实网站。了解其对表单、标签、结账、支持流程和分析的 AEO 启示。"
 summary: "面向 browser-use 和浏览器智能体的实用 AEO 指南，专注于让网站更容易被智能体检查、导航和使用。"
 keywords:
   - browser-use Web 智能体
@@ -14,7 +15,7 @@ keywords:
   - 智能体友好型网站
 ---
 
-# 面向 Web 智能体的 browser-use
+# 面向 Web 智能体的 browser-use：真实网站的 AEO 启示
 
 browser-use 对 AEO 至关重要，因为它代表了一种快速增长的模式：智能体使用真实浏览器来完成网页任务。如果浏览器智能体无法理解标签、表单、错误、策略或确认状态，它就会失败或选择其他路径。因此，AEO 必须涵盖真实的界面行为，而不仅仅是文本内容。
 

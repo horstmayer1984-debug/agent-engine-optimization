@@ -1,5 +1,6 @@
 ---
 title: "GEO vs AEO：从 AI 可见性到智能体可用性"
+metaTitle: "GEO vs AEO：从 AI 可见性到智能体可用性"
 date: 2026-04-29
 weight: 122
 category: "Framework"

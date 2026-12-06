@@ -1,5 +1,6 @@
 ---
 title: "Лучшие платформы и инструменты AEO для ecommerce-брендов в 2026 году"
+metaTitle: "Лучшие платформы и инструменты AEO для ecommerce-брендов в"
 date: 2026-04-19
 weight: 111
 category: "Guide"

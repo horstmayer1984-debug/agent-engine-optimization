@@ -1,5 +1,6 @@
 ---
 title: "AEO for Financial Services: Agent Readiness"
+metaTitle: "AEO for Financial Services: Agent Readiness"
 date: 2026-05-13
 lastmod: 2026-11-28
 weight: 105

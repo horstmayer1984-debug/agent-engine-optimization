@@ -1,9 +1,11 @@
 ---
 title: "Przewodnik interoperacyjności protokołów handlu agentowego"
+metaTitle: "Przewodnik interoperacyjności protokołów handlu agentowego"
 date: 2026-05-25
 weight: 159
 category: "Architecture"
 description: "Porównaj, jak UCP, AP2, MCP, A2A, x402 oraz warstwy zaufania sieci kartowych współdziałają w odkrywaniu, koszyku, płatności i realizacji."
+metaDescription: "Porównaj, jak UCP, AP2, MCP, A2A, x402 oraz warstwy zaufania sieci kartowych współdziałają w odkrywaniu, koszyku, płatności i realizacji."
 summary: "Praktyczna mapa interoperacyjności dla protokołów handlu agentowego, pokazująca różnice między odkrywaniem, kontekstem, autoryzacją, płatnością, koordynacją i realizacją."
 keywords:
   - interoperacyjność protokołów handlu agentowego
@@ -13,7 +15,7 @@ keywords:
   - protokoły płatności agentów
 ---
 
-# Interoperacyjność protokołów handlu agentowego
+# Przewodnik interoperacyjności protokołów handlu agentowego
 
 Handel agentowy nie będzie działał na jednym protokole. UCP pomaga systemom handlowym współdziałać, AP2 obsługuje weryfikowalną autoryzację płatności, MCP udostępnia narzędzia i kontekst, A2A koordynuje agenty, x402 obsługuje natywne maszynowe żądania płatności, a warstwy zaufania sieci kartowych dodają kontrolę tożsamości i płatności. Trendem jest interoperacyjność, a nie monopol jednego protokołu.
 

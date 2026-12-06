@@ -5,6 +5,7 @@ date: 2026-07-02
 weight: 197
 category: "Tool"
 description: "WPVibe は、WordPress を MCP 互換の AI クライアントに接続します。エージェント対応の CMS 運用、承認、AEO にとってそれが何を意味するのかを学びましょう。"
+metaDescription: "WPVibe は、WordPress を MCP 互換の AI クライアントに接続します。エージェント対応の CMS 運用、承認、AEO にとってそれが何を意味するのかを学びましょう。"
 summary: "WPVibe、Vibe AI WordPress プラグイン、MCP アクセス、AI 承認、WordPress REST API アクション、安全な CMS ワークフローの実践的な AEO ガイド。"
 keywords:
   - "WPVibe ワードプレス MCP"
@@ -13,7 +14,7 @@ keywords:
   - "WordPress AI エージェント"
   - "エージェント対応 CMS"
 ---
-#WPVibe WordPress MCP サーバー
+# WPVibe WordPress MCP サーバー – その意味。
 
 WPVibe は、自己ホスト型 WordPress サイトを、Claude、ChatGPT、Cursor、Claude Code などの MCP 互換 AI クライアントと接続する WordPress MCP サーバーです。 AEOにとって重要なのはツールそのものではありません。これは、人間が編集する CMS ページから、エージェントが承認を得て操作できる CMS ワークフローへの広範な移行です。
 

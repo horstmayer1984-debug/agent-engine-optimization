@@ -1,10 +1,11 @@
 ---
-title: "So schreiben Sie llms.txt für KI-Agenten richtig."
-metaTitle: "So schreiben Sie llms.txt für KI-Agenten."
+title: "llms.txt richtig schreiben, damit KI-Agenten die Website sofort finden"
+metaTitle: "llms.txt richtig schreiben"
 date: 2026-04-12
 weight: 62
 category: "Guide"
 description: "llms.txt ist der einfachste und leistungsfähigste Mechanismus zur Agentenerkennung. Exakte Struktur, Inhaltsregeln, dynamische Generierung für große Websites, z."
+metaDescription: "llms.txt ist der einfachste und leistungsfähigste Mechanismus zur Agentenerkennung. Exakte Struktur, Inhaltsregeln, dynamische Generierung für große"
 summary: "llms.txt teilt KI-Agenten mit, was Ihre Website bietet und wie sie mit ihr interagieren können. Dieser Leitfaden behandelt die genaue Formatierung, Inhaltsregeln, häufige Fehler und die dynamische Generierung für große Websites."
 keywords:
   - "Anleitung llms.txt"

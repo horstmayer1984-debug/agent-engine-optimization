@@ -5,6 +5,7 @@ date: 2026-05-13
 weight: 237
 category: "Guide"
 description: "Dowiedz się, czym jest headless commerce, jak działa, kiedy pomaga sklepom internetowym, a kiedy generuje zbędne koszty i złożoność."
+metaDescription: "Dowiedz się, czym jest headless commerce, jak działa, kiedy pomaga sklepom internetowym, a kiedy generuje zbędne koszty i złożoność."
 summary: "Praktyczny przewodnik po headless commerce obejmujący rozdzielenie witryny sklepowej i backendu, ryzyka SEO, Shopify headless, agentów AI, limity checkoutu, koszty i kryteria decyzji."
 keywords:
   - headless commerce
@@ -14,7 +15,7 @@ keywords:
   - niestandardowy storefront
 ---
 
-# Wyjaśnienie Headless Commerce
+# Wyjaśnienie Headless Commerce: Korzyści, ryzyka, SEO i najlepsze przypadki użycia
 
 Headless commerce to architektura e-commerce, w której witryna sklepowa (storefront) jest oddzielona od backendu handlowego. Backend zarządza produktami, cenami, stanami magazynowymi, koszykami, checkoutem, płatnościami i zamówieniami. Frontend kontroluje doświadczenie zakupowe. Obie warstwy komunikują się przez API, co daje elastyczność, ale dodaje też odpowiedzialność inżynierską i SEO.
 

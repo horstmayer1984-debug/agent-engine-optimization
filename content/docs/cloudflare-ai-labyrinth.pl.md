@@ -5,6 +5,7 @@ date: 2026-05-23
 weight: 230
 category: "Analysis"
 description: "Cloudflare AI Labyrinth wykorzystuje generowane przez AI ścieżki-wabiki przeciwko niechcianym crawlerom. Dowiedz się, kiedy pomaga, gdzie może zaszkodzić AEO i jak używać go ostrożnie."
+metaDescription: "Cloudflare AI Labyrinth wykorzystuje generowane przez AI ścieżki-wabiki przeciwko niechcianym crawlerom. Dowiedz się, kiedy pomaga, gdzie może zaszkodzić AEO"
 summary: "Wyjaśnienie Cloudflare AI Labyrinth z perspektywy AEO, obejmujące kompromisy kontroli crawlerów, ryzyka SEO, konsekwencje wykrywania botów oraz rekomendacje dla wydawców."
 keywords:
   - Cloudflare AI Labyrinth

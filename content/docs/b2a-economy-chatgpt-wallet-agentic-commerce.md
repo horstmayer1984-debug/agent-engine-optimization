@@ -5,6 +5,7 @@ date: 2026-11-19
 weight: 200
 category: "Analysis"
 description: "A strategic analysis of the B2A (Business-to-Agent) economy, OpenAI's ChatGPT Wallet, Google's UCP checkout, and Visa-Mastercard agentic payment rails in late 2026."
+metaDescription: "A strategic analysis of the B2A (Business-to-Agent) economy, OpenAI's ChatGPT Wallet, Google's UCP checkout, and Visa-Mastercard agentic payment rails in"
 summary: "An in-depth report on the rise of the Business-to-Agent (B2A) economy in late 2026, analyzing OpenAI's ChatGPT Wallet, Web Bot Auth, Google's Universal Cart, and enterprise agentic traffic data."
 keywords:
   - B2A economy

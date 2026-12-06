@@ -1,10 +1,11 @@
 ---
-title: "GitHub Copilot Coding Agent: So bereiten Sie sich vor."
-metaTitle: "GitHub Copilot Coding Agent-Repositorys."
+title: "GitHub Copilot Coding Agent: So bereiten Sie sich vor"
+metaTitle: "GitHub Copilot Coding Agent-Repositorys"
 date: 2026-05-23
 weight: 137
 category: "Guide"
 description: "Der GitHub Copilot Coding Agent bringt asynchrone Agentenarbeit in GitHub-Workflows. Erfahren Sie, wie Sie Repositorys strukturieren."
+metaDescription: "Der GitHub Copilot Coding Agent bringt asynchrone Agentenarbeit in GitHub-Workflows. Erfahren Sie, wie Sie Repositorys strukturieren."
 summary: "Ein praktischer Leitfaden zur Vorbereitung des GitHub Copilot-Coding-Agenten, der Repository-Hygiene, Issue-Design, CI, Berechtigungen und Lektionen für agentenlesbare Systeme behandelt."
 keywords:
   - "GitHub Copilot Coding Agent"
@@ -13,7 +14,7 @@ keywords:
   - "Co-Pilot-Agent"
   - "Repository-Optimierung"
 ---
-# GitHub Copilot Coding Agent: So bereiten Sie Agent-fähige Repositorys vor
+# GitHub Copilot Coding Agent: So bereiten Sie sich vor
 
 Der GitHub Copilot Coding Agent macht die Repository-Qualität zu einem Teil der Agentenleistung. Wenn Probleme vage sind, Tests instabil sind und die Konfiguration nicht dokumentiert ist, verschwenden asynchrone Codierungsagenten Zeit oder führen zu riskanten Änderungen. Das Vorbereiten eines Repositorys für Agenten bedeutet, Aufgaben, Grenzwerte, Befehle und Überprüfungsschritte explizit zu machen.
 

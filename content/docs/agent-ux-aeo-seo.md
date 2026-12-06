@@ -5,6 +5,7 @@ date: 2026-06-16
 weight: 164
 category: "Guide"
 description: "Learn how agent UX affects AEO SEO, including semantic HTML, approval flows, structured feedback, accessible interfaces, and machine-readable actions."
+metaDescription: "Learn how agent UX affects AEO SEO, including semantic HTML, approval flows, structured feedback, accessible interfaces, and machine-readable actions."
 summary: "A practical guide to agent UX for AEO SEO, explaining how page design can serve humans, search crawlers, AI answer systems, and autonomous agents."
 keywords:
   - agent UX AEO SEO
@@ -14,7 +15,7 @@ keywords:
   - AEO user experience
 ---
 
-# Agent UX and AEO SEO
+# Agent UX and AEO SEO: Designing Pages for Humans, Search Engines, and Agents
 
 Agent UX affects AEO SEO because modern pages serve three audiences: humans, search crawlers, and AI agents. A page can rank and still fail agents if actions, policies, forms, or confirmations are ambiguous. Good agent UX uses semantic HTML, structured data, clear states, and human approval for risky actions.
 

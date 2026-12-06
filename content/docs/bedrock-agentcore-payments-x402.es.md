@@ -1,10 +1,11 @@
 ---
-title: "Pagos de Amazon Bedrock AgentCore: Por qué el comercio."
-metaTitle: "Pagos Bedrock AgentCore y x402."
+title: "Pagos de Amazon Bedrock AgentCore: Por qué el comercio"
+metaTitle: "Pagos Bedrock AgentCore y x402"
 date: 2026-05-12
 weight: 120
 category: "Architecture"
 description: "La vista previa de Amazon Bedrock AgentCore Payments agrega manejo x402 administrado, conexiones de billetera, límites de gasto y observabilidad."
+metaDescription: "La vista previa de Amazon Bedrock AgentCore Payments agrega manejo x402 administrado, conexiones de billetera, límites de gasto y observabilidad."
 summary: "Una guía práctica sobre AgentCore Payments, su función x402 y las implicaciones de AEO para los servicios de pago automático."
 keywords:
   - Pagos de Amazon Bedrock AgentCore
@@ -13,7 +14,7 @@ keywords:
   - pagos de agentes autónomos
   - Infraestructura de comercio de agentes de IA
 ---
-# Pagos de Amazon Bedrock AgentCore: Por qué el comercio de agentes de cambios x402 administrados
+# Pagos de Amazon Bedrock AgentCore: Por qué el comercio
 
 Amazon anunció una vista previa de Bedrock AgentCore Payments el 7 de mayo de 2026. El servicio es importante porque maneja la negociación de pagos x402, la autenticación de billetera, la ejecución de pagos, los límites de gasto y la observabilidad dentro del tiempo de ejecución del agente. Para AEO, esto traslada los pagos automáticos de un concepto de protocolo a una primitiva de capa de ejecución administrada.
 

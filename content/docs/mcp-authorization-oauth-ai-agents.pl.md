@@ -5,6 +5,7 @@ date: 2026-05-17
 weight: 114
 category: "Architecture"
 description: "Autoryzacja MCP określa, jak agenty AI uzyskują dostęp do ograniczonych narzędzi przez HTTP. Poznaj OAuth, metadane chronionych zasobów oraz implikacje dla AEO."
+metaDescription: "Autoryzacja MCP określa, jak agenty AI uzyskują dostęp do ograniczonych narzędzi przez HTTP. Poznaj OAuth, metadane chronionych zasobów oraz implikacje dla"
 summary: "Praktyczny przewodnik po autoryzacji MCP dla agentów AI, obejmujący przepływy OAuth, metadane chronionych zasobów, rejestrację klientów, zakresy (scopes) i gotowość AEO."
 keywords:
   - autoryzacja MCP
