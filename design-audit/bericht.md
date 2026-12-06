@@ -1,6 +1,6 @@
 # Design-Audit: agent-engine-optimization.com
 
-**Geprüftes Repository:** `c:\Users\peter\Documents\agent-engine-optimization` (Branch: `main`, sauberer Arbeitsbaum, Hugo `v0.147.0+extended`, Theme: `themes/hugo-book`)  
+**Geprüftes Repository:** `c:\Users\User10\Documents\agent-engine-optimization` (Branch: `main`, sauberer Arbeitsbaum, Hugo `v0.147.0+extended`, Theme: `themes/hugo-book`)  
 **Prüfbasis:** Statische Analyse der Templates (`layouts/`), Styles (`assets/_custom.scss`, `static/fonts/fonts.css`), Konfiguration (`config.toml`) und generierten HTML-Dateien (`public/index.html`, `public/docs/what-is-aeo/index.html`).
 
 ---
