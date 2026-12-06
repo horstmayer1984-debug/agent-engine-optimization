@@ -1,14 +1,14 @@
 ---
 title: "Über Agent Engine Optimization"
-metaTitle: "Über Peter Lietz und Agent Engine Optimization"
-description: "Peter Lietz betreibt agent-engine-optimization.com. Er hat mehr als 15 Jahre Erfahrung im Performance-Marketing und arbeitet als Praktiker für SEO, GEO und AEO."
-metaDescription: "Peter Lietz betreibt agent-engine-optimization.com. Er hat mehr als 15 Jahre Erfahrung im Performance-Marketing und arbeitet als Praktiker für SEO, GEO und AEO."
-summary: "Wer dieses Forschungszentrum verantwortet, was es abdeckt und wie man ein Audit anfragt."
+metaTitle: "Über Agent Engine Optimization: Forschung und Umfang"
+description: "Was dieses Forschungszentrum abdeckt, wie die Methodik arbeitet und welche Performance-Marketing-Praxis hinter den SEO-, GEO- und AEO-Leitfäden steht."
+metaDescription: "Was dieses Forschungszentrum abdeckt, wie die Methodik arbeitet und welche Performance-Marketing-Praxis hinter den SEO-, GEO- und AEO-Leitfäden steht."
+summary: "Über das Forschungszentrum für agentenfähige Websites und die SEO-, GEO- und AEO-Praxis dahinter."
 keywords:
-  - "Peter Lietz"
   - "Agent Engine Optimization"
-  - "AEO"
+  - "AEO-Forschungszentrum"
   - "Performance-Marketing"
+  - "SEO GEO AEO"
 date: 2026-03-08
 weight: 99
 category: "Guide"
@@ -16,10 +16,9 @@ category: "Guide"
 
 # Über Agent Engine Optimization
 
+Diese Website ist ein Forschungszentrum und eine Strategiequelle für Agent Engine Optimization: Websites, APIs und digitale Infrastruktur so aufzubereiten, dass autonome KI-Agenten sie lesen, einordnen und für Handlungen nutzen können.
 
-Peter Lietz betreibt agent-engine-optimization.com. Er hat mehr als 15 Jahre Erfahrung im Performance-Marketing und arbeitet als Praktiker für SEO, GEO und AEO.
-
-Die Website ist sein Forschungszentrum und seine Strategiequelle für Agent Engine Optimization: Websites, APIs und digitale Infrastruktur so aufzubereiten, dass autonome KI-Agenten sie lesen, einordnen und für Handlungen nutzen können.
+Die Empfehlungen stammen aus mehr als 15 Jahren Performance-Marketing und werden auf SEO, GEO und AEO angewendet.
 
 ## Was diese Website abdeckt
 
@@ -35,9 +34,9 @@ Für Technical SEOs und Content-Strategen, die verstehen müssen, wie KI-Agenten
 
 Empfehlungen stützen sich auf veröffentlichte Protokollspezifikationen, Plattformankündigungen und beobachtbares Marktverhalten. Unsichere oder vorausschauende Aussagen sind als solche gekennzeichnet. Annahmen werden explizit benannt.
 
-## Kontakt
+## Wie es weitergeht
 
-Für ein Audit, eine Zusammenarbeit oder eine Frage gibt es die [Kontaktseite](/de/docs/contact/). Das ist der einzige Kontaktweg auf dieser Website. Profile, die dort nicht stehen, sind keine Kanäle dieses Projekts.
+Der [Readiness-Audit](/de/docs/audit/) bewertet eine Website, der [kostenlose Bereitschaftstest](/de/tools/aeo-readiness-checker.html) ist der schnelle erste Durchgang. Die Website veröffentlicht Forschung und praxisnahe Leitfäden. Einen persönlichen Kontaktweg gibt es hier nicht.
 
 ## Verwandte Leitfäden
 

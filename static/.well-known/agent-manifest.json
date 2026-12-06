@@ -17,12 +17,6 @@
       "url": "https://agent-engine-optimization.com/docs/execution-layer/"
     },
     {
-      "type": "service",
-      "name": "Contact",
-      "description": "Audit requests and questions for Peter Lietz. Email and phone are not published until the placeholders on the contact page are replaced.",
-      "url": "https://agent-engine-optimization.com/docs/contact/"
-    },
-    {
       "type": "tool",
       "name": "AEO Readiness Checker",
       "description": "Free self-assessment tool for discovery, structured data, execution-layer readiness, trust signals, and agent-friendly infrastructure.",

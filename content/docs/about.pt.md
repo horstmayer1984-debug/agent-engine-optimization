@@ -1,14 +1,14 @@
 ---
 title: "Sobre a Agent Engine Optimization"
-metaTitle: "Sobre Peter Lietz e a Agent Engine Optimization"
-description: "Peter Lietz é responsável por agent-engine-optimization.com. Tem mais de 15 anos de experiência em marketing de performance e atua como praticante de SEO, GEO e AEO."
-metaDescription: "Peter Lietz é responsável por agent-engine-optimization.com. Tem mais de 15 anos de experiência em marketing de performance e atua como praticante de SEO, GEO e AEO."
-summary: "Quem responde por este centro de pesquisa, o que ele cobre e como pedir uma auditoria."
+metaTitle: "Sobre a Agent Engine Optimization: pesquisa e âmbito"
+description: "O que este centro de pesquisa cobre, como a metodologia funciona e a prática de marketing de performance por trás das orientações de SEO, GEO e AEO."
+metaDescription: "O que este centro de pesquisa cobre, como a metodologia funciona e a prática de marketing de performance por trás das orientações de SEO, GEO e AEO."
+summary: "Sobre o centro de pesquisa para sites prontos para agentes e a prática de SEO, GEO e AEO."
 keywords:
-  - "Peter Lietz"
   - "Agent Engine Optimization"
-  - "AEO"
+  - "centro de pesquisa AEO"
   - "marketing de performance"
+  - "SEO GEO AEO"
 date: 2026-03-08
 weight: 99
 category: "Guide"
@@ -16,10 +16,9 @@ category: "Guide"
 
 # Sobre a Agent Engine Optimization
 
+Este sítio é um centro de pesquisa e um recurso de estratégia para Agent Engine Optimization: preparar sites, APIs e infraestrutura digital para que agentes de IA autónomos os leiam, avaliem e usem para agir.
 
-Peter Lietz é responsável por agent-engine-optimization.com. Tem mais de 15 anos de experiência em marketing de performance e atua como praticante de SEO, GEO e AEO.
-
-Este sítio é o seu centro de pesquisa e o seu recurso de estratégia para Agent Engine Optimization: preparar sites, APIs e infraestrutura digital para que agentes de IA autónomos os leiam, avaliem e usem para agir.
+As recomendações vêm de mais de 15 anos de prática em marketing de performance, aplicadas a SEO, GEO e AEO.
 
 ## O que este sítio cobre
 
@@ -35,9 +34,9 @@ Para SEO técnico e estrategas de conteúdo que precisam de perceber como os age
 
 As recomendações assentam em especificações de protocolo publicadas, anúncios de plataformas e comportamento de mercado observável. O que é incerto ou prospetivo fica marcado como tal. Os pressupostos são nomeados.
 
-## Contacto
+## Como continuar
 
-Para uma auditoria, uma colaboração ou uma pergunta, use a [página de contacto](/pt/docs/contact/). É o único caminho de contacto deste sítio. Perfis que não estejam lá não são canais deste projeto.
+A [auditoria de preparação](/pt/docs/audit/) avalia um site, e o [teste gratuito](/pt/tools/aeo-readiness-checker.html) serve para uma primeira passagem. O sítio publica pesquisa e guias práticos. Não oferece um canal de contacto pessoal.
 
 ## Guias relacionados
 

@@ -1,14 +1,14 @@
 ---
 title: "关于 Agent Engine Optimization"
-metaTitle: "关于 Peter Lietz 与 Agent Engine Optimization"
-description: "agent-engine-optimization.com 由 Peter Lietz 运营。他拥有 15 年以上效果营销经验，从事 SEO、GEO 与 AEO 实践。"
-metaDescription: "agent-engine-optimization.com 由 Peter Lietz 运营。他拥有 15 年以上效果营销经验，从事 SEO、GEO 与 AEO 实践。"
-summary: "谁在运营这个研究站点、它覆盖什么，以及如何申请审计。"
+metaTitle: "关于 Agent Engine Optimization：研究与范围"
+description: "这个研究站覆盖什么、方法如何运作，以及 SEO、GEO 与 AEO 指南背后超过 15 年的效果营销实践。"
+metaDescription: "这个研究站覆盖什么、方法如何运作，以及 SEO、GEO 与 AEO 指南背后超过 15 年的效果营销实践。"
+summary: "关于面向智能体的研究站，以及背后的 SEO、GEO 与 AEO 实践。"
 keywords:
-  - "Peter Lietz"
   - "Agent Engine Optimization"
-  - "AEO"
+  - "AEO 研究"
   - "效果营销"
+  - "SEO GEO AEO"
 date: 2026-03-08
 weight: 99
 category: "Guide"
@@ -16,10 +16,9 @@ category: "Guide"
 
 # 关于 Agent Engine Optimization
 
+本站是关于 Agent Engine Optimization 的研究与策略资源：让网站、API 和数字基础设施能被自主 AI 智能体阅读、核验并用于实际操作。
 
-agent-engine-optimization.com 由 Peter Lietz 运营。他拥有 15 年以上效果营销经验，从事 SEO、GEO 与 AEO 实践。
-
-本站是他关于 Agent Engine Optimization 的研究与策略资源：让网站、API 和数字基础设施能被自主 AI 智能体阅读、核验并用于实际操作。
+这些建议来自 15 年以上的效果营销实践，并应用到 SEO、GEO 与 AEO。
 
 ## 本站覆盖的内容
 
@@ -35,9 +34,9 @@ agent-engine-optimization.com 由 Peter Lietz 运营。他拥有 15 年以上效
 
 建议基于已发布的协议规范、平台公告和可观察的市场行为。不确定或前瞻性的内容会标明。假设会明确写出。
 
-## 联系
+## 接下来看哪里
 
-审计、合作或提问请使用[联系页面](/zh/docs/contact/)。这是本站唯一的联系路径。未列在该页上的资料不是本项目的渠道。
+用[就绪审计](/zh/docs/audit/)评估网站，或用[免费检测](/zh/tools/aeo-readiness-checker.html)做第一遍检查。本站发布的是研究与实用指南，不提供个人联系渠道。
 
 ## 相关指南
 

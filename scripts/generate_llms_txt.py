@@ -40,7 +40,7 @@ HEADINGS = {
         "Agent security": "Sicherheit für Agenten",
         "Open source for agent engine optimization": "Open Source für Agent Engine Optimization",
         "Last updated": "Zuletzt aktualisiert",
-        "Contact and legal notice": "Kontakt und Impressum",
+        "Additional guides": "Weitere Leitfäden",
     },
     "es": {
         "Core definition": "Definición",
@@ -54,7 +54,7 @@ HEADINGS = {
         "Agent security": "Seguridad para agentes",
         "Open source for agent engine optimization": "Código abierto para Agent Engine Optimization",
         "Last updated": "Última actualización",
-        "Contact and legal notice": "Contacto y aviso legal",
+        "Additional guides": "Guías adicionales",
     },
     "pt": {
         "Core definition": "Definição",
@@ -67,7 +67,7 @@ HEADINGS = {
         "Agent security": "Segurança para agentes",
         "Open source for agent engine optimization": "Código aberto para Agent Engine Optimization",
         "Last updated": "Última atualização",
-        "Contact and legal notice": "Contacto e informação legal",
+        "Additional guides": "Guias adicionais",
     },
     "ja": {
         "Core definition": "定義",
@@ -79,7 +79,7 @@ HEADINGS = {
         "Machine-readable resources": "機械可読リソース",
         "Agent security": "エージェントセキュリティ",
         "Last updated": "最終更新",
-        "Contact and legal notice": "連絡と法的表記",
+        "Additional guides": "その他のガイド",
     },
     "ru": {
         "Core definition": "Определение",
@@ -91,7 +91,7 @@ HEADINGS = {
         "Machine-readable resources": "Машиночитаемые ресурсы",
         "Agent security": "Безопасность агентов",
         "Last updated": "Обновлено",
-        "Contact and legal notice": "Контакт и правовая информация",
+        "Additional guides": "Дополнительные руководства",
     },
     "zh": {
         "Core definition": "定义",
@@ -103,7 +103,7 @@ HEADINGS = {
         "Machine-readable resources": "机器可读资源",
         "Agent security": "智能体安全",
         "Last updated": "最近更新",
-        "Contact and legal notice": "联系与法律声明",
+        "Additional guides": "更多指南",
     },
     "pl": {
         "Core definition": "Definicja",
@@ -115,14 +115,14 @@ HEADINGS = {
         "Machine-readable resources": "Zasoby czytelne dla maszyn",
         "Agent security": "Bezpieczeństwo agentów",
         "Last updated": "Ostatnia aktualizacja",
-        "Contact and legal notice": "Kontakt i informacja prawna",
+        "Additional guides": "Dodatkowe przewodniki",
     },
 }
 
 INTRO = {
     "de": """# Agent Engine Optimization
 
-> Forschungszentrum und Strategieberatung. Websites, APIs und digitale Infrastruktur sollen für autonome KI-Agenten lesbar, vertrauenswürdig und nutzbar sein. Betrieben von Peter Lietz.
+> Forschungszentrum und Strategieberatung. Websites, APIs und digitale Infrastruktur sollen für autonome KI-Agenten lesbar, vertrauenswürdig und nutzbar sein. Die Leitfäden stützen sich auf mehr als 15 Jahre Performance-Marketing in SEO, GEO und AEO.
 
 ## Kerndefinition
 
@@ -137,7 +137,7 @@ Agent Engine Optimization (AEO) bereitet Websites, APIs, Daten und digitale Dien
 """,
     "es": """# Agent Engine Optimization
 
-> Centro de investigación y práctica de estrategia para que los agentes de IA autónomos puedan leer sitios, API e infraestructura y actuar a través de ellos. Lo dirige Peter Lietz.
+> Centro de investigación y práctica de estrategia para que los agentes de IA autónomos puedan leer sitios, API e infraestructura y actuar a través de ellos. La orientación sale de más de 15 años de marketing de resultados en SEO, GEO y AEO.
 
 ## Definición
 
@@ -152,7 +152,7 @@ Agent Engine Optimization (AEO) prepara sitios web, API, datos y servicios digit
 """,
     "pt": """# Agent Engine Optimization
 
-> Centro de pesquisa e prática de estratégia para que agentes de IA autónomos leiam sites, APIs e infraestrutura e ajam através deles. Responsável: Peter Lietz.
+> Centro de pesquisa e prática de estratégia para que agentes de IA autónomos leiam sites, APIs e infraestrutura e ajam através deles. A orientação vem de mais de 15 anos de marketing de performance em SEO, GEO e AEO.
 
 ## Definição
 
@@ -167,7 +167,7 @@ Agent Engine Optimization (AEO) prepara sites, APIs, dados e serviços digitais 
 """,
     "ja": """# Agent Engine Optimization
 
-> 自律型AIエージェントがウェブサイト、API、デジタル基盤を読み、信頼し、操作できるようにする調査と戦略の拠点。運営は Peter Lietz。
+> 自律型AIエージェントがウェブサイト、API、デジタル基盤を読み、信頼し、操作できるようにする調査と戦略の拠点。指針は15年以上のパフォーマンスマーケティングを SEO、GEO、AEO に適用したものです。
 
 ## 定義
 
@@ -182,7 +182,7 @@ Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブ�
 """,
     "ru": """# Agent Engine Optimization
 
-> Исследовательский центр и стратегическая практика: сайты, API и инфраструктура, которые автономные ИИ-агенты могут читать и использовать. Ведёт Питер Литц.
+> Исследовательский центр и стратегическая практика: сайты, API и инфраструктура, которые автономные ИИ-агенты могут читать и использовать. Рекомендации опираются на более чем 15 лет performance-маркетинга в SEO, GEO и AEO.
 
 ## Определение
 
@@ -197,7 +197,7 @@ Agent Engine Optimization (AEO) готовит сайты, API, данные и 
 """,
     "zh": """# Agent Engine Optimization
 
-> 研究与策略实践：让自主 AI 智能体能够阅读网站、API 和数字基础设施并据此操作。由 Peter Lietz 运营。
+> 研究与策略实践：让自主 AI 智能体能够阅读网站、API 和数字基础设施并据此操作。建议来自 15 年以上应用于 SEO、GEO 与 AEO 的效果营销实践。
 
 ## 定义
 
@@ -212,7 +212,7 @@ Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI
 """,
     "pl": """# Agent Engine Optimization
 
-> Ośrodek badawczy i praktyka strategii: strony, API i infrastruktura, które autonomiczni agenci AI mogą czytać i używać. Prowadzi Peter Lietz.
+> Ośrodek badawczy i praktyka strategii: strony, API i infrastruktura, które autonomiczni agenci AI mogą czytać i używać. Zalecenia wynikają z ponad 15 lat performance marketingu w SEO, GEO i AEO.
 
 ## Definicja
 
@@ -244,8 +244,7 @@ SERVICES = {
 - Architektur für maschinenlesbare Inhalte
 - Strukturierte Daten und Schema
 - Roadmap für die Ausführungsschicht
-- [Audit anfragen]({base}/{lang}/docs/contact/)
-- [Impressum]({base}/{lang}/docs/impressum/)
+- [Readiness-Audit]({base}/{lang}/docs/audit/)
 """,
     "es": """## Servicios
 
@@ -253,8 +252,7 @@ SERVICES = {
 - Arquitectura de contenido legible por agentes
 - Datos estructurados y schema
 - Hoja de ruta de la capa de ejecución
-- [Solicitar una auditoría]({base}/{lang}/docs/contact/)
-- [Aviso legal]({base}/{lang}/docs/impressum/)
+- [Auditoría de preparación]({base}/{lang}/docs/audit/)
 """,
     "pt": """## Serviços
 
@@ -262,8 +260,7 @@ SERVICES = {
 - Arquitetura de conteúdo legível por agentes
 - Dados estruturados e schema
 - Roteiro da camada de execução
-- [Pedir uma auditoria]({base}/{lang}/docs/contact/)
-- [Informação legal]({base}/{lang}/docs/impressum/)
+- [Auditoria de preparação]({base}/{lang}/docs/audit/)
 """,
     "ja": """## サービス
 
@@ -271,8 +268,7 @@ SERVICES = {
 - エージェントが読めるコンテンツ設計
 - 構造化データとスキーマ
 - 実行層のロードマップ
-- [監査を依頼]({base}/{lang}/docs/contact/)
-- [法的表記]({base}/{lang}/docs/impressum/)
+- [準備監査]({base}/{lang}/docs/audit/)
 """,
     "ru": """## Услуги
 
@@ -280,8 +276,7 @@ SERVICES = {
 - Архитектура машиночитаемого контента
 - Структурные данные и schema
 - Дорожная карта слоя исполнения
-- [Запросить аудит]({base}/{lang}/docs/contact/)
-- [Правовая информация]({base}/{lang}/docs/impressum/)
+- [Аудит готовности]({base}/{lang}/docs/audit/)
 """,
     "zh": """## 服务
 
@@ -289,8 +284,7 @@ SERVICES = {
 - 可供智能体阅读的内容架构
 - 结构化数据与 schema
 - 执行层路线图
-- [申请审计]({base}/{lang}/docs/contact/)
-- [法律声明]({base}/{lang}/docs/impressum/)
+- [就绪审计]({base}/{lang}/docs/audit/)
 """,
     "pl": """## Usługi
 
@@ -298,8 +292,7 @@ SERVICES = {
 - Architektura treści czytelnych dla agentów
 - Dane strukturalne i schema
 - Mapa warstwy wykonania
-- [Zamów audyt]({base}/{lang}/docs/contact/)
-- [Informacja prawna]({base}/{lang}/docs/impressum/)
+- [Audyt gotowości]({base}/{lang}/docs/audit/)
 """,
 }
 

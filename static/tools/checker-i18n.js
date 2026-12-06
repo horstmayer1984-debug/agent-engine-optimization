@@ -32,9 +32,9 @@ window.CHECKER_I18N = {
       adviceHigh:"Die Grundlage ist stark. Als Nächstes vertiefen Sie Ausführungsschicht und Vertrauensschicht.",
       adviceMid:"Die Leseschicht entwickelt sich, die Ausführungsschicht noch nicht. Agenten finden Sie, können aber schlecht handeln.",
       adviceLow:"Sie stehen am Anfang. Beginnen Sie mit llms.txt und Schema (Leseschicht) und bauen Sie dann API-Endpunkte (Ausführungsschicht).",
-      guide:"Umsetzungsleitfaden", audit:"Audit anfragen", reset:"Zurücksetzen",
+      guide:"Umsetzungsleitfaden", audit:"Audit-Leitfaden", reset:"Zurücksetzen",
       prompt:"Beantworten Sie mindestens 5 Punkte, um den Wert zu sehen",
-      guideHref:"/de/docs/implement-aeo/", auditHref:"/de/docs/contact/"
+      guideHref:"/de/docs/implement-aeo/", auditHref:"/de/docs/audit/"
     }
   },
   es: {
@@ -70,9 +70,9 @@ window.CHECKER_I18N = {
       adviceHigh:"La base es sólida. El siguiente paso es la capa de ejecución y la de confianza.",
       adviceMid:"La capa de lectura avanza, la de ejecución no. Los agentes te encuentran, pero les cuesta actuar.",
       adviceLow:"Estás al principio. Empieza por llms.txt y el schema (lectura) y sigue con endpoints de API (ejecución).",
-      guide:"Guía de implementación", audit:"Pedir auditoría", reset:"Reiniciar",
+      guide:"Guía de implementación", audit:"Ver la auditoría", reset:"Reiniciar",
       prompt:"Responde al menos 5 comprobaciones para ver la puntuación",
-      guideHref:"/es/docs/implement-aeo/", auditHref:"/es/docs/contact/"
+      guideHref:"/es/docs/implement-aeo/", auditHref:"/es/docs/audit/"
     }
   },
   pt: {
@@ -108,9 +108,9 @@ window.CHECKER_I18N = {
       adviceHigh:"A base é forte. O passo seguinte é a camada de execução e a de confiança.",
       adviceMid:"A camada de leitura evolui, a de execução ainda não. Os agentes encontram-no, mas têm dificuldade em agir.",
       adviceLow:"Está no início. Comece por llms.txt e schema (leitura) e avance para endpoints de API (execução).",
-      guide:"Guia de implementação", audit:"Pedir auditoria", reset:"Repor",
+      guide:"Guia de implementação", audit:"Ver a auditoria", reset:"Repor",
       prompt:"Responda a pelo menos 5 verificações para ver a pontuação",
-      guideHref:"/pt/docs/implement-aeo/", auditHref:"/pt/docs/contact/"
+      guideHref:"/pt/docs/implement-aeo/", auditHref:"/pt/docs/audit/"
     }
   },
   ja: {
@@ -127,7 +127,7 @@ window.CHECKER_I18N = {
       idempotent:"エージェントが操作を再送しても安全", policies_structured:"返品、取消、配送を構造化データで示す",
       error_responses:"理由が具体的なJSONエラー", feedback_endpoint:"データの不備をエージェントが報告できる公開端点"
     },
-    ui: {lede:"自律型AIエージェントにとってサイトが読めて、操作できて、信頼できるかを確認します。正直に答えてください。", url:"サイトURL（任意）", score:"AEO準備スコア", missing:"影響の大きい不足", adviceHigh:"土台は強いです。次は実行層と信頼層です。", adviceMid:"読み取り層は進んでいますが、実行層が足りません。", adviceLow:"初期段階です。llms.txtとスキーマから始め、次にAPIです。", guide:"実装ガイド", audit:"監査を依頼", reset:"リセット", prompt:"スコアを見るには5項目以上答えてください", guideHref:"/ja/docs/implement-aeo/", auditHref:"/ja/docs/contact/"}
+    ui: {lede:"自律型AIエージェントにとってサイトが読めて、操作できて、信頼できるかを確認します。正直に答えてください。", url:"サイトURL（任意）", score:"AEO準備スコア", missing:"影響の大きい不足", adviceHigh:"土台は強いです。次は実行層と信頼層です。", adviceMid:"読み取り層は進んでいますが、実行層が足りません。", adviceLow:"初期段階です。llms.txtとスキーマから始め、次にAPIです。", guide:"実装ガイド", audit:"監査ガイド", reset:"リセット", prompt:"スコアを見るには5項目以上答えてください", guideHref:"/ja/docs/implement-aeo/", auditHref:"/ja/docs/audit/"}
   },
   ru: {
     categories: {"Discovery":"Обнаружение","Read Layer":"Слой чтения","Execution Layer":"Слой исполнения","Trust Layer":"Слой доверия"},
@@ -143,7 +143,7 @@ window.CHECKER_I18N = {
       idempotent:"Безопасный повтор, если агент отправил действие снова", policies_structured:"Возврат, отмена и доставка как структурные данные",
       error_responses:"Ошибки JSON с конкретной причиной", feedback_endpoint:"Публичная точка, куда агенты сообщают о плохих данных"
     },
-    ui: {lede:"Проверьте, насколько сайт читаем, исполняем и надёжен для автономных ИИ-агентов. Отвечайте честно.", url:"URL сайта (необязательно)", score:"Оценка готовности AEO", missing:"Самые важные пробелы", adviceHigh:"Основа сильная. Дальше слой исполнения и слой доверия.", adviceMid:"Слой чтения растёт, слой исполнения отстаёт. Агенты находят вас, но им трудно действовать.", adviceLow:"Это ранняя стадия. Начните с llms.txt и schema, затем переходите к API.", guide:"Руководство", audit:"Запросить аудит", reset:"Сбросить", prompt:"Ответьте хотя бы на 5 пунктов, чтобы увидеть оценку", guideHref:"/ru/docs/implement-aeo/", auditHref:"/ru/docs/contact/"}
+    ui: {lede:"Проверьте, насколько сайт читаем, исполняем и надёжен для автономных ИИ-агентов. Отвечайте честно.", url:"URL сайта (необязательно)", score:"Оценка готовности AEO", missing:"Самые важные пробелы", adviceHigh:"Основа сильная. Дальше слой исполнения и слой доверия.", adviceMid:"Слой чтения растёт, слой исполнения отстаёт. Агенты находят вас, но им трудно действовать.", adviceLow:"Это ранняя стадия. Начните с llms.txt и schema, затем переходите к API.", guide:"Руководство", audit:"Руководство по аудиту", reset:"Сбросить", prompt:"Ответьте хотя бы на 5 пунктов, чтобы увидеть оценку", guideHref:"/ru/docs/implement-aeo/", auditHref:"/ru/docs/audit/"}
   },
   zh: {
     categories: {"Discovery":"发现","Read Layer":"阅读层","Execution Layer":"执行层","Trust Layer":"信任层"},
@@ -159,7 +159,7 @@ window.CHECKER_I18N = {
       idempotent:"智能体重复提交动作时可以安全重试", policies_structured:"退货、取消和配送以结构化数据提供",
       error_responses:"带具体原因的 JSON 错误", feedback_endpoint:"智能体可以报告数据问题的公开端点"
     },
-    ui: {lede:"评估网站对自主 AI 智能体是否可读、可执行、可信。请如实作答。", url:"网站 URL（可选）", score:"AEO 就绪分数", missing:"影响最大的缺口", adviceHigh:"基础已经扎实。下一步是执行层和信任层。", adviceMid:"阅读层在推进，执行层还不够。智能体能找到你，但难以完成动作。", adviceLow:"仍处早期。先做 llms.txt 和结构化数据，再做 API。", guide:"实施指南", audit:"申请审计", reset:"重置", prompt:"至少回答 5 项才能看到分数", guideHref:"/zh/docs/implement-aeo/", auditHref:"/zh/docs/contact/"}
+    ui: {lede:"评估网站对自主 AI 智能体是否可读、可执行、可信。请如实作答。", url:"网站 URL（可选）", score:"AEO 就绪分数", missing:"影响最大的缺口", adviceHigh:"基础已经扎实。下一步是执行层和信任层。", adviceMid:"阅读层在推进，执行层还不够。智能体能找到你，但难以完成动作。", adviceLow:"仍处早期。先做 llms.txt 和结构化数据，再做 API。", guide:"实施指南", audit:"审计指南", reset:"重置", prompt:"至少回答 5 项才能看到分数", guideHref:"/zh/docs/implement-aeo/", auditHref:"/zh/docs/audit/"}
   },
   pl: {
     categories: {"Discovery":"Odkrywanie","Read Layer":"Warstwa odczytu","Execution Layer":"Warstwa wykonania","Trust Layer":"Warstwa zaufania"},
@@ -175,6 +175,6 @@ window.CHECKER_I18N = {
       idempotent:"Bezpieczne ponowienie, gdy agent wyśle działanie jeszcze raz", policies_structured:"Zwrot, anulowanie i dostawa jako dane strukturalne",
       error_responses:"Błędy JSON z konkretną przyczyną", feedback_endpoint:"Publiczny punkt, w którym agenci zgłaszają złe dane"
     },
-    ui: {lede:"Sprawdź, czy strona jest czytelna, wykonalna i wiarygodna dla autonomicznych agentów AI. Odpowiadaj szczerze.", url:"Adres strony (opcjonalnie)", score:"Wynik gotowości AEO", missing:"Największe braki", adviceHigh:"Podstawa jest mocna. Dalej warstwa wykonania i zaufania.", adviceMid:"Warstwa odczytu rośnie, warstwa wykonania jeszcze nie. Agenci was znajdują, ale trudno im działać.", adviceLow:"To wczesny etap. Zacznij od llms.txt i schema, potem buduj API.", guide:"Przewodnik wdrożenia", audit:"Zamów audyt", reset:"Wyczyść", prompt:"Odpowiedz na co najmniej 5 punktów, aby zobaczyć wynik", guideHref:"/pl/docs/implement-aeo/", auditHref:"/pl/docs/contact/"}
+    ui: {lede:"Sprawdź, czy strona jest czytelna, wykonalna i wiarygodna dla autonomicznych agentów AI. Odpowiadaj szczerze.", url:"Adres strony (opcjonalnie)", score:"Wynik gotowości AEO", missing:"Największe braki", adviceHigh:"Podstawa jest mocna. Dalej warstwa wykonania i zaufania.", adviceMid:"Warstwa odczytu rośnie, warstwa wykonania jeszcze nie. Agenci was znajdują, ale trudno im działać.", adviceLow:"To wczesny etap. Zacznij od llms.txt i schema, potem buduj API.", guide:"Przewodnik wdrożenia", audit:"Przewodnik audytu", reset:"Wyczyść", prompt:"Odpowiedz na co najmniej 5 punktów, aby zobaczyć wynik", guideHref:"/pl/docs/implement-aeo/", auditHref:"/pl/docs/audit/"}
   }
 };

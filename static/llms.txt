@@ -212,7 +212,7 @@ Spanish-language documentation is available at https://agent-engine-optimization
 
 2026-12-05
 
-## Contact and legal notice
+## Additional guides
 
 - [About Agent Engine Optimization](https://agent-engine-optimization.com/docs/about/)
 - [Best AEO Agencies and Companies for Ecommerce in 2026](https://agent-engine-optimization.com/docs/aeo-agencies-ecommerce/)
@@ -267,7 +267,6 @@ Spanish-language documentation is available at https://agent-engine-optimization
 - [Best AEO Tools for Insurance Companies](https://agent-engine-optimization.com/docs/best-aeo-tools-insurance/)
 - [How to Build an AEO Team: Roles, Skills, and Organizational Structure](https://agent-engine-optimization.com/docs/building-aeo-team/)
 - [ChatGPT SEO: How to Become Easier to Reference in AI Conversations](https://agent-engine-optimization.com/docs/chatgpt-seo/)
-- [Contact Agent Engine Optimization](https://agent-engine-optimization.com/docs/contact/)
 - [What Is Context Engineering in Agent Engine Optimization?](https://agent-engine-optimization.com/docs/context-engineering-aeo/)
 - [The Delegation Economy: Five Levels of Agent Autonomy in Commerce](https://agent-engine-optimization.com/docs/delegation-economy-agent-autonomy/)
 - [How Developers Can Build Websites for Agent Engine Optimization](https://agent-engine-optimization.com/docs/developers-guide-aeo/)
@@ -280,7 +279,6 @@ Spanish-language documentation is available at https://agent-engine-optimization
 - [Google AI Overviews Optimization: What Website Owners Should Actually Do](https://agent-engine-optimization.com/docs/google-ai-overviews-optimization/)
 - [HubSpot and Webflow Launch AEO Tools: What It Means for Agent Engine Optimization](https://agent-engine-optimization.com/docs/hubspot-webflow-aeo-launch/)
 - [How to Implement x402 on Your Website or API for Agent Payments](https://agent-engine-optimization.com/docs/implementing-x402/)
-- [Legal notice](https://agent-engine-optimization.com/docs/impressum/)
 - [Is Agent Engine Optimization Too Early or Too Complex for Your Business?](https://agent-engine-optimization.com/docs/is-aeo-too-early/)
 - [LLM SEO: How to Make Content Easier for Language Models to Understand](https://agent-engine-optimization.com/docs/llm-seo/)
 - [How to Manage Multiple AI Agents Without Losing Control](https://agent-engine-optimization.com/docs/managing-multiple-ai-agents/)
@@ -305,3 +303,6 @@ Spanish-language documentation is available at https://agent-engine-optimization
 
 - Full catalog: https://agent-engine-optimization.com/llms-full.txt
 - Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## Contact and legal notice
+

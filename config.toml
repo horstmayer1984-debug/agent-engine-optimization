@@ -59,9 +59,7 @@ disableKinds = ["taxonomy", "term"]
   BookDateFormat = "January 2, 2006"
   description = "Research hub and strategy consultancy for optimizing digital presence for autonomous AI agents."
   images = ["/images/og-default.png"]
-  author = "Peter Lietz"
-  # TODO(Peter Lietz): reale Profil-URLs eintragen. Solange der Schlüssel fehlt, gibt das JSON-LD kein sameAs aus.
-  # sameAs = ["https://github.com/IHR_PROFIL", "https://www.linkedin.com/in/IHR_PROFIL", "https://x.com/IHR_PROFIL"]
+  author = "Agent Engine Optimization"
 
 [markup]
   [markup.goldmark]

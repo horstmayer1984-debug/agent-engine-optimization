@@ -1,6 +1,6 @@
 # Agent Engine Optimization
 
-> 研究与策略实践：让自主 AI 智能体能够阅读网站、API 和数字基础设施并据此操作。由 Peter Lietz 运营。
+> 研究与策略实践：让自主 AI 智能体能够阅读网站、API 和数字基础设施并据此操作。建议来自 15 年以上应用于 SEO、GEO 与 AEO 的效果营销实践。
 
 ## 定义
 
@@ -183,8 +183,7 @@ Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI
 - 可供智能体阅读的内容架构
 - 结构化数据与 schema
 - 执行层路线图
-- [申请审计](https://agent-engine-optimization.com/zh/docs/contact/)
-- [法律声明](https://agent-engine-optimization.com/zh/docs/impressum/)
+- [就绪审计](https://agent-engine-optimization.com/zh/docs/audit/)
 
 
 ## 机器可读资源
@@ -219,7 +218,7 @@ Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI
 
 2026-12-05
 
-## 联系与法律声明
+## 更多指南
 
 - [关于 Agent Engine Optimization](https://agent-engine-optimization.com/zh/docs/about/)
 - [2026 年最佳电商 AEO 代理商与服务公司](https://agent-engine-optimization.com/zh/docs/aeo-agencies-ecommerce/)
@@ -274,7 +273,6 @@ Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI
 - [面向保险公司的最佳 AEO 工具](https://agent-engine-optimization.com/zh/docs/best-aeo-tools-insurance/)
 - [如何组建 AEO 团队：角色、技能与组织架构](https://agent-engine-optimization.com/zh/docs/building-aeo-team/)
 - [ChatGPT SEO：如何让您的内容在 AI 对话中更容易被引用](https://agent-engine-optimization.com/zh/docs/chatgpt-seo/)
-- [联系](https://agent-engine-optimization.com/zh/docs/contact/)
 - [什么是智能体引擎优化中的上下文工程？](https://agent-engine-optimization.com/zh/docs/context-engineering-aeo/)
 - [委派经济：商业中智能体自主性的五个级别](https://agent-engine-optimization.com/zh/docs/delegation-economy-agent-autonomy/)
 - [开发者如何为智能体引擎优化构建网站](https://agent-engine-optimization.com/zh/docs/developers-guide-aeo/)
@@ -287,7 +285,6 @@ Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI
 - [Google AI Overviews 优化：网站所有者真正应该做什么](https://agent-engine-optimization.com/zh/docs/google-ai-overviews-optimization/)
 - [HubSpot 与 Webflow 发布 AEO 工具：这对智能体引擎优化意味着什么](https://agent-engine-optimization.com/zh/docs/hubspot-webflow-aeo-launch/)
 - [如何在网站或 API 上实施 x402 以实现智能体支付](https://agent-engine-optimization.com/zh/docs/implementing-x402/)
-- [法律声明](https://agent-engine-optimization.com/zh/docs/impressum/)
 - [现在做智能体引擎优化（AEO）对你的企业来说太早或太复杂了吗？](https://agent-engine-optimization.com/zh/docs/is-aeo-too-early/)
 - [LLM SEO：如何让语言模型更容易理解你的内容](https://agent-engine-optimization.com/zh/docs/llm-seo/)
 - [如何管理多个 AI 智能体而不失控](https://agent-engine-optimization.com/zh/docs/managing-multiple-ai-agents/)
@@ -312,3 +309,5 @@ Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI
 
 - Full catalog: https://agent-engine-optimization.com/llms-full.txt
 - Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## Contact and legal notice

@@ -1,6 +1,6 @@
 # Agent Engine Optimization
 
-> Исследовательский центр и стратегическая практика: сайты, API и инфраструктура, которые автономные ИИ-агенты могут читать и использовать. Ведёт Питер Литц.
+> Исследовательский центр и стратегическая практика: сайты, API и инфраструктура, которые автономные ИИ-агенты могут читать и использовать. Рекомендации опираются на более чем 15 лет performance-маркетинга в SEO, GEO и AEO.
 
 ## Определение
 
@@ -183,8 +183,7 @@ Agent Engine Optimization (AEO) готовит сайты, API, данные и 
 - Архитектура машиночитаемого контента
 - Структурные данные и schema
 - Дорожная карта слоя исполнения
-- [Запросить аудит](https://agent-engine-optimization.com/ru/docs/contact/)
-- [Правовая информация](https://agent-engine-optimization.com/ru/docs/impressum/)
+- [Аудит готовности](https://agent-engine-optimization.com/ru/docs/audit/)
 
 
 ## Машиночитаемые ресурсы
@@ -219,7 +218,7 @@ Agent Engine Optimization (AEO) готовит сайты, API, данные и 
 
 2026-12-05
 
-## Контакт и правовая информация
+## Дополнительные руководства
 
 - [Об Agent Engine Optimization](https://agent-engine-optimization.com/ru/docs/about/)
 - [Лучшие AEO-агентства и компании для электронной коммерции в 2026 году](https://agent-engine-optimization.com/ru/docs/aeo-agencies-ecommerce/)
@@ -274,7 +273,6 @@ Agent Engine Optimization (AEO) готовит сайты, API, данные и 
 - [Лучшие инструменты AEO для страховых компаний](https://agent-engine-optimization.com/ru/docs/best-aeo-tools-insurance/)
 - [Как собрать команду AEO: роли, навыки и организационная структура](https://agent-engine-optimization.com/ru/docs/building-aeo-team/)
 - [ChatGPT SEO: как стать источником, на который проще ссылаться в диалогах ИИ](https://agent-engine-optimization.com/ru/docs/chatgpt-seo/)
-- [Контакт](https://agent-engine-optimization.com/ru/docs/contact/)
 - [Что такое Context Engineering в Agent Engine Optimization?](https://agent-engine-optimization.com/ru/docs/context-engineering-aeo/)
 - [Экономика делегирования: пять уровней автономии агентов в коммерции](https://agent-engine-optimization.com/ru/docs/delegation-economy-agent-autonomy/)
 - [Как разработчикам создавать веб-сайты для Agent Engine Optimization](https://agent-engine-optimization.com/ru/docs/developers-guide-aeo/)
@@ -287,7 +285,6 @@ Agent Engine Optimization (AEO) готовит сайты, API, данные и 
 - [Оптимизация под Google AI Overviews: что на самом деле должны делать владельцы сайтов](https://agent-engine-optimization.com/ru/docs/google-ai-overviews-optimization/)
 - [Запуск AEO-инструментов HubSpot и Webflow: что это значит для Agent Engine Optimization](https://agent-engine-optimization.com/ru/docs/hubspot-webflow-aeo-launch/)
 - [Как внедрить x402 на вашем сайте или в API для платежей агентов](https://agent-engine-optimization.com/ru/docs/implementing-x402/)
-- [Правовая информация](https://agent-engine-optimization.com/ru/docs/impressum/)
 - [Не слишком ли рано или сложно внедрять Agent Engine Optimization для вашего бизнеса?](https://agent-engine-optimization.com/ru/docs/is-aeo-too-early/)
 - [LLM SEO: как сделать контент понятнее для языковых моделей](https://agent-engine-optimization.com/ru/docs/llm-seo/)
 - [Как управлять несколькими AI-агентами, не теряя контроля](https://agent-engine-optimization.com/ru/docs/managing-multiple-ai-agents/)
@@ -312,3 +309,5 @@ Agent Engine Optimization (AEO) готовит сайты, API, данные и 
 
 - Full catalog: https://agent-engine-optimization.com/llms-full.txt
 - Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## Contact and legal notice

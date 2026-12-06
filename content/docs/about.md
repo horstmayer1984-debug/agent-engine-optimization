@@ -1,14 +1,14 @@
 ---
 title: "About Agent Engine Optimization"
-metaTitle: "About Peter Lietz and Agent Engine Optimization"
-description: "Peter Lietz runs agent-engine-optimization.com. He has more than 15 years in performance marketing and works as an SEO, GEO, and AEO practitioner."
-metaDescription: "Peter Lietz runs agent-engine-optimization.com. He has more than 15 years in performance marketing and works as an SEO, GEO, and AEO practitioner."
-summary: "Who runs this research hub, what it covers, and how to request an audit."
+metaTitle: "About Agent Engine Optimization: Research and Scope"
+description: "What this research hub covers, how the methodology works, and the performance-marketing practice behind the SEO, GEO, and AEO guidance."
+metaDescription: "What this research hub covers, how the methodology works, and the performance-marketing practice behind the SEO, GEO, and AEO guidance."
+summary: "About the research hub for agent-ready websites, and the SEO, GEO, and AEO practice behind it."
 keywords:
-  - "Peter Lietz"
   - "Agent Engine Optimization"
-  - "AEO practitioner"
+  - "AEO research hub"
   - "performance marketing"
+  - "SEO GEO AEO"
 date: 2026-03-08
 weight: 99
 category: "Guide"
@@ -16,10 +16,9 @@ category: "Guide"
 
 # About Agent Engine Optimization
 
+This site is a research hub and strategy resource for Agent Engine Optimization: the work of making websites, APIs, and digital infrastructure readable, trustworthy, and actionable for autonomous AI agents.
 
-Peter Lietz runs agent-engine-optimization.com. He has more than 15 years of performance marketing experience and works as an SEO, GEO, and AEO practitioner.
-
-This site is his research hub and strategy resource for Agent Engine Optimization: the work of making websites, APIs, and digital infrastructure readable, trustworthy, and actionable for autonomous AI agents.
+The guidance comes from more than 15 years of performance marketing practice, applied to SEO, GEO, and AEO.
 
 ## What this site covers
 
@@ -35,9 +34,9 @@ Technical SEOs and content strategists who need to understand how AI agents inte
 
 Recommendations are based on published protocol specifications, platform announcements, and observable market behavior. Where information is uncertain or forward-looking, it is marked as such. Assumptions are labeled explicitly.
 
-## Contact
+## Where to go next
 
-For an audit, a collaboration, or a question, use the [contact page](/docs/contact/). It is the only contact path on this site. Profiles that are not listed there are not channels for this project.
+Use the [readiness audit](/docs/audit/) to assess a site, or the [free readiness checker](/tools/aeo-readiness-checker.html) for a first pass. This site publishes research and practical guides. It does not offer a personal contact channel.
 
 ## Related guides
 

@@ -69,7 +69,7 @@ hugo --gc --minify `
 ```
 
 The build writes to `public/`, which is ignored by Git. A current production
-build produces 1777 HTML files and 9 sitemap files (the index plus one sitemap
+build produces 1761 HTML files and 9 sitemap files (the index plus one sitemap
 per language). The following warning is pre-existing when search strings are
 requested and does not fail the build:
 

@@ -1,6 +1,6 @@
 # Agent Engine Optimization
 
-> Ośrodek badawczy i praktyka strategii: strony, API i infrastruktura, które autonomiczni agenci AI mogą czytać i używać. Prowadzi Peter Lietz.
+> Ośrodek badawczy i praktyka strategii: strony, API i infrastruktura, które autonomiczni agenci AI mogą czytać i używać. Zalecenia wynikają z ponad 15 lat performance marketingu w SEO, GEO i AEO.
 
 ## Definicja
 
@@ -183,8 +183,7 @@ Katalogi w innych językach:
 - Architektura treści czytelnych dla agentów
 - Dane strukturalne i schema
 - Mapa warstwy wykonania
-- [Zamów audyt](https://agent-engine-optimization.com/pl/docs/contact/)
-- [Informacja prawna](https://agent-engine-optimization.com/pl/docs/impressum/)
+- [Audyt gotowości](https://agent-engine-optimization.com/pl/docs/audit/)
 
 
 ## Zasoby czytelne dla maszyn
@@ -219,7 +218,7 @@ Katalogi w innych językach:
 
 2026-12-05
 
-## Kontakt i informacja prawna
+## Dodatkowe przewodniki
 
 - [O Agent Engine Optimization](https://agent-engine-optimization.com/pl/docs/about/)
 - [Najlepsze agencje i firmy AEO dla e-commerce w 2026 roku](https://agent-engine-optimization.com/pl/docs/aeo-agencies-ecommerce/)
@@ -274,7 +273,6 @@ Katalogi w innych językach:
 - [Najlepsze narzędzia AEO dla firm ubezpieczeniowych](https://agent-engine-optimization.com/pl/docs/best-aeo-tools-insurance/)
 - [Jak zbudować zespół AEO: Role, umiejętności i struktura organizacyjna](https://agent-engine-optimization.com/pl/docs/building-aeo-team/)
 - [ChatGPT SEO: Jak sprawić, by łatwiej było przywoływać Cię w rozmowach AI](https://agent-engine-optimization.com/pl/docs/chatgpt-seo/)
-- [Kontakt](https://agent-engine-optimization.com/pl/docs/contact/)
 - [Czym jest Context Engineering w Agent Engine Optimization?](https://agent-engine-optimization.com/pl/docs/context-engineering-aeo/)
 - [Ekonomia delegacji: Pięć poziomów autonomii agentów w handlu](https://agent-engine-optimization.com/pl/docs/delegation-economy-agent-autonomy/)
 - [Jak programiści mogą budować strony internetowe pod Agent Engine Optimization](https://agent-engine-optimization.com/pl/docs/developers-guide-aeo/)
@@ -287,7 +285,6 @@ Katalogi w innych językach:
 - [Optymalizacja pod Google AI Overviews: Co właściciele witryn powinni faktycznie robić](https://agent-engine-optimization.com/pl/docs/google-ai-overviews-optimization/)
 - [HubSpot i Webflow uruchamiają narzędzia AEO: co to oznacza dla Agent Engine Optimization](https://agent-engine-optimization.com/pl/docs/hubspot-webflow-aeo-launch/)
 - [Jak wdrożyć x402 na swojej stronie lub w API dla płatności agentów](https://agent-engine-optimization.com/pl/docs/implementing-x402/)
-- [Informacja prawna](https://agent-engine-optimization.com/pl/docs/impressum/)
 - [Czy Agent Engine Optimization jest zbyt wczesne lub zbyt złożone dla Twojej firmy?](https://agent-engine-optimization.com/pl/docs/is-aeo-too-early/)
 - [LLM SEO: jak sprawić, by treść była łatwiejsza do zrozumienia dla modeli językowych](https://agent-engine-optimization.com/pl/docs/llm-seo/)
 - [Jak zarządzać wieloma agentami AI bez utraty kontroli](https://agent-engine-optimization.com/pl/docs/managing-multiple-ai-agents/)
@@ -312,3 +309,5 @@ Katalogi w innych językach:
 
 - Full catalog: https://agent-engine-optimization.com/llms-full.txt
 - Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## Contact and legal notice

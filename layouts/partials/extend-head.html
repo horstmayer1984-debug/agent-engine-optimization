@@ -33,62 +33,44 @@
   {{- $docsName = "Dokumentacja" -}}
 {{- end -}}
 {{- $orgId := "https://agent-engine-optimization.com/#organization" -}}
-{{- $personId := "https://agent-engine-optimization.com/#peter-lietz" -}}
 {{- $siteId := "https://agent-engine-optimization.com/#website" -}}
-{{- $orgDesc := "Research hub and strategy practice for making websites, APIs, and digital infrastructure readable and actionable for autonomous AI agents." -}}
+{{- $orgDesc := "Research hub and strategy practice for making websites, APIs, and digital infrastructure readable and actionable for autonomous AI agents. The guidance draws on more than 15 years of performance marketing practice across SEO, GEO, and AEO." -}}
 {{- $siteDesc := "Research hub for Agent Engine Optimization: frameworks, audits, and guides for the read layer and the execution layer." -}}
-{{- $personJob := "SEO, GEO, and AEO practitioner" -}}
-{{- $personDesc := "Peter Lietz has more than 15 years of performance marketing experience and practices SEO, GEO, and AEO." -}}
 {{- if eq .Language.Lang "de" -}}
-  {{- $orgDesc = "Forschungszentrum und Strategieberatung, die Websites, APIs und digitale Infrastruktur für autonome KI-Agenten lesbar und nutzbar macht." -}}
+  {{- $orgDesc = "Forschungszentrum und Strategieberatung, die Websites, APIs und digitale Infrastruktur für autonome KI-Agenten lesbar und nutzbar macht. Die Leitfäden stützen sich auf mehr als 15 Jahre Performance-Marketing in SEO, GEO und AEO." -}}
   {{- $siteDesc = "Forschungszentrum für Agent Engine Optimization: Frameworks, Audits und Leitfäden für Lese- und Ausführungsschicht." -}}
-  {{- $personJob = "Praktiker für SEO, GEO und AEO" -}}
-  {{- $personDesc = "Peter Lietz hat mehr als 15 Jahre Erfahrung im Performance-Marketing und arbeitet als Praktiker für SEO, GEO und AEO." -}}
 {{- else if eq .Language.Lang "es" -}}
-  {{- $orgDesc = "Centro de investigación y práctica de estrategia que prepara sitios web, API e infraestructura digital para agentes de IA autónomos." -}}
+  {{- $orgDesc = "Centro de investigación y práctica de estrategia que prepara sitios web, API e infraestructura digital para agentes de IA autónomos. La orientación sale de más de 15 años de marketing de resultados en SEO, GEO y AEO." -}}
   {{- $siteDesc = "Centro de investigación de Agent Engine Optimization: marcos, auditorías y guías para la capa de lectura y la capa de ejecución." -}}
-  {{- $personJob = "Especialista en SEO, GEO y AEO" -}}
-  {{- $personDesc = "Peter Lietz tiene más de 15 años de experiencia en marketing de resultados y trabaja SEO, GEO y AEO." -}}
 {{- else if eq .Language.Lang "pt" -}}
-  {{- $orgDesc = "Centro de pesquisa e prática de estratégia que prepara sites, APIs e infraestrutura digital para agentes de IA autónomos." -}}
+  {{- $orgDesc = "Centro de pesquisa e prática de estratégia que prepara sites, APIs e infraestrutura digital para agentes de IA autónomos. A orientação vem de mais de 15 anos de marketing de performance em SEO, GEO e AEO." -}}
   {{- $siteDesc = "Centro de pesquisa de Agent Engine Optimization: frameworks, auditorias e guias para a camada de leitura e a camada de execução." -}}
-  {{- $personJob = "Praticante de SEO, GEO e AEO" -}}
-  {{- $personDesc = "Peter Lietz tem mais de 15 anos de experiência em marketing de performance e pratica SEO, GEO e AEO." -}}
 {{- else if eq .Language.Lang "ja" -}}
-  {{- $orgDesc = "自律型AIエージェントが読めて操作できるよう、ウェブサイト、API、デジタル基盤を整える調査と戦略の拠点。" -}}
+  {{- $orgDesc = "自律型AIエージェントが読めて操作できるよう、ウェブサイト、API、デジタル基盤を整える調査と戦略の拠点。指針は15年以上のパフォーマンスマーケティングを SEO、GEO、AEO に適用したものです。" -}}
   {{- $siteDesc = "Agent Engine Optimization の調査拠点。読み取り層と実行層の枠組み、監査、ガイド。" -}}
-  {{- $personJob = "SEO・GEO・AEO の実務家" -}}
-  {{- $personDesc = "Peter Lietz はパフォーマンスマーケティングの経験が15年以上あり、SEO、GEO、AEO を実践しています。" -}}
 {{- else if eq .Language.Lang "ru" -}}
-  {{- $orgDesc = "Исследовательский центр и стратегическая практика: сайты, API и цифровая инфраструктура, которые автономные ИИ-агенты могут читать и использовать." -}}
+  {{- $orgDesc = "Исследовательский центр и стратегическая практика: сайты, API и цифровая инфраструктура, которые автономные ИИ-агенты могут читать и использовать. Рекомендации опираются на более чем 15 лет performance-маркетинга в SEO, GEO и AEO." -}}
   {{- $siteDesc = "Исследовательский центр Agent Engine Optimization: рамки, аудиты и руководства для слоя чтения и слоя исполнения." -}}
-  {{- $personJob = "Практик SEO, GEO и AEO" -}}
-  {{- $personDesc = "У Питера Литца больше 15 лет в performance-маркетинге; он практикует SEO, GEO и AEO." -}}
 {{- else if eq .Language.Lang "zh" -}}
-  {{- $orgDesc = "研究与策略实践：让网站、API 和数字基础设施能被自主 AI 智能体阅读并用于操作。" -}}
+  {{- $orgDesc = "研究与策略实践：让网站、API 和数字基础设施能被自主 AI 智能体阅读并用于操作。建议来自 15 年以上应用于 SEO、GEO 与 AEO 的效果营销实践。" -}}
   {{- $siteDesc = "Agent Engine Optimization 研究站：阅读层与执行层的框架、审计和指南。" -}}
-  {{- $personJob = "SEO、GEO 与 AEO 实践者" -}}
-  {{- $personDesc = "Peter Lietz 拥有 15 年以上效果营销经验，从事 SEO、GEO 与 AEO 实践。" -}}
 {{- else if eq .Language.Lang "pl" -}}
-  {{- $orgDesc = "Ośrodek badawczy i praktyka strategii: strony, API i infrastruktura cyfrowa, które autonomiczni agenci AI mogą czytać i używać." -}}
+  {{- $orgDesc = "Ośrodek badawczy i praktyka strategii: strony, API i infrastruktura cyfrowa, które autonomiczni agenci AI mogą czytać i używać. Zalecenia wynikają z ponad 15 lat performance marketingu w SEO, GEO i AEO." -}}
   {{- $siteDesc = "Ośrodek badawczy Agent Engine Optimization: ramy, audyty i przewodniki warstwy odczytu i warstwy wykonania." -}}
-  {{- $personJob = "Praktyk SEO, GEO i AEO" -}}
-  {{- $personDesc = "Peter Lietz ma ponad 15 lat doświadczenia w performance marketingu i praktykuje SEO, GEO oraz AEO." -}}
 {{- end -}}
 {{- $cleanTitle := .Title | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
 {{- $cleanMeta := or .Params.metaTitle .Title | plainify | htmlUnescape | strings.TrimSpace | strings.TrimSuffix "." | strings.TrimSuffix "。" -}}
 {{- $logo := dict "@type" "ImageObject" "@id" "https://agent-engine-optimization.com/#logo" "url" "https://agent-engine-optimization.com/images/logo-512.png" "width" 512 "height" 512 "caption" "Agent Engine Optimization" -}}
-{{- $orgNode := dict "@type" "Organization" "@id" $orgId "name" "Agent Engine Optimization" "url" "https://agent-engine-optimization.com/" "description" $orgDesc "foundingDate" "2026" "logo" $logo "founder" (dict "@id" $personId) -}}
+{{- $orgNode := dict "@type" "Organization" "@id" $orgId "name" "Agent Engine Optimization" "url" "https://agent-engine-optimization.com/" "description" $orgDesc "foundingDate" "2026" "logo" $logo -}}
 {{- with .Site.Params.sameAs -}}
   {{- $orgNode = merge $orgNode (dict "sameAs" .) -}}
 {{- end -}}
-{{- $personNode := dict "@type" "Person" "@id" $personId "name" "Peter Lietz" "jobTitle" $personJob "description" $personDesc "url" ("/docs/about/" | absLangURL) "worksFor" (dict "@id" $orgId) -}}
 {{- $siteNode := dict "@type" "WebSite" "@id" $siteId "url" ("/" | absLangURL) "name" "Agent Engine Optimization" "description" $siteDesc "inLanguage" $lang "publisher" (dict "@id" $orgId) -}}
 
 <!-- Schema: @graph for homepage -->
 {{ if .IsHome }}
 {{- $homeWebPage := dict "@type" "WebPage" "@id" (printf "%s#webpage" .Permalink) "url" .Permalink "name" .Title "description" (or .Description .Site.Params.description) "inLanguage" $lang "isPartOf" (dict "@id" $siteId) -}}
-{{- $homeGraph := slice $orgNode $personNode $siteNode $homeWebPage -}}
+{{- $homeGraph := slice $orgNode $siteNode $homeWebPage -}}
 <script type="application/ld+json">
 {{ dict "@context" "https://schema.org" "@graph" $homeGraph | jsonify | safeJS }}
 </script>
@@ -101,9 +83,9 @@
 {{- $docsUrl := "/docs/" | absLangURL -}}
 {{- $homeUrl := "/" | absLangURL -}}
 {{- $breadcrumbNode := dict "@type" "BreadcrumbList" "@id" $breadcrumbId "name" (printf "%s Breadcrumb" $cleanTitle) "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" $homeName "item" $homeUrl) (dict "@type" "ListItem" "position" 2 "name" $docsName "item" $docsUrl) (dict "@type" "ListItem" "position" 3 "name" $cleanTitle "item" .Permalink)) -}}
-{{- $webPageNode := dict "@type" "WebPage" "@id" $pageId "url" .Permalink "name" $cleanMeta "description" (or .Params.metaDescription .Description .Params.summary "") "inLanguage" $lang "isPartOf" (dict "@id" $siteId) "breadcrumb" (dict "@id" $breadcrumbId) "author" (dict "@id" $personId) -}}
-{{- $articleNode := dict "@type" "Article" "@id" (printf "%s#article" .Permalink) "headline" $cleanTitle "description" (or .Params.metaDescription .Description .Params.summary "") "inLanguage" $lang "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" (dict "@id" $personId) "publisher" (dict "@id" $orgId) "mainEntityOfPage" (dict "@id" $pageId) "isPartOf" (dict "@id" $pageId) -}}
-{{- $graph := slice $orgNode $personNode $siteNode $webPageNode $articleNode $breadcrumbNode -}}
+{{- $webPageNode := dict "@type" "WebPage" "@id" $pageId "url" .Permalink "name" $cleanMeta "description" (or .Params.metaDescription .Description .Params.summary "") "inLanguage" $lang "isPartOf" (dict "@id" $siteId) "breadcrumb" (dict "@id" $breadcrumbId) "author" (dict "@id" $orgId) -}}
+{{- $articleNode := dict "@type" "Article" "@id" (printf "%s#article" .Permalink) "headline" $cleanTitle "description" (or .Params.metaDescription .Description .Params.summary "") "inLanguage" $lang "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "author" (dict "@id" $orgId) "publisher" (dict "@id" $orgId) "mainEntityOfPage" (dict "@id" $pageId) "isPartOf" (dict "@id" $pageId) -}}
+{{- $graph := slice $orgNode $siteNode $webPageNode $articleNode $breadcrumbNode -}}
 {{- $faqItems := partial "faq-schema.html" . -}}
 {{- if gt (len $faqItems) 0 -}}
   {{- $faqNode := dict "@type" "FAQPage" "@id" (printf "%s#faq" .Permalink) "inLanguage" $lang "isPartOf" (dict "@id" $pageId) "mainEntity" $faqItems -}}
@@ -121,7 +103,7 @@
 {{- $homeUrl := "/" | absLangURL -}}
 {{- $breadcrumbNode := dict "@type" "BreadcrumbList" "@id" $breadcrumbId "name" (printf "%s Breadcrumb" .Title) "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" $homeName "item" $homeUrl) (dict "@type" "ListItem" "position" 2 "name" $docsName "item" .Permalink)) -}}
 {{- $collectionNode := dict "@type" "CollectionPage" "@id" $pageId "url" .Permalink "name" .Title "description" (or .Description .Site.Params.description) "inLanguage" $lang "isPartOf" (dict "@id" $siteId) "breadcrumb" (dict "@id" $breadcrumbId) "publisher" (dict "@id" $orgId) -}}
-{{- $graph := slice $orgNode $personNode $siteNode $collectionNode $breadcrumbNode -}}
+{{- $graph := slice $orgNode $siteNode $collectionNode $breadcrumbNode -}}
 <script type="application/ld+json">
 {{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}
 </script>

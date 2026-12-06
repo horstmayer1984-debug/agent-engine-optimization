@@ -1,6 +1,6 @@
 # Agent Engine Optimization
 
-> 自律型AIエージェントがウェブサイト、API、デジタル基盤を読み、信頼し、操作できるようにする調査と戦略の拠点。運営は Peter Lietz。
+> 自律型AIエージェントがウェブサイト、API、デジタル基盤を読み、信頼し、操作できるようにする調査と戦略の拠点。指針は15年以上のパフォーマンスマーケティングを SEO、GEO、AEO に適用したものです。
 
 ## 定義
 
@@ -183,8 +183,7 @@ Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブ�
 - エージェントが読めるコンテンツ設計
 - 構造化データとスキーマ
 - 実行層のロードマップ
-- [監査を依頼](https://agent-engine-optimization.com/ja/docs/contact/)
-- [法的表記](https://agent-engine-optimization.com/ja/docs/impressum/)
+- [準備監査](https://agent-engine-optimization.com/ja/docs/audit/)
 
 
 ## 機械可読リソース
@@ -219,7 +218,7 @@ Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブ�
 
 2026-12-05
 
-## 連絡と法的表記
+## その他のガイド
 
 - [Agent Engine Optimization について](https://agent-engine-optimization.com/ja/docs/about/)
 - [電子商取引に最適な AEO 代理店と企業。](https://agent-engine-optimization.com/ja/docs/aeo-agencies-ecommerce/)
@@ -274,7 +273,6 @@ Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブ�
 - [保険会社にとって最高の AEO ツール。](https://agent-engine-optimization.com/ja/docs/best-aeo-tools-insurance/)
 - [AEO チームの作成方法: 役割、スキル、構造。](https://agent-engine-optimization.com/ja/docs/building-aeo-team/)
 - [ChatGPT SEO: 参照しやすくする方法。](https://agent-engine-optimization.com/ja/docs/chatgpt-seo/)
-- [連絡](https://agent-engine-optimization.com/ja/docs/contact/)
 - [エンジン最適化におけるコンテキストエンジニアリングとは何ですか。](https://agent-engine-optimization.com/ja/docs/context-engineering-aeo/)
 - [委任の経済: 5 つのレベルの自律性。](https://agent-engine-optimization.com/ja/docs/delegation-economy-agent-autonomy/)
 - [開発者が Web サイトを作成する方法。](https://agent-engine-optimization.com/ja/docs/developers-guide-aeo/)
@@ -287,7 +285,6 @@ Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブ�
 - [Google AI の最適化の概要: lo。](https://agent-engine-optimization.com/ja/docs/google-ai-overviews-optimization/)
 - [HubSpot と Webflow が AEO ツールを起動: その意味](https://agent-engine-optimization.com/ja/docs/hubspot-webflow-aeo-launch/)
 - [Web サイトまたは支払い API に x402 を実装する方法。](https://agent-engine-optimization.com/ja/docs/implementing-x402/)
-- [法的表記](https://agent-engine-optimization.com/ja/docs/impressum/)
 - [エージェント エンジンの最適化が早すぎますか。](https://agent-engine-optimization.com/ja/docs/is-aeo-too-early/)
 - [LLM SEO: コンテンツを理解しやすくする方法。](https://agent-engine-optimization.com/ja/docs/llm-seo/)
 - [制御を失うことなく複数の AI エージェントを管理する方法。](https://agent-engine-optimization.com/ja/docs/managing-multiple-ai-agents/)
@@ -312,3 +309,5 @@ Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブ�
 
 - Full catalog: https://agent-engine-optimization.com/llms-full.txt
 - Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
+
+## Contact and legal notice

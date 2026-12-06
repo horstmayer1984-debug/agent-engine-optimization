@@ -1,14 +1,14 @@
 ---
 title: "Agent Engine Optimization について"
-metaTitle: "Peter Lietz と Agent Engine Optimization"
-description: "agent-engine-optimization.com は Peter Lietz が運営しています。パフォーマンスマーケティングの経験は15年以上で、SEO、GEO、AEO の実務家です。"
-metaDescription: "agent-engine-optimization.com は Peter Lietz が運営しています。パフォーマンスマーケティングの経験は15年以上で、SEO、GEO、AEO の実務家です。"
-summary: "このリサーチ拠点の運営者、範囲、監査の依頼方法。"
+metaTitle: "Agent Engine Optimization：調査と範囲"
+description: "この調査拠点が扱う範囲、方法、そして SEO・GEO・AEO の指針の背景にある15年以上のパフォーマンスマーケティングの実践。"
+metaDescription: "この調査拠点が扱う範囲、方法、そして SEO・GEO・AEO の指針の背景にある15年以上のパフォーマンスマーケティングの実践。"
+summary: "エージェント対応サイトの調査拠点と、その背後にある SEO・GEO・AEO の実践。"
 keywords:
-  - "Peter Lietz"
   - "Agent Engine Optimization"
-  - "AEO"
+  - "AEO 調査"
   - "パフォーマンスマーケティング"
+  - "SEO GEO AEO"
 date: 2026-03-08
 weight: 99
 category: "Guide"
@@ -16,10 +16,9 @@ category: "Guide"
 
 # Agent Engine Optimization について
 
-
-agent-engine-optimization.com は Peter Lietz が運営しています。パフォーマンスマーケティングの経験は15年以上で、SEO、GEO、AEO の実務家です。
-
 このサイトは、自律型 AI エージェントがウェブサイト、API、デジタル基盤を読み、信頼し、実際の操作に使えるようにする Agent Engine Optimization の調査と戦略の拠点です。
+
+指針は、15年以上のパフォーマンスマーケティングの実践を SEO、GEO、AEO に適用したものです。
 
 ## このサイトが扱うこと
 
@@ -35,9 +34,9 @@ agent-engine-optimization.com は Peter Lietz が運営しています。パフ�
 
 推奨は、公開されたプロトコル仕様、プラットフォームの発表、観察できる市場行動に基づきます。不確実な点や将来の見通しはそのように示します。前提は明示します。
 
-## 連絡
+## 次に読む場所
 
-監査、共同作業、質問は[連絡ページ](/ja/docs/contact/)から受け付けます。このサイトの連絡経路はそこだけです。そこに載っていないプロフィールは、このプロジェクトの窓口ではありません。
+[準備監査](/ja/docs/audit/)でサイトを評価するか、[無料チェッカー](/ja/tools/aeo-readiness-checker.html)で最初の確認ができます。このサイトが公開するのは調査と実践ガイドです。個人の連絡窓口はありません。
 
 ## 関連ガイド
 

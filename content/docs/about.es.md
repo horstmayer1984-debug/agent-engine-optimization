@@ -1,14 +1,14 @@
 ---
 title: "Acerca de Agent Engine Optimization"
-metaTitle: "Acerca de Peter Lietz y Agent Engine Optimization"
-description: "Peter Lietz dirige agent-engine-optimization.com. Tiene más de 15 años de experiencia en marketing de resultados y trabaja como especialista en SEO, GEO y AEO."
-metaDescription: "Peter Lietz dirige agent-engine-optimization.com. Tiene más de 15 años de experiencia en marketing de resultados y trabaja como especialista en SEO, GEO y AEO."
-summary: "Quién está detrás de este centro de investigación, qué cubre y cómo solicitar una auditoría."
+metaTitle: "Acerca de Agent Engine Optimization: investigación y alcance"
+description: "Qué cubre este centro de investigación, cómo funciona la metodología y la práctica de marketing de resultados detrás de las guías de SEO, GEO y AEO."
+metaDescription: "Qué cubre este centro de investigación, cómo funciona la metodología y la práctica de marketing de resultados detrás de las guías de SEO, GEO y AEO."
+summary: "Sobre el centro de investigación para sitios listos para agentes y la práctica de SEO, GEO y AEO."
 keywords:
-  - "Peter Lietz"
   - "Agent Engine Optimization"
-  - "AEO"
+  - "centro de investigación AEO"
   - "marketing de resultados"
+  - "SEO GEO AEO"
 date: 2026-03-08
 weight: 99
 category: "Guide"
@@ -16,10 +16,9 @@ category: "Guide"
 
 # Acerca de Agent Engine Optimization
 
+Este sitio es un centro de investigación y un recurso de estrategia para la Agent Engine Optimization: preparar sitios web, API e infraestructura digital para que los agentes de IA autónomos puedan leerlos, evaluarlos y actuar a través de ellos.
 
-Peter Lietz dirige agent-engine-optimization.com. Tiene más de 15 años de experiencia en marketing de resultados y trabaja como especialista en SEO, GEO y AEO.
-
-Este sitio es su centro de investigación y su recurso de estrategia para la Agent Engine Optimization: preparar sitios web, API e infraestructura digital para que los agentes de IA autónomos puedan leerlos, evaluarlos y actuar a través de ellos.
+Las recomendaciones salen de más de 15 años de práctica en marketing de resultados, aplicadas a SEO, GEO y AEO.
 
 ## Qué cubre este sitio
 
@@ -35,9 +34,9 @@ Para especialistas técnicos de SEO y estrategas de contenido que necesitan ente
 
 Las recomendaciones se basan en especificaciones de protocolo publicadas, anuncios de plataformas y comportamiento de mercado observable. Lo incierto o prospectivo se marca como tal. Las suposiciones se nombran de forma explícita.
 
-## Contacto
+## Por dónde seguir
 
-Para una auditoría, una colaboración o una pregunta, usa la [página de contacto](/es/docs/contact/). Es la única vía de contacto de este sitio. Los perfiles que no aparecen ahí no son canales de este proyecto.
+La [auditoría de preparación](/es/docs/audit/) evalúa un sitio, y el [comprobador gratuito](/es/tools/aeo-readiness-checker.html) sirve para un primer pase. El sitio publica investigación y guías prácticas. No ofrece un canal de contacto personal.
 
 ## Guías relacionadas
 
