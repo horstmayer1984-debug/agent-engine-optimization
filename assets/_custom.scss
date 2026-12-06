@@ -376,11 +376,12 @@ main.container { background: var(--bg) !important; }
   right: 0;
   min-width: 178px;
   padding: 6px;
-  background: var(--bg-elevated);
+  background-color: var(--bg-elevated);
+  opacity: 1;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-lg);
-  z-index: 120;
+  z-index: 80;
   display: grid;
   gap: 2px;
   &[hidden] {
@@ -1820,7 +1821,15 @@ details p {
         layout.md › Design a layout that adapts gracefully; sidebars.md › Consider letting people hide;
         branding.md › defers to content --- */
 @media (max-width: 760px) {
-  .site-nav, .site-header { position: static; }       /* schnelle Variante; besser: <details>-Menü im Template */
+  /* The expanded header is too tall to stay sticky, but position:static drops
+     its stacking context. backdrop-filter still groups the header, so the
+     language menu paints underneath the hero. relative + z-index keeps the
+     open menu above the page without pinning the header. */
+  .site-nav,
+  .site-header {
+    position: relative;
+    z-index: 50;
+  }
 }
 
 /* --- P1.3 Touch-/Klickziele (accessibility.md › Controls: Mobil Default 44, Minimum 28 pt;
