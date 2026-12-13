@@ -1,7 +1,7 @@
 ---
 title: "AEO vs. SEO vs. GEO — The Real Separation"
-metaTitle: "SEO vs GEO vs AEO: Key Differences Explained"
-description: "Compare SEO, GEO, Answer Engine Optimization, and Agent Engine Optimization by goal, audience, technical layer, and metrics to build the right AI search strategy."
+metaTitle: "AEO vs SEO vs GEO: How Search, Citations & Agent Execution Differ"
+description: "Compare SEO, GEO, Answer Engine Optimization, and Agent Engine Optimization by goal, audience, technical layer, and metrics to build a complete AI search strategy."
 metaDescription: "Clear separation between SEO (rankings), GEO (AI answer citations), Answer Engine Optimization (direct answers), and Agent Engine Optimization (execution layer)."
 summary: "A structured comparison separating SEO, GEO, Answer Engine Optimization, and Agent Engine Optimization across discovery, citations, and execution."
 keywords:
@@ -11,6 +11,7 @@ keywords:
   - Answer Engine Optimization
   - Agent Engine Optimization
 date: 2026-11-25
+lastmod: 2026-12-13
 weight: 2
 category: "Analysis"
 ---
@@ -110,6 +111,10 @@ Yes. Clean semantic HTML and canonicals serve SEO; cited tables and structured s
 ### Which layer should a business prioritize first?
 
 Start with technical SEO and clear read-layer pages (Answer AEO + GEO) so AI systems find and interpret your offering accurately. Invest in Agent AEO execution endpoints as soon as you offer transactions, bookings, pricing lookups, or API workflows worth delegating.
+
+### How do you measure SEO, GEO, and AEO together?
+
+Track search rankings and CTR for SEO, prompt-level citation share for GEO (see [Nash-GEO: Who Gets Cited](/docs/nash-geo-who-gets-cited/)), and agent usage, endpoint accuracy, and task completions for Agent AEO using the [AEO KPI framework](/docs/aeo-kpis-measurement/). For implementation details across web interfaces and commerce flows, see [browser-use for web agents](/docs/browser-use-web-agents/) and [ecommerce agentic buying](/docs/ecommerce-agentic-buying/).
 
 ## Primary references
 

@@ -1,12 +1,12 @@
 ---
 title: "AEO for Travel and Booking: How the Industry Restructures for AI Agents"
-metaTitle: "AEO for Travel Brands: AI Agent Booking Readiness Guide"
+metaTitle: "AEO for Travel & Booking: Direct Booking ROI, APIs & OTAs"
 date: 2026-11-25
-lastmod: 2026-11-28
+lastmod: 2026-12-13
 weight: 100
 category: "Industry"
-description: "Learn how travel and booking sites can expose availability, prices, policies, and reservation actions that autonomous AI agents can use."
-metaDescription: "How hotels, airlines and tour operators become bookable by AI agents: guest checkout on direct booking flows, clear policies and aggregators like Expedia."
+description: "How airlines, hotels, and booking sites capture AI agent bookings: guest checkout (81% completion vs. 0% login-walled), <1s availability APIs, and OTA benchmarks."
+metaDescription: "How travel brands win AI agent bookings: guest checkout on direct flows (81% completion in a16z tests), <1s pricing APIs, clear policies, and Expedia/Booking.com benchmarks."
 summary: "Travel is one of the clearest AEO battlegrounds. AI agents that book flights, compare hotels, and assemble itineraries need real-time APIs, structured availability data, and deterministic checkout paths."
 keywords:
   - AEO travel industry
@@ -125,6 +125,9 @@ According to Stripe Chief Economist Ernie Tedeschi's personal X post (November 2
 
 **Why do AI agents currently book through Expedia or Booking.com instead of directly?**
 In a16z's November 2026 analysis, marketplaces and aggregators captured 32% of spend across all top 50 merchants; according to a16z, aggregators bundle options, pricing, and booking tools in one place. Direct hotel or airline sites that require account logins also block agents: every a16z test run on a login-walled checkout stopped early.
+
+**How does AEO improve direct booking ROI for travel brands?**
+Direct booking ROI improves when providers remove login walls (enabling guest checkout, where a16z recorded 81% checkout completion versus 0% on login-walled flows), expose sub-second real-time pricing APIs, and publish machine-readable cancellation and refund rules matching OTA clarity.
 
 ## Primary references
 

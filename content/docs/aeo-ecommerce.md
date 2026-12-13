@@ -111,7 +111,7 @@ AEO for ecommerce is not a layer you bolt on after the store is built. It is a d
 
 The brands that move early gain two advantages. They become easier to recommend, and easier to transact with. In an environment where more purchasing decisions begin inside AI mediated workflows, that is not a minor technical detail. It is distribution.
 
-If you want to assess where your store stands right now, the [AEO Readiness Audit](/docs/audit/) evaluates both the read layer and the execution layer of your digital infrastructure. See [AEO strategy for ecommerce, DTC brands, and enterprises](/docs/aeo-strategy-ecommerce-dtc-enterprise/).
+If you want to assess where your store stands right now, the [AEO Readiness Audit](/docs/audit/) evaluates both the read layer and the execution layer of your digital infrastructure. See [The Ecommerce Guide to Agentic Buying and Optimization](/docs/ecommerce-agentic-buying/) and [AEO strategy for ecommerce, DTC brands, and enterprises](/docs/aeo-strategy-ecommerce-dtc-enterprise/).
 
 ---
 

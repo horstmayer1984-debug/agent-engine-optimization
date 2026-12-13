@@ -1,12 +1,12 @@
 ---
 title: "AEO KPIs: How to Measure Agent Engine Optimization"
-metaTitle: "AEO KPIs and Metrics: How to Measure AEO Success"
+metaTitle: "AEO KPIs & Metrics: 5 Measurements for AI Search & Agents"
 date: 2026-11-25
-lastmod: 2026-11-28
+lastmod: 2026-12-13
 weight: 54
 category: "Guide"
-description: "Five AEO KPIs that measure AI citations, agent usage, conversions, accuracy, and retention beyond traffic and bounce rate."
-metaDescription: "Five AEO KPIs beyond traffic: AI citations, agent usage, conversions, accuracy and retention. Includes Nov 2026 benchmarks from a16z and Stripe Link."
+description: "Five AEO KPIs beyond traffic: AI citation rate, agent usage rate, agent conversions, feedback loop accuracy, and retention. Includes Nov 2026 attribution benchmarks."
+metaDescription: "Measure AEO success with 5 concrete KPIs: AI citations, agent traffic, endpoint conversions, accuracy, and 30-day retention, plus Similarweb & a16z Nov 2026 benchmarks."
 summary: "Traditional web analytics do not capture AEO performance. These five KPIs measure AI citation rate, agent usage, agent-driven conversions, feedback loop accuracy, and agent retention."
 keywords:
   - AEO KPIs
@@ -19,6 +19,14 @@ keywords:
 Traffic, bounce rate, and time on page were designed to measure human browsing behavior. They tell you almost nothing about whether AI agents are finding your content, extracting accurate information, or completing tasks through your infrastructure.
 
 AEO needs its own measurement framework. Here are the five KPIs that matter.
+
+| KPI | What it measures | Early-adopter target |
+| --- | --- | --- |
+| AI citation rate | Brand and source presence in AI answers | 60%+ on core queries (6 months) |
+| Agent usage rate | Identifiable bot and endpoint interactions | Month-over-month endpoint growth |
+| Agent-driven conversion rate | Completed actions per agent visit | At or above human conversion rate |
+| Feedback loop accuracy | Correct vs. failed agent extractions/calls | 95%+ accuracy within 8 weeks |
+| Agent retention rate | Repeat agent visits within 30 days | 40%+ repeat visits (30 days) |
 
 ## 1. AI citation rate
 

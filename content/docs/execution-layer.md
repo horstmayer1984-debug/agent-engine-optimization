@@ -1,8 +1,8 @@
 ---
 title: "The Execution Layer: Where AI Agents Act"
-metaTitle: "AI Agent Execution Layer: How Websites Expose Actions"
-description: "Learn what the execution layer is, why AI agents need it, and how websites expose actions, real-time data, verification, and protocols."
-metaDescription: "Learn how the agent execution layer exposes actions and real-time data, including experimental browser-side page tools via WebMCP (Nov 2026)."
+metaTitle: "AI Agent Execution Layer: APIs, MCP, UCP & Action Schemas"
+description: "Learn how the AI agent execution layer works: real-time APIs, structured data for AI purchasing, MCP, WebMCP, UCP, and state verification."
+metaDescription: "How websites expose real actions to AI agents: discovery, capabilities, real-time pricing, structured data for AI purchasing, MCP/UCP endpoints, and WebMCP."
 summary: "A guide to the execution layer: the infrastructure that lets autonomous AI agents act through APIs, tools, data, and transaction endpoints."
 keywords:
   - execution layer
@@ -10,7 +10,7 @@ keywords:
   - agent actions
   - agent-ready infrastructure
 date: 2026-11-25
-lastmod: 2026-11-28
+lastmod: 2026-12-13
 weight: 3
 category: "Architecture"
 sitemap:
@@ -143,6 +143,14 @@ The action needs explicit inputs, validation, authorization, stable states, boun
 ### Should teams expose every internal action?
 
 No. Expose only actions with a defined user benefit, permission model, owner, audit trail, and failure recovery process.
+
+### How is the execution layer different from the read layer?
+
+The read layer focuses on publishing crawlable text, schema, and `llms.txt` files so AI models cite your answers accurately. The execution layer adds deterministic APIs, capability manifests, and protocol endpoints (MCP, UCP, WebMCP) so agents can query live availability, match constraints, and complete verified transactions.
+
+### How does structured data enable AI agent purchasing?
+
+Structured product attributes, real-time stock and total price endpoints, machine-readable return policies, and Schema.org action types (`BuyAction`, `ReserveAction`) remove ambiguity so agents can evaluate constraints and execute checkouts reliably.
 
 ## Related guides
 

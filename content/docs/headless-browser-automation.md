@@ -130,7 +130,7 @@ Playwright is often stronger for cross-browser testing. Puppeteer remains a good
 
 ### Can AI agents use headless browsers?
 
-Yes. Headless browsers are one of the most practical tools for AI agents that need to interact with websites without an API.
+Yes. Headless browsers are one of the most practical tools for AI agents that need to interact with websites without an API. See [browser-use for Web Agents](/docs/browser-use-web-agents/) for concrete UX and form-labeling lessons when agents operate real web interfaces.
 
 ## Sources
 
