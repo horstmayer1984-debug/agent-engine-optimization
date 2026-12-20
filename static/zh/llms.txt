@@ -176,6 +176,10 @@ Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI
 ## 工具
 
 - [免费的 AEO 就绪检测](https://agent-engine-optimization.com/zh/tools/aeo-readiness-checker.html)
+- [Agent Fix Generator](https://agent-engine-optimization.com/zh/tools/agent-fix-generator.html)
+- [Agent Task Simulator](https://agent-engine-optimization.com/zh/tools/agent-task-simulator.html)
+- [Agent Fix Generator：创建 llms.txt、robots.txt 与 JSON-LD](https://agent-engine-optimization.com/zh/docs/agent-fix-generator/)
+- [Agent Task Simulator：AI 智能体能完成您网站上的任务吗？](https://agent-engine-optimization.com/zh/docs/agent-task-simulator/)
 
 ## 服务
 

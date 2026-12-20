@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Task Simulator：AI エージェントはあなたのサイトでタスクを完了できるか？</title>
+<meta name="description" content="AI エージェントをサイト上で一歩ずつ動かす無料シミュレーター：価格の確認、予約、製品比較、問い合わせができるか？">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://agent-engine-optimization.com/ja/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="en" href="https://agent-engine-optimization.com/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="de" href="https://agent-engine-optimization.com/de/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="es" href="https://agent-engine-optimization.com/es/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agent-engine-optimization.com/pt/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="ja" href="https://agent-engine-optimization.com/ja/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="ru" href="https://agent-engine-optimization.com/ru/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="zh-CN" href="https://agent-engine-optimization.com/zh/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="pl" href="https://agent-engine-optimization.com/pl/tools/agent-task-simulator.html">
+<link rel="alternate" hreflang="x-default" href="https://agent-engine-optimization.com/tools/agent-task-simulator.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://agent-engine-optimization.com/#organization","name":"Agent Engine Optimization","url":"https://agent-engine-optimization.com/","logo":{"@type":"ImageObject","url":"https://agent-engine-optimization.com/images/logo-512.png","width":512,"height":512}},{"@type":"WebApplication","name":"Agent Task Simulator","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"ja","url":"https://agent-engine-optimization.com/ja/tools/agent-task-simulator.html","description":"AI エージェントをサイト上で一歩ずつ動かす無料シミュレーター：価格の確認、予約、製品比較、問い合わせができるか？","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@id":"https://agent-engine-optimization.com/#organization"}}]}
+</script>
+<script src="/tools/simulator-i18n.js"></script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://agent-engine-optimization.com/ja/tools/agent-task-simulator.html">
+<meta property="og:title" content="Agent Task Simulator：AI エージェントはあなたのサイトでタスクを完了できるか？">
+<meta property="og:description" content="AI エージェントをサイト上で一歩ずつ動かす無料シミュレーター：価格の確認、予約、製品比較、問い合わせができるか？">
+<meta property="og:image" content="https://agent-engine-optimization.com/images/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agent Task Simulator：AI エージェントはあなたのサイトでタスクを完了できるか？">
+<meta name="twitter:description" content="AI エージェントをサイト上で一歩ずつ動かす無料シミュレーター：価格の確認、予約、製品比較、問い合わせができるか？">
+<meta name="twitter:image" content="https://agent-engine-optimization.com/images/og-default.png">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#f8fafc;
+  --bg-elevated:#ffffff;
+  --bg-subtle:#f1f5f9;
+  --border:#e2e8f0;
+  --border-strong:#cbd5e1;
+  --text:#090d16;
+  --text-muted:#475569;
+  --text-dim:#64748b;
+  --accent:#2563eb;
+  --accent-deep:#1d4ed8;
+  --accent-soft:rgba(37, 99, 235, 0.08);
+  --font-display:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  --font-body:'Inter',system-ui,sans-serif;
+  --font-mono:'IBM Plex Mono',monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#07090e;
+    --bg-elevated:#0d121f;
+    --bg-subtle:#141b2d;
+    --border:#1e293b;
+    --border-strong:#334155;
+    --text:#f8fafc;
+    --text-muted:#94a3b8;
+    --text-dim:#64748b;
+    --accent:#38bdf8;
+    --accent-deep:#0ea5e9;
+    --accent-soft:rgba(56, 189, 248, 0.1);
+  }
+}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:var(--accent-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+.site-nav{border-bottom:1px solid var(--border);padding:0 24px;background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:sticky;top:0;z-index:50}
+.site-nav-inner{width:100%;max-width:1120px;min-height:88px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.site-brand{display:inline-flex;align-items:center;gap:12px;color:var(--text)}
+.site-brand strong{font-family:var(--font-display);font-size:2rem;font-weight:500;letter-spacing:-.04em}
+.site-brand span{display:grid;gap:1px;font-size:.7rem;line-height:1.15;letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+.site-links{display:flex;gap:18px;flex-wrap:wrap;font-size:.82rem;color:var(--text-muted)}
+.seo-static-intro{width:100%;max-width:760px;margin:0 auto;padding:42px 24px 0;color:var(--text)}
+.page-meta{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:.69rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-deep);margin-bottom:12px}
+.page-meta::before{content:"";width:22px;height:1px;background:var(--accent)}
+.seo-static-intro-inner{padding-bottom:28px;border-bottom:1px solid var(--border)}
+.seo-static-intro h1{font-family:var(--font-display);font-size:2.8rem;line-height:1.08;color:var(--text);margin:0 0 14px;font-weight:500}
+.seo-static-intro p{font-size:1rem;line-height:1.7;color:var(--text-muted);margin:0 0 12px}
+.seo-static-intro nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:.95rem}
+.seo-static-intro nav a{display:inline-flex;align-items:center;gap:10px;border-bottom:1px solid currentColor;padding-bottom:5px}
+.checker-wrap{max-width:760px;margin:0 auto;padding:36px 24px 64px}
+.sim-note{font-size:12px;color:var(--text-dim);margin-bottom:24px}
+.sim-task-pills{display:flex;gap:8px;margin-bottom:26px;flex-wrap:wrap}
+.sim-task-pill{padding:8px 15px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:20px;color:var(--text-muted);font-size:13px;font-weight:500;cursor:pointer;font-family:inherit;transition:all .15s}
+.sim-task-pill:hover{border-color:var(--border-strong);color:var(--text)}
+.sim-task-pill.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-deep);font-weight:700}
+.checker-field{margin-bottom:26px}
+.checker-label{display:block;font-size:12px;font-weight:600;color:var(--text-dim);margin-bottom:8px;text-transform:uppercase;letter-spacing:.08em;font-family:var(--font-mono)}
+.checker-input{width:100%;padding:12px 16px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:4px;color:var(--text);font-size:15px;font-family:var(--font-mono);outline:none;transition:border-color .15s}
+.checker-input:focus{border-color:var(--accent)}
+.check-item{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:14px 16px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:6px;margin-bottom:8px;transition:all .15s}
+.check-item.state-yes{background:rgba(16,185,129,0.06);border-color:rgba(16,185,129,0.35)}
+.check-item.state-partial{background:rgba(245,158,11,0.06);border-color:rgba(245,158,11,0.35)}
+.check-item.state-no{background:rgba(239,68,68,0.06);border-color:rgba(239,68,68,0.35)}
+.check-info{flex:1;min-width:0}
+.check-header{display:flex;align-items:center;gap:8px;margin-bottom:4px;flex-wrap:wrap}
+.check-label{font-size:14px;font-weight:600;color:var(--text);font-family:var(--font-mono)}
+.check-desc{font-size:12px;color:var(--text-muted);line-height:1.45}
+.check-actions{display:flex;gap:4px;flex-shrink:0}
+.opt-btn{padding:6px 11px;font-size:11px;font-weight:500;background:transparent;border:1px solid var(--border-strong);border-radius:4px;color:var(--text-muted);cursor:pointer;font-family:inherit;text-transform:capitalize;transition:all .15s}
+.opt-btn:hover{color:var(--text);border-color:var(--text-dim)}
+.opt-btn.active.opt-yes{background:rgba(16,185,129,0.14);border-color:rgba(16,185,129,0.5);color:#10b981;font-weight:700}
+.opt-btn.active.opt-partial{background:rgba(245,158,11,0.14);border-color:rgba(245,158,11,0.5);color:#f59e0b;font-weight:700}
+.opt-btn.active.opt-no{background:rgba(239,68,68,0.14);border-color:rgba(239,68,68,0.5);color:#ef4444;font-weight:700}
+.results-card{margin-top:36px;padding:32px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,0.04)}
+.results-head{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.score-lead{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);margin-bottom:8px;font-family:var(--font-mono)}
+.score-row{display:flex;align-items:baseline;gap:12px}
+.score-number{font-size:52px;font-weight:700;line-height:1;font-family:var(--font-mono)}
+.score-grade{font-size:20px;font-weight:700}
+.score-label{font-size:14px;color:var(--text-muted);margin-top:6px;font-weight:500}
+.sim-steps{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--border);padding-top:20px}
+.sim-step{display:flex;gap:12px;padding:12px 14px;border:1px solid var(--border);border-radius:6px;background:var(--bg)}
+.sim-step.pass{border-color:rgba(16,185,129,0.35)}
+.sim-step.warn{border-color:rgba(245,158,11,0.4)}
+.sim-step.fail{border-color:rgba(239,68,68,0.4)}
+.sim-icon{font-family:var(--font-mono);font-weight:700;font-size:13px;width:20px;flex-shrink:0;text-align:center}
+.sim-step.pass .sim-icon{color:#10b981}
+.sim-step.warn .sim-icon{color:#f59e0b}
+.sim-step.fail .sim-icon{color:#ef4444}
+.sim-step-body{flex:1;min-width:0}
+.sim-step-title{font-size:13px;font-weight:600;color:var(--text)}
+.sim-step-reason{font-size:12px;color:var(--text-muted);line-height:1.5;margin-top:3px}
+.sim-fixes{border-top:1px solid var(--border);margin-top:22px;padding-top:20px}
+.sim-fixes-title{font-size:11px;font-weight:700;color:var(--text-dim);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px;font-family:var(--font-mono)}
+.sim-fix-item{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);font-size:13px}
+.sim-fix-dot{width:6px;height:6px;border-radius:50%;background:#ef4444;flex-shrink:0}
+.sim-fix-item a{margin-left:auto;font-size:12px;white-space:nowrap}
+.action-buttons{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{padding:10px 20px;background:var(--accent);color:#fff;border:1px solid var(--accent);font-size:13px;font-weight:600;border-radius:4px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;transition:background .15s}
+.btn-primary:hover{background:var(--accent-deep);color:#fff}
+.btn-secondary{padding:10px 20px;background:transparent;color:var(--accent-deep);border:1px solid var(--border-strong);font-size:13px;font-weight:600;border-radius:4px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;transition:all .15s}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent)}
+.prompt-hint{text-align:center;padding:28px 0;color:var(--text-dim);font-size:13px}
+.credit-line{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);text-align:center;font-size:12px;color:var(--text-dim)}
+.checker-footer{max-width:1120px;margin:0 auto;padding:34px 24px 46px;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.checker-footer nav{display:flex;gap:18px;flex-wrap:wrap}
+.checker-footer a{font-size:.8rem;color:var(--text-dim)}
+.checker-footer p{font-size:.8rem;color:var(--text-dim)}
+.agent-readiness-bar{width:100%;display:flex;gap:14px;flex-wrap:wrap;align-items:center;padding-top:16px;border-top:1px solid var(--border);font-size:.75rem;color:var(--text-dim)}
+.agent-tag{font-family:var(--font-mono);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-deep)}
+@media(max-width:700px){
+  html,body{width:100%;max-width:100%}
+  body{overflow-x:hidden}
+  .site-nav{padding:0 20px}
+  .site-nav-inner{width:100%;min-height:auto;padding:20px 0;align-items:flex-start;flex-direction:column}
+  .site-links{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}
+  .seo-static-intro{padding-top:32px}
+  .seo-static-intro h1{font-size:2.1rem}
+  .seo-static-intro p{overflow-wrap:anywhere}
+  .checker-wrap{padding:24px 16px 48px}
+  .check-item{flex-direction:column;gap:12px}
+  .check-actions{align-self:flex-end}
+  .results-card{padding:20px}
+  .results-head{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<header class="site-nav">
+  <div class="site-nav-inner">
+    <a class="site-brand" href="/ja/">
+      <strong>AEO</strong>
+      <span><span>Agent Engine</span><span>Optimization</span></span>
+    </a>
+    <nav class="site-links" aria-label="メインナビゲーション">
+      
+<a href="/ja/docs/what-is-aeo/">フレームワーク</a>      <a href="/ja/docs/execution-layer/">プロトコル</a>      <a href="/ja/docs/implement-aeo/">ガイド</a>      <a href="/ja/docs/audit/">リソース</a>      <a href="/ja/tools/aeo-readiness-checker.html">チェッカー</a>      <a href="/tools/agent-task-simulator.html" hreflang="en">EN</a>      <a href="/de/tools/agent-task-simulator.html" hreflang="de">DE</a>      <a href="/es/tools/agent-task-simulator.html" hreflang="es">ES</a>      <a href="/pt/tools/agent-task-simulator.html" hreflang="pt-BR">PT</a>      <a href="/ja/tools/agent-task-simulator.html" hreflang="ja">JA</a>      <a href="/ru/tools/agent-task-simulator.html" hreflang="ru">RU</a>      <a href="/zh/tools/agent-task-simulator.html" hreflang="zh-CN">ZH</a>      <a href="/pl/tools/agent-task-simulator.html" hreflang="pl">PL</a>
+    </nav>
+  </div>
+</header>
+<section id="seo-static-intro" class="seo-static-intro">
+  <div class="seo-static-intro-inner">
+    <div class="page-meta">ツール</div>
+    <h1>Agent Task Simulator</h1>
+    <p>AI エージェントの目でサイトを見てみましょう：タスクを選び、サイトが提供している機能をチェックすると、シミュレーターがエージェントの各ステップをたどり、どこで止まるかを示します。</p>
+    <p>シミュレーションは回答に基づく決定論的なヒューリスティックであり、実際のクロールでも LLM でもありません。失敗したステップには、ブロックを解消する修正へのリンクが付きます。</p>
+    <nav aria-label="関連する AEO リソース">
+      <a href="/ja/tools/aeo-readiness-checker.html">AEO 準備チェッカー &rarr;</a>
+      <a href="/ja/tools/agent-fix-generator.html">修正ジェネレーター &rarr;</a>
+      <a href="/ja/docs/execution-layer/">実行レイヤーのガイド &rarr;</a>
+    </nav>
+  </div>
+</section>
+
+<main class="checker-wrap" id="app"></main>
+
+<footer class="checker-footer">
+  <p>&copy; 2026 Agent Engine Optimization</p>
+  <nav>
+    <a href="/ja/docs/about/">概要</a>
+    <a href="/ja/tools/aeo-readiness-checker.html">チェッカー</a>
+    <a href="/ja/tools/agent-fix-generator.html">Fix Generator</a>
+    <a href="/ja/tools/agent-task-simulator.html">シミュレーター</a>
+    <a href="/ja/docs/privacy/">プライバシー</a>
+    <a href="/ja/docs/disclaimer/">免責事項</a>
+    <a href="/sitemap.xml">サイトマップ</a>
+  </nav>
+  <div class="agent-readiness-bar">
+    <span class="agent-tag">AEO Agent Ready</span>
+    <a href="/llms.txt">llms.txt</a>
+    <a href="/.well-known/agent-manifest.json">agent-manifest.json</a>
+    <a href="/ja/tools/aeo-readiness-checker.html">Readiness Checker</a>
+    <a href="/sitemap.xml">XML Sitemap</a>
+  </div>
+</footer>
+
+<script>
+(function() {
+  var pack = (window.SIM_I18N && window.SIM_I18N[(document.documentElement.lang || "en").split("-")[0]]) || {};
+  function L(group, key, fallback) {
+    var table = pack[group] || {};
+    return table[key] || fallback;
+  }
+
+  var LEVEL = {"": 0, no: 0, partial: 1, yes: 2};
+
+  var CAPS = [
+    {id: "agent_access", label: "AI crawlers allowed", desc: "robots.txt does not block GPTBot, ClaudeBot or PerplexityBot", fix: "robots"},
+    {id: "llms_txt", label: "llms.txt", desc: "Machine-readable site summary for agents", fix: "llms"},
+    {id: "schema", label: "Schema.org JSON-LD", desc: "Structured data for products, services and organization", fix: "jsonld"},
+    {id: "price_data", label: "Machine-readable prices", desc: "Price and currency inside structured data", fix: "jsonld"},
+    {id: "availability", label: "Availability data", desc: "Stock status and delivery time in structured data", fix: "jsonld"},
+    {id: "action_endpoint", label: "Action endpoint", desc: "Documented API or form endpoint for booking or contact", fix: "manifest"},
+    {id: "faq_schema", label: "FAQ with FAQPage schema", desc: "Question and answer pairs agents can extract", fix: "jsonld"},
+    {id: "contact_data", label: "Machine-readable contact data", desc: "Email, phone and address in structured data", fix: "jsonld"},
+    {id: "realtime_feed", label: "Real-time data feed", desc: "Live pricing or availability via API or feed", fix: "manifest"},
+    {id: "error_responses", label: "Structured error responses", desc: "JSON errors with a specific failure reason", fix: "manifest"}
+  ];
+
+  var TASKS = {
+    price: {
+      label: "Find a product and its price",
+      steps: [
+        {key: "discover", needs: [["agent_access", 1]], fix: "robots"},
+        {key: "readPage", needs: [["schema", 1]], fix: "jsonld"},
+        {key: "extractPrice", needs: [["price_data", 1]], fix: "jsonld"},
+        {key: "checkStock", needs: [["availability", 1]], fix: "jsonld"},
+        {key: "compare", needs: [["realtime_feed", 1]], optional: true, fix: "manifest"}
+      ]
+    },
+    booking: {
+      label: "Book an appointment",
+      steps: [
+        {key: "discover", needs: [["agent_access", 1]], fix: "robots"},
+        {key: "serviceInfo", needs: [["schema", 1]], fix: "jsonld"},
+        {key: "findAction", needs: [["action_endpoint", 1]], fix: "manifest"},
+        {key: "submit", needs: [["action_endpoint", 2]], fix: "manifest"},
+        {key: "handleError", needs: [["error_responses", 1]], optional: true, fix: "manifest"}
+      ]
+    },
+    contact: {
+      label: "Contact the business",
+      steps: [
+        {key: "discover", needs: [["agent_access", 1]], fix: "robots"},
+        {key: "contactInfo", needs: [["contact_data", 1]], fix: "jsonld"},
+        {key: "submit", needs: [["action_endpoint", 1]], fix: "manifest"},
+        {key: "confirm", needs: [["error_responses", 1]], optional: true, fix: "manifest"}
+      ]
+    },
+    compare: {
+      label: "Compare products",
+      steps: [
+        {key: "discover", needs: [["agent_access", 1]], fix: "robots"},
+        {key: "productList", needs: [["schema", 1]], fix: "jsonld"},
+        {key: "prices", needs: [["price_data", 1]], fix: "jsonld"},
+        {key: "stock", needs: [["availability", 1]], fix: "jsonld"},
+        {key: "liveCompare", needs: [["realtime_feed", 1]], optional: true, fix: "manifest"}
+      ]
+    }
+  };
+
+  var state = {
+    url: "",
+    task: "price",
+    caps: {}
+  };
+
+  var app = document.getElementById("app");
+
+  function capLevel(id) {
+    return LEVEL[state.caps[id] || ""] || 0;
+  }
+
+  function capStatus(id) {
+    return state.caps[id] || "";
+  }
+
+  function answeredCount() {
+    return Object.keys(state.caps).filter(function(k) { return state.caps[k]; }).length;
+  }
+
+  function simulate() {
+    var task = TASKS[state.task];
+    return task.steps.map(function(step) {
+      var worst = null;
+      step.needs.forEach(function(need) {
+        var cap = need[0];
+        var min = need[1];
+        var level = capLevel(cap);
+        if (level < min) {
+          if (!worst || level < worst.level) worst = {cap: cap, level: level, min: min};
+        }
+      });
+      var status = !worst ? "pass" : (step.optional ? "warn" : "fail");
+      return {step: step, status: status, missing: worst};
+    });
+  }
+
+  function verdict(results) {
+    var required = results.filter(function(r) { return !r.step.optional; });
+    var passed = required.filter(function(r) { return r.status === "pass"; }).length;
+    return {passed: passed, total: required.length, ok: passed === required.length};
+  }
+
+  function statusIcon(status) {
+    return status === "pass" ? "OK" : status === "warn" ? "!" : "X";
+  }
+
+  function missingCaps(results) {
+    var seen = {};
+    results.forEach(function(r) {
+      if (r.missing && !seen[r.missing.cap]) seen[r.missing.cap] = r.step.fix;
+    });
+    return seen;
+  }
+
+  function render() {
+    var results = simulate();
+    var v = verdict(results);
+    var html = "";
+
+    html += '<p class="sim-note">' + L("ui", "note", "Heuristic simulation based on your answers - no live crawl and no LLM. It shows the steps an agent would need and where your site would block it.") + '</p>';
+
+    html += '<div class="checker-field"><label class="checker-label" for="sim-url">' + L("ui", "url", "Website URL (optional)") + '</label><input id="sim-url" class="checker-input" type="text" placeholder="https://yoursite.com" value="' + (state.url || "").replace(/"/g, "&quot;") + '"></div>';
+
+    html += '<div class="sim-task-pills">';
+    Object.keys(TASKS).forEach(function(key) {
+      html += '<button type="button" class="sim-task-pill' + (state.task === key ? " active" : "") + '" data-task="' + key + '">' + L("tasks", key, TASKS[key].label) + '</button>';
+    });
+    html += '</div>';
+
+    CAPS.forEach(function(cap) {
+      var val = capStatus(cap.id);
+      var cls = val ? " state-" + val : "";
+      html += '<div class="check-item' + cls + '"><div class="check-info"><div class="check-header"><span class="check-label">' + L("caps", cap.id, cap.label) + '</span></div><div class="check-desc">' + L("capDesc", cap.id, cap.desc) + '</div></div><div class="check-actions">';
+      ["yes", "partial", "no"].forEach(function(opt) {
+        html += '<button type="button" class="opt-btn opt-' + opt + (val === opt ? " active" : "") + '" data-cap="' + cap.id + '" data-val="' + opt + '">' + L("answers", opt, opt) + '</button>';
+      });
+      html += '</div></div>';
+    });
+
+    if (answeredCount() >= 4) {
+      html += '<div class="results-card">';
+      html += '<div class="results-head"><div><div class="score-lead">' + L("ui", "verdict", "Agent verdict") + '</div><div class="score-row"><span class="score-number" style="color:' + (v.ok ? "#10b981" : "#f59e0b") + '">' + v.passed + "/" + v.total + '</span><span class="score-grade" style="color:' + (v.ok ? "#10b981" : "#f59e0b") + '">' + (v.ok ? L("ui", "verdictOk", "Task completable") : L("ui", "verdictStuck", "Agent may get stuck")) + '</span></div><div class="score-label">' + L("ui", "verdictSub", "required steps an agent can complete") + '</div></div>';
+      html += '<div class="action-buttons" style="margin-top:0"><button type="button" class="btn-secondary" id="sim-export">' + L("ui", "export", "Export report") + '</button></div></div>';
+
+      html += '<div class="sim-steps">';
+      results.forEach(function(r) {
+        html += '<div class="sim-step ' + r.status + '"><span class="sim-icon">' + statusIcon(r.status) + '</span><div class="sim-step-body"><div class="sim-step-title">' + L("steps", r.step.key, r.step.key) + '</div><div class="sim-step-reason">' + (r.status === "pass" ? L("ui", "stepPass", "Agent can complete this step.") : L("ui", "stepFail", "Blocked: missing") + " " + L("caps", r.missing.cap, r.missing.cap) + (r.step.optional ? " (" + L("ui", "optional", "optional") + ")" : "")) + '</div></div></div>';
+      });
+      html += '</div>';
+
+      var missing = missingCaps(results);
+      var keys = Object.keys(missing);
+      if (keys.length) {
+        html += '<div class="sim-fixes"><div class="sim-fixes-title">' + L("ui", "fixes", "What to fix") + '</div>';
+        keys.forEach(function(cap) {
+          html += '<div class="sim-fix-item"><span class="sim-fix-dot"></span><span>' + L("caps", cap, cap) + '</span><a href="/tools/agent-fix-generator.html">' + L("ui", "openFix", "Open fix generator &rarr;") + '</a></div>';
+        });
+        html += '</div>';
+      }
+      html += '</div>';
+    } else {
+      html += '<div class="prompt-hint">' + L("ui", "prompt", "Answer at least 4 capabilities to run the simulation") + ' (' + answeredCount() + '/4)</div>';
+    }
+
+    html += '<div class="credit-line"><p>Agent Task Simulator by <a href="/">agent-engine-optimization.com</a></p></div>';
+    app.innerHTML = html;
+
+    var urlInput = document.getElementById("sim-url");
+    if (urlInput) {
+      urlInput.addEventListener("input", function(e) { state.url = e.target.value; });
+    }
+  }
+
+  app.addEventListener("click", function(event) {
+    var target = event.target;
+    if (target.getAttribute("data-task")) {
+      state.task = target.getAttribute("data-task");
+      render();
+      return;
+    }
+    if (target.getAttribute("data-cap")) {
+      var cap = target.getAttribute("data-cap");
+      var val = target.getAttribute("data-val");
+      state.caps[cap] = state.caps[cap] === val ? "" : val;
+      render();
+      return;
+    }
+    if (target.id === "sim-export") {
+      exportReport();
+    }
+  });
+
+  function exportReport() {
+    var results = simulate();
+    var v = verdict(results);
+    var lines = [];
+    lines.push("# Agent Task Simulation");
+    lines.push("");
+    lines.push("- URL: " + (state.url || "(not provided)"));
+    lines.push("- Task: " + L("tasks", state.task, TASKS[state.task].label));
+    lines.push("- Date: " + new Date().toISOString().slice(0, 10));
+    lines.push("- Verdict: " + (v.ok ? "Task completable" : "Agent may get stuck") + " (" + v.passed + "/" + v.total + " required steps)");
+    lines.push("");
+    lines.push("## Capabilities");
+    CAPS.forEach(function(cap) {
+      lines.push("- " + L("caps", cap.id, cap.label) + ": " + (state.caps[cap.id] || "unanswered"));
+    });
+    lines.push("");
+    lines.push("## Steps");
+    results.forEach(function(r, i) {
+      lines.push((i + 1) + ". [" + r.status.toUpperCase() + "] " + L("steps", r.step.key, r.step.key) + (r.missing ? " - missing: " + L("caps", r.missing.cap, r.missing.cap) : ""));
+    });
+    lines.push("");
+    lines.push("Generated with the Agent Task Simulator: https://agent-engine-optimization.com/tools/agent-task-simulator.html");
+    var blob = new Blob([lines.join("\n")], {type: "text/markdown;charset=utf-8"});
+    var link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "agent-task-simulation.md";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(link.href);
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

@@ -176,6 +176,10 @@ Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブ�
 ## ツール
 
 - [無料のAEO準備チェッカー](https://agent-engine-optimization.com/ja/tools/aeo-readiness-checker.html)
+- [Agent Fix Generator](https://agent-engine-optimization.com/ja/tools/agent-fix-generator.html)
+- [Agent Task Simulator](https://agent-engine-optimization.com/ja/tools/agent-task-simulator.html)
+- [Agent Fix Generator：llms.txt・robots.txt・JSON-LD を作成](https://agent-engine-optimization.com/ja/docs/agent-fix-generator/)
+- [Agent Task Simulator：AI エージェントはあなたのサイトでタスクを完了できるか？](https://agent-engine-optimization.com/ja/docs/agent-task-simulator/)
 
 ## サービス
 

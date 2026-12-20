@@ -176,6 +176,10 @@ Agent Engine Optimization (AEO) готовит сайты, API, данные и 
 ## Инструменты
 
 - [Бесплатная проверка готовности AEO](https://agent-engine-optimization.com/ru/tools/aeo-readiness-checker.html)
+- [Agent Fix Generator](https://agent-engine-optimization.com/ru/tools/agent-fix-generator.html)
+- [Agent Task Simulator](https://agent-engine-optimization.com/ru/tools/agent-task-simulator.html)
+- [Agent Fix Generator: создать llms.txt, robots.txt и JSON-LD](https://agent-engine-optimization.com/ru/docs/agent-fix-generator/)
+- [Agent Task Simulator: сможет ли ИИ-агент выполнить задачи на вашем сайте?](https://agent-engine-optimization.com/ru/docs/agent-task-simulator/)
 
 ## Услуги
 

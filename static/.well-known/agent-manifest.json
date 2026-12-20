@@ -23,6 +23,18 @@
       "url": "https://agent-engine-optimization.com/tools/aeo-readiness-checker.html"
     },
     {
+      "type": "tool",
+      "name": "Agent Fix Generator",
+      "description": "Generates llms.txt, robots.txt AI-agent rules, JSON-LD structured data and an agent manifest from site details, entirely in the browser.",
+      "url": "https://agent-engine-optimization.com/tools/agent-fix-generator.html"
+    },
+    {
+      "type": "tool",
+      "name": "Agent Task Simulator",
+      "description": "Heuristic simulator that walks an AI agent through a task on a website and shows which missing capabilities block it.",
+      "url": "https://agent-engine-optimization.com/tools/agent-task-simulator.html"
+    },
+    {
       "type": "content",
       "name": "Agent Security",
       "description": "Practices for verifying legitimate AI agents, blocking attacks, and securing APIs and commerce flows.",
@@ -70,5 +82,5 @@
     "summary": "https://agent-engine-optimization.com/llms.txt",
     "full": "https://agent-engine-optimization.com/llms-full.txt"
   },
-  "updated": "2026-12-13"
+  "updated": "2026-12-19"
 }

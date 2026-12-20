@@ -175,6 +175,10 @@ Spanish-language documentation is available at https://agent-engine-optimization
 ## Tools
 
 - [Free AEO Readiness Checker](https://agent-engine-optimization.com/tools/aeo-readiness-checker.html)
+- [Agent Fix Generator: llms.txt, robots.txt and JSON-LD](https://agent-engine-optimization.com/docs/agent-fix-generator/)
+- [Agent Task Simulator: Can an AI Agent Complete Tasks on Your Site?](https://agent-engine-optimization.com/docs/agent-task-simulator/)
+- [Agent Fix Generator](https://agent-engine-optimization.com/tools/agent-fix-generator.html)
+- [Agent Task Simulator](https://agent-engine-optimization.com/tools/agent-task-simulator.html)
 
 ## Services
 

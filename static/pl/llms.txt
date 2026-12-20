@@ -176,6 +176,10 @@ Katalogi w innych językach:
 ## Narzędzia
 
 - [Bezpłatny test gotowości AEO](https://agent-engine-optimization.com/pl/tools/aeo-readiness-checker.html)
+- [Agent Fix Generator](https://agent-engine-optimization.com/pl/tools/agent-fix-generator.html)
+- [Agent Task Simulator](https://agent-engine-optimization.com/pl/tools/agent-task-simulator.html)
+- [Agent Fix Generator: twórz llms.txt, robots.txt i JSON-LD](https://agent-engine-optimization.com/pl/docs/agent-fix-generator/)
+- [Agent Task Simulator: czy agent AI wykona zadania na Twojej stronie?](https://agent-engine-optimization.com/pl/docs/agent-task-simulator/)
 
 ## Usługi
 
