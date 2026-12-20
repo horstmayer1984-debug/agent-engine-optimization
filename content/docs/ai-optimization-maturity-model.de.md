@@ -46,11 +46,7 @@ Aktionen haben eindeutige Bestätigungsstatus. Die Fehler sind verständlich. Di
 ## Reifegradvergleich
 
 | Ebene | Name | Hauptfrage | Optimierungsschicht |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 1 | Ziehbar | Können Crawler auf Inhalte zugreifen? | Technisches SEO |
 | 2 | Verständlich | Können KI-Systeme das Thema verstehen? | Content-SEO |
 | 3 | Verantwortlich | Kann die Seite eine bestimmte Frage beantworten? | Response-Engine-Optimierung |
@@ -67,9 +63,7 @@ Aktionen haben eindeutige Bestätigungsstatus. Die Fehler sind verständlich. Di
 Verbessern Sie eine Website nicht, weil ein Team eine Liste mit Aufgaben abgeschlossen hat. Fahren Sie fort, wenn die untere Ebene im Test funktioniert. Beispielsweise ist eine Seite nicht einfach deshalb „verständlich“, weil ein Schema vorhanden ist. Ihr sichtbarer Text, Ihre Metadaten, Ihr Schema und Ihre verknüpften Daten müssen dieselbe Entität ohne widersprüchliche Werte beschreiben.
 
 | Übergang | Mindestleistungstest |
-|
----|
----|
+|---|---|
 | Nachvollziehbar bis verständlich | Ein Crawler ruft die kanonische Seite ab und extrahiert die richtige Entität |
 | Von verständlich bis verantwortungsvoll | Die Hauptfrage kann aus einer oder zwei unabhängigen Passagen beantwortet werden |
 | Responsive to zitierfähig | Wichtige Behauptungen haben Quellenangaben, Daten und eine eindeutige Zuschreibung |

@@ -31,9 +31,7 @@ Fuentes primarias:
 ## UCP en una tabla
 
 | Capacidad UCP | Por qué es importante |
-|
----|
----|
+|---|---|
 | Negociación dinámica | Agentes y comerciantes pueden declarar lo que apoya cada parte |
 | Operaciones estandarizadas | Los flujos comunes como el pago y los pedidos se vuelven reutilizables |
 | Extensiones personalizadas | Los comerciantes pueden expresar descuentos, cumplimiento o reglas especiales |
@@ -51,9 +49,7 @@ La [guía de comercio agente] (/docs/agentic-commerce/) explica el cambio estrat
 ## UCP frente a API ordinarias
 
 | Integración API ordinaria | Enfoque UCP |
-|
----|
----|
+|---|---|
 | Puntos finales específicos del comerciante | Semántica del comercio compartido |
 | Descubrimiento a medida | Negociación de capacidades |
 | Los supuestos de pago a menudo se incorporan | Manejadores de pago abiertos |
@@ -77,9 +73,7 @@ Esa preparación se superpone fuertemente con la [guía AEO de comercio electró
 ## Dónde encaja UCP en la pila
 
 | Capa | Rol de ejemplo |
-|
----|
----|
+|---|---|
 | Leer capa | Páginas de productos, datos estructurados, `llms.txt` |
 | Capa de capacidad | Perfil del comerciante UCP y operaciones soportadas |
 | Capa de ejecución | Pago, envío de pedidos, actualizaciones de cumplimiento |

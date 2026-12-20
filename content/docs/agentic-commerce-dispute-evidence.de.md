@@ -36,9 +36,7 @@ Sowohl AP2 als auch Verifiable Intent konzentrieren sich darauf, Absicht und Aut
 ##Beweisschichten
 
 | Schicht | Beweise erforderlich |
-|
----|
----|
+|---|---|
 | Benutzerhinweise | Was der Benutzer erlaubt hat |
 | Agentenaktion | Was der Agent angefordert hat |
 | Händlerantwort | Warenkorb, Preis, Tarife, Bedingungen und Verfügbarkeit |

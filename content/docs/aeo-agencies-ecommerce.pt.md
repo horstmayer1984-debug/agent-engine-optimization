@@ -86,12 +86,7 @@ Para os níveis 2 e 3 (camada técnica e de execução), a construção de capac
 ## Comparação: níveis de agência
 
 | Nível | Foco | Custo típico por mês | Competências exigidas | É hora de obter resultados |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | 1 Camada de leitura | Conteúdo, esboço, citações | 2.000 a 8.000 euros | Estratégia de conteúdo, SEO | 4 a 8 semanas |
 | 2 OEA técnico | Feeds de produtos, documentos API, auditorias | 5.000 a 15.000 euros | Conteúdo mais engenharia | 2 a 3 meses |
 | 3 Camada de execução | Protocolos, endpoints, pagamentos | 10.000 a 30.000 euros | Equipe completa de engenharia | 3 a 6 meses |

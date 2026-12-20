@@ -31,10 +31,7 @@ Primärquellen:
 ## Was der Bericht misst
 
 | Metrisch | Was es Ihnen sagt | So verwenden Sie es |
-|
----|
----|
----|
+|---|---|---|
 | Gesamtzahl der Termine | Wie oft werden Ihre Inhalte als Quelle in KI-Antworten angezeigt | Verfolgen Sie die allgemeine KI-Sichtbarkeit |
 | Durchschnittliche Anzahl zitierter Seiten | Wie viele einzelne Seiten werden pro Tag zitiert? Identifizieren Sie, ob die Sichtbarkeit konzentriert oder breit ist |
 | Erdungsberatung | Beim Abrufen zitierter Inhalte verwendete Ausdrücke | Finden Sie Möglichkeiten zur Inhaltserweiterung |
@@ -58,9 +55,7 @@ Der Bing-Bericht hilft bei der Beantwortung von drei praktischen Fragen:
 Informierte Abfragen sind besonders nützlich, da sie die Abrufsprache hinter KI-Antworten offenlegen. Sie können sich von den Keywords unterscheiden, auf die Sie bei der herkömmlichen Suchmaschinenoptimierung abzielen.
 
 | Wenn die Abfrage Folgendes anzeigt: | Tun Sie dies |
-|
----|
----|
+|---|---|
 | Ein Konzept, das Sie leichtfertig behandeln | Einen tieferen Abschnitt oder eine eigenständige Seite hinzufügen |
 | Eine Vergleichsabsicht | Eine Tabelle und einen Entscheidungsrahmen hinzufügen |
 | Ein Produkt- oder Protokollname | Entitätskontext und Quelllinks hinzufügen || Ein lokaler oder branchenspezifischer Bewerter | Spezifische Anwendungsfallbeispiele hinzufügen |
@@ -95,9 +90,7 @@ Der [IndexNow-Leitfaden zur KI-Suche](/de/docs/indexnow-ai-search-visibility/) d
 Teams sollten KI-Sichtbarkeitsberichte von klassischen SEO-Berichten trennen.
 
 | Klassischer SEO-Bericht | KI-Sichtbarkeitsbericht |
-|
----|
----|
+|---|---|
 | Klassifizierungen | zitierte Seiten |
 | Klicks | Vorladungen und unterstützte Reisen |
 | Suchanfragen | Erdungsanfragen |

@@ -34,10 +34,7 @@ Primärquellen:
 Es gibt keine allgemeingültige Antwort: „Alle KI blockieren“ oder „Alle KI zulassen“. AEO erfordert eine differenziertere Politik.
 
 | Politik | Nutzen | Risiko |
-|
----|
----|
----|
+|---|---|---|
 | Alle KI-Tracker zulassen | Maximal mögliche Sichtbarkeit | Weniger Kontrolle über Wiederverwendung und Bandbreite |
 | Alle KI-Tracker blockieren | Starke Kontrolle | Reduzierte KI-Suche und Erkennbarkeit von Agenten |
 | Such-Tracker zulassen, Trainings-Tracker blockieren | Ausgewogene Entdeckung und Kontrolle | Erfordert Crawler-Klassifizierung |
@@ -63,9 +60,7 @@ Für AEO besteht der Schlüssel darin, zu vermeiden, dass die Tracker und Suchsy
 ## Empfohlene Crawler-Richtlinie nach Websitetyp
 
 | Site-Typ | Empfohlene Haltung |
-|
----|
----|
+|---|---|
 | E-Commerce | Produktsuche und Discovery-Tracker zulassen; Private und facettierte URLs schützen |
 | SaaS-Dokumente | Erlauben Sie seriöse Suchcrawler und Antworten; Überwachen Sie das Schaben mit hohem Volumen |
 | Nachrichtenredakteur | Segmentsuche, KI-Eingabe und Trainingsnutzung; Zahlung zur Nachverfolgung auswerten || Bezahlte Forschungsseite | Premium-Inhalte schützen; Beitragszusammenfassungen und öffentliche Referenzen |

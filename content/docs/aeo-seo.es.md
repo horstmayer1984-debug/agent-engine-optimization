@@ -35,10 +35,7 @@ Para una comparación más profunda, lea [AEO vs SEO vs GEO](/es/docs/aeo-vs-seo
 ## AEO SEO en una sola tabla
 
 | Capa | Objetivo principal | Qué optimizar |
-|
----|
----|
----|
+|---|---|---|
 | SEO | Clasifique y gane clics | Rastreabilidad, títulos, contenido, enlaces, estado técnico |
 | GEO / Respuesta AEO | Ser citado o resumido | Respuestas claras, entidades, fuentes, contenido estructurado |
 | Agente AEO | Habilitar la finalización de tareas | API, políticas, datos de productos, autenticación, rutas de ejecución |

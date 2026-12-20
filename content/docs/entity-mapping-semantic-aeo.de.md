@@ -62,10 +62,7 @@ Der [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/) behandelt die Imple
 ##Vergleich: Keyword-Optimierung vs. Entity-Mapping
 
 | Fokus | Keyword-Optimierung | Entitätszuordnung |
-|
----|
----|
----|
+|---|---|---|
 | Was es AI sagt | Welche Wörter erscheinen auf der Seite | Welche Konzepte werden auf der Seite behandelt und in welchem ​​Zusammenhang stehen sie? |
 | Datierungsgenauigkeit | Niedrig, stimmt möglicherweise mit falschen Abfragen überein | Hoch, stimmt genau mit bestimmten Entitätsabfragen überein |
 | Thematische Autorität | Umfangreiche Keyword-Abdeckung | Umfassende Abdeckung von Entitäten mit expliziten Beziehungen |

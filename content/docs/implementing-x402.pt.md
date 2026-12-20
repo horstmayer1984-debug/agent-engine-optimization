@@ -56,12 +56,7 @@ Nevermined Agent Card Payments (lançado em 9 de abril de 2026) permite que os a
 ##Comparação: monetização de API tradicional versus x402
 
 | Método | Tempo de configuração | Fricção do Agente | Modelo de receita | Pagamento mínimo viável |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | Chaves de API com assinaturas | Dias | Parar (criação de conta) | Parcelas mensais | Dólares por mês |
 | x402 | Horas | Zero | Pagamento por solicitação | Frações de centavo |
 

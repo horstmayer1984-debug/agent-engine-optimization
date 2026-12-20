@@ -27,9 +27,7 @@ O posicionamento do repositório é simples: tornar os sites acessíveis aos age
 ## O que os agentes do navegador revelam sobre os sites
 
 | Problema no site | Por que os agentes de navegador têm dificuldades |
-|
----|
----|
+|---|---|
 | Botões ambíguos | “Continuar” ou “Próximo” pode não revelar a ação real. |
 | Erros ocultos de formulário | Os agentes podem não perceber mensagens de validação apenas visuais. |
 | Conteúdo somente JavaScript | Os agentes podem precisar de estado renderizado, não de HTML simples. |
@@ -54,10 +52,7 @@ Para obter informações técnicas, consulte [Automação de navegador sem cabe�
 ## uso do navegador versus WebMCP
 
 | Dimensão | estilo de uso do navegador | Estilo WebMCP |
-|
----|
----|
----|
+|---|---|---|
 | Interação com Agente | Operar a página através de um navegador | Use ferramentas estruturadas de sites |
 | Funciona em sites existentes | Sim | Somente quando implementado |
 | Confiabilidade | Depende da clareza da interface do usuário | Depende dos esquemas de ferramentas |

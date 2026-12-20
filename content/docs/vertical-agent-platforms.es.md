@@ -66,11 +66,7 @@ Plataformas como Jump integran agentes directamente en los flujos de trabajo de 
 ## Comparación entre verticales
 
 | Verticales | Flujos de trabajo de agentes clave | Modelo de ingresos | Vencimiento en 2026 |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Bienes raíces | Conducir a la automatización del cierre | Suscripción más comisiones | Producción |
 | Finanzas y seguros | Reclamaciones, suscripción, cumplimiento | Por póliza más suscripción | Producción |
 | Comercialización | Ciclo de vida completo de la campaña | Anticipo más comisiones de rendimiento | Producción temprana |

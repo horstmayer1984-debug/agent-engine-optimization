@@ -45,9 +45,7 @@ Dies stellt eine direkte Verbindung zu [AI Referral Attribution for AEO SEO](/de
 ## Was zu messen ist
 
 | Metrisch | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | AI-Tracker-Anfragen | Zeigt die Ressourcennutzung und den Crawl-Appetit an |
 | KI-Referenzen | Zeigt den direkten Verkehr an, der von KI-Oberflächen zurückgegeben wird |
 | Zitierte URLs | Zeigt an, welche Seiten in Antworten verwendet werden |
@@ -67,11 +65,10 @@ Das Cloudflare-Dashboard ist nützlich, wenn Ihre Site Cloudflare Bot Management
 5. Ordnen Sie die Tracker-Familie sorgfältig der Referenzfamilie zu. Gehen Sie nicht davon aus, dass jede „OpenAI“-Anfrage jede ChatGPT-Referenz erstellt.
 6. Berechnen Sie die Verhältnisse nach Bot, Abschnitt und Seitentyp. Das Ergebnis wird unvollkommen sein, aber nützlicher als Raten.
 
-## Entscheidungstabelle| Proportionsmuster | Mögliche Interpretation | Aktion |
-|
----|
----|
----|
+## Entscheidungstabelle
+
+| Proportionsmuster | Mögliche Interpretation | Aktion |
+|---|---|---|
 | Geringe Spur, hohe Referenz | Effiziente Entdeckung | Offenen Zugang aufrechterhalten und zitierte Seiten verbessern |
 | Hohes Tracking, hohe Referenz | nützlich, aber teuer | Zulassen, Bandbreite überwachen, Cache optimieren |
 | Hohe Spur, niedrige Referenz | Extraktionsrisiko | Zugriff begrenzen, einschränken oder aushandeln |

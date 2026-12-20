@@ -72,10 +72,7 @@ O [guia AEO KPI](/pt/docs/aeo-kpis-measurement/) cobre a estrutura de medição 
 ## Comparação: testes ad hoc versus avaliação estruturada
 
 | Foco | Testes ad hoc | Avaliação estruturada |
-|
----|
----|
----|
+|---|---|---|
 | Frequência | Quando algo quebra | Contínuo (automatizado diariamente mais manual quinzenalmente) |
 | Cobertura | Tudo o que você planeja tentar | Sistemático em todas as páginas principais e endpoints |
 | Detecção de regressão | Lento, muitas vezes esquecido | Imediato, automatizado |

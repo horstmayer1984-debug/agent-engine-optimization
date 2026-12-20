@@ -94,12 +94,7 @@ El análisis del comportamiento de los agentes también es escaso. Los profesion
 ## Comparación: evolución del equipo
 
 | Fase | Tamaño del equipo | Papel clave | Enfoque primario | Costo mensual típico |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | 1 Fundación | 1 | Generalista AEO | Contenido, esquema, citas | 5.000 a 8.000 euros (salario) |
 | 2 Medición | 2 a 3 | Plus Analista o Ingeniero | Puntos finales de análisis o API | 12.000 a 20.000 euros |
 | 3 Equipo completo | 4 a 8 | Los cuatro dominios | Leer más capas de ejecución | 25.000 a 50.000 euros |

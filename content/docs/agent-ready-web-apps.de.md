@@ -70,10 +70,7 @@ Der [Feedback-Loop-Leitfaden](/de/docs/agent-feedback-loops/) deckt die gesamte 
 ## Vergleich: Herkömmliche vs. Agent Ready Web App
 
 | Element | Traditioneller Ansatz | Agent Ready-Ansatz |
-|
----|
----|
----|
+|---|---|---|
 | Hauptschnittstelle | Vordere Benutzeroberfläche | API plus MCP |
 | Entwicklertools | CLI plus-Bedienfeld | Geschriebene API plus generierte SDKs |
 | Authentifizierung | Benutzersitzungen | OAuth2 oder DID pro Agent |

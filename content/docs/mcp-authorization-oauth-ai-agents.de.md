@@ -45,10 +45,7 @@ Jeder Workflow braucht eine klare Antwort: Für wen ist der Agent tätig, was ka
 ## Öffentliches MCP vs. eingeschränktes MCP
 
 | MCP-Servertyp | Beispiel | Genehmigung erforderlich |
-|
----|
----|
----|
+|---|---|---|
 | Schreibgeschützt öffentlich | Produktkatalog, Dokumentensuche, öffentliche Preise | Im Allgemeinen keine |
 | Öffentliche Aktion | Newsletter-Abonnement, öffentliche Eintragsanfrage | Reibungsarme Anti-Missbrauchskontrollen |
 | Benutzerbereich lesen | Kontodaten, Bestellstatus | OAuth und Benutzereinwilligung |
@@ -60,9 +57,7 @@ Die meisten Unternehmen sollten mit schreibgeschützten oder risikoarmen öffent
 ## Wichtige Autorisierungskonzepte
 
 | Konzept | Bedeutung von Agenten |
-|
----|
----|
+|---|---|
 | Ressourcenbesitzer | Der Benutzer oder die Organisation, für die der Agent agiert |
 | MCP-Client | Der Agent-Client, der Zugriff anfordert |
 | Autorisierungsserver | Das System, das Token gewährt |
@@ -83,9 +78,7 @@ Die meisten Unternehmen sollten mit schreibgeschützten oder risikoarmen öffent
 ## Scope-Design-Beispiel
 
 | Schlechte Reichweite | Bessere Zielfernrohre |
-|
----|
----|
+|---|---|
 | `account_access` | `orders.read`, `orders.cancel`, `invoices.read` |
 | `Buchung` | `availability.read`, `booking.create`, `booking.cancel` |
 | `admin` | `users.invite`, `billing.read`, `settings.update` |
@@ -108,9 +101,7 @@ Fügen Sie Links zu diesen Dokumenten aus [llms.txt](/de/docs/programming-llms-t
 ## Häufige Fehler
 
 | Fehler | Warum es scheitert |
-|
----|
----|
+|---|---|
 | Ein breites Token für alle Tools | Zu viel Entscheidungsfreiheit und schwache Überprüfbarkeit |
 | Keine Dokumentation der öffentlichen Leistungsfähigkeit | Agenten können den Zugriff nicht planen |
 | Langlebige Token für Schreibaktionen | Größerer Schaden bei Kompromittierung |

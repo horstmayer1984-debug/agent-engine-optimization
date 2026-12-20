@@ -56,10 +56,7 @@ Die zentrale Anforderung: Der über die API angegebene Preis muss mit dem Preis 
 ## Vergleich: Traditionelle vs. AEO-fähige Fluggesellschaft
 
 | Aussehen | Traditionelle Airline-Website | AEO-fähiges Antennensystem |
-|
----|
----|
----|
+|---|---|---|
 | Preissuche | Visuelles Suchformular mit Kalender | Echtzeit-API mit flexiblen Parametern |
 | Preise | Wird nach einer mehrstufigen Suche angezeigt | Strukturierte Antwort mit vollständiger Aufschlüsselung |
 | Hilfsmittel | Wird während des Buchungsvorgangs angezeigt | Preisgestaltung als strukturierte Bestellzeilen im Voraus |

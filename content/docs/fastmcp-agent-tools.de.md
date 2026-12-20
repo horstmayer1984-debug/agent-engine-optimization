@@ -29,10 +29,7 @@ Hintergrundinformationen zum Protokoll finden Sie unter [MCP-Ressourcen vs. Tool
 ## Was soll ein MCP-Tool werden?
 
 | Website- oder App-Aufgabe | Guter Kandidat für ein MCP-Tool? | Grund |
-|
----|
----:|
----|
+|---|---:|---|
 | Dokumente durchsuchen | Ja | Geringes Risiko und hoher Nutzen. |
 | Produktverfügbarkeit abrufen | Ja | Agenten benötigen aktuelle strukturierte Daten. |
 | Erstellen Sie ein Support-Ticket | Ja, mit Validierung | Es ändert seinen Zustand, kann jedoch begrenzt sein. |
@@ -55,9 +52,7 @@ Hier kommt [die Ausführungsschicht](/de/docs/execution-layer/) zum Einsatz.
 ## MCP-Tools vs. Website-Seiten
 
 | Fokus auf der Titelseite | Tool-First-Ansatz |
-|
----|
----|
+|---|---|
 | Der Agent liest und errät den nächsten Schritt | Der Agent erhält eine deklarierte Operation |
 | Änderungen an der Benutzeroberfläche können Arbeitsabläufe stören | Werkzeugschema kann stabil bleiben |
 | Schwieriger, die Absicht zu prüfen | Werkzeugaufrufe können aufgezeichnet werden |

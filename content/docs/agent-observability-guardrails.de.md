@@ -64,10 +64,7 @@ Der [Artikel zur universellen Kontrollebene](/de/docs/universal-control-plane/) 
 ## Vergleich: ohne vs. mit Beobachtbarkeit
 
 | Schicht | Ohne Geländer | Bei voller Beobachtbarkeit |
-|
----|
----|
----|
+|---|---|---|
 | Risiko | Hoch (Jailbreaks, Datendrift) | Nahezu null Eingriff nicht erkannt |
 | Debugging-Zeit | Protokollanalysetage | Sekunden mit verteilter Ablaufverfolgung |
 | Compliance | Manuelle Revisionsrekonstruktion | Automatische Audit-Trails |

@@ -27,9 +27,7 @@ O BrowserGym concentra-se em ambientes padronizados para avaliação de agentes 
 Essa divisão corresponde bem ao AEO:
 
 | Ponto de referência | Lição AEO |
-|
----|
----|
+|---|---|
 | NavigatorGym | Teste se os agentes podem usar seus fluxos web visíveis. |
 | Bancada de automação | Teste se os agentes podem descobrir e executar fluxos de trabalho de API. |
 
@@ -38,9 +36,7 @@ Essa divisão corresponde bem ao AEO:
 As referências de IA e as pesquisas de agentes são úteis, mas não demonstram o sucesso da tarefa.
 
 | Métrica Fraca | Métricas AEO mais fortes |
-|
----|
----|
+|---|---|
 | Visualização de página | Tarefa concluída |
 | Profundidade de rolagem | Transição de estado bem sucedida |
 | Referência de IA | Conversão ou resultado verificado |
@@ -63,9 +59,7 @@ Você não precisa de um laboratório de pesquisa para começar.
 Tarefas de exemplo:
 
 | Tipo de site | Tarefa de referência |
-|
----|
----|
+|---|---|
 | Comércio eletrônico | Encontre um produto, verifique a política de devolução, prepare um carrinho. |
 | SaaS | Compare planos e solicite uma demonstração. |
 | Portal do desenvolvedor | Encontre documentos de endpoint e faça uma chamada de API de teste. |

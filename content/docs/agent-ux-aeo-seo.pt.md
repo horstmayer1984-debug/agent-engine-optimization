@@ -35,10 +35,7 @@ A página existente [Agent UX e Human-in-the-Loop Design](/pt/docs/agent-ux-huma
 ## UX humano vs. UX do agente
 
 | Elemento de experiência do usuário | Objetivo humano | Objetivo do Agente |
-|
----|
----|
----|
+|---|---|---|
 | Hierarquia de títulos | Digitalize a página | Inferir tema e significado da seção |
 | Tabelas de produtos | Compare visualmente | Extrair atributos |
 | Botões | Clique em uma ação clara | Identifique um estoque estável |

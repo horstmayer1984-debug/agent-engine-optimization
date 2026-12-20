@@ -42,10 +42,7 @@ Die [Delegationsökonomie](/de/docs/delegation-economy-agent-autonomy/) erklärt
 Nicht alle Antworten sollten direkt zur Ausführung führen. Klassifizieren Sie Aktien, bevor Sie sie einem Agenten zur Verfügung stellen.
 
 | Risikostufe | Beispielverhalten | Kontrolle |
-|
----|
----|
----|
+|---|---|---|
 | Nur lesen | Verfügbarkeit oder Richtlinientext abrufen | Protokollquelle und Zeitstempel |
 | reversibel | Merken Sie sich eine Merkliste oder schreiben Sie eine Anfrage | Gespeicherten Status anzeigen |
 | Konsequent | Senden Sie eine Anfrage oder geben Sie eine Bestellung auf | Erfordern explizite Autorisierung |

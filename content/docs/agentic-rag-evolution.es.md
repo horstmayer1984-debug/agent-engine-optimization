@@ -69,10 +69,7 @@ La [guía de mapeo de entidades](/es/docs/entity-mapping-semantic-aeo/) cubre c�
 ## Comparación: RAG básico vs agente
 
 | Aspecto | TRAPO BÁSICO | RAG agente |
-|
----|
----|
----|
+|---|---|---|
 | Control de recuperación | Impulsado por el sistema, de un solo paso | Impulsado por agentes, iterativo |
 | Manejo de consultas | Consulta fija, resultados fijos | Reformulación adaptativa de consultas |
 | Corrección de errores | Ninguno | Autocorrección mediante recuperación |

@@ -46,10 +46,7 @@ Sin esos controles, el comercio de agentes no puede pasar de demostraciones a pa
 ## Fireblocks Suite vs capa de protocolo
 
 | Capa | Qué maneja | Necesidad de ejemplo |
-|
----|
----|
----|
+|---|---|---|
 | Protocolo | Solicitud de pago y patrón de respuesta | flujo requerido de pago estilo x402 |
 | Infraestructura de billetera | Fondos, firma, delegación | El agente puede pagar dentro de límites |
 | Aceptación del comerciante | Recepción y conciliación de fondos | PSP acepta pagos de agentes |
@@ -73,9 +70,7 @@ Eso significa que la preparación para el pago debe estar cerca de los datos del
 ## Casos de uso que podrían beneficiarse
 
 | Caso de uso | Por qué son importantes los pagos a los agentes |
-|
----|
----|
+|---|---|
 | Uso de API | Los agentes pueden pagar por solicitud o por tarea |
 | Reserva de viajes | Los agentes pueden reservar dentro del presupuesto y la política |
 | Adquisiciones | Los agentes pueden reordenar suministros aprobados |
@@ -90,10 +85,7 @@ No todos están igualmente preparados. El camino de adopción a corto plazo prob
 Los pagos de agentes necesitan más que un buen diagrama de protocolo.
 
 | Riesgo | Por qué es importante | Mitigación |
-|
----|
----|
----|
+|---|---|---|
 | Gasto no autorizado | Los agentes pueden cometer errores o ser manipulados | Límites, aprobaciones, revocación |
 | Fraude | Los flujos de pago pueden atraer abusos automatizados | Cribado y detección de anomalías |
 | Confusión mercantil | El proceso de pago existente supone que los humanos | Borrar puntos finales de pago de agentes |

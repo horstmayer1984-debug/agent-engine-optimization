@@ -62,10 +62,8 @@ El contenido optimizado para respuestas debe guiar a los usuarios hacia adelante
 ## Referencia rápida
 
 | Paso | Consultar | Impacto |
-|
----|
----|
----|| 1 | Responda en las primeras 80 palabras | Alta: prioridad de extracción |
+|---|---|---|
+| 1 | Responda en las primeras 80 palabras | Alta: prioridad de extracción |
 | 2 | Intención primaria única | Alto: reduce la confusión |
 | 3 | H2 descriptivos | Medio: mejora la navegación |
 | 4 | Definiciones de términos clave | Alto: reduce la ambigüedad |

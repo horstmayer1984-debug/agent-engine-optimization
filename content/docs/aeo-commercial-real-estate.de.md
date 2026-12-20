@@ -49,10 +49,7 @@ CRE-Firmen, die AEO-Pilotprojekte durchführen, berichten, dass 40 bis 60 Prozen
 ## Vergleich: Traditionelles CRE vs. AEO Ready
 
 | Aussehen | Traditioneller CRE-Eintrag | AEO-fähige Immobilie |
-|
----|
----|
----|
+|---|---|---|
 | Entdeckung | Liste des Portals mit Fotos und PDF | Strukturierte Daten mit jeder abfragbaren Metrik |
 | Due Diligence | PDF-Datenraum gesperrt | Maschinenlesbarer Dokumentenindex mit programmgesteuertem Zugriff |
 | Beratung | E-Mail an Makler | Strukturierter API-Endpunkt |

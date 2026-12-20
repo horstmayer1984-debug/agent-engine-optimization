@@ -29,9 +29,7 @@ Dies stellt eine direkte Verbindung zu [der Ausführungsschicht](/de/docs/execut
 ##AEO-Lektionen aus dem Agent SDK Design
 
 | SDK-Muster | Auswirkungen von AEO auf Websites |
-|
----|
----|
+|---|---|
 | Werkzeuge | Veröffentlichen Sie klare Maßnahmen, Parameter, Grenzen und Ergebnisse. |
 | Überweisungen | Definieren Sie, wann ein Agent, ein Team oder ein Workflow die Kontrolle an einen anderen übergeben soll. |
 | Geländer | Fügen Sie Richtlinienprüfungen vor riskanten Aktionen wie Käufen oder Kontoänderungen hinzu. |
@@ -58,9 +56,7 @@ Für jede Aktion müssen Eingaben, Ausgaben, zulässige Zustände und Fehlerbeha
 ## Checkliste für die Bereitstellung
 
 | Aufgabe | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Stabile Aufgaben-URL erstellen | Agenten benötigen kanonische Einstiegspunkte. |
 | Dokument-API-Operationen | Agenten, die Tools verwenden, benötigen klare Schemata. |
 | Menschliche Genehmigungsstatus hinzufügen | Riskante Aktionen sollten nicht stillschweigend ausgeführt werden. |

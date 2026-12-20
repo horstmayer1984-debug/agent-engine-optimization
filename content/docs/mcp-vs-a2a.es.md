@@ -29,10 +29,7 @@ Fuentes primarias:
 - [Blog de desarrolladores de Google: A2A donado a la Fundación Linux](https://developers.googleblog.com/google-cloud-donates-a2a-to-linux-foundation/)
 
 | Pregunta | PCM | A2A |
-|
----|
----|
----|
+|---|---|---|
 | ¿Quién habla con quién? | Cliente agente a servidor de herramientas | De agente a agente |
 | Objeto principal | Herramienta, recurso, aviso | Tarea |
 | Lo mejor para | Capacidades de acceso | Trabajo de coordinación |
@@ -73,9 +70,7 @@ La [guía AEO para múltiples agentes](/es/docs/multi-agent-aeo/) explica por qu
 ## Por qué muchos sistemas necesitan ambos
 
 | Capa | Protocolo probable |
-|
----|
----|
+|---|---|
 | Agente lee o ejecuta una herramienta | PCM |
 | Agente delega un trabajo a otro agente | A2A |
 | Agente paga por un servicio | x402, UCP, ACP u otra capa de pago |
@@ -96,9 +91,7 @@ Si usa solo MCP, puede exponer herramientas. Si usa solo A2A, los agentes pueden
 ## Tabla de decisiones
 
 | Si necesitas... | Comience con... |
-|
----|
----|
+|---|---|
 | Un agente llamando a las herramientas de su producto | PCM |
 | Colaboración entre agentes entre empresas | A2A |
 | Estado de la tarea y delegación | A2A |

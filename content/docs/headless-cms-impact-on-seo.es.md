@@ -29,10 +29,7 @@ Para una comparación más amplia de arquitectura, comience con [CMS sin cabeza 
 ## Impacto SEO positivo
 
 | Beneficio | Cómo ayuda al SEO | Qué se debe implementar |
-|
----|
----|
----|
+|---|---|---|
 | Interfaz más rápida | Mejor experiencia de usuario y eficiencia de rastreo | Generación estática, almacenamiento en caché, activos optimizados |
 | Contenido estructurado | Reutilización más sencilla en páginas y canales | Borrar modelos y campos de contenido |
 | Metadatos personalizados | Títulos precisos, descripciones, canónicos, esquemas | Campos SEO en el CMS y renderizado frontend |
@@ -59,11 +56,7 @@ Los [conceptos básicos de JavaScript SEO] de Google (https://developers.google.
 ## Dónde suele fallar el SEO de CMS sin cabeza
 
 | Área | Valor predeterminado del CMS tradicional | Riesgo de CMS sin cabeza | Arreglar |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Títulos | Complemento o configuración de página | El campo existe pero no se representa | Agregue el campo de título requerido y la salida de plantilla || Meta descripción | Complemento o configuración de página | Falta de la interfaz | Representar descripciones únicas por ruta |
 | Canónico | A menudo administrado por complementos | Incorrecto entre configuraciones regionales o vistas previas | Función canónica central |
 | Mapa del sitio | Generado por complemento | No conectado a eventos de publicación de contenido | Generar automáticamente a partir de entradas de CMS |

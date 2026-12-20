@@ -29,9 +29,7 @@ Leia o [guia de dados estruturados do produto](/pt/docs/product-structured-data-
 ## Campos mínimos do catálogo
 
 | Campo | Por que os agentes precisam disso |
-|
----|
----|
+|---|---|
 | Identificação do produto | Correspondência estável entre feed, página, carrinho e pedido |
 | Nome | Tag de entidade primária |
 | Categoria | Comparação e filtragem |
@@ -47,9 +45,7 @@ Leia o [guia de dados estruturados do produto](/pt/docs/product-structured-data-
 ## Feed, Esquema, API ou UCP?
 
 | Superfície | Melhor artigo |
-|
----|
----|
+|---|---|
 | HTML da página do produto | Descoberta de humanos e rastreadores |
 | Schema.org/Produto | Pesquisa estruturada e interpretação |
 | Feed de comerciante/produto | Distribuição de plataforma |

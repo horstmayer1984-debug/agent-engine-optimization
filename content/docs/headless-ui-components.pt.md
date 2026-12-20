@@ -29,10 +29,7 @@ Esta é a versão UI do [software headless](/pt/docs/what-is-headless-software/)
 ## UI sem interface versus bibliotecas de componentes estilizados
 
 | Pergunta | Biblioteca de UI elegante | Biblioteca de UI sem cabeça |
-|
----|
----|
----|
+|---|---|---|
 | Inclui design visual? | Sim | Estilo mínimo ou nenhum estilo |
 | Mais rápido para projetos simples? | Geralmente sim | Geralmente não |
 | Melhor para sistemas de design personalizados? | Às vezes | Geralmente sim |
@@ -72,9 +69,7 @@ Leitura relacionada: [Aplicativos Web prontos para agente](/pt/docs/agent-ready-
 Bons casos de uso:
 
 | Caso de uso | Por que a UI sem cabeça se encaixa |
-|
----|
----|
+|---|---|
 | Painéis de controle SaaS | Layouts personalizados e interações reutilizáveis ​​são importantes |
 | Sistemas de design | As equipes podem padronizar comportamento e estilo separadamente |
 | Aplicações Empresariais | Acessibilidade e coerência necessitam de governação |

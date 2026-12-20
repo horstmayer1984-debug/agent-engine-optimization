@@ -85,10 +85,7 @@ A listagem de fornecedores em plataformas com boas APIs voltadas para agentes é
 ## Comparação: viagens tradicionais vs. viagens prontas para AEO
 
 | Aparência | Site de viagens tradicional | Sistema de viagem pronto para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Disponibilidade | Widget de calendário para cliques humanos | API em tempo real que retorna dados estruturados |
 | Preços | Exibido após pesquisa com filtros visuais | Endpoint pesquisável com preços exatos |
 | Reserva | Formulário de várias etapas com interação humana | API determinística que aceita parâmetros estruturados |

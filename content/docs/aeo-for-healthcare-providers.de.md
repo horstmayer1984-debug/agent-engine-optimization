@@ -29,10 +29,7 @@ Der [Leitfaden Was ist AEO](/de/docs/what-is-aeo/) erläutert den allgemeinen Ra
 ##Agentenaufgaben, die Gesundheitsstandorte unterstützen können
 
 | Agentenaufgabe | Öffentliche Daten benötigt | Aktion auf Ausführungsebene |
-|
----|
----|
----|
+|---|---|---|
 | Eine Klinik finden | Standorte, Spezialitäten, Öffnungszeiten, akzeptierte Sprachen | Übereinstimmende Standorte zurückgeben |
 | Leistungen vergleichen | Serviceseiten, Empfehlungsregeln, Vorbereitungsschritte | Anpassung des Retourenservices und nächster Schritt |
 | Terminoptionen einsehen | Anbieterverfügbarkeit, Terminart, Standort | Reservierung starten oder Rückruf anfordern |
@@ -62,12 +59,10 @@ Der [Implementierungsleitfaden](/de/docs/implement-aeo/) behandelt die Checklist
 
 ## Anforderungen an die Ausführungsebene
 
-Die meisten Gesundheitsdienstleister sollten nicht völlig autonom mit der Terminbuchung beginnen. Ein sicherer Weg ist schrittweise.| Phase | Kapazität | Risikostufe | Notizen |
-|
----|
----|
----|
----|
+Die meisten Gesundheitsdienstleister sollten nicht völlig autonom mit der Terminbuchung beginnen. Ein sicherer Weg ist schrittweise.
+
+| Phase | Kapazität | Risikostufe | Notizen |
+|---|---|---|---|
 | 1 | Öffentlicher Dienst und Standortermittlung | Niedrig | Keine personenbezogenen Daten erforderlich |
 | 2 | Terminanfrage Zulassung | Mittel | Sammeln Sie nur die minimal erforderlichen Felder |
 | 3 | Authentifizierte Portalaktionen | Hoch | Erfordert Identität, Zugriffskontrolle, Audit-Trails |

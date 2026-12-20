@@ -44,9 +44,7 @@ Incluye:
 ## Plantilla de problema lista para el agente
 
 | Campo de problema | Por qué ayuda |
-|
----|
----|
+|---|---|
 | Planteamiento del problema | Previene la deambulación amplia |
 | Alcance | Define lo que debe y no debe cambiar |
 | Criterios de aceptación | Le da al agente una línea de meta |
@@ -75,9 +73,7 @@ La [guía para desarrolladores de AEO](/es/docs/developers-guide-aeo/) utiliza e
 ## En qué se diferencia de la experiencia clásica de desarrolladorLa experiencia del desarrollador se centra en ayudar a los humanos a trabajar más rápido. La experiencia del desarrollador preparado para agentes también ayuda a las máquinas a evitar suposiciones erróneas.
 
 | DX clásico | DX listo para el agente |
-|
----|
----|
+|---|---|
 | El humano puede preguntarle a un compañero de equipo | El agente necesita contexto escrito |
 | El conocimiento de configuración informal puede funcionar | La configuración debe ser reproducible |
 | Revisor descubre pruebas faltantes más tarde | El agente necesita un comando de prueba por adelantado |

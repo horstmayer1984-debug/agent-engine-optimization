@@ -29,9 +29,7 @@ Para conocer un tema más amplio, consulte [Administración de múltiples agente
 ## Qué necesitan los agentes basados en roles de los sitios web
 
 | Rol del agente | Requisito del sitio web |
-|
----|
----|
+|---|---|
 | Agente de investigación | Definiciones claras, fuentes, tablas comparativas |
 | Agente de planificación | Flujos de trabajo paso a paso y reglas de elegibilidad |
 | Agente de ejecución | API, formularios, herramientas y estados de confirmación |
@@ -55,9 +53,7 @@ Esto se conecta con [Evidencia de disputas comerciales de agentes](/es/docs/agen
 ## Riesgos multiagente
 
 | Riesgo | Mitigación |
-|
----|
----|
+|---|---|
 | Instrucciones contradictorias | Publicar una fuente de política canónica. |
 | Contexto perdido | Utilice ID de tareas estables y páginas de estado. |
 | Ejecución insegura | Requerir aprobaciones y permisos de alcance. |

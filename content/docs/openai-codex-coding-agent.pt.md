@@ -33,9 +33,7 @@ Páginas relacionadas:
 ## O que os agentes de codificação precisam de um repositório
 
 | Item do repositório | Por que é importante para os agentes |
-|
----|
----|
+|---|---|
 | LEIA-ME | Definir finalidade e configuração |
 | Notas de Arquitetura | Mostra onde mora a lógica importante |
 | Comandos de teste | Permite que os agentes verifiquem as alterações |
@@ -77,11 +75,10 @@ Comece com o básico:
 7. Documente os limites de implementação.
 8. Torne óbvia a propriedade do código ou as responsabilidades do módulo. Isso não requer um grande projeto de documentação. Muitas vezes, um guia prático de uma página é suficiente.
 
-## Repositório Agent Ready vs Site Agent Ready| Necessidade | Exemplo de repositório | Exemplo de site |
-|
----|
----|
----|
+## Repositório Agent Ready vs Site Agent Ready
+
+| Necessidade | Exemplo de repositório | Exemplo de site |
+|---|---|---|
 | Descoberta | README e árvore de arquivos | Mapa do site, navegação, llms.txt |
 | Contexto | Notas de Arquitetura | Páginas pilares e links internos |
 | Ações | Comandos de teste e construção | API, formulários, pagamento, ferramentas |

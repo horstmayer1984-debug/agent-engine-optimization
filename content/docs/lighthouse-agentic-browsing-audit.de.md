@@ -31,10 +31,7 @@ Primärquellen:
 ## Was Audits beweisen
 
 | Prüfung | Was es bedeutet | Praktische AEO-Antwort |
-|
----|
----|
----|
+|---|---|---|
 | llms.txt | Überprüft, ob das Site-Stammverzeichnis eine maschinenlesbare Zusammenfassung | bereitstellt Veröffentlichen Sie eine prägnante „llms.txt“ mit wichtigen Links |
 | Registrierte WebMCP-Tools | Listet die Tools auf, die die Seite Browser-Agenten zur Verfügung stellt | Klare Werkzeugnamen und Aktionsbeschreibungen hinzufügen |
 | Agenten-Navigationskategorie | Zeigt Zustimmungs-/Ablehnungssignale und Informationsaufbereitung | Verwendung als technische Checkliste, nicht als Ranking-Score |
@@ -80,11 +77,10 @@ Zu den guten ersten Tools gehören:
 
 Der [WebMCP-Leitfaden](/de/docs/webmcp-agent-ready-websites/) beschreibt, wann Tools auf Seitenebene im Vergleich zu serverseitigem MCP verwendet werden sollten.
 
-## Vorgeschlagener Workflow| Schritt | Aktion | Ausgabe |
-|
----|
----|
----|
+## Vorgeschlagener Workflow
+
+| Schritt | Aktion | Ausgabe |
+|---|---|---|
 | 1 | Führen Sie Lighthouse auf der Startseite und in wichtigen Vorlagen aus | Empfehlungsagenten für Navigationszeichen |
 | 2 | „llms.txt“-Antwortfehler beheben | Stabile maschinenlesbare Root-Zusammenfassung |
 | 3 | WebMCP zu einer Aktionsseite mit geringem Risiko hinzufügen | Registriertes Werkzeug sichtbar |

@@ -50,9 +50,7 @@ Für Händler ist das Signal klar: Agentenidentität und delegierte Authentifizi
 ## AP2 vs. überprüfbare Absicht vs. FIDO
 
 | Schicht | Rolle |
-|
----|
----|
+|---|---|
 | AP2 | Zahlungsautorisierungsprotokoll mit Zahlung und Zahlungsmandaten |
 | Nachprüfbare Absicht | Vertrauensschicht, die Identität, Absicht und Aktion in einem datenschutzrechtlich geschützten Datensatz verknüpft |
 | FIDO | Normungsgremium für Authentifizierungs- und Agenteninteraktionsarbeit |
@@ -78,9 +76,7 @@ Dies ist nicht nur eine kostenpflichtige Funktion. Es betrifft Support, Betrug, 
 ## Authentifizierungsvorbereitungstabelle
 
 | Händlerfrage | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Können wir eine menschliche Sitzung von einer Agentensitzung unterscheiden? | Politik und Risiko unterscheiden sich || Können wir überprüfen, wer den Agenten autorisiert hat? | Der delegierte Einkauf erfordert einen Nachweis |
 | Können wir den Umfang der Absicht erkennen? | Agenten müssen innerhalb der Grenzen bleiben |
 | Können wir Prüfungsnachweise speichern? | Streitigkeiten brauchen Fakten |

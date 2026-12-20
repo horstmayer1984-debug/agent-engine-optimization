@@ -67,10 +67,7 @@ Der [Feature-Mapping-Leitfaden](/de/docs/entity-mapping-semantic-aeo/) behandelt
 ## Vergleich: Basic RAG vs. Agent
 
 | Aussehen | BASIC-RAG | RAG-Agent |
-|
----|
----|
----|
+|---|---|---|
 | Wiederherstellungskontrolle | Systemgesteuert, einstufig | Agentengesteuert, iterativ |
 | Abfrageverwaltung | Feste Abfrage, feste Ergebnisse | Adaptive Abfrageneuformulierung |
 | Fehlerbehebungen | Keine | Autokorrektur durch Wiederherstellung |

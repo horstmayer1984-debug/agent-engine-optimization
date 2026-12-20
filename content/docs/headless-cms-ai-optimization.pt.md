@@ -33,10 +33,7 @@ O SEO tradicional pergunta se uma página pode ser classificada. A otimização 
 ##Comparação de arquitetura para sistemas de IA
 
 | Requisito | CMS Tradicional | CMS sem cabeça |
-|
----|
----|
----|
+|---|---|---|
 | HTML rastreável | Muitas vezes forte por padrão | Depende da representação frontal |
 | Conteúdo estruturado | Blocos de páginas internas costumam ser misturados | Forte se os modelos de conteúdo forem bem projetados |
 | Reutilizar em todos os canais | Limitado | Forte |
@@ -81,9 +78,7 @@ Falhas comuns:
 ## Melhores modelos de conteúdo para pesquisa de IA
 
 | Tipo de conteúdo | Campos compatíveis com IA |
-|
----|
----|
+|---|---|
 | Guia | pergunta, resposta curta, etapas, fontes, páginas relacionadas |
 | Produto | nome, categoria, preço, limitações, disponibilidade, comparações |
 | Perguntas frequentes | pergunta, resposta direta, fonte de apoio |

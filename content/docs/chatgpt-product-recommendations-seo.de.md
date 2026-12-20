@@ -35,9 +35,7 @@ Traditionelles E-Commerce-SEO versucht, Kategorie- und Produktseiten zu bewerten
 Dadurch ändert sich das Optimierungsziel:
 
 | Traditionelles SEO | ChatGPT-Produkterkennung |
-|
----|
----|
+|---|---|
 | Eine Seite klassifizieren | Als Empfehlung ausgewählt werden |
 | Keyword-Matching | Constraint-Matching |
 | Klicken Sie auf die Seite | Erwähnung oder Link des Produkts |
@@ -49,9 +47,7 @@ Der [AEO-E-Commerce-Leitfaden](/de/docs/aeo-ecommerce/) erklärt den umfassender
 ##Grundlegende Checkliste
 
 | Anforderung | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | OAI-SearchBot zulassen | Die ChatGPT-Suche benötigt Crawling-Zugriff |
 | Strukturierte Produktdaten | Maschinen brauchen Preis, Verfügbarkeit, Bewertungen und Kennungen |
 | Produkttitel löschen | Hilft bei der Übereinstimmung mit der spezifischen Käuferabsicht |
@@ -116,9 +112,7 @@ OpenAI erwähnt strukturierte Metadaten von Lieferanten und Händlern. Strukturi
 Verwenden Sie für Geschäfte nach Möglichkeit beides:
 
 | Datenquelle | Verwendung |
-|
----|
----|
+|---|---|
 | Produktseite HTML | Für Menschen und Crawler lesbare Fakten |
 | Strukturierte Produktdaten | Maschinenlesbare Produktattribute |
 | Händler-Feed | Skalierbare Produktkatalogdaten |

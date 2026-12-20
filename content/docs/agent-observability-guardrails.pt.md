@@ -64,10 +64,7 @@ O [artigo do plano de controle universal](/pt/docs/universal-control-plane/) cob
 ## Comparação: sem vs com observabilidade
 
 | Camada | Sem grades | Com total observabilidade |
-|
----|
----|
----|
+|---|---|---|
 | Risco | Alto (jailbreaks, desvio de dados) | Quase nenhuma intervenção não detectada |
 | Tempo de depuração | Dias de análise de log | Segundos com rastreamento distribuído |
 | Conformidade | Reconstrução manual de auditoria | Trilhas de auditoria automáticas |

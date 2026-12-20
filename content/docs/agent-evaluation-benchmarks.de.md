@@ -72,10 +72,7 @@ Der [AEO-KPI-Leitfaden](/de/docs/aeo-kpis-measurement/) deckt den breiteren Mess
 ## Vergleich: Ad-hoc-Tests versus strukturierte Bewertung
 
 | Fokus | Ad-hoc-Tests | Strukturierte Auswertung |
-|
----|
----|
----|
+|---|---|---|
 | Häufigkeit | Wenn etwas kaputt geht | Kontinuierlich (automatisiert täglich plus manuell alle zwei Wochen) |
 | Abdeckung | Was auch immer Sie ausprobieren möchten | Systematisch über alle wichtigen Seiten und Endpunkte hinweg |
 | Regressionserkennung | Langsam, oft übersehen | Sofort, automatisiert |

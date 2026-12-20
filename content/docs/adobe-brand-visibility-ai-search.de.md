@@ -41,9 +41,7 @@ Für einen breiteren Kontext siehe [Generative Engine Optimization](/de/docs/gen
 ## Sichtbarkeit der Marke Adobe in einer einzigen Tabelle
 
 | Dimension | Was es für Vermarkter bedeutet |
-|
----|
----|
+|---|---|
 | Schnelle Intelligenz | Marken können prüfen, wie sie in großen Datensätzen erscheinen, anstatt sich ausschließlich auf Keyword-Rankings zu verlassen. |
 | Wettbewerbssichtbarkeit | Der Share of Voice verschiebt sich von den SERP-Positionen hin zum Vorhandensein von KI-Antworten, Empfehlungskontext und Erwähnungen von Mitbewerbern. |
 | Inhaltsaktionen | Ziel des Tools ist es, den Kreislauf vom Verstehen bis zur Verbesserung von Inhalten zu schließen. |
@@ -67,9 +65,7 @@ Der praktische Ablauf wird in [AEO SEO Implementation Plan](/de/docs/aeo-seo-imp
 Ein KI-Sichtbarkeitstool kann zwar Lücken aufzeigen, eine Website aber nicht automatisch für Agenten nutzbar machen.
 
 | Lücke | Warum Sie trotzdem einen separaten Job brauchen |
-|
----|
----|
+|---|---|
 | Agentenausführung | KI-Termine bedeuten nicht, dass Agenten Formulare, Warenkörbe, Reservierungen oder API-Aufgaben ausfüllen können. |
 | Strukturierte Geschäftsdaten | Produkt-, Verfügbarkeits-, Retouren- und Versanddaten bedürfen noch einer sauberen Implementierung. |
 | Governance | Teams benötigen Regeln für Ansprüche, Aktualisierungszyklen, schnelle Probenentnahme und Ursprungsgenehmigung. |

@@ -23,10 +23,7 @@ El pago por uso es la idea de que un motor de respuestas compensa al propietario
 Pague por cargos de rastreo para acceder. Pague por cargos de uso por el valor entregado en una experiencia de respuesta. La diferencia importa:
 
 | Modelo | Por qué se paga | Principal debilidad |
-|
----|
----|
----|
+|---|---|---|
 | Pago por rastreo | Obteniendo contenido | Un rastreador puede pagar por contenido que nunca utiliza |
 | Pago por uso | Usar en una respuesta o resultado de recuperación | La atribución debe ser confiable y mensurable |
 | Acuerdo de licencia | Acceso masivo o derechos de formación | Las editoriales más pequeñas pueden quedar excluidas |
@@ -53,9 +50,7 @@ Consulte también [Optimización del motor de respuesta](/es/docs/answer-engine-
 ## Qué deben preparar los editores
 
 | Preparación | Por qué es importante |
-|
----|
----|
+|---|---|
 | Páginas fuente canónicas | Los sistemas de respuesta necesitan una URL estable para atribuir |
 | Borrar autor y fechas de actualización | Las señales de frescura y confianza importan |
 | Resúmenes estructurados | Los sistemas de recuperación necesitan respuestas breves y extraíbles |

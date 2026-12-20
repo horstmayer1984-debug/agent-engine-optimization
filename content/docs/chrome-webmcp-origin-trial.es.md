@@ -29,10 +29,7 @@ Para obtener una descripción general más amplia, consulte la guía existente [
 ## La lista de verificación de preparación
 
 | Área | Qué comprobar | Por qué es importante |
-|
----|
----|
----|
+|---|---|---|
 | Formularios | Nombres de campos, etiquetas, validación, estados de error | Los agentes necesitan un significado estable, no conjeturas visuales. |
 | Acciones | Nombres de herramientas, entradas, salidas, estados de confirmación | Los agentes necesitan saber qué hace cada acción. |
 | Permisos | Aprobación del usuario para acciones riesgosas | Evita cambios silenciosos en cuentas, pagos o datos. |
@@ -67,10 +64,7 @@ Evite al principio acciones de alto riesgo, como compras, eliminación de cuenta
 ## WebMCP frente a la automatización del navegador simple
 
 | Dimensión | Actuación simple | Herramientas estilo WebMCP |
-|
----|
----|
----|
+|---|---|---|
 | Cómo actúa el agente | Clics, tipos y conjeturas basadas en la interfaz de usuario | Utiliza definiciones de herramientas estructuradas |
 | Fiabilidad | Frágil cuando cambia el diseño | Más estable si los esquemas de las herramientas se mantienen consistentes |
 | Observabilidad | Es más difícil rastrear la intención | Más fácil de registrar llamadas a herramientas |

@@ -48,10 +48,7 @@ O objetivo não é "ficar sem cabeça". O alvo é uma experiência de negócios 
 ## Benefícios e riscos
 
 | Área | Benefício | Risco |
-|
----|
----|
----|
+|---|---|---|
 | Projeto | Controle total da vitrine | Mais engenharia de front-end |
 | Desempenho | Páginas estáticas ou renderizadas pelo servidor podem ser rápidas | JavaScript ruim pode tornar as páginas mais lentas |
 | Multicanal | Um back-end pode servir vários front-ends | Mais trabalho de consistência de dados |

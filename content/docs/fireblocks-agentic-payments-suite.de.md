@@ -46,10 +46,7 @@ Ohne diese Kontrollen kann der Agentenhandel nicht von Demo- zu operativen Zahlu
 ## Fireblocks Suite vs. Protokollschicht
 
 | Schicht | Was es antreibt | Beispielbedarf |
-|
----|
----|
----|
+|---|---|---|
 | Protokoll | Zahlungsanforderungs- und Antwortmuster | erforderlicher Zahlungsfluss x402-Stil |
 | Wallet-Infrastruktur | Mittel, Unterschrift, Delegation | Der Makler kann innerhalb bestimmter Grenzen zahlen |
 | Händlerakzeptanz | Empfang und Abgleich von Geldern | PSP akzeptiert Agentenzahlungen |
@@ -70,10 +67,10 @@ Die Agent Engine-Optimierung verfügt über eine Ausführungsebene. Wenn eine We
 
 Das bedeutet, dass die Zahlungsbereitschaft nah an Produktdaten, API-Design und maschinenlesbarer Zahlungsdokumentation liegen muss. Der [Handelsleitfaden für Agenten](/de/docs/agentic-commerce/) erklärt die umfassende Käuferreise.
 
-## Anwendungsfälle, die profitieren könnten| Anwendungsfall | Warum Agentenzahlungen wichtig sind |
-|
----|
----|
+## Anwendungsfälle, die profitieren könnten
+
+| Anwendungsfall | Warum Agentenzahlungen wichtig sind |
+|---|---|
 | API-Nutzung | Agenten können pro Anfrage oder pro Aufgabe bezahlen |
 | Reisebuchung | Agenten können innerhalb des Budgets und der Richtlinien buchen |
 | Akquisitionen | Agenten können genehmigte Lieferungen nachbestellen |
@@ -88,10 +85,7 @@ Nicht jeder ist gleichermaßen vorbereitet. Der kurzfristige Einführungspfad wi
 Agentenzahlungen erfordern mehr als ein gutes Protokolldiagramm.
 
 | Risiko | Warum ist es wichtig | Schadensbegrenzung |
-|
----|
----|
----|
+|---|---|---|
 | Unerlaubte Ausgaben | Agenten können Fehler machen oder manipuliert werden | Beschränkungen, Genehmigungen, Widerruf |
 | Betrug | Zahlungsströme können zu automatisiertem Missbrauch führen | Screening und Erkennung von Anomalien |
 | Kommerzielle Verwirrung | Der bestehende Zahlungsvorgang geht davon aus, dass Menschen | Agent-Zahlungsendpunkte löschen |

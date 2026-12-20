@@ -73,11 +73,7 @@ Ersetzen Sie „eine Demo anfordern“ durch konkrete schriftliche Maßnahmen: �
 ## Vergleich: Strategie nach Unternehmensart
 
 | Aussehen | Traditioneller E-Commerce | DTC-Marken | Unternehmen |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Primäre Wettbewerbsoberfläche | Preis und Verfügbarkeit | Marken- und Produktqualität | Kapazität und Compliance |
 | AEO erster Priorität | Produktdatenstruktur | Klarheit der Entität | Maschinenlesbare Dokumentation |
 | Vertrauensschlüsselzeichen | Bestandsgenauigkeit | Bewertungsqualität | Compliance-Haltung |

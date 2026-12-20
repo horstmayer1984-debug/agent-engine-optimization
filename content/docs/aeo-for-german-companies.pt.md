@@ -27,10 +27,7 @@ A [visão geral do protocolo](/pt/docs/protocols/) explica o aspecto da infraest
 ## Prioridades AEO específicas do país
 
 | Prioridade | Por que é importante para as empresas alemãs | Implementação prática |
-|
----|
----|
----|
+|---|---|---|
 | Identidade jurídica | Os agentes devem verificar a entidade comercial | Mantenha a impressão, o endereço, o IVA e os dados de contato consistentes |
 | Cobertura linguística | Compradores alemães e ingleses podem fazer perguntas de forma diferente | Mapa de termos equivalentes em alemão e inglês |
 | Expectativas de confiança da UE | O escrutínio de IA, privacidade e segurança é alto | Estabeleça limites claros entre o uso de dados e o uso do agente |
@@ -55,11 +52,10 @@ Use links internos de páginas comerciais para páginas de referência. Por exem
 
 ##Lista de verificação da camada de execução
 
-As empresas alemãs devem evitar expor demasiado cedo as ações de agentes irrestritos. Comece com ações de baixo risco e adicione controles gradualmente.| Tipo de ação | Bom primeiro passo | Controles necessários |
-|
----|
----|
----|
+As empresas alemãs devem evitar expor demasiado cedo as ações de agentes irrestritos. Comece com ações de baixo risco e adicione controles gradualmente.
+
+| Tipo de ação | Bom primeiro passo | Controles necessários |
+|---|---|---|
 | Descoberta de produto | Dados estruturados públicos | Identificadores de produtos consistentes |
 | Pedido de orçamento | Formulário de admissão legível pelo agente ou API | Regras de consentimento e encaminhamento |
 | Verificação de disponibilidade | API pública ou de parceiro | Novos limites de dados e taxas |

@@ -75,11 +75,7 @@ Reemplace "solicitar una demostración" con acciones específicas escritas: "pro
 ## Comparativa: estrategia por tipo de negocio
 
 | Aspecto | Comercio electrónico tradicional | Marcas DTC | Empresa |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Superficie competitiva primaria | Precio y disponibilidad | Calidad de marca y producto | Capacidad y cumplimiento |
 | Primera prioridad AEO | Estructura de datos del producto | Claridad de la entidad | Documentación legible por máquina |
 | Señal clave de confianza | Precisión del inventario | Calidad de la reseña | Postura de cumplimiento |

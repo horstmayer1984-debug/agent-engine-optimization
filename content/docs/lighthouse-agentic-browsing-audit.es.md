@@ -31,10 +31,7 @@ Fuentes primarias:
 ## Lo que comprueban las auditorías
 
 | Auditoría | Lo que significa | Respuesta práctica AEO |
-|
----|
----|
----|
+|---|---|---|
 | llms.txt | Comprueba si la raíz del sitio proporciona un resumen legible por máquina | Publique un `llms.txt` conciso con enlaces clave |
 | Herramientas WebMCP registradas | Enumera las herramientas que la página expone a los agentes del navegador | Agregue nombres claros de herramientas y descripciones de acciones |
 | Categoría de navegación agente | Muestra señales de aprobación/rechazo y preparación informativa | Úselo como una lista de verificación técnica, no como una puntuación de clasificación |
@@ -83,10 +80,7 @@ La [guía WebMCP](/es/docs/webmcp-agent-ready-websites/) cubre cuándo usar herr
 ## Flujo de trabajo sugerido
 
 | Paso | Acción | Salida |
-|
----|
----|
----|
+|---|---|---|
 | 1 | Ejecute Lighthouse en la página de inicio y en plantillas importantes | Señales de navegación agentes de referencia |
 | 2 | Solucionar errores de respuesta `llms.txt` | Resumen raíz estable legible por máquina |
 | 3 | Agregue WebMCP a una página de acción de bajo riesgo | Herramienta registrada visible |

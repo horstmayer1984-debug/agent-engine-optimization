@@ -29,9 +29,7 @@ Lesen Sie dies in Verbindung mit [Context Engineering für AEO](/de/docs/context
 ##Welcher Agent verändert das Gedächtnis?
 
 | Speichertyp | Website-Einbindung |
-|
----|
----|
+|---|---|
 | Benutzereinstellungen | Produkt-, Reise- und Supportflüsse müssen gespeicherte Einschränkungen akzeptieren. |
 | Vergangene Aktionen | Statusseiten und Belege gewinnen an Bedeutung. |
 | Politische Entscheidungen | Agenten benötigen stabile Aufzeichnungen über erlaubte und blockierte Aktionen. |
@@ -55,9 +53,7 @@ Informationen zum Handel finden Sie unter [Agentic Wallets and Spending Governan
 ## Auswirkungen auf die Messung
 
 | Metrisch | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Aufgabe erfolgreich wiederholen | Der Speicher soll wiederholte Konfigurationsarbeiten reduzieren. |
 | Korrekturrate | Benutzer sollten in der Lage sein, falsche Annahmen zu korrigieren. |
 | Annahme der Einwilligung | Speicherfunktionen erfordern explizites Vertrauen. |
@@ -67,9 +63,7 @@ Informationen zum Handel finden Sie unter [Agentic Wallets and Spending Governan
 ## Trennen Sie den Speicher von der Transaktionsautorität. Gemerkte Präferenzen können einem Agenten bei der Vorbereitung einer Aufgabe helfen, aber der Speicher sollte eine Folgeaktion nicht stillschweigend autorisieren. Hinterlegen Sie die Unterscheidung im Workflow. Eine Präferenz wie „normalerweise erstattungsfähige Tarife wählen“ kann sich auf eine Auswahlliste auswirken. Sie sollten einen Kauf nicht genehmigen, ein Angebot nicht annullieren oder geänderte Bedingungen akzeptieren.
 
 | Datentyp | Sicherer Standard |
-|
----|
----|
+|---|---|
 | Präferenz | Wiederverwendung mit sichtbarer Option zum Ändern |
 | Sensible Profildaten | Minimieren, schützen und einen klaren Zweck einfordern |
 | Transaktionsbeschränkung | Erneut bestätigen, wenn die Maßnahme wesentliche Auswirkungen hat |

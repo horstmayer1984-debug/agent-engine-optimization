@@ -1,6 +1,6 @@
 ---
-title: "マルチエージェント システムと AEO: ワークフローの最適化。"
-metaTitle: "マルチエージェント システムと AEO: Web サイト準備ガイド。"
+title: "マルチエージェント システムと AEO: ワークフローの最適化"
+metaTitle: "マルチエージェント システムと AEO: Web サイト準備ガイド"
 date: 2026-03-18
 weight: 13
 category: "Architecture"

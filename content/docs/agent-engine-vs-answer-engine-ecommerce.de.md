@@ -42,11 +42,10 @@ Wenden Sie dann Ebenen der Agent Engine-Optimierung an, während die Infrastrukt
 
 Der Versuch, die Antwort-Engine-Optimierung zu überspringen und direkt zur Agent-Engine-Optimierung überzugehen, ist ein Fehler. Die Leseschicht muss robust sein, bevor die Ausführungsschicht funktionieren kann. Ein Agent, der Ihre Produktdaten nicht genau lesen kann, wird nicht versuchen, über Ihren Shop einzukaufen.
 
-## Vergleichstabelle| Aussehen | Response-Engine-Optimierung | Agent Engine-Optimierung |
-|
----|
----|
----|
+## Vergleichstabelle
+
+| Aussehen | Response-Engine-Optimierung | Agent Engine-Optimierung |
+|---|---|---|
 | Ziel | Lassen Sie sich in KI-Antworten zitieren | Transaktionen mit KI-Agenten durchführen |
 | Schicht | Ebene lesen | Ausführungsschicht |
 | Technische Basis | Schema-Markup, strukturierter Inhalt | API, deterministische Endpunkte, Protokolle |

@@ -35,9 +35,7 @@ Esta es una investigación de terceros, no una ley universal. Pero es lo suficie
 Muchos equipos prueban la visibilidad de la IA con un mensaje, un modelo y un modo de respuesta. Eso es demasiado estrecho.
 
 | Variable de prueba | Por qué cambia los resultados |
-|
----|
----|
+|---|---|
 | Profundidad de razonamiento | Más razonamiento puede desencadenar más búsquedas y fuentes |
 | Redacción rápida | La intención del comprador cambia la selección de fuente |
 | Ajuste de frescura | Los acontecimientos actuales requieren recuperación |
@@ -62,9 +60,7 @@ Esto se ajusta a [Estrategia de citas de IA](/es/docs/ai-citation-strategy/), [K
 Las respuestas con mucho razonamiento a menudo necesitan evidencia, limitaciones y detalles. Las páginas delgadas tienen dificultades porque no ayudan al modelo a resolver la incertidumbre.
 
 | Tipo de contenido | Por qué ayuda la cita en modo de razonamiento |
-|
----|
----|
+|---|---|
 | Documentación | Proporciona capacidades y limitaciones exactas || Páginas de soporte | Responder preguntas prácticas de implementación |
 | Páginas de comparación | Ayuda con decisiones de compensación |
 | Páginas de investigación | Proporcionar datos o metodología |
@@ -78,9 +74,7 @@ Esto es especialmente importante para la [Capa de lectura](/es/docs/answer-engin
 Utilice una hoja de cálculo con estos campos:
 
 | Campo | Ejemplo |
-|
----|
----|
+|---|---|
 | Aviso | "El mejor protocolo de pago de agentes para API pagas" |
 | Modo | Rápido, estándar, pensando |
 | Fecha | 2026-07-02 |

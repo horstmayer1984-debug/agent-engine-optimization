@@ -33,10 +33,7 @@ La conclusión útil es simple: los agentes y los sistemas de inteligencia artif
 ## Tráfico de agentes de IA frente a tráfico de bots normal
 
 | Tipo de tráfico | Intención típica | Respuesta del sitio web |
-|
----|
----|
----|
+|---|---|---|
 | Rastreador de búsqueda | Páginas de índice para resultados de búsqueda | Permitir páginas importantes, gestionar el presupuesto de rastreo |
 | Rastreador de IA | Recopilar o recuperar contenido para sistemas de IA | Decida qué permitir, supervise el volumen, preserve el acceso al contenido útil |
 | Agente del navegador | Actuar en nombre de un usuario | Aclarar formularios, acciones y confirmaciones |
@@ -61,10 +58,7 @@ Para la medición del lado SEO, utilice [Atribución de referencia de IA para AE
 ## Decisiones de control de acceso
 
 | Decisión | Usar cuando | Riesgo |
-|
----|
----|
----|
+|---|---|---|
 | Permitir | El agente ayuda a los usuarios a descubrir o utilizar su sitio | Mayor carga de infraestructura |
 | Límite de tarifa | El tráfico es útil pero demasiado frecuente | Algunos agentes pueden fallar en las tareas |
 | Requerir autenticación | La tarea involucra cuentas, precios, datos privados o acciones | Más trabajo de integración |

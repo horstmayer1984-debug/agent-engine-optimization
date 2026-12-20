@@ -35,10 +35,7 @@ Por eso la medición AEO SEO necesita más de un informe.
 ## Capas de medición
 
 | Capa | Herramienta o fuente de datos | Qué responde |
-|
----|
----|
----|
+|---|---|---|
 | Demanda de búsqueda | Consola de búsqueda | ¿Qué consultas y páginas son visibles? |
 | Visibilidad de la respuesta de IA | Comprobaciones manuales y herramientas de visibilidad de IA | ¿La marca está citada o resumida? |
 | Referencias de IA | Análisis web y registros del servidor | ¿Qué sistemas de IA envían tráfico? |
@@ -80,10 +77,8 @@ El [plan de implementación de AEO SEO](/es/docs/aeo-seo-implementation-plan/) c
 ## Brechas de atribución esperables
 
 | Brecha | Por qué sucede | Respuesta práctica |
-|
----|
----|
----|| Respuesta de IA sin clic | El usuario obtiene suficiente respuesta en la interfaz | Seguimiento de impresiones y consultas de seguimiento de marca |
+|---|---|---|
+| Respuesta de IA sin clic | El usuario obtiene suficiente respuesta en la interfaz | Seguimiento de impresiones y consultas de seguimiento de marca |
 | Referidor faltante | Fuente de tiras de aplicación o asistente | Utilice registros del servidor y patrones de páginas de destino |
 | Tráfico directo después del uso de IA | El usuario vuelve más tarde | Comparar el aumento de consultas y las rutas de conversión |
 | Acción del agente sin página vista | El agente utiliza un punto final o un archivo estructurado | Seguimiento de llms.txt, API y registros de acciones |

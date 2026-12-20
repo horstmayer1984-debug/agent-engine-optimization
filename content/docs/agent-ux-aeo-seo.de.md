@@ -35,10 +35,7 @@ Die vorhandene Seite [Agent UX and Human-in-the-Loop Design](/de/docs/agent-ux-h
 ## Human UX vs. Agent UX
 
 | Benutzererfahrungselement | Menschliches Ziel | Agentenziel |
-|
----|
----|
----|
+|---|---|---|
 | Hierarchie der Titel | Scannen Sie die Seite | Thema und Bedeutung des Abschnitts ableiten |
 | Produkttabellen | Visuell vergleichen | Attribute extrahieren |
 | Knöpfe | Klicken Sie auf eine klare Aktion | Identifizieren Sie einen stabilen Bestand |

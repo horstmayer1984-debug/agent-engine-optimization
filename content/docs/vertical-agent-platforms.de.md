@@ -64,11 +64,7 @@ Plattformen wie Jump integrieren Agenten direkt in Ticketing-Workflows. Der Prei
 ## Vergleich zwischen Branchen
 
 | Vertikale | Wichtige Agent-Workflows | Erlösmodell | Fälligkeit im Jahr 2026 |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Immobilien | Führen Sie zur Abschlussautomatisierung | Abonnement plus Provisionen | Produktion |
 | Finanzen und Versicherungen | Schadensersatz, Underwriting, Compliance | Nach Police plus Abonnement | Produktion |
 | Marketing | Vollständiger Kampagnenlebenszyklus | Anzahlung zzgl. Leistungshonorare | Frühe Produktion |

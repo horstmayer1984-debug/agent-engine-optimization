@@ -23,12 +23,7 @@ Esto es importante para Agent Engine Optimization porque los pagos ya no son sol
 ## Comparación rápida
 
 | Protocolo o sistema | Principales patrocinadores | Mejor ajuste | Enfoque de pago | Papel típico en la pila |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | x402 | Coinbase, Cloudflare, Stripe, ecosistema de la Fundación Linux | API de pago por solicitud y servicios de agente | Liquidación HTTP 402, a menudo monedas estables | Capa de asentamiento |
 | ACP | OpenAI y Stripe | Pago en contexto a través de agentes de IA | Pago del comerciante y tokens de pago compartidos | Flujo de comercio |
 | MPP | Raya y tempo | Pagos automáticos continuos y uso de API | Sesiones, streaming, facturación basada en uso | Capa de pago de la máquina |
@@ -95,10 +90,7 @@ Eso hace que Nevermined sea relevante para los equipos que desean una capa prác
 ## ¿Qué protocolo debería elegir una empresa?
 
 | Tipo de negocio | Primer protocolo a evaluar | Por qué |
-|
----|
----|
----|
+|---|---|---|
 | API de pago o proveedor de datos | x402 o MPP | Por solicitud y el uso medido son opciones naturales |
 | Comerciante de comercio electrónico | ACP o UCP | El descubrimiento de productos y el pago son más importantes que la liquidación bruta |
 | Flujo de trabajo de adquisiciones empresariales | AP2 más vías de pago existentes | La autorización y la auditabilidad son centrales |

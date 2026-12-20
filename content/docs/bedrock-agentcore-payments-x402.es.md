@@ -23,9 +23,7 @@ Amazon anunció una vista previa de Bedrock AgentCore Payments el 7 de mayo de 2
 AWS describe AgentCore Payments como una infraestructura que permite a los agentes pagar de forma autónoma por API, servidores MCP, contenido web y otros agentes. Los desarrolladores conectan una billetera Coinbase CDP o una billetera Stripe Privy, definen límites de gasto a nivel de sesión y permiten que AgentCore administre el resto del ciclo de pago.
 
 | Paso | ¿Qué pasa?
-|
----|
----|
+|---|---|
 | 1. Recurso pagado solicitado | El agente llega a un punto final que requiere pago |
 | 2. HTTP 402 devuelto | El terminal señala los requisitos de pago x402 |
 | 3. AgentCore negocia | AWS maneja el flujo del protocolo x402 y la autenticación de billetera |
@@ -49,10 +47,7 @@ Para obtener un contexto más amplio, consulte [Optimización del motor de agent
 ## Pagos AgentCore frente a integración x402 sin formato
 
 | Pregunta | Integración x402 sin formato | Vista previa de pagos de AgentCore |
-|
----|
----|
----|
+|---|---|---|
 | ¿Quién se encarga de la negociación de pagos? | Su código de aplicación | AWS AgentCore |
 | Manejo de billetera | Personalizado | Conexión Coinbase CDP o Stripe Privy |
 | Gobernanza del gasto | Presupuestos y reglas personalizados | Límites de gasto a nivel de sesión |
@@ -67,9 +62,7 @@ Si vende API, datos premium, herramientas MCP pagas o contenido diseñado para c
 El punto final necesita:
 
 | Requisito | Por qué es importante |
-|
----|
----|
+|---|---|
 | Semántica de pago clara | Los agentes necesitan expectativas de costes deterministas |
 | Esquemas de respuesta estables | La lógica de pago y reintento se vuelve más segura |
 | Documentos legibles por máquina | Los agentes deben comprender el recurso antes de llamarlo |

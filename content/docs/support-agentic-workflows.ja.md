@@ -1,6 +1,6 @@
 ---
-title: "ワークフローによる顧客サービスの変革。"
-metaTitle: "ワークフローによる顧客サービスの変革。"
+title: "ワークフローによる顧客サービスの変革"
+metaTitle: "ワークフローによる顧客サービスの変革"
 date: 2026-03-22
 weight: 24
 category: "Industry"

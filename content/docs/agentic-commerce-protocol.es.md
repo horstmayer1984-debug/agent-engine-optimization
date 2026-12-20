@@ -30,9 +30,7 @@ Fuentes primarias:
 ## ACP en comparación con protocolos cercanos
 
 | Protocolo | Trabajo principal |
-|
----|
----|
+|---|---|
 | ACP | Pago en contexto para experiencias de agentes de IA |
 | UCP | Ciclo de vida comercial más amplio y negociación de capacidades |
 | PCM | Acceso a herramientas y datos para agentes |
@@ -54,9 +52,7 @@ Este último punto es fácil de subestimar. El pago no rescata datos incorrectos
 ## ¿Qué deben preparar los comerciantes primero?
 
 | Área de preparación | Por qué es importante |
-|
----|
----|
+|---|---|
 | Datos del producto | Los agentes necesitan datos antes de recomendar o comprar |
 | Precio y disponibilidad | Los datos obsoletos rompen la confianza inmediatamente |
 | Devoluciones y envíos | Las limitaciones del comprador suelen incluir ambas |
@@ -65,10 +61,10 @@ Este último punto es fácil de subestimar. El pago no rescata datos incorrectos
 
 ACP puede reducir la fricción en el proceso de pago, pero la [capa de ejecución](/es/docs/execution-layer/) aún necesita transiciones de estado de backend confiables.
 
-## ACP frente al pago tradicional de comercio electrónico| Caja tradicional | Flujo estilo ACP |
-|
----|
----|
+## ACP frente al pago tradicional de comercio electrónico
+
+| Caja tradicional | Flujo estilo ACP |
+|---|---|
 | El comprador navega por el escaparate | El comprador puede permanecer en la interfaz AI |
 | La sesión y la interfaz de usuario dominan | Dominan el protocolo y el Estado estructurado |
 | La conversión depende del flujo de páginas | La conversión depende del contexto y de la calidad de los datos |

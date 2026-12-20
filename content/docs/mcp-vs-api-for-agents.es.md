@@ -64,10 +64,7 @@ Utilice LangGraph o CrewAI para crear un agente de prueba que descubra su servid
 ## Comparación: API tradicional vs MCP
 
 | Criterios | API tradicional | PCM |
-|
----|
----|
----|
+|---|---|---|
 | Consumidor primario | Desarrolladores humanos | Agentes de IA |
 | Esfuerzo de integración | Código personalizado por cliente | Zero, a través del descubrimiento dinámico |
 | Descubrimiento de herramientas | Leer documentación | Automático en tiempo de ejecución |

@@ -58,10 +58,7 @@ El requisito clave: el precio cotizado a través de la API debe coincidir con el
 ## Comparación: aerolínea tradicional vs lista para AEO
 
 | Aspecto | Sitio web de aerolínea tradicional | Sistema aéreo preparado para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Búsqueda de tarifas | Formulario de búsqueda visual con calendario | API en tiempo real con parámetros flexibles |
 | Precios | Mostrado después de una búsqueda de varios pasos | Respuesta estructurada con desglose completo |
 | Auxiliares | Revelado durante el flujo de reservas | Precios como líneas de pedido estructuradas por adelantado |

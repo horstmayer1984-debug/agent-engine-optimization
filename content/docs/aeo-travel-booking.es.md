@@ -87,10 +87,7 @@ Los proveedores que cotizan en plataformas con buenas API orientadas a los agent
 ## Comparación: viajes tradicionales versus viajes preparados para AEO
 
 | Aspecto | Sitio web de viajes tradicional | Sistema de viaje preparado para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Disponibilidad | Widget de calendario para clics humanos | API en tiempo real que devuelve datos estructurados |
 | Precios | Mostrado después de la búsqueda con filtros visuales | Punto final consultable con precios exactos |
 | Reserva | Formulario de varios pasos con interacción humana | API determinista que acepta parámetros estructurados |

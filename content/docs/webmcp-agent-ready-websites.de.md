@@ -32,10 +32,7 @@ Primärquellen:
 ## WebMCP vs. MCP
 
 | Frage | PCM | WebMCP |
-|
----|
----|
----|
+|---|---|---|
 | Wo ist es tätig? | Serverumgebung oder -tool | Kontext der Browserseite |
 | Hauptberuf | Verbinden Sie Agenten mit Tools, APIs, Daten und Workflows | Teilen Sie Browser-Agenten mit, welche Aktionen eine Seite unterstützt |
 | Gut für | Backend-Aktionen, Datenzugriff, Business-Tools | Formulare, Seitenaktionen, Zahlungsschritte, Reservierungen |
@@ -57,10 +54,7 @@ Das ist ein stärkeres [Ausführungsschicht](/de/docs/execution-layer/)-Signal a
 Tools können über deklarative Attribute in HTML-Formularen oder über eine imperative JavaScript-API registriert werden – konkret `document.modelContext.registerTool()` im aktuellen W3C-WebMCP-Entwurf und in den experimentellen Chrome-Implementierungen (anstelle früherer Referenzen auf `navigator.modelContext.registerTool`).
 
 | Muster | Das Beste für | Beispiel |
-|
----|
----|
----|
+|---|---|---|
 | Tools für deklarative Formulare | Vorhandene Formulare mit klaren Aktionen | `book_appointment`, `request_quote` || Zwingende Registrierung | Dynamische Anwendungen und komplexe Aktionen | Inventarsuche, Warenkorbmutation |
 | MCP-Server | Browserunabhängige Backend-Workflows | Kundensuche, Rechnungserstellung |
 | Hybrid | Websites mit API- und Web-UI-Aktionen | E-Commerce, Reservierungen, SaaS-Panels |

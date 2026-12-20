@@ -89,10 +89,7 @@ Una auditoría mensual dura menos de dos horas y descubre los problemas antes de
 ## Comparación: SEO tradicional vs AEO para comercio electrónico
 
 | Aspecto | SEO tradicional | AEO |
-|
----|
----|
----|
+|---|---|---|
 | Gol | Clasificación en los resultados de búsqueda | Ser citado en respuestas de IA |
 | Estructura del contenido | Palabra clave optimizada | Responda primero con datos estructurados |
 | Métrica de éxito | Clics orgánicos | Citas de IA más tasa de conversión |

@@ -29,10 +29,7 @@ La página existente [UCP vs ACP vs MCP](/es/docs/ucp-vs-acp-vs-mcp/) compara tr
 ## Mapa de roles de protocolo
 
 | Protocolo o capa | Papel principal | Etapa de comercio |
-|
----|
----|
----|
+|---|---|---|
 | UCP | Capacidad de comercio, carrito, pago, interoperabilidad posterior a la compra | Descubrimiento a través del ciclo de vida del pedido |
 | AP2 | Autorización y mandatos de pago verificables | Intención, pago, pago |
 | PCM | Acceso a herramientas y contexto | Flujos de trabajo de agentes internos y externos |
@@ -71,10 +68,10 @@ No espere a que un estándar "gane". En su lugar, diseñe sistemas internos en t
 
 Luego, asigne esos conceptos a los protocolos a medida que maduren.
 
-## Lista de verificación de interoperabilidad| Objeto interno | Necesidad de afrontar el protocolo |
-|
----|
----|
+## Lista de verificación de interoperabilidad
+
+| Objeto interno | Necesidad de afrontar el protocolo |
+|---|---|
 | Producto | Esquema, feed, catálogo API, UCP |
 | Carrito | API de carrito UCP o carrito comercial |
 | Intención | Mandato AP2 o Intención Verificable |

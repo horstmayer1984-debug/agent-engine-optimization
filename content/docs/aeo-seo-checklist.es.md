@@ -23,9 +23,7 @@ Una lista de verificación de AEO SEO debe cubrir tres capas: SEO clásico, legi
 La documentación de SEO de Google todavía comienza con lo básico: ayudar a los motores de búsqueda a rastrear, indexar, comprender y mostrar su contenido. No te saltes esa capa.
 
 | Consultar | Condición de aprobación |
-|
----|
----|
+|---|---|
 | 1. Rastreabilidad | Las URL importantes devuelven 200 y no están bloqueadas |
 | 2. Indexabilidad | Las páginas importantes no llevan ningún índice |
 | 3. Canónicos | Cada página tiene una URL canónica correcta |
@@ -42,9 +40,7 @@ Para obtener un flujo de auditoría completo, utilice la [auditoría de preparac
 Los sistemas de respuesta de IA necesitan una estructura extraíble. Eso no significa escritura robótica. Significa respuestas claras, buenos títulos y afirmaciones respaldadas por las fuentes.
 
 | Consultar | Condición de aprobación |
-|
----|
----|
+|---|---|
 | 9. Respuesta directa | Las primeras 80 palabras responden a la consulta principal |
 | 10. Preguntas H2 | Las secciones coinciden con preguntas de seguimiento reales |
 | 11. Mesas | Se estructuran comparaciones y criterios |
@@ -61,9 +57,7 @@ El [marco de optimización de búsqueda de IA](/es/docs/ai-search-optimization/)
 Agent Engine Optimization comienza cuando el sistema se puede utilizar, no solo leer.
 
 | Consultar | Condición de aprobación |
-|
----|
----|
+|---|---|
 | 17. llms.txt | Se enumeran páginas importantes para el descubrimiento de agentes |
 | 18. Políticas legibles por máquina | Las devoluciones, los precios, la elegibilidad y los límites son claros |
 | 19. Datos de productos o servicios | Los agentes pueden comparar atributos sin adivinar |

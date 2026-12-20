@@ -37,13 +37,9 @@ Sampling schafft einen Mittelweg. Der Server kann Modellarbeit anfordern, aber d
 
 ## Probenahme versus Werkzeuge versus Ressourcen
 
-| MCP-Funktion | Wer kontrolliert es? Hauptzweck | Beispiel |
-|
----|
----|
----|
----|
-| Werkzeuge | Das Modell ruft die Serveraktion | auf Führen Sie eine Funktion aus | „Ticket erstellen“ |
+| MCP-Funktion | Wer kontrolliert es? | Hauptzweck | Beispiel |
+|---|---|---|---|
+| Werkzeuge | Das Modell ruft die Serveraktion auf | Führen Sie eine Funktion aus | „Ticket erstellen“ |
 | Ressourcen | Der Server macht den Kontext verfügbar | Daten für das Modell bereitstellen | „Projektskizze lesen“ |
 | Wegbeschreibung | Server stellt Vorlagen bereit | Führen Sie einen benutzergesteuerten Workflow | „Nachricht zur Codeüberprüfung ausführen“ |
 | Probenahme | Der Server fordert die Ausgabe an das Modell des Clients | an Während eines Workflows generieren oder begründen | „Dieses wiederhergestellte Dokument zusammenfassen“ |
@@ -67,11 +63,10 @@ Zu den nützlichen Mustern gehören:
 
 Die Probenahmespezifikation legt Wert auf die menschliche Überprüfung. Anwendungen sollten es einfach machen, Musteranfragen zu überprüfen, Anfragen vor dem Absenden zu bearbeiten und generierte Antworten vor der Zustellung zu überprüfen.
 
-Das ist eine ernsthafte Forderung. Andernfalls kann das Sampling zu einem versteckten Modellaufruf werden, der von einem Server ausgelöst wird, den der Benutzer kaum versteht.| Risiko | Warum ist es wichtig | Geländer |
-|
----|
----|
----|
+Das ist eine ernsthafte Forderung. Andernfalls kann das Sampling zu einem versteckten Modellaufruf werden, der von einem Server ausgelöst wird, den der Benutzer kaum versteht.
+
+| Risiko | Warum ist es wichtig | Geländer |
+|---|---|---|
 | Versteckte schnelle Injektion | Der Server enthält möglicherweise unsichere Anweisungen | Anweisungen vor der Ausführung anzeigen |
 | Datenleck | Der Kontext kann vertrauliche Informationen enthalten | Benutzern erlauben, den freigegebenen Kontext zu überprüfen |
 | Kostenüberraschungen | Modellaufrufe können kostenpflichtige Token verbrauchen | Visualisierungsmodell und Kostenpolitik |

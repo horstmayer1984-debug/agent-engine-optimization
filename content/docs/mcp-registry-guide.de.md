@@ -30,9 +30,7 @@ Primärquellen:
 ## Warum Aufzeichnungen wichtig sind
 
 | Keine Registrierung | Mit Anmeldung |
-|
----|
----|
+|---|---|
 | Die Erkennung hängt von verstreuten Dokumenten ab | Discovery kann strukturierte Metadaten verwenden |
 | Die Installationsschritte variieren stark | Installationsanweisungen werden explizit |
 | Kapazitätsbewertung ist langsam | Kunden können zunächst Metadaten prüfen |
@@ -56,9 +54,7 @@ Für AEO ist die Lektion umfassender: Wenn eine Maschine entscheiden muss, ob Ih
 ## Registrierung vs. llms.txt vs. Agentenkarten
 
 | Artefakt | Das Beste für |
-|
----|
----|
+|---|---|
 | MCP-Protokolleintrag | Ermitteln öffentlicher MCP-Server |
 | `llms.txt` | Entdeckung kuratierter Inhalte auf Site-Ebene |
 | Agentenkarte | Deklarieren Sie die Fähigkeiten eines Agenten für die Peer-to-Peer-Interaktion |

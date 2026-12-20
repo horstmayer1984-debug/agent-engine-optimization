@@ -31,9 +31,7 @@ Isso se conecta diretamente a [Os 5 níveis de negociação de agentes] (/docs/f
 No comércio eletrônico tradicional, o comerciante controla a página do produto, o carrinho, as vendas adicionais, as opções de envio e a rota de finalização da compra. Na negociação de agentes, algumas dessas decisões vão para cima.
 
 | Carrinho tradicional | Carrinho ou agente universal |
-|
----|
----|
+|---|---|
 | Morar em local comercial | Pode ser adicionado a superfícies e varejistas |
 | Otimizado para conversão humana | Deve ser compreensível para agentes e humanos |
 | Usa lógica de sessão específica do site | Precisa de dados portáteis sobre itens, preços e políticas |
@@ -57,11 +55,10 @@ Os comerciantes devem preparar:
 
 A página [dados estruturados de produtos para agentes de compras de IA] (/docs/product-structured-data-ai-shopping/) cobre a camada do produto. Esta página cobre a camada do carrinho.
 
-## Riscos a ter em conta| Risco | Por que é importante | Correção |
-|
----|
----|
----|
+## Riscos a ter em conta
+
+| Risco | Por que é importante | Correção |
+|---|---|---|
 | Inventário obsoleto | Agente adiciona itens indisponíveis | Mostrar disponibilidade atual |
 | Desvio de preços | Agente cota um preço, pagamento mostra outro | Janelas de validade do preço de retorno |
 | Ambiguidade política | O agente não pode julgar devoluções ou frete | Tornar as políticas explícitas e estruturadas |

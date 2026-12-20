@@ -39,10 +39,7 @@ Der [Leitfaden zur Ausführungsebene](/de/docs/execution-layer/) erklärt, warum
 ## Finanzielle AEO-Anwendungsfälle
 
 | Anwendungsfall | Was der Agent braucht | Sicherere erste Aktion |
-|
----|
----|
----|
+|---|---|---|
 | Bankkonten vergleichen | Gebühren, Limits, Einzahlungsregeln, Kontofunktionen | Eine Produktseite empfehlen |
 | Passende Kreditoptionen | Teilnahmeberechtigung, effektiver Jahreszins, Frist, erforderliche Dokumente | Vorabprüfung der Route, keine Genehmigung |
 | Beratungsangebote finden | Anmeldeinformationen, Servicemodell, Mindestanforderungen, Standort | Beratungstermin vereinbaren |
@@ -72,11 +69,10 @@ Verwenden Sie für KI-Such- und Antwortsysteme prägnante Titel, FAQ-Blöcke und
 
 ## Anforderungen an die Ausführungsebene
 
-Legen Sie eine risikoreiche Finanzmaßnahme nicht offen, bevor die Organisation über ein Autorisierungs-, Registrierungs- und Überprüfungsmodell verfügt.| Kapazität | Gut für frühes AEO | Braucht eine stärkere Governance |
-|
----|
----|
----|
+Legen Sie eine risikoreiche Finanzmaßnahme nicht offen, bevor die Organisation über ein Autorisierungs-, Registrierungs- und Überprüfungsmodell verfügt.
+
+| Kapazität | Gut für frühes AEO | Braucht eine stärkere Governance |
+|---|---|---|
 | Produkterkennungs-API | Ja | Geringes Risiko, wenn es öffentlich ist |
 | Tarife und Tarife-API | Ja | Es muss aktualisiert und versioniert werden |
 | Vorherige Berechtigungsüberprüfung | Vielleicht | Vermeiden Sie es, daraus einen Genehmigungsanspruch zu machen |

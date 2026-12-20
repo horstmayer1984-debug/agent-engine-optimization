@@ -29,9 +29,7 @@ Dies erweitert die Ideen von [Agent Orchestration and Harnesses](/de/docs/agent-
 ## AEO-Implikationen graphbasierter Agenten
 
 | LangGraph-Stilkonzept | Website-Einbindung |
-|
----|
----|
+|---|---|
 | Status | Die Seiten sollten den aktuellen Status der Aufgabe und die nächsten zulässigen Aktionen anzeigen. |
 | Knoten | Arbeitsabläufe sollten in explizite Schritte zerlegt werden. |
 | Grenzen | Die Bedingungen für den Übergang von einer Stufe zur nächsten müssen klar sein. |
@@ -56,9 +54,7 @@ Für den Handel stellt dies eine Verbindung zu [Trade Agent Attribution](/de/doc
 ##Workflow-SEO-Checkliste
 
 | SEO-Element | Agenten-Workflow hinzufügen |
-|
----|
----|
+|---|---|
 | Titel und H1 | Geben Sie das Ergebnis der Aufgabe deutlich an. |
 | Interne Links | Link zum nächsten Schritt der Aufgabe, nicht nur zu verwandten Artikeln. |
 | Strukturierte Daten | Ordnen Sie sichtbare Entitäten und Aktionen zu. |

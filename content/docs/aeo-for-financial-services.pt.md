@@ -39,10 +39,7 @@ O [guia da camada de execução](/pt/docs/execution-layer/) explica por que os a
 ## Casos de uso de AEO financeiro
 
 | Caso de uso | O que o agente precisa | Primeira ação mais segura |
-|
----|
----|
----|
+|---|---|---|
 | Compare contas bancárias | Taxas, limites, regras de depósito, recursos da conta | Recomendar uma página de produto |
 | Opções de empréstimo correspondentes | Elegibilidade, faixa de TAEG, prazo, documentos necessários | Pré-verificação da rota, não aprovação |
 | Encontre serviços de consultoria | Credenciais, modelo de serviço, mínimos, localização | Agendar consulta |
@@ -72,11 +69,10 @@ Para sistemas de pesquisa e resposta de IA, use títulos concisos, blocos de per
 
 ## Requisitos da camada de execução
 
-Não exponha uma ação financeira de alto risco antes que a organização tenha um modelo de autorização, registro e revisão.| Capacidade | Bom para AEO precoce | Necessita de uma governação mais forte |
-|
----|
----|
----|
+Não exponha uma ação financeira de alto risco antes que a organização tenha um modelo de autorização, registro e revisão.
+
+| Capacidade | Bom para AEO precoce | Necessita de uma governação mais forte |
+|---|---|---|
 | API de descoberta de produto | Sim | Baixo risco quando é público |
 | API de Tarifas e Tarifas | Sim | Deve ser atualizado e versionado |
 | Verificação Prévia de Elegibilidade | Talvez | Evite transformá-lo em uma reivindicação de aprovação |

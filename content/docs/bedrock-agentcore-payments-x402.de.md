@@ -23,9 +23,7 @@ Amazon kündigte am 7. Mai 2026 eine Vorschau von Bedrock AgentCore Payments an.
 AWS beschreibt AgentCore Payments als eine Infrastruktur, die es Agenten ermöglicht, selbstständig für APIs, MCP-Server, Webinhalte und andere Agenten zu bezahlen. Entwickler verbinden ein Coinbase CDP-Wallet oder ein Stripe Privy-Wallet, legen Ausgabenlimits auf Sitzungsebene fest und überlassen AgentCore die Verwaltung des restlichen Zahlungszyklus.
 
 | Schritt | Was passiert?
-|
----|
----|
+|---|---|
 | 1. Bezahlte Ressource angefordert | Der Agent erreicht einen Endpunkt, der eine Zahlung erfordert |
 | 2. HTTP 402 zurückgegeben | Das Terminal signalisiert die Zahlungsanforderungen x402 |
 | 3. AgentCore verhandelt | AWS kümmert sich um den x402-Protokollfluss und die Wallet-Authentifizierung |
@@ -49,10 +47,7 @@ Für einen breiteren Kontext siehe [Agent Engine Optimization](/de/docs/what-is-
 ## AgentCore-Zahlungen vs. rohe x402-Integration
 
 | Frage | Rohe x402-Integration | AgentCore-Zahlungsvorschau |
-|
----|
----|
----|
+|---|---|---|
 | Wer ist für die Verhandlung der Zahlungen zuständig? | Ihr Anwendungscode | AWS AgentCore |
 | Wallet-Management | Benutzerdefiniert | Coinbase CDP oder Stripe Privy Connection |
 | Ausgabenkontrolle | Benutzerdefinierte Budgets und Regeln | Ausgabenlimits auf Sitzungsebene |
@@ -64,10 +59,10 @@ Dies macht rohes x402 nicht irrelevant. Erstellt eine verwaltete Route für Team
 
 Unabhängig davon, ob Sie APIs, Premium-Daten, kostenpflichtige MCP-Tools oder für autonome Auftraggeber entwickelte Inhalte verkaufen, ändert AgentCore Payments die Art und Weise, wie Sie über die Produktseite und den Endpunkt zusammen denken sollten.
 
-Der letzte Punkt benötigt:| Anforderung | Warum ist es wichtig |
-|
----|
----|
+Der letzte Punkt benötigt:
+
+| Anforderung | Warum ist es wichtig |
+|---|---|
 | Klare Zahlungssemantik | Agenten benötigen deterministische Kostenerwartungen |
 | Stabile Reaktionsschemata | Zahlungs- und Wiederholungslogik wird sicherer |
 | Maschinenlesbare Dokumente | Agenten müssen die Ressource verstehen, bevor sie sie aufrufen |

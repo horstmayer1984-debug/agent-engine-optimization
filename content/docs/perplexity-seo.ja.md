@@ -1,6 +1,6 @@
 ---
-title: "Perplexity SEO: 引用価値のあるコンテンツを作成する方法。"
-metaTitle: "Perplexity SEO: 引用価値のあるコンテンツを作成する方法。"
+title: "Perplexity SEO: 引用価値のあるコンテンツを作成する方法"
+metaTitle: "Perplexity SEO: 引用価値のあるコンテンツを作成する方法"
 date: 2026-04-29
 weight: 126
 category: "Guide"
@@ -33,7 +33,7 @@ Perplexity SEO は、AI が生成した引用付きの応答をサポートで�
 
 ## エージェント エンジンの最適化に接続する
 
-Perplexity スタイルの可視性は注意を生み出しますが、注意は完全ではありません。デート戦略は行動戦略につながる必要があります。引用された購入ガイドは、構造化された製品データにリンクしている必要があります。引用された監査ガイドは、[readiness checker](/tools/aeo-readiness-checker.html) にリンクする必要があります。
+Perplexity スタイルの可視性は注意を生み出しますが、注意は完全ではありません。引用戦略は行動戦略につながる必要があります。引用された購入ガイドは、構造化された製品データにリンクしている必要があります。引用された監査ガイドは、[readiness checker](/tools/aeo-readiness-checker.html) にリンクする必要があります。
 
 ---
 
@@ -49,7 +49,7 @@ Perplexity スタイルの可視性は注意を生み出しますが、注意は
 
 修正された例をレビュー ログに保存しておくと、後の監査で同じエラーを再度テストできるようになります。
 
-関連記事: [AI デート戦略](/ja/docs/ai-citation-strategy/)。
+関連記事: [AI 引用戦略](/ja/docs/ai-citation-strategy/)。
 
 ## よくある質問
 

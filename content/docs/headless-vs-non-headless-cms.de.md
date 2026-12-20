@@ -29,9 +29,7 @@ Für einen umfassenderen Vergleich siehe [Headless CMS vs. traditionelles CMS](/
 ## Entscheidungstabelle
 
 | Brauchen | Beste Passform |
-|
----|
----|
+|---|---|
 | Einfache Unternehmenswebsite | Headless CMS |
 | Blog mit kleinem Team | Headless CMS |
 | Multi-Länder-Content-Plattform | Headless CMS |
@@ -66,10 +64,7 @@ Headless-Websites können jedoch immer noch eine gute Leistung erbringen, wenn d
 ## Kostenvergleich
 
 | Kostenfaktor | Headless CMS | Headless CMS |
-|
----|
----|
----|
+|---|---|---|
 | Erster Bau | Im Allgemeinen niedriger | Generell höher |
 | Unterkunft | Oft einfacher | CMS plus Frontend-Hosting |
 | Entwicklerbedarf | Untere | Oben |

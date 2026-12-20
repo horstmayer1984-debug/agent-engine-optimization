@@ -29,9 +29,7 @@ Weitere technische Anforderungen finden Sie unter [Headless CMS SEO](/de/docs/he
 ## Zu modellierende Bildfelder
 
 | Feld | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Vermögenstitel | Interne Organisation und Mediensuche |
 | Alternativtext | Zugänglichkeit und Verständnis des Bildes |
 | Titel | Für Benutzer und Suchsysteme sichtbarer Kontext |
@@ -76,9 +74,8 @@ Verstecken Sie keine wichtigen Bilder in CSS-Hintergründen, wenn sie eine Bedeu
 Headless CMS-Image-Pipelines verwenden normalerweise ein Image-CDN. Dies kann sich positiv auf die Leistung auswirken, wenn die Schnittstelle die richtige Größe und das richtige Format anfordert.
 
 | Risiko | Fix |
-|
----|
----|| Große Bilder | Größenvarianten beim Bilddienst anfordern |
+|---|---|
+| Große Bilder | Größenvarianten beim Bilddienst anfordern |
 | Designänderung | Geben Sie Abmessungen oder Seitenverhältnis an |
 | Langsames Heldenbild | LCP-Image vorab laden oder priorisieren |
 | Fehlender Alternativtext | Bildfelder im CMS validieren |

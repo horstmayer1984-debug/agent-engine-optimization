@@ -40,10 +40,7 @@ Leia a página existente [Casos de uso de comércio eletrônico AEO](/pt/docs/ae
 ## SEO de comércio eletrônico vs. SEO de comércio eletrônico AEO
 
 | Área | SEO para comércio eletrônico | Comércio eletrônico AEO SEO |
-|
----|
----|
----|
+|---|---|---|
 | Página do produto | Classifique e ganhe cliques | Ser comparado e selecionado pelos agentes |
 | Dados estruturados | Habilite resultados aprimorados com produtos | Fornecer dados confiáveis ​​e legíveis por máquina |
 | Políticas | Ajude os usuários a decidir | Ajudar os agentes a avaliar riscos e limitações |
@@ -89,10 +86,10 @@ As páginas [Guia do carrinho universal](/pt/docs/universal-cart-agentic-commerc
 
 ## Medindo SEO de comércio eletrônico AEO
 
-Acompanhe mais do que sessões orgânicas:| Métrica | Por que é importante |
-|
----|
----|
+Acompanhe mais do que sessões orgânicas:
+
+| Métrica | Por que é importante |
+|---|---|
 | Impressões de produtos do Search Console | Mostra solicitação de pesquisa |
 | CTR do produto | Revelar configuração de trecho/título |
 | Sessões de referência de IA | Apresenta descoberta baseada em IA |

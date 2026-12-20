@@ -37,10 +37,7 @@ A maioria dos sites ainda pensa em três camadas:
 NLWeb tem como alvo uma quarta camada: endpoints de linguagem natural para agentes e usuários assistidos por IA.
 
 | Camada | Usuário principal | Formato típico |
-|
----|
----|
----|
+|---|---|---|
 | Site | Visitante humano | HTML |
 | Mapa do site | Rastreador de pesquisa | XML |
 | Dados estruturados | Sistemas de busca e inteligência artificial | Schema.org JSON-LD |
@@ -77,11 +74,10 @@ Mesmo que você ainda não implemente o NLWeb, prepare a camada de dados:
 
 Isso se sobrepõe a [Programação de site do agente de IA](/pt/docs/programming-websites-for-ai-agents/) e [Aplicativos Web prontos para agente](/pt/docs/agent-ready-web-apps/).
 
-## NLWeb vs raspagem| Pergunta | Raspado | Ponto de extremidade estilo NLWeb |
-|
----|
----|
----|
+## NLWeb vs raspagem
+
+| Pergunta | Raspado | Ponto de extremidade estilo NLWeb |
+|---|---|---|
 | O site controla a forma da resposta? | Geralmente não | Sim |
 | O agente pode fazer uma pergunta específica? | Indiretamente | Sim |
 | A saída está vinculada aos dados de origem? | Muitas vezes frágil | Mais controlável |

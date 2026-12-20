@@ -27,10 +27,7 @@ El complemento de GitHub también hizo emerger el ecosistema de agentes de Huggi
 ## CodeAgent frente a ToolCallingAgent para AEO
 
 | Tipo de agente | Cómo actúa | Requisito del sitio web |
-|
----|
----|
----|
+|---|---|---|
 | Agente de código | Genera código para llamar a herramientas o calcular | Ejemplos claros, entornos sandbox seguros, resultados deterministas |
 | Agente de llamada de herramientas | Emite llamadas estructuradas a herramientas | Nombres de herramientas, esquemas JSON, validación, mensajes de error |
 | Agente del navegador | Opera páginas visuales | UI semántica, etiquetas, formas estables, estados claros |
@@ -54,9 +51,7 @@ Para obtener orientación a nivel de protocolo, consulte [Recursos de MCP frente
 smolagents no es una herramienta de optimización de sitios web. Es una señal sobre cómo piensan los creadores de agentes. No quieren páginas vagas. Necesitan acciones concretas.
 
 | Tipo de página | Mejora lista para el agente |
-|
----|
----|
+|---|---|
 | Documentos API | Agregue ejemplos de operación, errores y estados de autenticación. |
 | Página de precios | Publicar los límites del plan en una tabla comparativa. |
 | Página de comercio electrónico | Exponer variantes, inventario, precio, envío y devoluciones. |

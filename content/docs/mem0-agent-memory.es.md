@@ -29,9 +29,7 @@ Lea esto junto con [Ingeniería de contexto para AEO](/es/docs/context-engineeri
 ## ¿Qué agente cambia la memoria?
 
 | Tipo de memoria | Implicación del sitio web |
-|
----|
----|
+|---|---|
 | Preferencias de usuario | Los flujos de productos, viajes y soporte deben aceptar restricciones guardadas. |
 | Acciones pasadas | Las páginas de estado y los recibos se vuelven más importantes. |
 | Decisiones políticas | Los agentes necesitan registros estables de acciones permitidas y bloqueadas. |
@@ -55,9 +53,7 @@ Para comercio, consulte [Monederos Agentic y gobernanza del gasto](/es/docs/agen
 ## Implicaciones de la medición
 
 | Métrica | Por qué es importante |
-|
----|
----|
+|---|---|
 | Repita el éxito de la tarea | La memoria debería reducir el trabajo de configuración repetido. |
 | Tasa de corrección | Los usuarios deberían poder corregir suposiciones erróneas. |
 | Aceptación del consentimiento | Las funciones de la memoria necesitan una confianza explícita. |
@@ -67,9 +63,7 @@ Para comercio, consulte [Monederos Agentic y gobernanza del gasto](/es/docs/agen
 ## Separar la memoria de la autoridad de transacciónLas preferencias recordadas pueden ayudar a un agente a preparar una tarea, pero la memoria no debería autorizar silenciosamente una acción consecuente. Almacene la distinción en el flujo de trabajo. Una preferencia como "normalmente elegir tarifas reembolsables" puede influir en una lista corta. No debe aprobar una compra, anular un presupuesto ni aceptar términos modificados.
 
 | Tipo de datos | Valor predeterminado seguro |
-|
----|
----|
+|---|---|
 | Preferencia | Reutilizar con opción visible para cambiarlo |
 | Datos sensibles del perfil | Minimizar, proteger y exigir un propósito claro |
 | Restricción de transacción | Reconfirmar cuando la acción tenga impacto material |

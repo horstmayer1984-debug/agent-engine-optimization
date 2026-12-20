@@ -23,10 +23,7 @@ A confusão vem da palavra “pagamento”. AP2 trata de permissão, teste e res
 ## A versão curta
 
 | Critério | AP2 | x402 |
-|
----|
----|
----|
+|---|---|---|
 | Função principal | Demonstra autorização e intenção do usuário | Solicitar e verificar pagamento via HTTP |
 | Artefato principal | Comandos e prova criptográfica | Solicitação de pagamento HTTP 402 e comprovante de pagamento |
 | Melhor ajuste | Pagamento de agente, comércio delegado, auditabilidade | APIs pagas, ferramentas MCP, acesso a dados, microtransações |

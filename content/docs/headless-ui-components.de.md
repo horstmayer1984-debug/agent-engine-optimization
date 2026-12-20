@@ -29,10 +29,7 @@ Dies ist die UI-Version von [Headless-Software](/de/docs/what-is-headless-softwa
 ## Headless UI vs. gestaltete Komponentenbibliotheken
 
 | Frage | Stilvolle UI-Bibliothek | Headless UI-Bibliothek |
-|
----|
----|
----|
+|---|---|---|
 | Beinhaltet es visuelles Design? | Ja | Minimales oder kein Styling |
 | Schneller für einfache Projekte? | Generell ja | Im Allgemeinen nicht |
 | Am besten für kundenspezifische Designsysteme geeignet? | Manchmal | Generell ja |
@@ -72,9 +69,7 @@ Verwandte Lektüre: [Agent-Ready Web Apps](/de/docs/agent-ready-web-apps/) und [
 Gute Anwendungsfälle:
 
 | Anwendungsfall | Warum Headless UI passt |
-|
----|
----|
+|---|---|
 | SaaS-Kontrollfelder | Benutzerdefinierte Layouts und wiederverwendbare Interaktionen sind wichtig |
 | Designsysteme | Teams können Verhalten und Stil separat standardisieren |
 | Geschäftsanwendungen | Zugänglichkeit und Kohärenz brauchen Governance |

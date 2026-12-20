@@ -33,9 +33,7 @@ Verwandte Seiten:
 ## Was Codierungsagenten von einem Repository benötigen
 
 | Repository-Element | Warum es für Agenten wichtig ist |
-|
----|
----|
+|---|---|
 | README | Zweck und Konfiguration festlegen |
 | Architekturnotizen | Zeigt, wo wichtige Logik lebt |
 | Testbefehle | Ermöglicht Agenten, Änderungen zu überprüfen |
@@ -77,11 +75,10 @@ Beginnen Sie mit den Grundlagen:
 7. Dokumentieren Sie die Implementierungsgrenzen.
 8. Machen Sie den Besitz des Codes oder die Verantwortung für das Modul deutlich. Dafür ist kein großes Dokumentationsprojekt erforderlich. Oft reicht eine einseitige Anleitung aus.
 
-## Agent Ready Repository vs. Agent Ready Website| Brauchen | Repository-Beispiel | Website-Beispiel |
-|
----|
----|
----|
+## Agent Ready Repository vs. Agent Ready Website
+
+| Brauchen | Repository-Beispiel | Website-Beispiel |
+|---|---|---|
 | Entdeckung | README und Dateibaum | Sitemap, Navigation, llms.txt |
 | Kontext | Architekturnotizen | Säulenseiten und interne Links |
 | Aktionen | Test- und Build-Befehle | API, Formulare, Zahlung, Tools |

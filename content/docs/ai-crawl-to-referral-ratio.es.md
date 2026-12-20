@@ -45,9 +45,7 @@ Esto se conecta directamente a [Atribución de referencia de IA para AEO SEO](/e
 ## Qué medir
 
 | Métrica | Por qué es importante |
-|
----|
----|
+|---|---|
 | Solicitudes de rastreadores de IA | Muestra el uso de recursos y el apetito de rastreo |
 | Referencias de IA | Muestra el tráfico directo devuelto desde superficies de IA |
 | URL citadas | Muestra qué páginas se utilizan en las respuestas |
@@ -70,10 +68,7 @@ El panel de Cloudflare es útil si el sitio utiliza Cloudflare Bot Management. D
 ## Tabla de decisiones
 
 | Patrón de proporción | Posible interpretación | Acción |
-|
----|
----|
----|
+|---|---|---|
 | Rastreo bajo, referencia alta | Descubrimiento eficiente | Mantener el acceso abierto y mejorar las páginas citadas |
 | Alto rastreo, alta referencia | útil pero costoso | Permitir, monitorear el ancho de banda, optimizar el caché |
 | Alto rastreo, baja referencia | Riesgo de extracción | Limitar, restringir o negociar el acceso |

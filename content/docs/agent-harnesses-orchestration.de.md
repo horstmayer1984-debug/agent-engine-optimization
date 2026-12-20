@@ -58,10 +58,7 @@ Der [Agent Native Marketing Stack Guide](/de/docs/agent-native-marketing-stack/)
 ##Vergleich: Single Agent vs. Multi-Agent Leveraged
 
 | Faktor | Einzelagent | Multi-Agent-genutzt |
-|
----|
----|
----|
+|---|---|---|
 | Zuverlässigkeit | 60 bis 70 Prozent bei komplexen Aufgaben | 92 Prozent oder mehr mit Wiederholungsversuchen und Überwachung |
 | Aufgabenkomplexität | Einfache und lineare Aufgaben | Vollständige Arbeitsabläufe mit Verzweigung und Delegation |
 | Fehlerbehandlung | Sperren und zurücksetzen | Checkpoint, erneut versuchen und fortfahren |

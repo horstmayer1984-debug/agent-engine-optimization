@@ -31,9 +31,7 @@ Trate isso como uma análise do setor, não como um substituto para seus própri
 Os relatórios clássicos de SEO costumam perguntar: “Ainda estamos classificando?” Em 2026, isso não será suficiente.
 
 | Pergunta antiga | Melhor pergunta para 2026 |
-|
----|
----|
+|---|---|
 | As avaliações caíram? | A consulta ainda gerou cliques? |
 | As impressões aumentaram? | As impressões vêm de variantes menos intencionais? |
 | O tráfego diminuiu? | A demanda mudou para respostas de IA, fóruns, vídeos ou novas consultas? |
@@ -45,9 +43,7 @@ Os relatórios clássicos de SEO costumam perguntar: “Ainda estamos classifica
 ## O que medir por grupo de consulta
 
 | Tipo de consulta | O que verificar |
-|
----|
----|
+|---|---|
 | Informativo | Visão geral da IA ​​Presença, risco zero de clique, compromissos |
 | Comparação | Citações em modo de raciocínio, fontes de revisão, clareza da entidade |
 | Com marca | Precisão, Sitelinks, Consistência de Conhecimento |

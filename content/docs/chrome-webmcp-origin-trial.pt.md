@@ -29,10 +29,7 @@ Para uma visão geral mais ampla, consulte o guia existente [WebMCP para sites p
 ## A lista de verificação de preparação
 
 | Área | O que verificar | Por que é importante |
-|
----|
----|
----|
+|---|---|---|
 | Formulários | Nomes de campos, rótulos, validação, estados de erro | Os agentes precisam de um significado estável, não de suposições visuais. |
 | Ações | Nomes de ferramentas, entradas, saídas, estados de confirmação | Os agentes precisam saber o que cada ação faz. |
 | Permissões | Aprovação do usuário para ações arriscadas | Evite alterações silenciosas em contas, pagamentos ou dados. |
@@ -64,11 +61,10 @@ Evite inicialmente ações de alto risco, como compras, exclusões de contas, al
 6. Documente o que significa um erro e como recuperá-lo.
 7. Separe as ferramentas somente leitura das ações de gravação. Essas mesmas correções melhoram [Agent UX e AEO SEO](/pt/docs/agent-ux-aeo-seo/) e [Lighthouse Agentic Browsing Audit](/pt/docs/lighthouse-agentic-browsing-audit/).
 
-## WebMCP vs. Automação Simples de Navegador| Dimensão | Desempenho simples | Ferramentas de estilo WebMCP |
-|
----|
----|
----|
+## WebMCP vs. Automação Simples de Navegador
+
+| Dimensão | Desempenho simples | Ferramentas de estilo WebMCP |
+|---|---|---|
 | Como o agente atua | Cliques, tipos e suposições baseados em UI | Use definições de ferramentas estruturadas |
 | Confiabilidade | Frágil quando o design muda | Mais estável se os esquemas das ferramentas forem mantidos consistentes |
 | Observabilidade | A intenção é mais difícil de rastrear | Mais fácil de registrar chamadas para ferramentas |

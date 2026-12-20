@@ -34,9 +34,7 @@ Agentic Payments Suite de Fireblocks y Mastercard Agent Pay apuntan a este cambi
 ## Controles de gobernanza del gasto
 
 | Controlar | Ejemplo |
-|
----|
----|
+|---|---|
 | Límite de importe | Agente puede gastar hasta 50 dólares por compra |
 | Ámbito mercantil | El agente sólo puede comprar a proveedores aprobados |
 | Alcance de la categoría | El agente puede comprar material de oficina, no productos electrónicos |
@@ -51,10 +49,7 @@ Estos controles son fundamentales para la [capa de ejecución](/es/docs/executio
 ## Tokens de tarjetas versus billeteras de monedas estables
 
 | Modelo | Fuerza | Restricción |
-|
----|
----|
----|
+|---|---|---|
 | Tokenización de red de tarjetas | Aceptación comercial familiar, controles del emisor, reglas de disputa | Necesita señales de autorización e identidad del agente |
 | Cartera de moneda estable | Liquidación programable y flujos nativos de las máquinas | Requiere controles de cumplimiento, custodia y conciliación |
 | Crédito de cuenta | Útil para SaaS y API | Limitado a una plataforma |

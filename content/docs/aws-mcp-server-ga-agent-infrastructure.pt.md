@@ -4,30 +4,28 @@ metaTitle: "Servidor AWS MCP GA: Guia de infraestrutura AEO"
 date: 2026-05-12
 weight: 119
 category: "Architecture"
-description: "O AWS MCP Server GA fornece aos agentes de criptografia de IA acesso controlado à AWS por meio de MCP, firewalls IAM e métricas do CloudWatch."
-metaDescription: "O AWS MCP Server GA fornece aos agentes de criptografia de IA acesso controlado à AWS por meio de MCP, firewalls IAM e métricas do CloudWatch."
-summary: "Uma análise prática de AEO da disponibilidade geral do servidor AWS MCP e suas mudanças para execução segura de agentes na AWS."
+description: "O AWS MCP Server GA dá aos agentes de codificação de IA acesso controlado à AWS via MCP, políticas de firewall IAM e métricas no CloudWatch."
+metaDescription: "AWS MCP Server GA na prática: como expor recursos AWS via MCP com segurança IAM, auditoria CloudTrail e observabilidade CloudWatch para AEO."
+summary: "Análise prática para AEO da disponibilidade geral do AWS MCP Server e o que ela muda para a execução segura de agentes na AWS, inclusive em operações no Brasil (região sa-east-1)."
 keywords:
-  - "Servidor AWS MCP"
-  - "Servidor MCPAWS"
-  - "Infraestrutura de agente AWS"
-  - "Agentes de codificação AWS AI"
-  - "Kit de ferramentas do agente para AWS"
+  - "AWS MCP Server"
+  - "Servidor MCP AWS"
+  - "Infraestrutura de agentes AWS"
+  - "Agentes de codificação de IA na AWS"
+  - "Agent Toolkit for AWS"
 ---
 # AWS MCP Server GA: O que está mudando na infraestrutura de nuvem
 
-A AWS disponibilizou o servidor AWS MCP em 6 de maio de 2026. O lançamento é importante para o Agent Engine Optimization porque transforma o AWS Access em uma camada de execução gerenciada e auditável para agentes de codificação de IA, em vez de um monte de integrações únicas. As equipes podem expor os recursos da AWS por meio do MCP, mantendo as proteções do IAM, a visibilidade do CloudWatch e a auditabilidade do CloudTrail.
+A AWS disponibilizou o AWS MCP Server em disponibilidade geral (GA) em 6 de maio de 2026. O lançamento é estratégico para o Agent Engine Optimization (AEO) porque transforma o acesso à AWS em uma camada de execução gerenciada e auditável para agentes de codificação de IA, em vez de um conjunto frágil de integrações avulsas. As equipes podem expor recursos da AWS via MCP mantendo controles rígidos de IAM, visibilidade no CloudWatch e trilha de auditoria no CloudTrail — um ponto decisivo também para empresas brasileiras sujeitas à LGPD e que operam na região `sa-east-1` (São Paulo).
 
 ## O que a AWS lançou
 
-O servidor AWS MCP é um servidor de protocolo de contexto de modelo remoto gerenciado no Agent Toolkit for AWS. A AWS afirma que permite que os agentes de criptografia interajam com a AWS por meio de uma pequena superfície de ferramentas, mantendo a segurança e a observabilidade na camada da plataforma.
+O AWS MCP Server é um servidor remoto e gerenciado do Model Context Protocol integrado ao Agent Toolkit for AWS. Ele permite que agentes de codificação e automação interajam com serviços AWS por meio de uma superfície enxuta de ferramentas, mantendo segurança e observabilidade diretamente na camada de plataforma.
 
-A versão GA adiciona vários recursos orientados à produção:
+A versão GA adiciona vários recursos voltados à produção:
 
-| Capacidade | O que isso faz | Por que é importante para os AEOs |
-|
----|
----|
+| Capacidade | O que faz | Por que importa para AEO |
+|---|---|---|
 ---|
 | `call_aws` | Permite que os agentes invoquem APIs da AWS por meio de uma única superfície de ferramenta | Reduza integrações frágeis de agente único |
 | Executando scripts no sandbox | Execute a lógica Python de várias etapas sem acesso ao shell local ou sistema de arquivos | Torna as ações complexas dos agentes mais determinísticas |
@@ -48,10 +46,7 @@ Para leitores novos no tópico, comece com [Agent Engine Optimization](/pt/docs/
 ## Servidor MCP GA vs. Exposição de API clássica
 
 | Pergunta | Padrão clássico de API direta | Padrão GA do servidor AWS MCP |
-|
----|
----|
----|
+|---|---|---|
 | Como o agente descobre capacidades? | Através de integrações ou documentos pré-escritos | Através de ferramentas e competências MCP || Como a execução é restrita? | Middleware personalizado | IAM, limites de ferramentas, controles de plataforma |
 | Como o comportamento é observado? | Inscrições ad hoc | Métricas do CloudWatch mais CloudTrail |
 | Como as tarefas de várias etapas são tratadas? | Orquestração personalizada | Scripts e habilidades em sandbox |
@@ -74,9 +69,7 @@ Os guias do site relacionado sobre [protocolos de agente de IA](/pt/docs/protoco
 Os casos de uso mais poderosos não são chatbots genéricos. São fluxos de trabalho técnicos de alto contexto onde o agente deve inspecionar, decidir e agir:
 
 | Caso de uso | Por que o servidor MCP ajuda |
-|
----|
----|
+|---|---|
 | Revisão de infraestrutura | Os agentes podem inspecionar recursos usando acesso controlado ao AWS |
 | Assistência à implementação | As habilidades podem orientar mudanças repetíveis em várias etapas |
 | Diagnóstico de custo ou confiabilidade | Métricas e registros fornecem aos agentes evidências verificáveis ​​|

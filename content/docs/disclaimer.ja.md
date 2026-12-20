@@ -1,6 +1,6 @@
 ---
-title: "法的通知。"
-metaTitle: "研究に関する法的免責事項。"
+title: "法的通知"
+metaTitle: "研究に関する法的免責事項"
 date: 2026-03-08
 weight: 101
 category: "Guide"

@@ -49,10 +49,7 @@ Wenn eine KI-Antwort eine veraltete Seite zitiert, erhält der Benutzer möglich
 ## IndexNow vs. Sitemap vs. Crawl
 
 | Mechanismus | Was macht es | Beste Verwendung |
-|
----|
----|
----|
+|---|---|---|
 | XML-Sitemap | Listet kanonische URLs zur Erkennung auf | Vollständige Site-Struktur |
 | Sitemap-Zeile robots.txt | Helfen Sie Crawlern beim Auffinden der Sitemap | Erkennung auf Hostebene |
 | Normales Tracking | Suchmaschinen besuchen Seiten nach ihrem eigenen Zeitplan erneut | Stabiler Inhalt |
@@ -63,9 +60,7 @@ Verwenden Sie für AEO alle. Eine Sitemap stellt die Karte bereit. IndexNow send
 ## Wo IndexNow in einen AEO-Workflow passt
 
 | AEO-Aufgabe | IndexNow-Rolle |
-|
----|
----|
+|---|---|
 | Einen neuen Leitfaden veröffentlichen | Neue URL benachrichtigen |
 | Protokollstatus aktualisieren | Aktualisierte Seite benachrichtigen |
 | Einen Preis oder eine Richtlinie ändern | Betroffene Seiten benachrichtigen |
@@ -125,9 +120,7 @@ Erwarten Sie keine sofortigen Änderungen im Ranking. Der Vorteil besteht darin,
 ## Häufige Fehler
 
 | Fehler | Warum es weh tut |
-|
----|
----|
+|---|---|
 | Übermittlung nicht-kanonischer URLs | Verwässert Signale |
 | Ständig unveränderte Seiten senden | Lärm erzeugen |
 | Gelöschte URLs vergessen | Veraltete Referenzen hinterlassen |

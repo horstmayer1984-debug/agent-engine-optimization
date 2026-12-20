@@ -35,9 +35,7 @@ Esta é uma investigação de terceiros, não uma lei universal. Mas é útil o 
 Muitas equipes testam a visibilidade da IA com uma mensagem, um modelo e um modo de resposta. Isso é muito estreito.
 
 | Variável de teste | Por que isso altera os resultados |
-|
----|
----|
+|---|---|
 | Profundidade de raciocínio | Mais raciocínio pode desencadear mais pesquisas e fontes |
 | Escrita rápida | A intenção do comprador altera a seleção da fonte |
 | Ajuste de frescor | Os acontecimentos atuais exigem recuperação |
@@ -62,9 +60,7 @@ Isso se encaixa em [Estratégia de nomeação de IA](/pt/docs/ai-citation-strate
 Respostas bem fundamentadas muitas vezes necessitam de evidências, limitações e detalhes. As páginas finas apresentam dificuldades porque não ajudam o modelo a resolver a incerteza.
 
 | Tipo de conteúdo | Por que a citação no modo de raciocínio ajuda |
-|
----|
----|
+|---|---|
 | Documentação | Fornece capacidades e limitações exatas || Páginas de suporte | Responder a questões práticas de implementação |
 | Páginas de comparação | Ajuda nas decisões de remuneração |
 | Páginas de pesquisa | Fornecer dados ou metodologia |
@@ -76,9 +72,7 @@ Isto é especialmente importante para [Camada de leitura](/pt/docs/answer-engine
 ## Modelo de testeUse uma planilha com estes campos:
 
 | Campo | Exemplo |
-|
----|
----|
+|---|---|
 | Aviso | "Melhor protocolo de pagamento de agente para APIs pagas" |
 | Modo | Rápido, padrão, pensando |
 | Data | 02/07/2026 |

@@ -20,9 +20,7 @@ Os protocolos de agente de IA definem como os sistemas autônomos descobrem capa
 ## Protocolos principais
 
 | Protocolo | Papel no AEO |
-|
----|
----|
+|---|---|
 | PCM | Camada de conexão de ferramenta e contexto |
 | Cartões A2A / Agente | Descoberta e colaboração de agentes |
 | x402 | Pagamentos por máquina nativa e acesso à API de pagamento |
@@ -40,9 +38,7 @@ Leia a seguir: [API MCP vs Agente](/pt/docs/mcp-vs-api-for-agents/), [Cartões d
 Não escolha um protocolo para toda a jornada do agente. Selecione a menor interface que cada responsabilidade possui.
 
 | Responsabilidade | Ponto de partida adequado |
-|
----|
----|
+|---|---|
 | Descreva uma API HTTP existente | API aberta |
 | Expor ferramentas ou recursos contextuais | PCM |
 | Descobrir e coordenar agentes independentes | Cartões A2A e Agente |

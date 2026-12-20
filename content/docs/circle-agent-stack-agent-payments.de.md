@@ -38,10 +38,7 @@ Circle Agent Stack sitzt direkt auf dieser [Ausführungsschicht](/de/docs/execut
 ## Kernkomponenten und AEO-Auswirkungen
 
 | Komponente | Was macht es | AEO-Implikation |
-|
----|
----|
----|
+|---|---|---|
 | Agentenportfolios | Ermöglichen Sie Agenten die Verwaltung und Abwicklung von Geldern innerhalb definierter Richtlinien | Agenten können bezahlen, ohne rohe private Schlüssel preiszugeben oder sich auf menschliche Zahlungen verlassen zu müssen |
 | CLI-Kreis | Bietet Brokern und Entwicklern eine Befehlsschnittstelle für x402-kompatible Wallets, Transfers, Swaps und APIs | Agent-Tools werden programmierbar und einfacher zu testen |
 | Agentenmarkt | Hilft Agenten dabei, Dienste zu finden, die sie bewerten und bezahlen können | Marktsichtbarkeit wird zu einer weiteren Entdeckungsebene |
@@ -65,10 +62,7 @@ Die traditionelle Bezahlung ist für diese Aufgaben zu hoch. Ein Kartenformular,
 Circle Agent Stack bedeutet nicht, dass jede Site morgen USDC akzeptieren muss. Das bedeutet, dass Teams in ihrer Roadmap drei Ebenen unterteilen müssen.
 
 | Schicht | Was vorbereiten | Beispiel |
-|
----|
----|
----|
+|---|---|---|
 | Ebene lesen | Klare Seiten, strukturierte Daten, Produkt-/Dienstleistungseinschränkungen | Eine Preisseite mit genauen Nutzungseinheiten |
 | Kapazitätsschicht | Maschinenlesbare APIs und Aktionen | „get_price“, „create_order“, „verify_access“ |
 | Zahlungsschicht | Vom Agenten nutzbarer Zahlungsweg | x402 oder eine Zahlungs-API, die eine deterministische Bestätigung zurückgibt |

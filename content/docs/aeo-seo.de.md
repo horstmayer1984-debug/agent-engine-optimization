@@ -35,10 +35,7 @@ Für einen ausführlicheren Vergleich lesen Sie [AEO vs SEO vs GEO](/de/docs/aeo
 ## AEO SEO in einer einzigen Tabelle
 
 | Schicht | Hauptziel | Was soll optimiert werden |
-|
----|
----|
----|
+|---|---|---|
 | SEO | Ranking und Klicks verdienen | Rückverfolgbarkeit, Titel, Inhalte, Links, technischer Status |
 | GEO/AEO-Antwort | Zitiert oder zusammengefasst werden | Klare Antworten, Entitäten, Quellen, strukturierte Inhalte |
 | AEO-Agent | Aufgabenabschluss aktivieren | API, Richtlinien, Produktdaten, Authentifizierung, Ausführungspfade |

@@ -23,10 +23,7 @@ Os controles de tráfego de IA da Cloudflare de julho de 2026 dividem o tráfego
 Em 1º de julho de 2026, a Cloudflare anunciou [novas opções de tráfego de IA para todos os clientes](https://blog.cloudflare.com/content-independence-day-ai-options/). Os novos controles classificam a automação relacionada à IA por finalidade:
 
 | Categoria | O que significa | Implicação do AEO |
-|
----|
----|
----|
+|---|---|---|
 | Pesquisar | Rastrear ou indexar conteúdo para encontrá-lo mais tarde | Geralmente vale a pena permitir páginas de descoberta pública |
 | Agente | Automação direcionada pelo usuário que visita um site para concluir uma tarefa | Precisa de UX seguro para ações, permissões e tratamento de erros |
 | Treinamento | Rastreando conteúdo para treinar ou ajustar modelos | Muitas vezes necessita de uma decisão legal, de licenciamento ou de monetização separada |
@@ -50,13 +47,10 @@ A Cloudflare também anunciou uma mudança padrão programada para novos domíni
 
 O detalhe que as equipes AEO não devem perder: os rastreadores polivalentes podem ser afetados pela regra selecionada mais restritiva. A Cloudflare observa explicitamente que os rastreadores que combinam pesquisa com treinamento podem ser bloqueados quando o proprietário de um site decide bloquear o treinamento.
 
-Isso cria um risco real para o SEO. Um editor pode tentar bloquear o treinamento, mas acidentalmente restringir um rastreador que também oferece suporte à descoberta de pesquisa.## Política de rastreador recomendada por tipo de página | Tipo de página | Pesquisar | Agente | Treinamento | Notas |
-|
----|
----:|
----:|
----:|
----|
+Isso cria um risco real para o SEO. Um editor pode tentar bloquear o treinamento, mas acidentalmente restringir um rastreador que também oferece suporte à descoberta de pesquisa.## Política de rastreador recomendada por tipo de página
+
+| Tipo de página | Pesquisar | Agente | Treinamento | Notas |
+|---|---:|---:|---:|---|
 | Página inicial pública | Permitir | Geralmente permitir | Decidir sobre o modelo de negócios | Manter a marca visível |
 | Páginas de produtos | Permitir | Permitir com limites de taxa | Geralmente restringir ou licenciar | Os dados do produto devem estar atualizados |
 | Documentação | Permitir | Permitir | Decidir | Agentes precisam de documentos para concluir tarefas |

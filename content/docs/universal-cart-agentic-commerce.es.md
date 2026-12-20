@@ -31,9 +31,7 @@ Esto se conecta directamente con [Los 5 niveles de comercio agente] (/docs/five-
 En el comercio electrónico tradicional, el comerciante controla la página del producto, el carrito, las ventas adicionales, las opciones de envío y la ruta de pago. En el comercio de agentes, algunas de esas decisiones van en sentido ascendente.
 
 | Carro tradicional | Carro universal o agente |
-|
----|
----|
+|---|---|
 | Vive en un sitio comercial | Puede agregarse en superficies y minoristas |
 | Optimizado para la conversión humana | Debe ser comprensible para agentes y humanos |
 | Utiliza lógica de sesión específica del sitio | Necesita datos portátiles sobre artículos, precios y pólizas |
@@ -57,11 +55,10 @@ Los comerciantes deben preparar:
 
 La página [datos estructurados de producto para agentes de compras con IA] (/docs/product-structured-data-ai-shopping/) cubre la capa de producto. Esta página cubre la capa del carrito.
 
-## Riesgos a tener en cuenta| Riesgo | Por qué es importante | Arreglar |
-|
----|
----|
----|
+## Riesgos a tener en cuenta
+
+| Riesgo | Por qué es importante | Arreglar |
+|---|---|---|
 | Inventario obsoleto | El agente agrega artículos no disponibles | Exponer la disponibilidad actual |
 | Deriva de precios | El agente cotiza un precio, el pago muestra otro | Ventanas de validez del precio de devolución |
 | Ambigüedad política | El agente no puede juzgar las devoluciones o el envío | Hacer políticas explícitas y estructuradas |

@@ -23,9 +23,7 @@ A Amazon anunciou uma prévia do Bedrock AgentCore Payments em 7 de maio de 2026
 A AWS descreve o AgentCore Payments como uma infraestrutura que permite que os agentes paguem de forma autônoma por APIs, servidores MCP, conteúdo da web e outros agentes. Os desenvolvedores conectam uma carteira Coinbase CDP ou uma carteira Stripe Privy, definem limites de gastos no nível da sessão e permitem que o AgentCore gerencie o restante do ciclo de pagamento.
 
 | Etapa | O que está acontecendo?
-|
----|
----|
+|---|---|
 | 1. Recurso pago solicitado | O agente atinge um endpoint que exige pagamento |
 | 2. HTTP 402 retornado | O terminal sinaliza os requisitos de pagamento x402 |
 | 3. AgentCore negocia | AWS lida com fluxo de protocolo x402 e autenticação de carteira |
@@ -49,10 +47,7 @@ Para um contexto mais amplo, consulte [Otimização do Agent Engine](/pt/docs/wh
 ## Pagamentos AgentCore versus integração x402 bruta
 
 | Pergunta | Integração x402 bruta | Visualização do pagamento AgentCore |
-|
----|
----|
----|
+|---|---|---|
 | Quem é o responsável pela negociação dos pagamentos? | O código do seu aplicativo | AWS AgentCore |
 | Gerenciamento de carteira | Personalizado | Conexão Coinbase CDP ou Stripe Privy |
 | Governança de gastos | Orçamentos e regras personalizadas | Limites de gastos ao nível da sessão |
@@ -64,10 +59,10 @@ Isso não torna o x402 bruto irrelevante. Cria uma rota gerenciada para equipes 
 
 Quer você venda APIs, dados premium, ferramentas MCP pagas ou conteúdo projetado para clientes autônomos, o AgentCore Payments muda a maneira como você deve pensar juntos sobre a página do produto e o endpoint.
 
-O ponto final precisa de:| Requisito | Por que é importante |
-|
----|
----|
+O ponto final precisa de:
+
+| Requisito | Por que é importante |
+|---|---|
 | Semântica de pagamento clara | Agentes precisam de expectativas determinísticas de custos |
 | Esquemas de resposta estáveis ​​| A lógica de pagamento e novas tentativas torna-se mais segura |
 | Documentos legíveis por máquina | Os agentes devem compreender o recurso antes de chamá-lo |

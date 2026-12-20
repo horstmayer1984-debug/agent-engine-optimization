@@ -41,10 +41,8 @@ Gespräche über KI führen zunehmend zu Taten. Ein Benutzer kann eine Zusammenf
 
 Beginnen Sie mit den Fragen, die Kunden stellen, bevor Sie einer Empfehlung vertrauen. Identifizieren Sie für jede Frage die Seite, zu der die Antwort gehört, und die Beweise, die sie stützen. Eine Seite sollte die kanonische Quelle für jeden materiellen Anspruch sein.
 
-| Fragetyp | Nachweis, dass die Seite | benötigt
-|
----|
----|
+| Fragetyp | Nachweis, dass die Seite benötigt |
+|---|---|
 | Definition | Eine direkte Erklärung und klare Grenzen |
 | Vergleich | Konsistente Kriterien, Vergütung und Aktualisierungsdatum |
 | Empfehlung | Öffentlichkeit, Einschränkungen und Gründe für die Wahl |

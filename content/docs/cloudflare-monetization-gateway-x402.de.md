@@ -46,10 +46,7 @@ Dies erweitert die in [x402 Agent Payments](/de/docs/x402-agent-payments/), [x40
 ## Welche Auswirkungen hat dies auf AEO?
 
 | Ressource | AEO-Frage | Monetarisierungsmuster |
-|
----|
----|
----|
+|---|---|---|
 | Premiumartikel | Können Agenten die öffentliche Zusammenfassung entdecken? | Kostenlose Zusammenfassung, kostenpflichtiger Volltext |
 | Datensatz | Können Agenten die Preise und das Layout verstehen? | Zahlung pro Anfrage oder Zeilenstapel |
 | API-Endpunkt | Können Agenten Sie sicher anrufen? | Kostenpflichtiger Endpunkt mit Nutzungsbeschränkungen |
@@ -68,10 +65,10 @@ Die wichtige Änderung ist die von der Seitenmonetarisierung zur Ressourcenmonet
 
 AEO beginnt immer noch mit der Erkennungsfähigkeit. Wenn ein Agent die Ressource nicht finden oder ihren Wert nicht verstehen kann, hilft kostenpflichtiger Support nicht.
 
-## Risiken und offene Fragen| Problem | Warum ist es wichtig |
-|
----|
----|
+## Risiken und offene Fragen
+
+| Problem | Warum ist es wichtig |
+|---|---|
 | Agentenidentität | Der Zahler, der Benutzer und der Agentenbetreiber können unterschiedliche Parteien sein |
 | Rückerstattungen | Automatisierter Zugriff kann zu Streitigkeiten darüber führen, ob das Ergebnis nützlich war |
 | Missbrauch | Bezahlter Zugang beseitigt Sicherheitsrisiko nicht |

@@ -46,11 +46,7 @@ As ações têm estados de confirmação claros. Os erros são compreensíveis. 
 ## Comparação de maturidade
 
 | Nível | Nome | Questão principal | Camada de otimização |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 1 | Arrastável | Os rastreadores podem acessar o conteúdo? | SEO técnico |
 | 2 | Compreensível | Os sistemas de IA podem entender o assunto? | SEO de conteúdo |
 | 3 | Responsável | A página pode responder a uma pergunta específica? | Otimização do mecanismo de resposta |
@@ -67,9 +63,7 @@ Audite seu site fazendo cada pergunta em ordem. A maioria dos sites encontrará 
 Não avance um site porque uma equipe concluiu uma lista de tarefas. Avance quando o nível inferior estiver sob teste. Por exemplo, uma página não é “compreensível” simplesmente porque existe um esquema. Seu texto visível, metadados, esquema e dados vinculados devem descrever a mesma entidade sem valores conflitantes.
 
 | Transição | Teste de produção mínima |
-|
----|
----|
+|---|---|
 | Rastreável até compreensível | Um rastreador recupera a página canônica e extrai a entidade correta |
 | Do compreensível ao responsável | A questão principal pode ser respondida a partir de uma ou duas passagens independentes |
 | Responsivo a citável | Alegações importantes nomearam fontes, datas e atribuição clara |

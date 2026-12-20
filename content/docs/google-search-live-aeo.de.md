@@ -42,10 +42,7 @@ Eine Seite, die nur das „Agent-Zahlungsprotokoll“ behandelt, ist möglicherw
 ## Klassische Sprachsuche vs. Live-Suche
 
 | Suchtyp | Typisches Verhalten | Inhaltliche Beteiligung |
-|
----|
----|
----|
+|---|---|---|
 | Klassische Sprachsuche | Kurze Antwort auf eine Frage | Direkte Definitionen und lokale Fakten |
 | KI-Modus | Explorative Antwort mit unterstützenden Links | Strukturierte Seiten und Unterthemenabdeckung |
 | Live-Suche | Multi-Turn-Sprachgespräch | Cluster bereit für die Überwachung und klare nächste Schritte |
@@ -76,10 +73,10 @@ Search Live macht drei AEO-Anforderungen wichtiger:1. **Klarheit der Einheit:** 
 
 Auf der [Ausführungsschicht](/de/docs/execution-layer/) kann die Erkennung im Search Live-Stil schließlich zu Tools, APIs, Zahlungen, Buchungen oder unterstützenden Arbeitsabläufen führen.
 
-## Optimierungs-Checkliste| Seitenelement | Suche Friendly Live Improvement |
-|
----|
----|
+## Optimierungs-Checkliste
+
+| Seitenelement | Suche Friendly Live Improvement |
+|---|---|
 | H1 | Entspricht dem eigentlichen Thema, nicht einem internen Slogan |
 | Einführung | Beantworten Sie die Hauptfrage in den ersten 80 Wörtern |
 | H2 | Verwenden Sie Folgefragen als Abschnittslogik |

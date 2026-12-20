@@ -62,10 +62,7 @@ Verwenden Sie LangGraph oder CrewAI, um einen Testagenten zu erstellen, der Ihre
 ## Vergleich: Traditionelle API vs. MCP
 
 | Kriterien | Traditionelle API | PCM |
-|
----|
----|
----|
+|---|---|---|
 | Hauptverbraucher | Menschliche Entwickler | KI-Agenten |
 | Integrationsaufwand | Benutzerdefinierter Code pro Kunde | Null, durch dynamische Erkennung |
 | Werkzeugerkennung | Dokumentation lesen | Automatisch zur Laufzeit |

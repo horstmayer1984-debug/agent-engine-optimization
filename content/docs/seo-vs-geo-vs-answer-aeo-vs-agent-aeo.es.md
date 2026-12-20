@@ -53,12 +53,7 @@ Esta es la capa que transforma un sitio web de una superficie de publicación a 
 ## Comparación detallada
 
 | Aspecto | SEO | GEO | Respuesta AEO | Agente AEO |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | Audiencia principal | Buscador humano | Resumidor de IA | Motor de respuesta de IA | Agente autónomo |
 | Objetivo principal | Clics y tráfico | Citas en respuestas de IA | Espacio de respuesta destacado | Finalización de tareas |
 | Técnicas clave | Vínculos de retroceso, velocidad, contenido | Señales de autoridad, E-E-A-T | Esquema de preguntas frecuentes, respuestas concisas | API, puntos finales, bucles de retroalimentación |

@@ -31,10 +31,7 @@ Fontes primárias:
 ## O que as auditorias comprovam
 
 | Auditoria | O que significa | Resposta Prática AEO |
-|
----|
----|
----|
+|---|---|---|
 | llms.txt | Verifica se a raiz do site fornece um resumo legível por máquina | Publique um `llms.txt` conciso com links importantes |
 | Ferramentas WebMCP registradas | Lista as ferramentas que a página expõe aos agentes do navegador | Adicione nomes de ferramentas e descrições de ações claros |
 | Categoria de navegação do agente | Mostra sinais de aprovação/rejeição e preparação informativa | Use como uma lista de verificação técnica, não como uma pontuação de classificação |
@@ -80,11 +77,10 @@ Boas primeiras ferramentas incluem:
 
 O [guia WebMCP](/pt/docs/webmcp-agent-ready-websites/) aborda quando usar ferramentas de nível de página versus MCP do lado do servidor.
 
-## Fluxo de trabalho sugerido| Etapa | Ação | Saída |
-|
----|
----|
----|
+## Fluxo de trabalho sugerido
+
+| Etapa | Ação | Saída |
+|---|---|---|
 | 1 | Execute o Lighthouse na página inicial e nos modelos importantes | Agentes de referência de sinais de navegação |
 | 2 | Corrigir erros de resposta `llms.txt` | Resumo raiz legível por máquina estável |
 | 3 | Adicionar WebMCP a uma página de ação de baixo risco | Ferramenta registrada visível |

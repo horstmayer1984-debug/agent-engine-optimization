@@ -29,9 +29,7 @@ Ausführlichere Anleitungen finden Sie in der [Schritt-für-Schritt-Anleitung zu
 ## Tag 1 bis 5: Diagnostizieren Sie die Konsultation
 
 | Aufgabe | Ausgabe |
-|
----|
----|
+|---|---|
 | Abfrage- und Seitendaten exportieren | Liste der Seiten, die Impressionen erhalten |
 | Identifizieren Sie die Absicht | Definition, Vergleich, Checkliste, E-Commerce, Implementierung |
 | Überprüfen Sie die Klickrate | Seiten mit Impressionen, aber schwachen Klicks |

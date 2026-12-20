@@ -32,10 +32,7 @@ Fuentes primarias:
 ## WebMCP frente a MCP
 
 | Pregunta | PCM | WebMCP |
-|
----|
----|
----|
+|---|---|---|
 | ¿Dónde opera? | Entorno de servidor o herramienta | Contexto de la página del navegador |
 | Trabajo principal | Conecte agentes a herramientas, API, datos y flujos de trabajo | Decir a los agentes del navegador qué acciones admite una página |
 | Bueno para | Acciones de backend, acceso a datos, herramientas empresariales | Formularios, acciones de página, pasos de pago, reservas |
@@ -57,10 +54,7 @@ Esa es una señal de [capa de ejecución](/es/docs/execution-layer/) más fuerte
 Las herramientas pueden registrarse mediante atributos declarativos en formularios HTML o a través de una API imperativa de JavaScript —concretamente `document.modelContext.registerTool()` en el borrador actual de WebMCP del W3C y en las implementaciones experimentales de Chrome (reemplazando las referencias anteriores a `navigator.modelContext.registerTool`).
 
 | Patrón | Lo mejor para | Ejemplo |
-|
----|
----|
----|
+|---|---|---|
 | Herramientas de formulario declarativo | Formularios existentes con acciones claras | `book_appointment`, `request_quote` || Registro imperativo | Aplicaciones dinámicas y acciones complejas | búsqueda de inventario, mutación del carrito |
 | Servidor MCP | Flujos de trabajo backend independientes del navegador | búsqueda de clientes, creación de facturas |
 | Híbrido | Sitios con acciones de API y UI web | comercio electrónico, reservas, paneles SaaS |

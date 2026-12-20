@@ -92,12 +92,7 @@ A análise do comportamento dos agentes também é escassa. Os profissionais tra
 ## Comparação: evolução da equipe
 
 | Fase | Tamanho da equipe | Papel fundamental | Foco principal | Custo mensal típico |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | 1 Fundação | 1 | Generalista OEA | Conteúdo, esboço, citações | 5.000 a 8.000 euros (salário) |
 | 2 Medição | 2 a 3 | Plus Analista ou Engenheiro | Endpoints de análise ou API | 12.000 a 20.000 euros |
 | 3 Equipe completa | 4 a 8 | Os quatro domínios | Leia mais camadas de execução | 25.000 a 50.000 euros |

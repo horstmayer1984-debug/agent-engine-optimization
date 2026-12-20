@@ -67,10 +67,7 @@ Esto crea un sistema de descubrimiento de dos capas: los agentes que comienzan c
 ## Comparación: con vs sin llms.txt
 
 | Métrica | Sin llms.txt | Con llms.txt |
-|
----|
----|
----|
+|---|---|---|
 | Tasa de descubrimiento de agentes | Por debajo del 10 por ciento | Hasta el 80 por ciento |
 | Tiempo hasta la interacción del primer agente | Días (requiere gatear) | Segundos (lectura de un solo archivo) |
 | Precisión de extracción | Variable (depende de la calidad de la página) | Alto (resumen estructurado) |

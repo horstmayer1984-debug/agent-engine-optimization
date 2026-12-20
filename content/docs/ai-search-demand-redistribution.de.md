@@ -31,9 +31,7 @@ Betrachten Sie dies als Branchenanalyse und nicht als Ersatz für Ihre eigenen S
 In klassischen SEO-Berichten wird oft gefragt: „Sind wir noch im Ranking?“ Im Jahr 2026 wird das nicht reichen.
 
 | Alte Frage | Beste Frage für 2026 |
-|
----|
----|
+|---|---|
 | Sind die Einschaltquoten gesunken? | Hat die Abfrage dennoch Klicks generiert? |
 | Sind die Impressionen gestiegen? | Kommen die Eindrücke von weniger absichtlichen Varianten? |
 | Ist der Verkehr zurückgegangen? | Hat sich die Nachfrage auf KI-Antworten, Foren, Videos oder neue Anfragen verlagert? |
@@ -45,9 +43,7 @@ Aus diesem Grund benötigt [AEO SEO](/de/docs/aeo-seo/) sowohl Suchmetriken als 
 ## Was nach Abfragegruppe gemessen werden soll
 
 | Abfragetyp | Was ist zu überprüfen |
-|
----|
----|
+|---|---|
 | Informativ | KI-Übersicht Präsenz, Zero-Click-Risiko, Termine |
 | Vergleich | Zitate im Argumentationsmodus, Überprüfungsquellen, Klarheit der Entität |
 | Markenzeichen | Genauigkeit, Sitelinks, Wissenskonsistenz |

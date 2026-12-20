@@ -29,9 +29,7 @@ Para conocer requisitos técnicos más amplios, consulte [SEO de CMS sin cabeza]
 ## Campos de imagen para modelar
 
 | Campo | Por qué es importante |
-|
----|
----|
+|---|---|
 | Título del activo | Organización interna y búsqueda de medios |
 | Texto alternativo | Accesibilidad y comprensión de la imagen |
 | Título | Contexto visible para usuarios y sistemas de búsqueda |
@@ -76,9 +74,8 @@ No ocultes imágenes importantes en fondos CSS cuando tengan significado.
 Los canales de imágenes CMS sin cabeza suelen utilizar una CDN de imágenes. Esto puede ser bueno para el rendimiento si la interfaz solicita el tamaño y formato correctos.
 
 | Riesgo | Arreglar |
-|
----|
----|| Imágenes de gran tamaño | Solicite variantes de tamaño al servicio de imágenes |
+|---|---|
+| Imágenes de gran tamaño | Solicite variantes de tamaño al servicio de imágenes |
 | Cambio de diseño | Incluir dimensiones o relación de aspecto |
 | Imagen de héroe lenta | Precargar o priorizar la imagen LCP |
 | Falta texto alternativo | Validar campos de imagen en el CMS |

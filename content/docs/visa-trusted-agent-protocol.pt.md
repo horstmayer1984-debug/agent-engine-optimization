@@ -30,9 +30,7 @@ Fontes primárias:
 ## Por que a identidade do agente confiável é importante
 
 | Nenhuma sinalização de agente confiável | Com sinalização de agente confiável |
-|
----|
----|
+|---|---|
 | Comerciante vê tráfego de bots genéricos | Trader pode distinguir fluxos de agentes suportados |
 | As regras do bot tornam-se vigorosas | As políticas podem tornar-se mais seletivas |
 | Equipes antifraude inferem intenções tardiamente | Os sistemas podem avaliar a intenção antes |
@@ -67,9 +65,7 @@ Se esses princípios básicos forem fracos, os sinais dos agentes confiáveis po
 ## TAP em comparação com camadas relacionadas
 
 | Camada | Exemplo |
-|
----|
----|
+|---|---|
 | Descoberta | `llms.txt`, páginas de produtos, dados estruturados |
 | Identidade e confiança do agente | Visto TAP |
 | Ciclo de vida comercial | CPU || Experiência de pagamento | ACP |

@@ -45,10 +45,7 @@ Wenn ein Agent nur einzelne Endpunkte sieht, muss er auf die Reihenfolge schlie�
 ## OpenAPI vs. Arazzo vs. MCP
 
 | Schicht | Hauptberuf | Agentenvorteil |
-|
----|
----|
----|
+|---|---|---|
 | API öffnen | Beschreibt API-Operationen | Verfügbare Endpunkte verstehen |
 | Arazzo | Beschreibt betriebsübergreifende Arbeitsabläufe | Verstehen, wie eine Aufgabe erledigt wird |
 | PCM | Macht aufrufbare Tools und Ressourcen verfügbar | Aktionen über eine Agentenschnittstelle aufrufen |
@@ -70,9 +67,7 @@ Arazzo unterstützt die Schritte 2 bis 5, indem es mehrstufige Arbeitsabläufe e
 ## Starke Anwendungsfälle
 
 | Anwendungsfall | Warum Arazzo hilft |
-|
----|
----|
+|---|---|
 | E-Commerce-Zahlung | Warenkorb, Versand, Steuern, Zahlung und Bestätigung erfolgen nacheinander |
 | B2B-Angebotsanfrage | Berechtigung, Konfiguration, Preise und Versand hängen voneinander ab |
 | Reisebuchung | Verfügbarkeit, Tarifbestimmungen, Passagierdaten und Bestätigung werden bestellt |
@@ -100,10 +95,7 @@ Besonders wichtig sind Erfolgskriterien. Agenten müssen wissen, was „erledigt
 Für eine Terminbuchungs-API:
 
 | Schritt | Betrieb | Später verwendete Ausgabe |
-|
----|
----|
----|
+|---|---|---|
 | 1 | `list_services` | `service_id` |
 | 2 | `list_available_slots` | `slot_id` |
 | 3 | `create_booking` | `booking_id` |

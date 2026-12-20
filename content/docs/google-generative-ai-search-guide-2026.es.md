@@ -29,9 +29,7 @@ Eso hace que esta página sea importante para los equipos que ven consejos contr
 ## Lo que realmente importa para la visibilidad de búsqueda de IA de Google
 
 | Área | Acción práctica |
-|
----|
----|
+|---|---|
 | Capacidad de rastreo | Haga que el contenido importante sea accesible para el robot de Google. |
 | Indexabilidad | Evite no indexación accidental, recursos bloqueados o errores canónicos. |
 | Controles de fragmentos | Comprenda cómo `nosnippet`, `max-snippet` y los controles de vista previa afectan la elegibilidad. |
@@ -49,10 +47,7 @@ Google dice explícitamente que los propietarios de sitios no necesitan crear nu
 Eso no hace que `llms.txt` sea inútil. Significa que debe estar enmarcado correctamente:
 
 | Artefacto | Función de búsqueda de Google | Rol del agente |
-|
----|
----|
----|
+|---|---|---|
 | Mapa del sitio XML | Soporte de descubrimiento de URL | No es suficiente para el contexto del agente |
 | robots.txt | Señales de permiso de rastreo | Útil pero no una guía de contenido |
 | `llms.txt` | No utilizado especialmente por la Búsqueda de Google | Útil para agentes o servicios que eligen leerlo |

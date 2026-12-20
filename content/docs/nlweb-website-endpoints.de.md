@@ -37,10 +37,7 @@ Die meisten Websites denken immer noch in drei Ebenen:
 NLWeb zielt auf eine vierte Ebene ab: Endpunkte in natürlicher Sprache für KI-gestützte Agenten und Benutzer.
 
 | Schicht | Hauptbenutzer | Typisches Format |
-|
----|
----|
----|
+|---|---|---|
 | Website | Menschlicher Besucher | HTML |
 | Sitemap | Such-Tracker | XML |
 | Strukturierte Daten | Suchsysteme und künstliche Intelligenz | Schema.org JSON-LD |
@@ -77,11 +74,10 @@ Auch wenn Sie NLWeb noch nicht implementieren, bereiten Sie die Datenschicht vor
 
 Dies überschneidet sich mit [AI Agent Website Programming](/de/docs/programming-websites-for-ai-agents/) und [Agent-Ready Web Applications](/de/docs/agent-ready-web-apps/).
 
-## NLWeb vs. Scraping| Frage | Geschabt | Endpunkt im NLWeb-Stil |
-|
----|
----|
----|
+## NLWeb vs. Scraping
+
+| Frage | Geschabt | Endpunkt im NLWeb-Stil |
+|---|---|---|
 | Kontrolliert die Website die Form der Antwort? | Im Allgemeinen nicht | Ja |
 | Kann der Agent eine bestimmte Frage stellen? | Indirekt | Ja |
 | Ist die Ausgabe mit den Quelldaten verknüpft? | Oft zerbrechlich | Kontrollierbarer |

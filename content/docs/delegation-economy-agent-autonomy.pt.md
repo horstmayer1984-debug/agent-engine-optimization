@@ -56,11 +56,7 @@ Relevância do AEO: máxima. Seus sistemas devem suportar consultas de monitoram
 ## Como os níveis se relacionam com o investimento AEO
 
 | Nível | Função do agente | Prioridade AEO | Infraestruturas essenciais |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 0 Somente humanos | Nenhum | Nenhum | Marketing tradicional |
 | 1 compareceu | Orientador de pesquisa | Camada de leitura (GEO) | Conteúdo estruturado, esboço, perguntas frequentes |
 | 2 Semiautônomo | Pesquisador e construtor de carrinho | Leia mais camada de execução | Dados estruturados, critérios de comparação |

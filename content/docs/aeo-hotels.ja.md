@@ -1,6 +1,6 @@
 ---
-title: "ホテル向け AEO: AI アシスタントを予約可能にします。"
-metaTitle: "ホテル向け AEO: AI アシスタントを予約可能にします。"
+title: "ホテル向け AEO: AI アシスタントを予約可能にします"
+metaTitle: "ホテル向け AEO: AI アシスタントを予約可能にします"
 date: 2026-04-14
 weight: 101
 category: "Industry"

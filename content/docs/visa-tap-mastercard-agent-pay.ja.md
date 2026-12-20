@@ -1,6 +1,6 @@
 ---
-title: "Visa TAP と Mastercard Agent Pay: カード ネットワーク支払い。"
-metaTitle: "Visa TAP と Mastercard Agent Pay: プロトコル ガイド。"
+title: "Visa TAP と Mastercard Agent Pay: カード ネットワーク支払い"
+metaTitle: "Visa TAP と Mastercard Agent Pay: プロトコル ガイド"
 date: 2026-05-08
 weight: 121
 category: "Architecture"
@@ -22,10 +22,7 @@ Visa TAP と Mastercard Agent Pay は、既存のカード ネットワーク �
 ## 簡単な比較
 
 |基準 | Visa Trusted Agent プロトコル | Mastercard 代理店支払い |
-|
----|
----|
----|
+|---|---|---|
 |主な目的 |販売者が正規の AI エージェントを識別し、認証情報のコンテキストを渡すのを支援 | Mastercard のトークン化と支払いネットワーク機能を通じてエージェントのトランザクションを可能にする |
 |中心機構 |エージェント ID と信頼できるリクエスト コンテキスト | Mastercard Agentic トークンとトークン化された支払い資格情報 |
 |ベストフィット | Merchant Trust、エージェント検証、支払いコンテキスト |カードベースのエージェント購入とネットワーク制御の認証 |
@@ -48,10 +45,10 @@ Mastercard Agent Pay は、Mastercard のトークン化インフラストラク
 
 ## x402 との違いは何ですか
 
-x402 は Web ネイティブであり、多くの場合ステーブルコインを対象としています。 Visa TAP と Mastercard Agent Pay はカード ネットワークを対象としています。|使用例 |最適なファーストフィット |
-|
----|
----|
+x402 は Web ネイティブであり、多くの場合ステーブルコインを対象としています。 Visa TAP と Mastercard Agent Pay はカード ネットワークを対象としています。
+
+|使用例 |最適なファーストフィット |
+|---|---|
 | API リクエストごとの支払い | x402 |
 | AIエージェントが量販店でカード決済で購入 | Visa TAP または Mastercard 代理店支払い |
 |販売者は支払い前に代理店の身元を証明するサインを求めています |タップビザ |

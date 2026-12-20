@@ -4,8 +4,8 @@ metaTitle: "Como escrever llms.txt para agentes de IA"
 date: 2026-04-12
 weight: 62
 category: "Guide"
-description: "llms.txt é o mecanismo de descoberta de agente mais simples e capaz. Estrutura exata, regras de conteúdo, geração dinâmica para sites grandes e."
-metaDescription: "llms.txt é o mecanismo de descoberta de agente mais simples e capaz. Estrutura exata, regras de conteúdo, geração dinâmica para sites grandes e."
+description: "Guia prático de llms.txt para agentes de IA: estrutura exata em Markdown, regras de conteúdo, erros comuns e geração dinâmica para sites grandes."
+metaDescription: "Aprenda a estruturar um arquivo llms.txt eficaz para descoberta por agentes de IA, com regras de conteúdo, exemplos reais e automação para grandes catálogos."
 summary: "llms.txt informa aos agentes de IA o que seu site oferece e como interagir com ele. Este guia aborda a formatação exata, regras de conteúdo, erros comuns e como gerá-los dinamicamente para sites grandes."
 keywords:
   - "guia llms.txt"
@@ -65,10 +65,7 @@ Isso cria um sistema de descoberta de duas camadas: os agentes que começam com 
 ## Comparação: com vs sem llms.txt
 
 | Métrica | Sem llms.txt | Com llms.txt |
-|
----|
----|
----|
+|---|---|---|
 | Taxa de descoberta de agentes | Abaixo de 10 por cento | Até 80 por cento |
 | Tempo para a primeira interação do agente | Dias (rastreamento obrigatório) | Segundos (leitura de arquivo único) |
 | Precisão de extração | Variável (depende da qualidade da página) | Alto (resumo estruturado) |

@@ -33,10 +33,7 @@ Aquí es donde importa la arquitectura CMS. Lea las guías más amplias de [opti
 ## Comparación de arquitectura para sistemas de IA
 
 | Requisito | CMS tradicional | CMS sin cabeza |
-|
----|
----|
----|
+|---|---|---|
 | HTML rastreable | A menudo fuerte por defecto | Depende de la representación frontal |
 | Contenido estructurado | A menudo se mezclan bloques de páginas interiores | Fuerte si los modelos de contenido están bien diseñados |
 | Reutilización en todos los canales | Limitado | Fuerte |
@@ -81,9 +78,7 @@ Fallos comunes:
 ## Los mejores modelos de contenido para la búsqueda por IA
 
 | Tipo de contenido | Campos compatibles con la IA |
-|
----|
----|
+|---|---|
 | Guía | pregunta, respuesta corta, pasos, fuentes, páginas relacionadas |
 | Producto | nombre, categoría, precio, limitaciones, disponibilidad, comparaciones |
 | Preguntas frecuentes | pregunta, respuesta directa, fuente de apoyo |

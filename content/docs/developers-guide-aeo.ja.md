@@ -1,6 +1,6 @@
 ---
-title: "開発者が Web サイトを作成する方法。"
-metaTitle: "エージェントおよび AEO 対応サイトの開発者ガイド。"
+title: "開発者が Web サイトを作成する方法"
+metaTitle: "エージェントおよび AEO 対応サイトの開発者ガイド"
 date: 2026-03-22
 weight: 20
 category: "Guide"

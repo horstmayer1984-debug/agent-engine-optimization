@@ -50,10 +50,7 @@ Os aplicativos MCP adicionam uma camada de interface de usuário sem forçar os 
 ## Aplicativos MCP versus aplicativos da Web regulares
 
 | Pergunta | Aplicativo web independente | Aplicação MCP |
-|
----|
----|
----|
+|---|---|---|
 | Onde é renderizado? | Site ou aba separada | Dentro do host MCP |
 | O contexto da conversa é preservado? | Geralmente não | Sim |
 | O melhor para | Produtos completos | Trechos de fluxo de trabalho e interface de usuário vinculada a ferramentas |

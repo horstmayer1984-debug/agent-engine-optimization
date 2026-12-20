@@ -19,9 +19,7 @@ Las mejores herramientas AEO para compañías de seguros ayudan a los agentes de
 ## Categorías de herramientas
 
 | Categoría | Qué resuelve |
-|
----|
----|
+|---|---|
 | Generadores de esquemas | Marcar productos, preguntas frecuentes, organizaciones y servicios |
 | Herramientas de documentación API | Hacer comprensibles los puntos finales de cotización, reclamos y elegibilidad |
 | Herramientas de la base de conocimientos | Estructurar explicaciones de políticas y contenido de soporte |
@@ -39,9 +37,7 @@ Lea a continuación: [AEO para compañías de seguros](/es/docs/aeo-insurance-ca
 No seleccione una herramienta AEO solo de una lista de funciones. Pruébelo con una comparación de pólizas real, una solicitud de cotización y un flujo de trabajo de admisión de reclamos. La herramienta debe preservar las exclusiones y las reglas de elegibilidad cuando transforma contenido o genera datos estructurados.
 
 | Criterio | Qué verificar |
-|
----|
----|
+|---|---|
 | Fidelidad de las políticas | Coberturas, exclusiones, límites y fechas de vigencia siguen siendo explícitas |
 | Control del flujo de trabajo | Las acciones de alto impacto pueden requerir controles de identidad o aprobación humana |
 | Evidencia | La producción generada se puede rastrear hasta una fuente política autorizada |

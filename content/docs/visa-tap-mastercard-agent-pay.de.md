@@ -22,10 +22,7 @@ Diese Unterscheidung ist wichtig, da die meisten Händler bereits Kartennetzwerk
 ## Schneller Vergleich
 
 | Kriterium | Visa Trusted Agent-Protokoll | Mastercard-Agentenzahlung |
-|
----|
----|
----|
+|---|---|---|
 | Hauptzweck | Helfen Sie Händlern, legitime KI-Agenten zu identifizieren und Anmeldeinformationskontext weiterzugeben | Ermöglichen Sie Agententransaktionen durch die Tokenisierungs- und Zahlungsnetzwerkfunktionen von Mastercard |
 | Zentraler Mechanismus | Agentenidentität und vertrauenswürdiger Anforderungskontext | Mastercard Agentic Tokens und tokenisierte Zahlungszugangsdaten |
 | Beste Passform | Händlervertrauen, Agentenüberprüfung, Zahlungskontext | Kartenbasierter Agenteneinkauf und netzwerkgesteuerte Autorisierung |
@@ -48,10 +45,10 @@ Die zentrale Idee besteht nicht darin, das Kartennetzwerk zu ersetzen. Ihr Ziel 
 
 ## Wie unterscheiden sie sich von x402
 
-x402 ist webnativ und wird oft auf Stablecoins ausgerichtet. Visa TAP und Mastercard Agent Pay richten sich an das Kartennetzwerk.| Anwendungsfall | Beste erste Passform |
-|
----|
----|
+x402 ist webnativ und wird oft auf Stablecoins ausgerichtet. Visa TAP und Mastercard Agent Pay richten sich an das Kartennetzwerk.
+
+| Anwendungsfall | Beste erste Passform |
+|---|---|
 | Zahlung pro API-Anfrage | x402 |
 | KI-Agent kauft bei großem Einzelhändler mit Kartenzahlung ein | Visa TAP- oder Mastercard-Agentenzahlung |
 | Händler verlangt vor der Zahlung Identitätsnachweise des Agenten | TAP-Visum |

@@ -43,11 +43,10 @@ O [Modelo de Maturidade de Otimização de IA](/pt/docs/ai-optimization-maturity
 
 ---
 
-## Meça cada superfície de descoberta separadamenteA pesquisa de IA não é um único canal. Uma página pode ter um bom desempenho na pesquisa clássica, aparecer nas respostas geradas e ainda assim falhar quando um agente tentar usar seus dados. Crie uma visualização de medição que separe esses resultados.| Camada | Questão principal | Evidências úteis |
-|
----|
----|
----|
+## Meça cada superfície de descoberta separadamenteA pesquisa de IA não é um único canal. Uma página pode ter um bom desempenho na pesquisa clássica, aparecer nas respostas geradas e ainda assim falhar quando um agente tentar usar seus dados. Crie uma visualização de medição que separe esses resultados.
+
+| Camada | Questão principal | Evidências úteis |
+|---|---|---|
 | Pesquisar | Os usuários podem encontrar a página? | Impressões, classificações, cliques, status indexado |
 | Resposta | A página é renderizada com precisão? | Citações, menções, qualidade das respostas extraídas |
 | Agente | Uma tarefa pode ser concluída? | Chamadas de ferramentas, erros de validação, taxa de conclusão |

@@ -50,10 +50,7 @@ Ohne einen standardmäßigen Eingabefluss können Server inkonsistente Eingabeau
 ## Elicitation vs. normale Chat-Fragen
 
 | Funktion | Normale Chat-Frage | MCP erhalten |
-|
----|
----|
----|
+|---|---|---|
 | Herkunft anfordern | Assistent oder Benutzer | MCP-Server über Client |
 | Antwortformat | Freitext | Strukturiertes Schema |
 | Benutzeroptionen | Reagiert normalerweise oder ignoriert | Akzeptieren, ablehnen, stornieren |
@@ -77,10 +74,7 @@ Die MCP-Spezifikation besagt, dass Server get nicht zum Anfordern vertraulicher 
 ## Gute Anwendungsfälle
 
 | Anwendungsfall | Gutes Empfangsfeld | Schlechtes Abrufen des Feldes |
-|
----|
----|
----|
+|---|---|---|
 | Support-Triage | Prioritätsstufe | Kundenpasswort |
 | Umsetzung | Zielumgebung | Cloud-Root-Schlüssel |
 | Akquisitionen | Zugelassener Lieferant | Vollständige Kartennummer |

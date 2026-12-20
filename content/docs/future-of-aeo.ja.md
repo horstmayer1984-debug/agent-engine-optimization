@@ -1,6 +1,6 @@
 ---
-title: "AEO の将来: エージェント エンジンの最適化はどのようになるか。"
-metaTitle: "エージェント エンジン最適化の未来。"
+title: "AEO の将来: エージェント エンジンの最適化はどのようになるか"
+metaTitle: "エージェント エンジン最適化の未来"
 date: 2026-03-18
 weight: 14
 category: "Analysis"

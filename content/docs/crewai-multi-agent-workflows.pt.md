@@ -29,9 +29,7 @@ Para um tópico mais amplo, consulte [Gerenciamento multiagente de IA](/pt/docs/
 ## O que os agentes baseados em funções precisam dos sites
 
 | Função do agente | Requisito do site |
-|
----|
----|
+|---|---|
 | Agente de investigação | Definições claras, fontes, tabelas comparativas |
 | Agente de planejamento | Fluxos de trabalho passo a passo e regras de elegibilidade |
 | Agente de Execução | APIs, Formulários, Ferramentas e Status de Confirmação |
@@ -55,9 +53,7 @@ Isso se conecta a [Evidência de Disputas Comerciais entre Agentes](/pt/docs/age
 ## Riscos multiagentes
 
 | Risco | Mitigação |
-|
----|
----|
+|---|---|
 | Instruções contraditórias | Publique uma fonte de política canônica. |
 | Contexto ausente | Use IDs de tarefas e páginas de status estáveis. |
 | Execução insegura | Exigir aprovações e licenças de escopo. |

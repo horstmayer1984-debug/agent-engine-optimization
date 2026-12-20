@@ -45,10 +45,7 @@ Intentar omitir la optimización del motor de respuesta y pasar directamente a l
 ## Tabla comparativa
 
 | Aspecto | Optimización del motor de respuesta | Optimización del motor del agente |
-|
----|
----|
----|
+|---|---|---|
 | Gol | Ser citado en respuestas de IA | Realice transacciones mediante agentes de IA |
 | Capa | Leer capa | Capa de ejecución |
 | Base técnica | Marcado de esquema, contenido estructurado | API, puntos finales deterministas, protocolos |

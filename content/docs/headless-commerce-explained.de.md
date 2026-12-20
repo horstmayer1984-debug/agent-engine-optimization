@@ -48,10 +48,7 @@ Das Ziel besteht nicht darin, „aus dem Kopf zu laufen“. Das Ziel ist ein Ges
 ## Vorteile und Risiken
 
 | Bereich | Nutzen | Risiko |
-|
----|
----|
----|
+|---|---|---|
 | Design | Volle Kontrolle über die Vitrine | Mehr Frontend-Engineering |
 | Leistung | Statische oder vom Server gerenderte Seiten können schnell sein | Schlechtes JavaScript kann Seiten langsamer machen |
 | Mehrkanal | Ein Backend kann viele Frontends bedienen | Mehr Datenkonsistenzarbeit |

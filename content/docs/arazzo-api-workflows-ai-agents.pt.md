@@ -45,10 +45,7 @@ Se um agente vir apenas terminais individuais, ele deverá inferir a sequência.
 ## OpenAPI x Arazzo x MCP
 
 | Camada | Trabalho principal | Benefício de agente |
-|
----|
----|
----|
+|---|---|---|
 | API aberta | Descreve operações de API | Compreendendo os endpoints disponíveis |
 | Arazzo | Descreve fluxos de trabalho entre operações | Entenda como concluir uma tarefa |
 | PCM | Expõe ferramentas e recursos que podem ser chamados | Invocar ações por meio de uma interface de agente |
@@ -70,9 +67,7 @@ Arazzo oferece suporte às etapas 2 a 5, tornando explícitos os fluxos de traba
 ## Casos de uso fortes
 
 | Caso de uso | Por que Arazzo ajuda |
-|
----|
----|
+|---|---|
 | Pagamento de comércio eletrônico | Carrinho, frete, imposto, pagamento e confirmação acontecem em sequência |
 | Solicitação de orçamento B2B | Elegibilidade, configuração, preço e envio dependem uns dos outros |
 | Reserva de viagens | Disponibilidade, regras tarifárias, dados do passageiro e confirmação são solicitados |
@@ -100,10 +95,7 @@ Os critérios de sucesso são especialmente importantes. Os agentes precisam sab
 Para uma API de reserva de compromissos:
 
 | Etapa | Operação | Saída usada posteriormente |
-|
----|
----|
----|
+|---|---|---|
 | 1 | `lista_serviços` | `ID_serviço` |
 | 2 | `lista_disponíveis_slots` | `slot_id` |
 | 3 | `criar_reserva` | `id_reserva` |

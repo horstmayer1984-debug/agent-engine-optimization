@@ -64,10 +64,7 @@ La [guía de implementación de AEO](/es/docs/implement-aeo/) cubre la implement
 ## Comparación: optimización de palabras clave versus mapeo de entidades
 
 | Enfoque | Optimización de palabras clave | Mapeo de entidades |
-|
----|
----|
----|
+|---|---|---|
 | Lo que le dice a la IA | Qué palabras aparecen en la página | Qué conceptos cubre la página y cómo se relacionan |
 | Precisión de citas | Bajo, puede coincidir con consultas incorrectas | Alto, coincide con consultas de entidades específicas con precisión |
 | Autoridad temática | Amplia cobertura de palabras clave | Cobertura profunda de entidades con relaciones explícitas |

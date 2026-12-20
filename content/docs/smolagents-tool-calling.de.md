@@ -27,10 +27,7 @@ Das GitHub-Plugin hat auch das Hugging Face-Agenten-Ökosystem aufgetaucht, eins
 ## CodeAgent vs. ToolCallingAgent für AEO
 
 | Agententyp | Wie es funktioniert | Website-Anforderung |
-|
----|
----|
----|
+|---|---|---|
 | Code-Agent | Generieren Sie Code zum Aufrufen von Tools oder Berechnen | Klare Beispiele, sichere Sandboxes, deterministische Ergebnisse |
 | Tool Call Agent | Strukturierte Aufrufe an Tools ausgeben | Toolnamen, JSON-Schemas, Validierung, Fehlermeldungen |
 | Browser-Agent | Visuelle Seiten bedienen | Semantische Benutzeroberfläche, Beschriftungen, stabile Formen, klare Zustände |
@@ -54,9 +51,7 @@ Anleitungen auf Protokollebene finden Sie unter [MCP-Ressourcen vs. Tools vs. Ei
 smolagents ist kein Website-Optimierungstool. Es ist ein Zeichen dafür, wie Agentenentwickler denken. Sie wollen keine vagen Seiten. Sie brauchen konkrete Maßnahmen.
 
 | Seitentyp | Verbesserte Agentenliste |
-|
----|
----|
+|---|---|
 | API-Dokumente | Fügen Sie Vorgangsbeispiele, Fehler und Authentifizierungsstatus hinzu. |
 | Preisseite | Plangrenzen in einer Vergleichstabelle veröffentlichen. |
 | E-Commerce-Seite | Anzeigevarianten, Lagerbestand, Preis, Versand und Retouren. |

@@ -65,11 +65,7 @@ Uma infraestrutura completa pronta para agentes poderia usar todos os três: MCP
 ## Comparação de protocolo
 
 | Aparência | PCM | PCU | ACP |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Desenvolvedor | Anthropo (Fundação Linux) | Google com Shopify e parceiros | OpenAI com faixa |
 | Objetivo principal | Acesso a dados e ferramentas | Ciclo de vida comercial completo | Pagamento no chat |
 | Base técnica | JSON-RPC 2.0 | Declaração de capacidade mais AP2 | Token de pagamento compartilhado |

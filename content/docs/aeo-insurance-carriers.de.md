@@ -61,10 +61,7 @@ Betreiber, die den vollständigen AEO-Stack einsetzen, berichten von zwei- bis d
 ## Vergleich: Traditioneller Spediteur vs. AEO-fähiger Spediteur
 
 | Aussehen | Traditionelle Betreiber-Website | AEO-fähiger Träger |
-|
----|
----|
----|
+|---|---|---|
 | Produktentdeckung | Marketingseiten mit herunterladbaren PDF-Dateien | Strukturierte Richtliniendaten mit Schema-Markup |
 | Zitieren | Lead-Erfassungsformular mit menschlichem Rückruf | Echtzeit-API, das strukturierte Angebote zurückgibt |
 | Bewerbung | Mehrseitiges Webformular | Deterministischer API-Endpunkt |

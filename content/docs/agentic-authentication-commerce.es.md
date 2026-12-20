@@ -50,9 +50,7 @@ Para los comerciantes, la señal es clara: la identidad del agente y la autentic
 ## AP2 frente a intención verificable frente a FIDO
 
 | Capa | Rol |
-|
----|
----|
+|---|---|
 | AP2 | Protocolo de autorización de pago con mandatos de pago y pago |
 | Intención verificable | Capa de confianza que vincula identidad, intención y acción en un registro que preserva la privacidad |
 | FIDO | Organismo de normalización para la autenticación y el trabajo relacionado con la interacción de agentes |
@@ -78,9 +76,7 @@ Esta no es sólo una función de pago. Afecta el soporte, el fraude, los reembol
 ## Tabla de preparación para la autenticación
 
 | Pregunta del comerciante | Por qué es importante |
-|
----|
----|
+|---|---|
 | ¿Podemos distinguir una sesión humana de una sesión de agente? | La política y el riesgo difieren || ¿Podemos verificar quién autorizó al agente? | La compra delegada necesita prueba |
 | ¿Podemos ver el alcance de la intención? | Los agentes deben mantenerse dentro de las limitaciones |
 | ¿Podemos almacenar evidencia de auditoría? | Las disputas necesitan hechos |

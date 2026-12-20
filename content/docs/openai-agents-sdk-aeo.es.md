@@ -29,9 +29,7 @@ Esto se conecta directamente a [La capa de ejecución](/es/docs/execution-layer/
 ## Lecciones de AEO del diseño del SDK del agente
 
 | Patrón SDK | Implicaciones del AEO para los sitios web |
-|
----|
----|
+|---|---|
 | Herramientas | Publicar acciones, parámetros, límites y resultados claros. |
 | Traspasos | Defina cuándo un agente, equipo o flujo de trabajo debe pasar el control a otro. |
 | Barandillas | Agregue verificaciones de políticas antes de acciones riesgosas como compras o cambios de cuenta. |
@@ -58,9 +56,7 @@ Cada acción debe tener entradas, salidas, estados permitidos y manejo de errore
 ## Lista de verificación de implementación
 
 | Tarea | Por qué es importante |
-|
----|
----|
+|---|---|
 | Crear URL de tareas estables | Los agentes necesitan puntos de entrada canónicos. |
 | Operaciones de API de documentos | Los agentes que utilizan herramientas necesitan esquemas claros. |
 | Agregar estados de aprobación humana | Las acciones arriesgadas no deben ejecutarse en silencio. |

@@ -1,6 +1,6 @@
 ---
-title: "エージェント エンジン最適化の使用例。"
-metaTitle: "開発者とワークフローのための AEO の使用例。"
+title: "エージェント エンジン最適化の使用例"
+metaTitle: "開発者とワークフローのための AEO の使用例"
 date: 2026-03-19
 weight: 24
 category: "Guide"

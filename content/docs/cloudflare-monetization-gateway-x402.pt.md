@@ -46,10 +46,7 @@ Isso amplia a lógica abordada em [Pagamentos de agente x402](/pt/docs/x402-agen
 ## Onde isso afeta o AEO?
 
 | Recurso | Pergunta AEO | Padrão de monetização |
-|
----|
----|
----|
+|---|---|---|
 | Artigo premium | Os agentes podem descobrir o resumo público? | Resumo gratuito, texto completo pago |
 | Conjunto de dados | Os agentes conseguem entender o preço e o layout? | Pagamento por solicitação ou lote de linhas |
 | Ponto final da API | Os agentes podem ligar para você com segurança? | Endpoint pago com limites de uso |
@@ -68,10 +65,10 @@ A mudança importante é da monetização de páginas para monetização de recu
 
 AEO ainda começa com capacidade de descoberta. Se um agente não conseguir encontrar o recurso ou compreender seu valor, o suporte pago não ajudará.
 
-## Riscos e questões abertas| Problema | Por que é importante |
-|
----|
----|
+## Riscos e questões abertas
+
+| Problema | Por que é importante |
+|---|---|
 | Identidade do agente | O ordenante, o utilizador e o agente operador podem ser partes diferentes |
 | Reembolsos | O acesso automatizado pode criar disputas sobre se o resultado foi útil |
 | Abuso | O acesso pago não elimina o risco de segurança |

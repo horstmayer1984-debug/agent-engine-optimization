@@ -65,10 +65,7 @@ Dadurch entsteht ein zweistufiges Erkennungssystem: Agenten, die mit llms.txt be
 ## Vergleich: mit vs ohne llms.txt
 
 | Metrisch | Ohne llms.txt | Mit llms.txt |
-|
----|
----|
----|
+|---|---|---|
 | Agentenerkennungsrate | Unter 10 Prozent | Bis zu 80 Prozent |
 | Zeit bis zur ersten Agenteninteraktion | Tage (Crawling erforderlich) | Sekunden (Einzeldatei lesen) |
 | Extraktionspräzision | Variabel (abhängig von der Qualität der Seite) | Hoch (strukturierte Zusammenfassung) |

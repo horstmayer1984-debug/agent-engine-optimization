@@ -27,10 +27,7 @@ La [descripción general de protocolos](/es/docs/protocols/) explica el aspecto 
 ## Prioridades AEO específicas de cada país
 
 | Prioridad | Por qué es importante para las empresas alemanas | Implementación práctica |
-|
----|
----|
----|
+|---|---|---|
 | Identidad jurídica | Los agentes deben verificar la entidad comercial | Mantenga consistentes el pie de imprenta, la dirección, el IVA y los datos de contacto |
 | Cobertura de idiomas | Los compradores alemanes e ingleses pueden realizar consultas de forma diferente | Mapa de términos equivalentes en alemán e inglés |
 | Expectativas de confianza de la UE | El escrutinio de la IA, la privacidad y la seguridad es alto | Publicar límites claros entre el uso de datos y el uso de agentes |
@@ -58,10 +55,7 @@ Utilice enlaces internos de páginas comerciales a páginas de referencia. Por e
 Las empresas alemanas deberían evitar exponer demasiado pronto las acciones de los agentes sin restricciones. Comience con acciones de bajo riesgo y agregue controles gradualmente.
 
 | Tipo de acción | Buen primer paso | Controles requeridos |
-|
----|
----|
----|
+|---|---|---|
 | Descubrimiento de productos | Datos estructurados públicos | Identificadores de productos consistentes |
 | Solicitud de cotización | Formulario de admisión legible por el agente o API | Reglas de consentimiento y enrutamiento |
 | Verificación de disponibilidad | API pública o de socios | Datos nuevos y límites de tarifas |

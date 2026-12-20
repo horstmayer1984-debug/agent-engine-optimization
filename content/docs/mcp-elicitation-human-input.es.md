@@ -50,10 +50,7 @@ Sin un flujo de entrada estándar, los servidores pueden inventar patrones de av
 ## Elicitación versus preguntas de chat normales
 
 | Característica | Pregunta de chat normal | Obtención de MCP |
-|
----|
----|
----|
+|---|---|---|
 | Solicitar origen | Asistente o usuario | Servidor MCP a través del cliente |
 | Formato de respuesta | Texto libre | Esquema estructurado |
 | Opciones de usuario | Normalmente responde o ignora | Aceptar, rechazar, cancelar |
@@ -77,10 +74,7 @@ La especificación MCP dice que los servidores no deben utilizar la obtención p
 ## Buenos casos de uso
 
 | Caso de uso | Buen campo de obtención | Mal campo de obtención |
-|
----|
----|
----|
+|---|---|---|
 | Triaje de apoyo | Nivel de prioridad | Contraseña de cliente |
 | Implementación | Entorno objetivo | Clave raíz de la nube |
 | Adquisiciones | Proveedor aprobado | Número de tarjeta completo |

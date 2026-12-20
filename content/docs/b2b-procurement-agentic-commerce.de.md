@@ -36,9 +36,7 @@ Dies macht B2B zu einem praktischen Weg zur Autonomie der Level 3 und 4 auf den 
 ## Vorbereitungstisch für Lieferanten
 
 | Anforderung | Warum Agenten es brauchen |
-|
----|
----|
+|---|---|
 | Maschinenlesbarer Katalog | Vergleich von Produkten und Dienstleistungen |
 | Vertragspreise | Korrektes Angebot und Budgetüberprüfung |
 | Lagerbestand und Lieferzeit | Machbare Compliance |
@@ -81,10 +79,7 @@ Bei der [Agent Engine Optimization](/de/docs/what-is-aeo/) wird dadurch die Webs
 ## Risiken
 
 | Risiko | Warum ist es wichtig | Schadensbegrenzung |
-|
----|
----|
----|
+|---|---|---|
 | Falsche Lieferantenauswahl | Agent versteht die Berechtigung falsch | Genehmigte Lieferantenregeln veröffentlichen || Budgetüberschreitung | Dem Agent fehlen Felder für Gesamtkosten | Beinhaltet Versand, Steuern, Gebühren und Bedingungen |
 | Mangelnde Compliance | Erforderliche Zertifizierungen in PDF-Dateien versteckt | Strukturkonformitätsfelder |
 | Lieferfehler | Langfristige Lieferzeit | Verfügbarkeit in Echtzeit anzeigen |

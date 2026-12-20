@@ -31,10 +31,7 @@ En estos momentos, el agente necesita más que contenido. Necesita datos, reglas
 ## Comparación
 
 | Capa | GEO | Optimización del motor del agente |
-|
----|
----|
----|
+|---|---|---|
 | Objetivo principal | Ser incluido en las respuestas de AI | Ser utilizable por agentes autónomos |
 | Salida principal | Mención, cita, resumen | Finalización de tareas, transacción, solicitud |
 | Principales activos | Contenido, entidades, autoridad | Contenido, datos, API, políticas, flujos de trabajo |
@@ -58,9 +55,7 @@ El [marco de optimización de búsqueda de IA](/es/docs/ai-search-optimization/)
 Utilice el recorrido del usuario fallido para elegir la disciplina. Si una respuesta de IA omite la marca o la describe incorrectamente, investigue la claridad de la entidad, la calidad de la fuente, los enlaces internos y las señales de citas GEO. Si se recomienda la marca pero el agente no puede verificar la disponibilidad, calcular un total o completar la tarea, la brecha se encuentra en la capa de ejecución.
 
 | Fallo observado | Respuesta primaria |
-|
----|
----|
+|---|---|
 | La marca no aparece en las respuestas relevantes | GEO y trabajo de autoridad temática |
 | Los hechos se citan incorrectamente | Claridad de fuentes y contenido estructurado |
 | El agente no puede comparar opciones | Campos y restricciones deterministas |

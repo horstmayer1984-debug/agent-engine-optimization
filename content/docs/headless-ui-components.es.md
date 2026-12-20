@@ -29,10 +29,7 @@ Esta es la versión de interfaz de usuario de [software sin cabeza](/es/docs/wha
 ## UI sin cabeza frente a bibliotecas de componentes con estilo
 
 | Pregunta | Biblioteca de interfaz de usuario con estilo | Biblioteca de interfaz de usuario sin cabeza |
-|
----|
----|
----|
+|---|---|---|
 | ¿Incluye diseño visual? | Sí | Estilo mínimo o nulo |
 | ¿Más rápido para proyectos simples? | Generalmente sí | Generalmente no |
 | ¿Lo mejor para sistemas de diseño personalizados? | A veces | Generalmente sí |
@@ -74,9 +71,7 @@ La interfaz de usuario sin cabeza es una buena opción cuando la experiencia del
 Buenos casos de uso:
 
 | Caso de uso | Por qué encaja la interfaz de usuario sin cabeza |
-|
----|
----|
+|---|---|
 | Paneles de control SaaS | Los diseños personalizados y las interacciones reutilizables son importantes |
 | Sistemas de diseño | Los equipos pueden estandarizar el comportamiento y el estilo por separado |
 | Aplicaciones empresariales | La accesibilidad y la coherencia necesitan gobernanza |

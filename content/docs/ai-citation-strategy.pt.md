@@ -52,9 +52,7 @@ As citações de IA criam visibilidade, mas a visibilidade por si só não é um
 Escolha as páginas que você deseja que os mecanismos de resposta façam referência e classifique cada afirmação importante nessas páginas. Uma declaração pode ser uma definição, uma observação apoiada por uma fonte nomeada, um resultado do seu próprio método documentado ou uma recomendação editorial. Se não se enquadrar em nenhuma dessas categorias, reescreva-o ou exclua-o.
 
 | Tipo de declaração | O que a página deve mostrar |
-|
----|
----|
+|---|---|
 | Definição | Âmbito claro e distinção de termos relacionados || Fato externo | Link para a fonte principal e data relevante |
 | Achado original | Método, amostra, limitações e data de atualização |
 | Recomendação | Critérios de decisão e compensações conhecidas |

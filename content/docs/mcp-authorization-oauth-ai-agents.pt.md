@@ -45,10 +45,7 @@ Todo fluxo de trabalho precisa de uma resposta clara: para quem o agente atua, o
 ## MCP público vs MCP restrito
 
 | Tipo de servidor MCP | Exemplo | Autorização necessária |
-|
----|
----|
----|
+|---|---|---|
 | Público somente leitura | Catálogo de produtos, pesquisa de documentos, preços públicos | Geralmente nenhum |
 | Ação pública | Assinatura de boletim informativo, solicitação de listagem pública | Controles anti-abuso de baixa fricção |
 | Leitura do escopo do usuário | Detalhes da conta, status do pedido | OAuth e consentimento do usuário |
@@ -60,9 +57,7 @@ A maioria das empresas deveria começar com ações públicas somente leitura ou
 ## Principais conceitos de autorização
 
 | Conceito | Significado de agentes |
-|
----|
----|
+|---|---|
 | Proprietário do recurso | O usuário ou organização para a qual o agente atua |
 | Cliente MCP | O cliente agente solicitando acesso |
 | Servidor de autorização | O sistema que concede tokens |
@@ -83,9 +78,7 @@ A maioria das empresas deveria começar com ações públicas somente leitura ou
 ## Exemplo de design de escopo
 
 | Alcance ruim | Melhores escopos |
-|
----|
----|
+|---|---|
 | `acesso_conta` | `orders.read`, `orders.cancel`, `invoices.read` |
 | `reserva` | `availability.read`, `booking.create`, `booking.cancel` |
 | `administrador` | `users.invite`, `billing.read`, `settings.update` |
@@ -108,9 +101,7 @@ Adicione links para esses documentos de [llms.txt](/pt/docs/programming-llms-txt
 ## Erros comuns
 
 | Erro | Por que falha |
-|
----|
----|
+|---|---|
 | Um token amplo para todas as ferramentas | Demasiada agência e fraca auditabilidade |
 | Nenhuma documentação de capacidade pública | Agentes não conseguem agendar acesso |
 | Tokens de longa duração para ações de escrita | Maior dano se comprometido |

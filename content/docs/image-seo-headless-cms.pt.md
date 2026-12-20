@@ -29,9 +29,7 @@ Para requisitos técnicos mais amplos, consulte [Headless CMS SEO](/pt/docs/head
 ## Campos de imagem para modelar
 
 | Campo | Por que é importante |
-|
----|
----|
+|---|---|
 | Título do ativo | Organização interna e pesquisa de mídia |
 | Texto alternativo | Acessibilidade e compreensão da imagem |
 | Título | Contexto visível para usuários e sistemas de busca |
@@ -76,9 +74,8 @@ Não esconda imagens importantes em planos de fundo CSS quando elas tiverem sign
 Os pipelines de imagem CMS headless normalmente usam um CDN de imagem. Isso pode ser bom para o desempenho se a interface solicitar o tamanho e formato corretos.
 
 | Risco | Correção |
-|
----|
----|| Imagens grandes | Solicite variantes de tamanho ao serviço de imagens |
+|---|---|
+| Imagens grandes | Solicite variantes de tamanho ao serviço de imagens |
 | Mudança de projeto | Incluir dimensões ou proporção |
 | Imagem de herói lento | Pré-carregar ou priorizar imagem LCP |
 | Texto alternativo ausente | Validar campos de imagem no CMS |

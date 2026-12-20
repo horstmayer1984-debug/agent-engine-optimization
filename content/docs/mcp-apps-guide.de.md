@@ -50,10 +50,7 @@ MCP-Anwendungen fügen eine Ebene der Benutzeroberfläche hinzu, ohne dass Benut
 ## MCP-Apps im Vergleich zu regulären Web-Apps
 
 | Frage | Eigenständige Webanwendung | MCP-Anwendung |
-|
----|
----|
----|
+|---|---|---|
 | Wo wird es gerendert? | Site oder separate Registerkarte | Im MCP-Host |
 | Bleibt der Kontext des Gesprächs erhalten? | Im Allgemeinen nicht | Ja |
 | Das Beste für | Komplette Produkte | Workflow-Snippets und Tool-verknüpfte Benutzeroberfläche |

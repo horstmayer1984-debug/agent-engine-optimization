@@ -25,10 +25,7 @@ Robots.txt les dice a los rastreadores lo que pueden recuperar. Content-Signal i
 La actualización de Cloudflare del 1 de julio de 2026 agrega una preferencia de uso de contenido propuesta con tres niveles:
 
 | Valor de la señal | Plain significado | Uso práctico |
-|
----|
----|
----|
+|---|---|---|
 | `use=immediate` | Interactuar sin almacenar ni reutilizar | Agentes de navegador y ejecución de tareas |
 | `use=reference` | Índice, extracto y enlace | Cita de búsqueda y respuesta de IA |
 | `use=full` | Resumir o reproducir más completamente | Mayor tolerancia a la reutilización |
@@ -54,10 +51,7 @@ Content-Signal se encuentra entre [AI Crawlers y robots.txt](/es/docs/ai-crawler
 ## Señal de contenido frente a robots.txt frente a llms.txt
 
 | Archivo o señal | Propósito principal | Función del AEO |
-|
----|
----|
----|
+|---|---|---|
 | `robots.txt` | Preferencias de permisos de rastreo | Controla el acceso básico del rastreador |
 | Contenido-Señal | Preferencias de uso de contenido | Separa la intención de búsqueda, capacitación y reutilización |
 | `llms.txt` | Navegación curada por humanos para sistemas de IA | Ayuda a los agentes a encontrar las páginas adecuadas |
@@ -69,10 +63,7 @@ Para sitios web listos para agentes, estas capas deben coincidir. Un sitio no de
 ## Ejemplos de patrones de políticas
 
 | Modelo de negocio | Postura probable de contenido-señal | Por qué |
-|
----|
----|
----|
+|---|---|---|
 | Documentación SaaS | `search=yes,ai-train=no,use=reference` | El descubrimiento y la citación son importantes; el uso de la formación no puede || Catálogo de comercio electrónico | `search=yes,use=reference` | La visibilidad del producto y las rutas de referencia son importantes |
 | Editor pagado | `search=yes,ai-train=no,use=reference` en páginas gratuitas | Permita fragmentos mientras protege el contenido premium |
 | API de datos | Documentos públicos abiertos, puntos finales de datos cerrados | Content-Signal no exige pagos |

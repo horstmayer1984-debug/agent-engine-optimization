@@ -36,9 +36,7 @@ Tanto AP2 como Verifiable Intent se centran en hacer que la intención y la auto
 ## Capas de evidencia
 
 | Capa | Se necesitan pruebas |
-|
----|
----|
+|---|---|
 | Instrucciones de usuario | Lo que permitió el usuario |
 | Acción del agente | Lo que solicitó el agente |
 | Respuesta del comerciante | Carrito, precio, tarifas, términos y disponibilidad |

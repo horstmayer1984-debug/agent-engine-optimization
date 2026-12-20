@@ -63,10 +63,7 @@ Los OEM y los grandes grupos de distribuidores que adoptan la pila completa de A
 ## Comparación: automoción tradicional frente a preparada para AEO
 
 | Aspecto | Sitio web tradicional de distribuidor/OEM | Plataforma automotriz lista para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Configuración | Herramienta interactiva con mucho JavaScript | Feed de datos estructurados para cada variante |
 | Precios | Formulario "Solicitar presupuesto" | API de precios en tiempo real con cifras exactas |
 | Inventario | Botón "Consultar disponibilidad" | Punto final de inventario en tiempo real por distribuidor |

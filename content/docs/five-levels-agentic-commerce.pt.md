@@ -42,11 +42,7 @@ Isso é importante para [Otimização do mecanismo de agente](/pt/docs/what-is-a
 A carta anual da Stripe para 2025 descreve cinco níveis de comércio de agentes, desde o simples preenchimento de formulários até compras antecipadas. A versão útil para traders é:
 
 | Nível | Padrão de autonomia | O que os humanos fazem | O que o agente faz |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 1 | Formulário completo | Escolha o que comprar | Detalhes completos de pagamento e envio |
 | 2 | Pesquisa descritiva | Descreva uma situação | Encontre e explique as opções |
 | 3 | Preferência persistente | Escolha entre opções personalizadas | Lembre-se de limitações e preferências |
@@ -57,11 +53,10 @@ Stripe também observa que a indústria ainda está perto do limite dos níveis 
 
 ## O mapa de calor do ciclo de vida
 
-A melhor maneira de avaliar a negociação do agente é por estágio do ciclo de vida. Esta tabela é uma estimativa da maturidade editorial com base nas capacidades atuais do protocolo e nos anúncios públicos de produtos, e não uma medida universal para todos os comerciantes.| Estágio do ciclo de vida | Autonomia atual | Por que |
-|
----|
----:|
----|
+A melhor maneira de avaliar a negociação do agente é por estágio do ciclo de vida. Esta tabela é uma estimativa da maturidade editorial com base nas capacidades atuais do protocolo e nos anúncios públicos de produtos, e não uma medida universal para todos os comerciantes.
+
+| Estágio do ciclo de vida | Autonomia atual | Por que |
+|---|---:|---|
 | Descoberta | Nível 2 a 3 | Os sistemas de IA já comparam produtos, atributos, avaliações e preferências || Referência e atribuição | Nível 1 a 2 | Os links podem conter contexto, mas os padrões para atribuição de origem do agente ainda estão engatinhando |
 | Intenção | Nível 1 | Comandos estilo AP2 formalizam a intenção do usuário, mas ampla adoção ao vivo ainda está em desenvolvimento |
 | Delegação | Nível 1 | Existem protocolos de identidade e autorização, mas o suporte comercial ponta a ponta é desigual |
@@ -157,9 +152,7 @@ Sem esses controlos, o Nível 5 não é uma infra-estrutura comercial. É risco.
 ##O que os traders devem construir agora
 
 | Prioridade | Por que é importante |
-|
----|
----|
+|---|---|
 | Dados limpos de produtos e ofertas | Os agentes precisam de fatos antes de poderem comparar |
 | llms.txt e higiene do mapa do site | Os sistemas de descoberta precisam de pontos de entrada |
 | Páginas de políticas em formato legível por máquina | Os agentes precisam de limitações, não de prosa vaga || Catálogo e inventário em tempo real | Os agentes não podem confiar em dados desatualizados de produtos |
@@ -174,9 +167,7 @@ O [Agent Commerce Execution Guide](/pt/docs/agentic-commerce-execution/) se apro
 Os problemas difíceis não são apenas técnicos.
 
 | Lacuna | Por que bloqueia maior autonomia |
-|
----|
----|
+|---|---|
 | Identidade multiprotocolo | Agente, usuário, carteira, comerciante e PSP podem ver diferentes partes do fluxo |
 | Responsabilidade | Compras erradas precisam de responsabilidade clara |
 | Estornos e testes | Redes e comerciantes precisam de um registro de transações confiável |

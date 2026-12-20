@@ -1,6 +1,6 @@
 ---
-title: "代理店取引の台頭: AEO が不可欠な理由。"
-metaTitle: "Agentic Commerce AEO: AI エージェントが購買をどのように変えるか。"
+title: "代理店取引の台頭: AEO が不可欠な理由"
+metaTitle: "Agentic Commerce AEO: AI エージェントが購買をどのように変えるか"
 date: 2026-03-18
 weight: 12
 category: "Analysis"

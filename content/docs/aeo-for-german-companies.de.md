@@ -27,10 +27,7 @@ Die [Protokollübersicht](/de/docs/protocols/) erläutert den Infrastrukturaspek
 ## Länderspezifische AEO-Prioritäten
 
 | Priorität | Warum es für deutsche Unternehmen wichtig ist | Praktische Umsetzung |
-|
----|
----|
----|
+|---|---|---|
 | Rechtliche Identität | Agenten müssen die Geschäftseinheit verifizieren | Impressum, Anschrift, MwSt. und Kontaktdaten einheitlich halten |
 | Sprachabdeckung | Deutsche und englische Käufer können unterschiedlich anfragen | Karte äquivalenter Begriffe in Deutsch und Englisch |
 | Vertrauenserwartungen für die EU | KI, Datenschutz und Sicherheitskontrolle sind hoch | Setzen Sie klare Grenzen zwischen Datennutzung und Agentennutzung |
@@ -55,11 +52,10 @@ Verwenden Sie interne Links von Unternehmensseiten zu verweisenden Seiten. Beisp
 
 ##Checkliste für die Ausführungsebene
 
-Deutsche Unternehmen sollten es vermeiden, die Handlungen unbeschränkter Agenten zu früh aufzudecken. Beginnen Sie mit Maßnahmen mit geringem Risiko und fügen Sie nach und nach Kontrollen hinzu.| Aktionstyp | Guter erster Schritt | Erforderliche Kontrollen |
-|
----|
----|
----|
+Deutsche Unternehmen sollten es vermeiden, die Handlungen unbeschränkter Agenten zu früh aufzudecken. Beginnen Sie mit Maßnahmen mit geringem Risiko und fügen Sie nach und nach Kontrollen hinzu.
+
+| Aktionstyp | Guter erster Schritt | Erforderliche Kontrollen |
+|---|---|---|
 | Produktentdeckung | Öffentliche strukturierte Daten | Konsistente Produktkennzeichnungen |
 | Angebotsanfrage | Vom Agenten oder API lesbares Aufnahmeformular | Einwilligungs- und Routingregeln |
 | Verfügbarkeitsprüfung | Öffentliche oder Partner-API | Neue Daten- und Ratenlimits |

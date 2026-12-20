@@ -29,9 +29,7 @@ Die neue Agents-API ist in TypeScript und Go als Vorschau markiert. Dieser Statu
 Genkit bündelt allgemeine Agentenanforderungen in einem Entwicklungsframework:
 
 | Genkit-Muster | Implikationen für die Website-Vorbereitung |
-|
----|
----|
+|---|---|
 | Werkzeugschleife | Websites brauchen klare Aktionen und stabile Beiträge |
 | Nachrichtenverlauf | Agenten benötigen den Status einer Aufgabe, keine isolierten Seitenlesevorgänge |
 | Übertragung | Benutzer müssen den Fortschritt bei langen Agentenaufgaben sehen |
@@ -57,10 +55,7 @@ Das ist in der Praxis [Ausführungsschicht](/de/docs/execution-layer/).
 ## Genkit vs. gewöhnliche Seitenoptimierung
 
 | Anforderung | SEO-Seite | Agentenbereite Aufgabenoberfläche |
-|
----|
----|
----|
+|---|---|---|
 | Hauptziel | Ranking und Klicks anziehen | Eine Benutzeraufgabe abschließen |
 | Eintrag | Markieren Sie und klicken Sie auf | Benutzerabsicht plus Werkzeugparameter |
 | Ausgabe | Seitenansicht | Verifiziertes Ergebnis oder nächster Schritt |

@@ -23,10 +23,7 @@ Die KI-Verkehrskontrollen von Cloudflare vom Juli 2026 unterteilen den automatis
 Am 1. Juli 2026 kündigte Cloudflare [neue KI-Traffic-Optionen für alle Kunden](https://blog.cloudflare.com/content-independence-day-ai-options/) an. Die neuen Kontrollen klassifizieren KI-bezogene Automatisierung nach Zweck:
 
 | Kategorie | Was es bedeutet | AEO-Implikation |
-|
----|
----|
----|
+|---|---|---|
 | Suche | Inhalte crawlen oder indizieren, damit Sie sie später finden können | Generell lohnt es sich, öffentliche Discovery-Seiten zuzulassen |
 | Agent | Automatisierung, die durch den Benutzer gesteuert wird, der eine Website besucht, um eine Aufgabe auszuführen | Benötigen Sie aktionssichere UX, Berechtigungen und Fehlerbehandlung |
 | Ausbildung | Crawlen von Inhalten zum Trainieren oder Optimieren von Modellen | Erfordert häufig eine gesonderte Rechts-, Lizenz- oder Monetarisierungsentscheidung |
@@ -50,13 +47,10 @@ Cloudflare kündigte außerdem eine geplante Standardänderung für neue Domäne
 
 Das Detail, das AEO-Teams nicht verpassen sollten: Mehrzweck-Tracker können von der restriktivsten ausgewählten Regel betroffen sein. Cloudflare weist ausdrücklich darauf hin, dass Crawler, die Suche mit Training kombinieren, blockiert werden können, wenn ein Websitebesitzer beschließt, Training zu blockieren.
 
-Das stellt ein echtes Risiko für SEO dar. Ein Herausgeber versucht möglicherweise, das Training zu blockieren, schränkt jedoch versehentlich einen Crawler ein, der auch die Sucherkennung unterstützt.## Empfohlene Crawler-Richtlinie nach Seitentyp| Seitentyp | Suche | Agent | Ausbildung | Notizen |
-|
----|
----:|
----:|
----:|
----|
+Das stellt ein echtes Risiko für SEO dar. Ein Herausgeber versucht möglicherweise, das Training zu blockieren, schränkt jedoch versehentlich einen Crawler ein, der auch die Sucherkennung unterstützt.## Empfohlene Crawler-Richtlinie nach Seitentyp
+
+| Seitentyp | Suche | Agent | Ausbildung | Notizen |
+|---|---:|---:|---:|---|
 | Öffentliche Homepage | Erlauben | Erlauben Sie im Allgemeinen | Entscheiden Sie sich für ein Geschäftsmodell | Halten Sie die Marke sichtbar |
 | Produktseiten | Erlauben | Mit Ratenbegrenzung zulassen | Generell einschränken oder lizenzieren | Produktdaten müssen aktuell sein |
 | Dokumentation | Erlauben | Erlauben | Entscheiden | Agenten benötigen Dokumente, um Aufgaben zu erledigen |

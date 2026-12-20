@@ -27,10 +27,7 @@ SMB AEO é prático, não exótico. O [guia para o que é AEO](/pt/docs/what-is-
 ## A lista de verificação AEO para PME
 
 | Área | O que consertar | Por que os agentes se importam |
-|
----|
----|
----|
+|---|---|---|
 | Identidade empresarial | Nome, endereço, telefone, categoria, área de atendimento | Confiança da entidade |
 | Páginas de serviço | Uma página por serviço principal | Correspondência de consultas |
 | Contexto de preços | Preços iniciais, gamas ou critérios de listagem | Comparação |

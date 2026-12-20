@@ -59,11 +59,11 @@ FAQs sollten echte Folgefragen beantworten. Fügen Sie keine falschen Fragen hin
 
 Antwortoptimierte Inhalte sollen Nutzer voranbringen. Der nächste Schritt könnte sein: Lesen Sie einen [Bereitstellungsleitfaden](/de/docs/implement-aeo/), vergleichen Sie verwandte Konzepte, führen Sie den [Bereitschaftsprüfer](/tools/aeo-readiness-checker.html) aus oder fordern Sie ein [Audit](/de/docs/audit/) an.
 
-## Kurzreferenz| Schritt | Konsultieren | Auswirkungen |
-|
----|
----|
----|| 1 | Antworten Sie in den ersten 80 Wörtern | Hoch: Extraktionspriorität |
+## Kurzreferenz
+
+| Schritt | Konsultieren | Auswirkungen |
+|---|---|---|
+| 1 | Antworten Sie in den ersten 80 Wörtern | Hoch: Extraktionspriorität |
 | 2 | Einzelne primäre Absicht | Hoch: reduziert Verwirrung |
 | 3 | Beschreibende H2s | Mittel: Verbessert die Navigation |
 | 4 | Definitionen wichtiger Begriffe | Hoch: reduziert Mehrdeutigkeit |

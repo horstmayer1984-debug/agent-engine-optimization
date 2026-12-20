@@ -52,10 +52,7 @@ Nenhum dos modelos vence o SEO por padrão. O desempenho da pesquisa depende da 
 O conteúdo útil deve responder à pergunta real, cobrir o tópico de forma adequada, ser estruturado para os leitores e permanecer único. Isso permanece verdadeiro quer o site esteja sendo executado em WordPress, Contentful, Sanity, Adobe Experience Manager ou em uma pilha personalizada.
 
 | Fator SEO | CMS Tradicional | CMS sem cabeça |
-|
----|
----|
----|
+|---|---|---|
 | Título e meta descrições | Normalmente disponível por meio de plug-ins ou campos integrados | Deve ser modelado e renderizado pelo frontend |
 | HTML rastreável | Geralmente presente por padrão | Depende da estratégia de renderização |
 | Links internos | Fácil para editores, mas pode ser complicado | Devem ser concebidos em modelos e componentes de conteúdo || Desempenho | Pode ser rápido com boa hospedagem e cache | Pode ser muito rápido, mas não automaticamente |
@@ -77,10 +74,7 @@ A compensação é a manutenção. Um site headless normalmente precisa de hospe
 ## Custo e manutenção
 
 | Área de custo | CMS Tradicional | CMS sem cabeça |
-|
----|
----|
----|
+|---|---|---|
 | Construção inicial | Menor para sites padrão | Maior porque o frontend e o CMS são separados |
 | Formação de editores | Geralmente mais fácil | Depende da qualidade do modelo de conteúdo |
 | Dependência do desenvolvedor | Inferior | Início |

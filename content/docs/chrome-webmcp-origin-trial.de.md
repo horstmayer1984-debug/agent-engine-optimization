@@ -29,10 +29,7 @@ Eine umfassendere Übersicht finden Sie im vorhandenen Leitfaden [WebMCP for Age
 ## Die Vorbereitungscheckliste
 
 | Bereich | Was ist zu überprüfen | Warum ist es wichtig |
-|
----|
----|
----|
+|---|---|---|
 | Formulare | Feldnamen, Beschriftungen, Validierung, Fehlerzustände | Agenten benötigen eine stabile Bedeutung, keine visuellen Vermutungen. |
 | Aktionen | Werkzeugnamen, Eingaben, Ausgaben, Bestätigungszustände | Agenten müssen wissen, was jede Aktion bewirkt. |
 | Berechtigungen | Benutzergenehmigung für riskante Aktionen | Vermeiden Sie stille Änderungen an Konten, Zahlungen oder Daten. |
@@ -64,11 +61,10 @@ Vermeiden Sie zunächst risikoreiche Handlungen wie Käufe, Kontolöschungen, Ve
 6. Dokumentieren Sie, was ein Fehler bedeutet und wie Sie ihn beheben können.
 7. Trennen Sie schreibgeschützte Tools von Schreibaktionen. Dieselben Korrekturen verbessern [Agent UX und AEO SEO](/de/docs/agent-ux-aeo-seo/) und [Lighthouse Agentic Browsing Audit](/de/docs/lighthouse-agentic-browsing-audit/).
 
-## WebMCP vs. einfache Browser-Automatisierung| Dimension | Einfache Leistung | Tools im WebMCP-Stil |
-|
----|
----|
----|
+## WebMCP vs. einfache Browser-Automatisierung
+
+| Dimension | Einfache Leistung | Tools im WebMCP-Stil |
+|---|---|---|
 | Wie der Agent agiert | UI-basierte Klicks, Typen und Vermutungen | Verwenden Sie strukturierte Werkzeugdefinitionen |
 | Zuverlässigkeit | Zerbrechlich bei Designänderungen | Stabiler, wenn Werkzeugschaltpläne konsistent gehalten werden |
 | Beobachtbarkeit | Absicht ist schwerer zu verfolgen | Einfachere Protokollierung von Aufrufen von Tools |

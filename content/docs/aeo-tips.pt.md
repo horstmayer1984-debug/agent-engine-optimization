@@ -69,10 +69,7 @@ Rastreie compromissos, indicações de agentes, chamadas de API, ações conclu�
 Uma dica só é útil quando um revisor pode decidir se ela foi implementada. Converta cada recomendação em um teste binário e preserve as evidências com a auditoria. Isso evita que as equipes marquem tarefas amplas, como “aprimorar dados estruturados”, como concluídas sem verificar a página gerada.
 
 | Área de teste | Condição de aprovação | Evidência |
-|
----|
----|
----|
+|---|---|---|
 | Resposta direta | A questão principal é respondida antes de apoiar os detalhes | Extrato de HTML renderizado |
 | Descoberta | A página está vinculada a um hub ou índice rastreável | Página de origem e URL de destino |
 | Estrutura | Os principais dados estão disponíveis como texto, listas ou tabelas | Inspeção de HTML |

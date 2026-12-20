@@ -33,11 +33,7 @@ Guías de sitios relacionados:
 ## AI Labyrinth frente a otros controles de rastreo
 
 | Controlar | Rol principal | Bueno para | Riesgo AEO |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | robots.txt | Preferencia de rastreo | Rastreadores cooperativos | No ejecutable por sí solo |
 | llms.txt | Guía legible por agentes | Descubrimiento y resumen de contenidos | No es un mecanismo de bloqueo |
 | Reglas de bots de CDN | Control de acceso | Conocido mal tráfico y abuso | Puede bloquear rastreadores útiles si son demasiado amplios |
@@ -80,9 +76,7 @@ Para muchas pequeñas empresas, una política de bots más ligera es suficiente.
 ## Política recomendada por tipo de contenido
 
 | Tipo de contenido | Postura sugerida |
-|
----|
----|
+|---|---|
 | Guías educativas públicas | Permitir rastreadores de búsqueda y respuestas de buena reputación |
 | Páginas de productos | Permitir el descubrimiento; proteger el carrito, la cuenta y las URL facetadas |
 | Documentos API | Permitir documentos públicos; requiere autenticación para la ejecución |

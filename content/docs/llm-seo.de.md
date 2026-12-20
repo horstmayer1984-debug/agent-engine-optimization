@@ -56,9 +56,8 @@ LLM SEO verbessert das Verständnis. [Agent Engine Optimization](/de/docs/what-i
 Führen Sie für jede wichtige Organisation, jedes Produkt, jedes Protokoll oder jedes Konzept eine interne Aufzeichnung. Geben Sie den kanonischen Namen, die Definition, Aliase, Beziehungen, die autorisierte URL, den Eigentümer und das Aktualisierungsdatum an. Redakteure können die Registrierung nutzen, um die Terminologie auf der gesamten Website konsistent zu halten.
 
 | Feld | Zweck |
-|
----|
----|| Kanonischer Name | Vermeiden Sie versehentliche Namensänderungen |
+|---|---|
+| Kanonischer Name | Vermeiden Sie versehentliche Namensänderungen |
 | Definition | Hält die Reichweite stabil |
 | Verwandte Einheiten | Macht Beziehungen explizit |
 | Quell-URL | Support-Überprüfung |

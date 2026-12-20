@@ -33,10 +33,7 @@ A conclusão útil é simples: os agentes e sistemas de IA estão a tornar-se um
 ## Tráfego de agente de IA versus tráfego regular de bot
 
 | Tipo de tráfego | Intenção típica | Resposta do site |
-|
----|
----|
----|
+|---|---|---|
 | Rastreador de pesquisa | Páginas de índice para resultados de pesquisa | Permitir páginas importantes, gerenciar orçamento de rastreamento |
 | Rastreador de IA | Coletar ou recuperar conteúdo para sistemas de IA | Decida o que permitir, monitore o volume, preserve o acesso a conteúdos úteis |
 | Agente do navegador | Agir em nome de um usuário | Esclarecer formulários, ações e confirmações |
@@ -58,11 +55,10 @@ Comece com uma pequena configuração de medição:
 
 Para medição do lado SEO, use [AI Referral Attribution for AEO SEO](/pt/docs/ai-referral-attribution-seo/). Para política de controle de acesso, leia [AI Crawlers e robots.txt](/pt/docs/ai-crawlers-robots-txt/) e [Web Bot Auth for AI Crawlers](/pt/docs/web-bot-auth-ai-crawlers/).
 
-## Decisões de controle de acesso| Decisão | Use quando | Risco |
-|
----|
----|
----|
+## Decisões de controle de acesso
+
+| Decisão | Use quando | Risco |
+|---|---|---|
 | Permitir | O agente ajuda os usuários a descobrir ou usar seu site | Aumento da carga da infraestrutura |
 | Limite de taxa | O tráfego é útil, mas muito frequente | Alguns agentes podem falhar nas tarefas |
 | Exigir autenticação | A tarefa envolve contas, preços, dados privados ou ações | Mais trabalho de integração |

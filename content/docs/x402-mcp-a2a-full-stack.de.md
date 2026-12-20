@@ -54,7 +54,9 @@ A2A ohne MCP und x402 bedeutet, dass Agenten Aufgaben anfordern können, aber ni
 
 Der Full Stack schafft ein vollständig autonomes Handelssystem. Entdeckung führt zur Ausführung. Die Ausführung führt zur Zusammenarbeit. Mit der Zahlung schließt sich der Kreis.
 
-##Vergleich: Teilstapel vs. Vollstapel| Schicht | Ohne diese Schicht | Mit dieser Schicht |
+## Vergleich: Teilstapel vs. Vollstapel
+
+| Schicht | Ohne diese Schicht | Mit dieser Schicht |
 |---|---|---|
 | Discovery (llms.txt, Agentenkarte) | Agenten können Sie nicht finden | Agenten entdecken Sie bei Suchen und Suchanfragen |
 | Ausführung (MCP) | Agenten lesen, können aber nicht handeln | Agenten rufen ihre Tools direkt auf |

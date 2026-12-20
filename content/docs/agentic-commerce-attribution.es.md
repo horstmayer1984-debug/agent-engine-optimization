@@ -29,9 +29,7 @@ Es por eso que [la medición de AEO](/es/docs/aeo-kpis-measurement/) necesita m�
 ## Qué deberían atribuir los comerciantes
 
 | Señal | Por qué es importante |
-|
----|
----|
+|---|---|
 | Fuente de IA o superficie del agente | Muestra dónde ocurrió el descubrimiento |
 | Categoría de intención del usuario | Distingue investigación, carrito, reorden, soporte o reembolso |
 | ID de productos mostrados al agente | Conecta la exposición del catálogo con las ventas |
@@ -61,9 +59,7 @@ Esto está más cerca del seguimiento de transacciones que del seguimiento de ca
 ## Métricas AEO para el comercio agente
 
 | Métrica | Lo que te dice |
-|
----|
----|
+|---|---|
 | Sesiones referidas por agentes | ¿Con qué frecuencia los sistemas de inteligencia artificial envían tráfico?
 | Tarifa de carrito de origen del agente | Si los agentes pueden construir carros con éxito |
 | Cobertura del catálogo estructurado | ¿Cuánto inventario es legible por máquina?

@@ -44,9 +44,7 @@ Beinhaltet:
 ##Agentenbereite Problemvorlage
 
 | Problemfeld | Warum es hilft |
-|
----|
----|
+|---|---|
 | Problemstellung | Verhindert weites Wandern |
 | Geltungsbereich | Definiert, was sich ändern soll und was nicht |
 | Akzeptanzkriterien | Gibt dem Agenten eine Ziellinie |
@@ -72,10 +70,10 @@ Das Problem ist die Bekanntmachung, aber sie ist auch ein Artefakt des Projektma
 
 Das [AEO-Entwicklerhandbuch](/de/docs/developers-guide-aeo/) verwendet das gleiche Prinzip: Machen Sie das System selbsterklärend.
 
-## Wie es sich von der klassischen Entwicklererfahrung unterscheidet: Die Entwicklererfahrung konzentriert sich darauf, Menschen dabei zu helfen, schneller zu arbeiten. Das Fachwissen der agentenbereiten Entwickler hilft Maschinen auch dabei, falsche Annahmen zu vermeiden.| Klassisches DX | Agent Ready DX |
-|
----|
----|
+## Wie es sich von der klassischen Entwicklererfahrung unterscheidet: Die Entwicklererfahrung konzentriert sich darauf, Menschen dabei zu helfen, schneller zu arbeiten. Das Fachwissen der agentenbereiten Entwickler hilft Maschinen auch dabei, falsche Annahmen zu vermeiden.
+
+| Klassisches DX | Agent Ready DX |
+|---|---|
 | Der Mensch kann einen Teamkollegen fragen | Agent benötigt schriftlichen Kontext |
 | Informelle Konfigurationskenntnisse können funktionieren | Die Konfiguration muss reproduzierbar sein |
 | Rezensent entdeckt später fehlende Beweise | Der Agent benötigt vorab einen Testbefehl |

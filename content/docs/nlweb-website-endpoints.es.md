@@ -37,10 +37,7 @@ La mayoría de los sitios web todavía piensan en tres capas:
 NLWeb apunta a una cuarta capa: puntos finales en lenguaje natural para agentes y usuarios asistidos por IA.
 
 | Capa | Usuario principal | Formato típico |
-|
----|
----|
----|
+|---|---|---|
 | Sitio web | Visitante humano | HTML |
 | Mapa del sitio | Rastreador de búsqueda | XML |
 | Datos estructurados | Sistemas de búsqueda e inteligencia artificial | Schema.org JSON-LD |
@@ -80,10 +77,7 @@ Esto se superpone con [Programación de sitios web para agentes de IA](/es/docs/
 ## NLWeb frente a raspado
 
 | Pregunta | Raspado | Punto final estilo NLWeb |
-|
----|
----|
----|
+|---|---|---|
 | ¿El sitio controla la forma de la respuesta? | Generalmente no | Sí |
 | ¿Puede el agente hacer una pregunta específica? | Indirectamente | Sí |
 | ¿La salida está vinculada a los datos de origen? | A menudo frágil | Más controlable |

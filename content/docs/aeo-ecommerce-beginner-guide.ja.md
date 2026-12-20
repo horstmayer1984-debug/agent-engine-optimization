@@ -1,6 +1,6 @@
 ---
-title: "ECサイトにAEOを導入する方法。"
-metaTitle: "電子商取引の AEO: 実装ガイド。"
+title: "ECサイトにAEOを導入する方法"
+metaTitle: "電子商取引の AEO: 実装ガイド"
 date: 2026-03-22
 weight: 30
 category: "Guide"

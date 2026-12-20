@@ -19,12 +19,7 @@ Fünf Plattformen bieten mittlerweile bedeutende AEO-Funktionen für E-Commerce-
 ## Plattformvergleich
 
 | Plattform | Primäre AEO-Funktion | E-Commerce-Einstellung | Preisniveau | Bedeckte Schicht |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | HubSpot AEO | KI-Terminverfolgung, schnelle CRM-Intelligenz | Stark für Marken, die HubSpot CRM nutzen | Firma (Kontakt für Preise) | Ebene lesen |
 | AEO-Webflow | Optimierung von Inhalten im CMS, Generierung von llms.txt | Stark für mit Webflow erstellte Geschäfte | Beta (in Webflow-Plänen enthalten) | Ebene lesen |
 | Orchesterdirigent | Unternehmens-SEO plus KI-Sichtbarkeitsüberwachung | Stark für großen E-Commerce | Firma (Kontakt für Preise) | Ebene lesen |

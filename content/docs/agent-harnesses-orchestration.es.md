@@ -60,10 +60,7 @@ La [guía de pila de marketing nativo del agente](/es/docs/agent-native-marketin
 ## Comparación: agente único versus agente múltiple aprovechado
 
 | factor | Agente único | Multiagente aprovechado |
-|
----|
----|
----|
+|---|---|---|
 | Fiabilidad | 60 a 70 por ciento en tareas complejas | 92 por ciento o más con reintentos y supervisión |
 | Complejidad de la tarea | Tareas simples y lineales | Flujos de trabajo completos con ramificación y delegación |
 | Manejo de fallas | Bloqueo y reinicio | Punto de control, reintentar y continuar |

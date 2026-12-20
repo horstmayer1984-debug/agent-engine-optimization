@@ -33,10 +33,7 @@ O back-end ainda existe. Dados do produto, conteúdo, regras de fluxo de trabalh
 A maioria dos sistemas headless se comunica por meio de uma API. MDN define uma API como um conjunto de recursos e regras que permitem que software interaja com software, em vez de apenas por meio de uma interface humana. Na arquitetura headless, a API é a ponte entre o backend e cada canal de consumo.
 
 | Camada | Software tradicional | Software sem cabeça |
-|
----|
----|
----|
+|---|---|---|
 | Apresentação | Integrado no sistema principal | Construído separadamente ou substituído por ferramentas |
 | Conteúdo ou dados | Geralmente vinculado a uma interface | Reutilizado em sites, aplicativos, agentes e fluxos de trabalho |
 | Acesso | Cliques Humanos e Formulários | APIs, scripts, CLI, ferramentas MCP ou interfaces customizadas |
@@ -82,10 +79,7 @@ Para a [camada de execução](/pt/docs/execution-layer/), o benefício important
 O software headless não é automaticamente melhor. Muitas vezes transfere a complexidade da plataforma para a camada de integração.
 
 | Risco | O que significa | Como reduzi-lo |
-|
----|
----|
----|
+|---|---|---|
 | Lacunas de SEO | Metadados, links internos, arquivos canônicos ou HTML renderizado podem ser perdidos | Definir campos de SEO e requisitos de renderização antes do lançamento |
 | Fricção editorial | Editores podem perder visualizações simples ou controles de página | Crie fluxos de trabalho de visualização e modelos de conteúdo claros || Custo de integração | APIs, hospedagem, autenticação e implantação precisam de manutenção | Comece com um pipeline ou fluxo de trabalho antes de dimensionar |
 | Exposição de segurança | APIs e tokens tornam-se críticos | Use Menos Privilégios, Registro, Limitação de Taxa e Gerenciamento de Segredos |

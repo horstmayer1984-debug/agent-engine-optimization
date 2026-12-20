@@ -35,10 +35,7 @@ Para uma comparação mais aprofundada, leia [AEO vs SEO vs GEO](/pt/docs/aeo-vs
 ## AEO SEO em uma única tabela
 
 | Camada | Objetivo principal | O que otimizar |
-|
----|
----|
----|
+|---|---|---|
 | SEO | Classifique e ganhe cliques | Rastreabilidade, títulos, conteúdos, links, estado técnico |
 | Resposta GEO/AEO | Ser citado ou resumido | Respostas claras, entidades, fontes, conteúdo estruturado |
 | Agente AEO | Habilitar conclusão de tarefa | API, políticas, dados de produtos, autenticação, caminhos de execução |

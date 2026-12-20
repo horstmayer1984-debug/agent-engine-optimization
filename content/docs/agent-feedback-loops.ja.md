@@ -1,6 +1,6 @@
 ---
-title: "AI エージェントのフィードバック ループを作成する方法。"
-metaTitle: "AI エージェントのフィードバック ループ: AEO ガイド。"
+title: "AI エージェントのフィードバック ループを作成する方法"
+metaTitle: "AI エージェントのフィードバック ループ: AEO ガイド"
 date: 2026-04-12
 weight: 52
 category: "Architecture"

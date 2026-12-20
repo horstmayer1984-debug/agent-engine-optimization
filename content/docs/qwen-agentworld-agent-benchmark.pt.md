@@ -29,9 +29,7 @@ Para as equipes do site, o sinal é simples: os agentes estão sendo testados no
 ## Por que os benchmarks são importantes para os AEOs
 
 | Conceito de referência | Envolvimento do site |
-|
----|
----|
+|---|---|
 | Estado do ambiente | As páginas devem indicar claramente o status atual. |
 | Simulação de ação | Os agentes precisam de resultados previsíveis de suas ações. |
 | Recompensas | Os sites precisam de status de sucesso mensuráveis. |
@@ -57,9 +55,7 @@ Para medição operacional, use [AEO KPI](/pt/docs/aeo-kpis-measurement/).
 Qwen AgentWorld não demonstra que todos os agentes podem usar todos os sites. Ele mostra para onde está indo a pesquisa de modelagem: os agentes precisam de ambientes onde as ações possam ser simuladas, pontuadas e melhoradas.
 
 | Inferência ruim | Melhor desempenho |
-|
----|
----|
+|---|---|
 | "O benchmarking do agente resolve a experiência do usuário do site." | Eles expõem onde os fluxos de trabalho do site falham para os agentes. |
 | "Uma etiqueta de modelo garante disponibilidade para produção." | Trate os metadados do modelo como contexto de pesquisa e avaliação. |
 | "AEO é apenas conteúdo." | A avaliação do agente inclui ações e resultados. |

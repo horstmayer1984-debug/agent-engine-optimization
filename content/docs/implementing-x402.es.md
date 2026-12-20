@@ -56,12 +56,7 @@ Los pagos con tarjeta de agente de Nevermined (lanzados el 9 de abril de 2026) p
 ## Comparación: monetización de API tradicional frente a x402
 
 | Método | Tiempo de configuración | Fricción del agente | Modelo de ingresos | Pago mínimo viable |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | Claves API con suscripciones | Días | Alto (creación de cuenta) | Cuotas mensuales | Dólares por mes |
 | x402 | Horas | Cero | Pago por solicitud | Fracciones de un centavo |
 

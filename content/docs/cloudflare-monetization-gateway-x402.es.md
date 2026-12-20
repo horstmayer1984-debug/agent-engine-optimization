@@ -46,10 +46,7 @@ Esto amplía la lógica cubierta en [Pagos de agentes x402](/es/docs/x402-agent-
 ## Dónde afecta esto al AEO
 
 | Recurso | Pregunta AEO | Patrón de monetización |
-|
----|
----|
----|
+|---|---|---|
 | Artículo premium | ¿Pueden los agentes descubrir el resumen público? | Resumen gratuito, texto completo pago |
 | Conjunto de datos | ¿Pueden los agentes entender los precios y el esquema? | Pago por solicitud o lote de filas |
 | Punto final API | ¿Pueden los agentes llamarlo de forma segura? | Punto final pago con límites de uso |
@@ -71,9 +68,7 @@ AEO todavía comienza con la capacidad de descubrimiento. Si un agente no puede 
 ## Riesgos y preguntas abiertas
 
 | Problema | Por qué es importante |
-|
----|
----|
+|---|---|
 | Identidad del agente | El pagador, el usuario y el operador agente pueden ser partes diferentes |
 | Reembolsos | El acceso automatizado puede crear disputas sobre si el resultado fue útil |
 | Abuso | El acceso pago no elimina el riesgo de seguridad |

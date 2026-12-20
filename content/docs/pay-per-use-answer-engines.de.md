@@ -23,10 +23,7 @@ Pay-as-you-go ist die Idee, dass eine Antwortmaschine den Inhaltseigentümer ent
 Für den Zugriff zahlen Sie Tracking-Gebühren. Zahlen Sie Nutzungsgebühren für den Wert, der in einem responsiven Erlebnis bereitgestellt wird. Der Unterschied ist wichtig:
 
 | Modell | Warum zahlen Sie | Hauptschwäche |
-|
----|
----|
----|
+|---|---|---|
 | Zahlung für Sendungsverfolgung | Inhalte abrufen | Ein Crawler kann für Inhalte bezahlen, die er nie nutzt |
 | Bezahlung pro Nutzung | Verwendung in einer Antwort oder einem Wiederherstellungsergebnis | Die Zuordnung muss zuverlässig und messbar sein |
 | Lizenzvereinbarung | Massenzugangs- oder Schulungsrechte | Kleinere Verlage können ausgeschlossen sein |
@@ -53,9 +50,7 @@ Siehe auch [Response Engine Optimization](/de/docs/answer-engine-optimization/),
 ## Was Redakteure vorbereiten sollten
 
 | Vorbereitung | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Kanonische Quellseiten | Antwortsysteme benötigen eine stabile URL zum Attribut |
 | Autor und Aktualisierungsdaten löschen | Zeichen von Frische und Vertrauen sind wichtig |
 | Strukturierte Zusammenfassungen | Wiederherstellungssysteme brauchen kurze, aussagekräftige Antworten |

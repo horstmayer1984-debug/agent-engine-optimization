@@ -31,10 +31,7 @@ Neste momento, o agente precisa de mais do que conteúdo. Você precisa de dados
 ## Comparação
 
 | Camada | GEO | Otimização do mecanismo do agente |
-|
----|
----|
----|
+|---|---|---|
 | Objetivo principal | Ser incluído nas respostas da IA ​​| Ser utilizável por agentes autônomos |
 | Saída principal | Mencionar, citar, resumir | Conclusão de tarefa, transação, solicitação |
 | Principais ativos | Conteúdo, entidades, autoridade | Conteúdo, dados, API, políticas, fluxos de trabalho |
@@ -55,10 +52,10 @@ A [estrutura de otimização de pesquisa de IA](/pt/docs/ai-search-optimization/
 
 ## Decida se a lacuna é visibilidade ou execução
 
-Use a jornada do usuário com falha para escolher a disciplina. Se uma resposta de IA omitir a marca ou descrevê-la incorretamente, investigue a clareza da entidade, a qualidade da fonte, os links internos e os sinais de citação GEO. Se o sinalizador for recomendado, mas o agente não puder verificar a disponibilidade, calcular um total ou concluir a tarefa, a lacuna está na camada de execução.| Falha observada | Resposta primária |
-|
----|
----|
+Use a jornada do usuário com falha para escolher a disciplina. Se uma resposta de IA omitir a marca ou descrevê-la incorretamente, investigue a clareza da entidade, a qualidade da fonte, os links internos e os sinais de citação GEO. Se o sinalizador for recomendado, mas o agente não puder verificar a disponibilidade, calcular um total ou concluir a tarefa, a lacuna está na camada de execução.
+
+| Falha observada | Resposta primária |
+|---|---|
 | A marca não aparece nas respostas relevantes | Trabalho de GEO e autoridade temática |
 | Os fatos são citados incorretamente | Clareza das fontes e conteúdo estruturado |
 | O agente não pode comparar opções | Campos e restrições determinísticas |

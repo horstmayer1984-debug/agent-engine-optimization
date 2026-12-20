@@ -48,10 +48,7 @@ Das Ziel besteht nicht darin, den Agentenzugriff zu verhindern. Das Ziel besteht
 ## AEO-Sicherheitskontrollkarte
 
 | AEO-Oberfläche | Sicherheitsfrage | Minimale Kontrolle |
-|
----|
----|
----|
+|---|---|---|
 | Öffentlicher Inhalt | Können Agenten ihm vertrauen? | Quellen, Daten, Klarheit der Entität |
 | llms.txt | Agenten sicher führen? | Verknüpfen Sie nur stabile und relevante Ressourcen |
 | MCP-Tools | Wer kann sie anrufen? | Zulassung und Geltungsbereich |

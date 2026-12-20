@@ -36,9 +36,7 @@ La investigación sobre comerciantes de PayPal muestra que las empresas ya se es
 ## Dominios de políticas
 
 | Dominio | Regla de ejemplo |
-|
----|
----|
+|---|---|
 | Descubrimiento | Permitir que los agentes lean páginas de productos y feeds |
 | Catálogo | Exponer solo los SKU elegibles al pago agente |
 | Precio | Requerir ventanas de validez de precios |
@@ -53,9 +51,7 @@ Aquí es donde [AEO](/es/docs/what-is-aeo/) pasa del contenido a la gobernanza.
 ## Motor de políticas versus motor de fraude
 
 | Sistema | Pregunta principal |
-|
----|
----|
+|---|---|
 | Motor de fraude | ¿Es sospechosa esta transacción? |
 | Motor de políticas | ¿Permitimos el comportamiento de este agente? |
 | Autorización de pago | ¿El pago es válido y autorizado? |

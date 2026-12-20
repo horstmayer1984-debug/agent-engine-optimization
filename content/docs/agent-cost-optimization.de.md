@@ -74,10 +74,7 @@ Der [Context-Engineering-Leitfaden](/de/docs/context-engineering-aeo/) erklärt,
 ##Vergleich: Unverwaltete vs. optimierte Agentenkosten
 
 | Aussehen | Nicht verwaltete Kosten | Optimierte Kosten |
-|
----|
----|
----|
+|---|---|---|
 | Token-Verbrauch | Ganzseitige Verarbeitung jeder Anfrage | Zwischengespeicherte Antworten, progressives Laden |
 | Berechnen Sie auf Anfrage | Vollständige Prozesspipeline | Abgestuftes Routing, Caching |
 | Kostenverlauf | Linear mit Verkehr | Sublinear mit Caching und Optimierung |

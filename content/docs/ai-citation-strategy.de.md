@@ -52,9 +52,7 @@ KI-Zitate schaffen Sichtbarkeit, aber Sichtbarkeit allein ist kein Geschäftserg
 Wählen Sie die Seiten aus, auf die die Antwortmaschinen verweisen sollen, und ordnen Sie dann jede wichtige Aussage auf diesen Seiten ein. Eine Aussage kann eine Definition, eine durch eine benannte Quelle gestützte Beobachtung, ein Ergebnis Ihrer eigenen dokumentierten Methode oder eine redaktionelle Empfehlung sein. Wenn es in keine dieser Kategorien passt, schreiben Sie es neu oder löschen Sie es.
 
 | Deklarationstyp | Was die Seite anzeigen soll |
-|
----|
----|
+|---|---|
 | Definition | Klarer Geltungsbereich und Unterscheidung verwandter Begriffe || Externe Tatsache | Link zur Hauptquelle und zum relevanten Datum |
 | Originalfund | Methode, Probe, Einschränkungen und Aktualisierungsdatum |
 | Empfehlung | Entscheidungskriterien und bekannte Kompromisse |

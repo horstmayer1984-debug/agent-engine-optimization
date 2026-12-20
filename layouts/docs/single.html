@@ -33,11 +33,58 @@
   </nav>
   {{ end }}
   {{ $bodyContent | safeHTML }}
+  {{- $sameLangDocs := where site.RegularPages "Section" "docs" -}}
+  {{- $sameLangDocs = $sameLangDocs.ByWeight -}}
+  {{- $curWeight := .Weight -}}
+  {{- $related := slice -}}
+  {{- if .Params.category -}}
+    {{- $catPages := where $sameLangDocs "Params.category" .Params.category -}}
+    {{- $catAfter := where $catPages "Weight" "gt" $curWeight -}}
+    {{- $catBefore := where $catPages "Weight" "lt" $curWeight -}}
+    {{- range $catAfter -}}
+      {{- if lt (len $related) 4 -}}{{- $related = $related | append . -}}{{- end -}}
+    {{- end -}}
+    {{- range $catBefore -}}
+      {{- if lt (len $related) 4 -}}{{- $related = $related | append . -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $afterAll := where $sameLangDocs "Weight" "gt" $curWeight -}}
+  {{- $beforeAll := where $sameLangDocs "Weight" "lt" $curWeight -}}
+  {{- $seen := slice .RelPermalink -}}
+  {{- range $related -}}{{- $seen = $seen | append .RelPermalink -}}{{- end -}}
+  {{- range $afterAll -}}
+    {{- if and (lt (len $related) 6) (not (in $seen .RelPermalink)) -}}
+      {{- $related = $related | append . -}}
+      {{- $seen = $seen | append .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range $beforeAll -}}
+    {{- if and (lt (len $related) 6) (not (in $seen .RelPermalink)) -}}
+      {{- $related = $related | append . -}}
+      {{- $seen = $seen | append .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $related }}
+  <section class="related-guides" aria-label="{{ if eq .Language.Lang "de" }}Verwandte Leitfäden{{ else if eq .Language.Lang "ja" }}関連ガイド{{ else if eq .Language.Lang "es" }}Guías relacionadas{{ else if eq .Language.Lang "pt" }}Guias relacionados{{ else if eq .Language.Lang "ru" }}Похожие руководства{{ else if eq .Language.Lang "zh" }}相关指南{{ else if eq .Language.Lang "pl" }}Powiązane przewodniki{{ else }}Related Guides{{ end }}">
+    <h2>{{ if eq .Language.Lang "de" }}Verwandte Leitfäden{{ else if eq .Language.Lang "ja" }}関連ガイド{{ else if eq .Language.Lang "es" }}Guías relacionadas{{ else if eq .Language.Lang "pt" }}Guias relacionados{{ else if eq .Language.Lang "ru" }}Похожие руководства{{ else if eq .Language.Lang "zh" }}相关指南{{ else if eq .Language.Lang "pl" }}Powiązane przewodniki{{ else }}Related Guides{{ end }}</h2>
+    <div class="resource-grid">
+      {{- range $related }}
+      <a class="resource-card" href="{{ .RelPermalink }}">
+        <em>{{ with .Params.category }}{{ . }}{{ else }}Guide{{ end }}</em>
+        <strong>{{ .Title }}</strong>
+        {{ with .Description }}<span>{{ . }}</span>{{ end }}
+      </a>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+  {{- $checkerURL := "/tools/aeo-readiness-checker.html" -}}
+  {{- if ne .Language.Lang "en" -}}{{- $checkerURL = printf "/%s/tools/aeo-readiness-checker.html" .Language.Lang -}}{{- end }}
   <nav class="subpage-nav" aria-label="Explore more">
     <a href="{{ "/docs/what-is-aeo/" | relLangURL }}"><small>01</small><strong>{{ if eq .Language.Lang "es" }}Marco{{ else if eq .Language.Lang "pt" }}Estrutura{{ else if eq .Language.Lang "ja" }}フレームワーク{{ else if eq .Language.Lang "ru" }}Фреймворк{{ else if eq .Language.Lang "zh" }}框架{{ else if eq .Language.Lang "pl" }}Framework{{ else }}Framework{{ end }}</strong><span>{{ if eq .Language.Lang "de" }}Kerndefinition{{ else if eq .Language.Lang "es" }}Definición clave{{ else if eq .Language.Lang "pt" }}Definição principal{{ else if eq .Language.Lang "ja" }}コア定義{{ else if eq .Language.Lang "ru" }}Базовое определение{{ else if eq .Language.Lang "zh" }}核心定义{{ else if eq .Language.Lang "pl" }}Podstawowa definicja{{ else }}Core definition{{ end }}</span></a>
     <a href="{{ "/docs/execution-layer/" | relLangURL }}"><small>02</small><strong>{{ if eq .Language.Lang "de" }}Protokolle{{ else if eq .Language.Lang "ja" }}プロトコル{{ else if eq .Language.Lang "ru" }}Протоколы{{ else if eq .Language.Lang "zh" }}协议{{ else if eq .Language.Lang "pl" }}Protokoły{{ else }}Protocols{{ end }}</strong><span>{{ if eq .Language.Lang "de" }}Ausführungsebene{{ else if eq .Language.Lang "es" }}Capa de ejecución{{ else if eq .Language.Lang "pt" }}Camada de execução{{ else if eq .Language.Lang "ja" }}実行レイヤー{{ else if eq .Language.Lang "ru" }}Слой исполнения{{ else if eq .Language.Lang "zh" }}执行层{{ else if eq .Language.Lang "pl" }}Warstwa wykonania{{ else }}Execution layer{{ end }}</span></a>
     <a href="{{ "/docs/implement-aeo/" | relLangURL }}"><small>03</small><strong>{{ if eq .Language.Lang "de" }}Leitfäden{{ else if eq .Language.Lang "es" }}Guías{{ else if eq .Language.Lang "pt" }}Guias{{ else if eq .Language.Lang "ja" }}ガイド{{ else if eq .Language.Lang "ru" }}Руководства{{ else if eq .Language.Lang "zh" }}指南{{ else if eq .Language.Lang "pl" }}Przewodniki{{ else }}Guides{{ end }}</strong><span>{{ if eq .Language.Lang "de" }}Implementierung{{ else if eq .Language.Lang "es" }}Implementación{{ else if eq .Language.Lang "pt" }}Implementação{{ else if eq .Language.Lang "ja" }}実装手順{{ else if eq .Language.Lang "ru" }}Внедрение{{ else if eq .Language.Lang "zh" }}实施方法{{ else if eq .Language.Lang "pl" }}Wdrożenie{{ else }}Implementation{{ end }}</span></a>
-    <a href="/tools/aeo-readiness-checker.html"><small>04</small><strong>{{ if eq .Language.Lang "ru" }}Проверка{{ else if eq .Language.Lang "zh" }}检测工具{{ else if eq .Language.Lang "pl" }}Tester{{ else }}Checker{{ end }}</strong><span>{{ if eq .Language.Lang "de" }}Bereitschaftstest{{ else if eq .Language.Lang "es" }}Test de preparación{{ else if eq .Language.Lang "pt" }}Test de prontidão{{ else if eq .Language.Lang "ja" }}適合性テスト{{ else if eq .Language.Lang "ru" }}Тест готовности{{ else if eq .Language.Lang "zh" }}就绪度测试{{ else if eq .Language.Lang "pl" }}Test gotowości{{ else }}Readiness test{{ end }}</span></a>
+    <a href="{{ $checkerURL }}"><small>04</small><strong>{{ if eq .Language.Lang "ru" }}Проверка{{ else if eq .Language.Lang "zh" }}检测工具{{ else if eq .Language.Lang "pl" }}Tester{{ else }}Checker{{ end }}</strong><span>{{ if eq .Language.Lang "de" }}Bereitschaftstest{{ else if eq .Language.Lang "es" }}Test de preparación{{ else if eq .Language.Lang "pt" }}Test de prontidão{{ else if eq .Language.Lang "ja" }}適合性テスト{{ else if eq .Language.Lang "ru" }}Тест готовности{{ else if eq .Language.Lang "zh" }}就绪度测试{{ else if eq .Language.Lang "pl" }}Test gotowości{{ else }}Readiness test{{ end }}</span></a>
   </nav>
 </article>
 {{ end }}

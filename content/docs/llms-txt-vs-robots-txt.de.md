@@ -21,11 +21,7 @@ keywords:
 ## Der kurze Vergleich
 
 | Archiv | Hauptberuf | Typischer Leser | Regelstatus |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | `robots.txt` | Crawl-Berechtigungsregeln | Suche und andere Tracker | Etabliertes Protokoll, interpretiert von führenden Trackern |
 | `llms.txt` | Zusammenfassung der ausgewählten Site und wichtiger Links | LLM-orientierte Tools und Agenten | Pop-up-Konvention |
 
@@ -65,9 +61,7 @@ Der [llms.txt-Leitfaden](/de/docs/programming-llms-txt/) behandelt Implementieru
 Die Dateinamen sehen ähnlich aus und befinden sich beide im Stammverzeichnis der Domäne. Aber sie beantworten unterschiedliche Fragen:
 
 | Frage | Richtige Datei |
-|
----|
----|
+|---|---|
 | Kann dieser Bot „/private/“ crawlen? | `robots.txt` |
 | Welche Dokumente sollte ein Agent zuerst lesen? | `llms.txt` |
 | Wo ist die Sitemap? | Normalerweise `robots.txt`, manchmal auch verlinkt in `llms.txt` |

@@ -19,12 +19,7 @@ Cinco plataformas ofrecen ahora capacidades AEO significativas para las marcas d
 ## Comparación de plataformas
 
 | Plataforma | Función AEO primaria | Ajuste de comercio electrónico | Nivel de precios | Capa cubierta |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | HubSpot AEO | Seguimiento de citas por IA, inteligencia rápida de CRM | Fuerte para las marcas que utilizan HubSpot CRM | Empresa (contacto para precios) | Leer capa |
 | Flujo web AEO | Optimización de contenido en CMS, generación de llms.txt | Fuerte para las tiendas construidas con Webflow | Beta (incluido con los planes Webflow) | Leer capa |
 | Directora de orquesta | SEO empresarial más monitoreo de visibilidad de IA | Fuerte para el gran comercio electrónico | Empresa (contacto para precios) | Leer capa |

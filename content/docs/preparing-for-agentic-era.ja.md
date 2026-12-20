@@ -1,6 +1,6 @@
 ---
-title: "エージェント AI の時代に備える: ロードマップ。"
-metaTitle: "エージェント AI の時代に備える: AEO ロードマップ。"
+title: "エージェント AI の時代に備える: ロードマップ"
+metaTitle: "エージェント AI の時代に備える: AEO ロードマップ"
 date: 2026-03-22
 weight: 42
 category: "Guide"

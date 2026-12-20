@@ -29,9 +29,7 @@ Daher ist diese Seite für Teams wichtig, die widersprüchliche Ratschläge zu G
 ##Was für die Sichtbarkeit der Google AI-Suche wirklich wichtig ist
 
 | Bereich | Praktisches Handeln |
-|
----|
----|
+|---|---|
 | Tracking-Kapazität | Machen Sie wichtige Inhalte für den Googlebot zugänglich. |
 | Indexierbarkeit | Vermeiden Sie versehentliche Nichtindizierungen, blockierte Ressourcen oder kanonische Fehler. |
 | Fragmentkontrollen | Verstehen Sie, wie sich „nosnippet“, „max-snippet“ und Vorschau-Steuerelemente auf die Berechtigung auswirken. |
@@ -49,10 +47,7 @@ Google weist ausdrücklich darauf hin, dass Websitebesitzer keine neuen maschine
 Das macht „llms.txt“ nicht nutzlos. Das bedeutet, dass es richtig gerahmt sein muss:
 
 | Artefakt | Google-Suchfunktion | Agentenrolle |
-|
----|
----|
----|
+|---|---|---|
 | XML-Sitemap | Unterstützung für URL-Erkennung | Nicht ausreichend für Agentenkontext |
 | robots.txt | Krabbelgenehmigungsschilder | Hilfreich, aber kein Inhaltsleitfaden |
 | `llms.txt` | Wird nicht speziell von der Google-Suche verwendet | Nützlich für Agenten oder Dienste, die es lesen möchten |

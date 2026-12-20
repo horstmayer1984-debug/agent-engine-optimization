@@ -66,10 +66,7 @@ El [artículo sobre el plano de control universal](/es/docs/universal-control-pl
 ## Comparación: sin vs con observabilidad
 
 | Capa | Sin barandillas | Con total observabilidad |
-|
----|
----|
----|
+|---|---|---|
 | Riesgo | Alto (jailbreaks, deriva de datos) | Intervención casi nula no detectada |
 | Tiempo de depuración | Jornadas de análisis de registros | Segundos con rastreo distribuido |
 | Cumplimiento | Reconstrucción de auditoría manual | Pistas de auditoría automáticas |

@@ -27,9 +27,7 @@ BrowserGym konzentriert sich auf standardisierte Umgebungen zur Evaluierung von 
 Diese Aufteilung stimmt gut mit AEO überein:
 
 | Bezugspunkt | AEO-Lektion |
-|
----|
----|
+|---|---|
 | NavigatorGym | Testen Sie, ob Agenten Ihre sichtbaren Webflows verwenden können. |
 | Automatisierungsbank | Testen Sie, ob Agenten API-Workflows erkennen und ausführen können. |
 
@@ -38,9 +36,7 @@ Diese Aufteilung stimmt gut mit AEO überein:
 KI-Empfehlungen und Agentensuchen sind hilfreich, zeigen jedoch keinen Erfolg bei der Aufgabe.
 
 | Schwache Metrik | Stärkere AEO-Kennzahlen |
-|
----|
----|
+|---|---|
 | Seitenansicht | Aufgabe abgeschlossen |
 | Scrolltiefe | Erfolgreicher Staatsübergang |
 | KI-Referenz | Konvertierung oder verifiziertes Ergebnis |
@@ -63,9 +59,7 @@ Um loszulegen, benötigen Sie kein Forschungslabor.
 Beispielaufgaben:
 
 | Site-Typ | Referenzaufgabe |
-|
----|
----|
+|---|---|
 | E-Commerce | Suchen Sie ein Produkt, überprüfen Sie die Rückgabebedingungen und bereiten Sie einen Warenkorb vor. |
 | SaaS | Vergleichen Sie Pläne und fordern Sie eine Demo an. |
 | Entwicklerportal | Suchen Sie nach Endpunktdokumenten und führen Sie einen Test-API-Aufruf durch. |

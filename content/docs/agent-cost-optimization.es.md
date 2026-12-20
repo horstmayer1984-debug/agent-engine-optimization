@@ -76,10 +76,7 @@ La [guía de ingeniería de contexto](/es/docs/context-engineering-aeo/) explica
 ## Comparación: costos de agentes no administrados versus optimizados
 
 | Aspecto | Costos no gestionados | Costos optimizados |
-|
----|
----|
----|
+|---|---|---|
 | Consumo de tokens | Página completa procesando cada solicitud | Respuestas en caché, carga progresiva |
 | Calcular por solicitud | Tubería de procesamiento completa | Enrutamiento por niveles, almacenamiento en caché |
 | Trayectoria de costos | Lineal con tráfico | Sublineal con almacenamiento en caché y optimización |

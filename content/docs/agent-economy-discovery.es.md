@@ -41,10 +41,8 @@ El problema se agrava porque los agentes operan a gran velocidad. Un humano podr
 SEO resolvió el descubrimiento para humanos. No resuelve el descubrimiento de las máquinas. Las diferencias son estructurales.
 
 | Aspecto | Descubrimiento humano (SEO) | Descubrimiento de agentes (AEO) |
-|
----|
----|
----|| Audiencia | Humano leyendo una página de resultados | Análisis automático de datos estructurados |
+|---|---|---|
+| Audiencia | Humano leyendo una página de resultados | Análisis automático de datos estructurados |
 | Criterios de decisión | Confianza en la marca, diseño, reseñas | Coincidencia exacta de capacidad, precio y latencia |
 | Velocidad de decisión | Minutos a días | Milisegundos |
 | Formato de contenido | Texto atractivo, imágenes y CTA | Código estructurado, esquemas mecanografiados, API |

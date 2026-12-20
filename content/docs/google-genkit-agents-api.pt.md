@@ -29,9 +29,7 @@ A nova API de agentes está marcada como visualização em TypeScript e Go. Esse
 O Genkit empacota requisitos comuns de agentes em uma estrutura de desenvolvimento:
 
 | Padrão Genkit | Implicação na preparação do site |
-|
----|
----|
+|---|---|
 | Laço de ferramenta | Os sites precisam de ações claras e contribuições estáveis ​​|
 | Histórico de mensagens | Os agentes precisam de estado em uma tarefa, não de leituras de páginas isoladas |
 | Transmissão | Os usuários precisam ver o progresso durante tarefas longas do agente |
@@ -57,10 +55,7 @@ Isso é [Camada de Execução](/pt/docs/execution-layer/) na prática.
 ## Genkit vs otimização de página comum
 
 | Requisito | Página SEO | Superfície de tarefas pronta para agente |
-|
----|
----|
----|
+|---|---|---|
 | Objetivo principal | Classificar e atrair cliques | Concluir uma tarefa do usuário |
 | Entrada | Verifique e clique em | Intenção do usuário mais parâmetros da ferramenta |
 | Saída | Visualização de página | Resultado verificado ou próximo passo |

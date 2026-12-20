@@ -29,10 +29,7 @@ Para conocer los antecedentes del protocolo, lea [Recursos de MCP frente a herra
 ## ¿Qué debería convertirse en una herramienta MCP?
 
 | Tarea de sitio web o aplicación | ¿Buen candidato a herramienta MCP? | Razón |
-|
----|
----:|
----|
+|---|---:|---|
 | Buscar documentos | Sí | Bajo riesgo y alta utilidad. |
 | Obtener disponibilidad del producto | Sí | Los agentes necesitan datos estructurados actuales. |
 | Crear un ticket de soporte | Sí, con validación | Cambia de estado pero puede estar acotado. |
@@ -55,9 +52,7 @@ Aquí es donde [La capa de ejecución](/es/docs/execution-layer/) se vuelve prá
 ## Herramientas MCP frente a páginas de sitios web
 
 | Enfoque de primera página | Enfoque de herramienta primero |
-|
----|
----|
+|---|---|
 | El agente lee y adivina el siguiente paso | Agente recibe una operación declarada |
 | Los cambios en la interfaz de usuario pueden interrumpir los flujos de trabajo | El esquema de herramientas puede permanecer estable |
 | Más difícil de auditar la intención | Se pueden registrar llamadas a herramientas |

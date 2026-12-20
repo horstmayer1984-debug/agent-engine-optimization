@@ -19,9 +19,7 @@ Die besten AEO-Tools für Versicherungsunternehmen helfen KI-Agenten, Policen zu
 ## Werkzeugkategorien
 
 | Kategorie | Was es löst |
-|
----|
----|
+|---|---|
 | Schemageneratoren | Markieren Sie Produkte, FAQs, Organisationen und Dienstleistungen |
 | API-Dokumentationstools | Listen-, Anspruchs- und Berechtigungsendpunkte verständlich machen |
 | Wissensdatenbank-Tools | Strukturierte Richtlinienerklärungen und unterstützende Inhalte |
@@ -39,9 +37,7 @@ Lesen Sie weiter: [AEO für Versicherungsunternehmen](/de/docs/aeo-insurance-car
 Wählen Sie ein AEO-Tool nicht einfach aus einer Liste von Funktionen aus. Probieren Sie es mit einem echten Policenvergleich, einer Angebotsanfrage und einem Arbeitsablauf zur Schadenserfassung aus. Das Tool muss Ausschlüsse und Berechtigungsregeln beibehalten, wenn es Inhalte transformiert oder strukturierte Daten generiert.
 
 | Kriterium | Was ist zu überprüfen |
-|
----|
----|
+|---|---|
 | Politiktreue | Deckungen, Ausschlüsse, Beschränkungen und Wirksamkeitstermine bleiben explizit |
 | Workflow-Steuerung | Für Maßnahmen mit großer Auswirkung sind möglicherweise Identitätsprüfungen oder eine menschliche Genehmigung erforderlich |
 | Beweise | Der erzeugte Output kann auf eine autorisierte politische Quelle zurückgeführt werden |

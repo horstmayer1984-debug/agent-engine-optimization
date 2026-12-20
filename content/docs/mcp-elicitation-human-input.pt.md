@@ -50,10 +50,7 @@ Sem um fluxo de entrada padrão, os servidores podem inventar padrões de prompt
 ## Elicitação vs. perguntas normais de bate-papo
 
 | Recurso | Pergunta normal do bate-papo | Obtenção de MCP |
-|
----|
----|
----|
+|---|---|---|
 | Origem do pedido | Assistente ou usuário | Servidor MCP via cliente |
 | Formato de resposta | Texto livre | Esquema estruturado |
 | Opções do usuário | Normalmente responde ou ignora | Aceitar, rejeitar, cancelar |
@@ -77,10 +74,7 @@ A especificação MCP diz que os servidores não devem usar get para solicitar i
 ## Bons casos de uso
 
 | Caso de uso | Bom campo de obtenção | Campo de obtenção ruim |
-|
----|
----|
----|
+|---|---|---|
 | Triagem de apoio | Nível de prioridade | Senha do cliente |
 | Implementação | Ambiente alvo | Chave raiz da nuvem |
 | Aquisições | Fornecedor aprovado | Número completo do cartão |

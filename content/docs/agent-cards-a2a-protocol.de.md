@@ -74,10 +74,7 @@ Für die meisten Websites wird Sandboxing relevant, wenn Sie Ausführungsendpunk
 ## Vergleich: MCP vs. A2A
 
 | Aussehen | PCM | A2A |
-|
----|
----|
----|
+|---|---|---|
 | Zweck | Agent-Tool-Kommunikation | Agent-zu-Agent-Kommunikation |
 | Entdeckung | Werkzeugschemata | Agentenkarten |
 | Interaktionsmuster | Einzelne Anfrage-Antwort | Aufgabenlebenszyklus mit Statusverfolgung |

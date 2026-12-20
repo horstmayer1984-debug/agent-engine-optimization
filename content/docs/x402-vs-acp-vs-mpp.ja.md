@@ -1,6 +1,6 @@
 ---
-title: "x402 vs ACP vs MPP: 支払い層、支払い層、支払い層。"
-metaTitle: "x402 vs ACP vs MPP: プロトコルの比較。"
+title: "x402 vs ACP vs MPP: 支払い層、支払い層、支払い層"
+metaTitle: "x402 vs ACP vs MPP: プロトコルの比較"
 date: 2026-05-08
 weight: 119
 category: "Architecture"

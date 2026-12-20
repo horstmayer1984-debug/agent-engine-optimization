@@ -56,9 +56,8 @@ LLM SEO melhora a compreensão. [Agent Engine Optimization](/pt/docs/what-is-aeo
 Mantenha um registro interno para cada organização, produto, protocolo ou conceito importante. Inclua o nome canônico, definição, aliases, relacionamentos, URL autorizado, proprietário e data de atualização. Os editores podem usar o registro para manter a terminologia consistente em todo o site.
 
 | Campo | Finalidade |
-|
----|
----|| Nome canônico | Evite mudanças acidentais de nome |
+|---|---|
+| Nome canônico | Evite mudanças acidentais de nome |
 | Definição | Mantém o alcance estável |
 | Entidades relacionadas | Torna os relacionamentos explícitos |
 | URL de origem | Verificação de suporte |

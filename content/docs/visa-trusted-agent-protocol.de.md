@@ -30,9 +30,7 @@ Primärquellen:
 ## Warum die Identität des vertrauenswürdigen Agenten wichtig ist
 
 | Keine vertrauenswürdige Agent-Signalisierung | Mit Trusted-Agent-Beschilderung |
-|
----|
----|
+|---|---|
 | Händler sieht Traffic von generischen Bots | Händler können unterstützte Agentenströme unterscheiden |
 | Bot-Regeln werden verbindlich | Richtlinien könnten selektiver werden |
 | Betrugsbekämpfungsteams schließen spät auf Absicht | Systeme können die Absicht vorher bewerten |
@@ -67,9 +65,7 @@ Wenn diese Grundlagen schwach sind, können Signale von vertrauenswürdigen Agen
 ## TAP im Vergleich zu verwandten Ebenen
 
 | Schicht | Beispiel |
-|
----|
----|
+|---|---|
 | Entdeckung | `llms.txt`, Produktseiten, strukturierte Daten |
 | Agentenidentität und Vertrauen | TAP-Visum |
 | Handelslebenszyklus | CPU || Zahlungserfahrung | AKP |

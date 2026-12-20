@@ -48,10 +48,7 @@ O objetivo não é impedir o acesso do agente. O objetivo é expor as ações co
 ## Mapa de controle de segurança AEO
 
 | Superfície AEO | Pergunta de segurança | Controle mínimo |
-|
----|
----|
----|
+|---|---|---|
 | Conteúdo público | Os agentes podem confiar nele? | Fontes, datas, clareza da entidade |
 | llms.txt | Orientar os agentes com segurança? | Vincular apenas recursos estáveis ​​e relevantes |
 | Ferramentas MCP | Quem pode ligar para eles? | Autorização e âmbito |

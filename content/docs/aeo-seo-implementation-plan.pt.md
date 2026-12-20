@@ -29,9 +29,7 @@ Para obter orientações mais extensas, leia [Guia passo a passo do Agent Engine
 ## Dia 1 a 5: Diagnosticar a consulta
 
 | Tarefa | Saída |
-|
----|
----|
+|---|---|
 | Exportar consulta e dados de página | Lista de páginas que recebem impressões |
 | Identifique a intenção | Definição, comparação, lista de verificação, comércio eletrônico, implementação |
 | Verifique a CTR | Páginas com impressões, mas cliques fracos |

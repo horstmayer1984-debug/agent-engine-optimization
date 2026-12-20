@@ -23,10 +23,7 @@ Los controles de tráfico de IA de Cloudflare de julio de 2026 dividen el tráfi
 El 1 de julio de 2026, Cloudflare anunció [nuevas opciones de tráfico de IA para todos los clientes](https://blog.cloudflare.com/content-independence-day-ai-options/). Los nuevos controles clasifican la automatización relacionada con la IA por finalidad:
 
 | Categoría | Lo que significa | Implicación AEO |
-|
----|
----|
----|
+|---|---|---|
 | Buscar | Rastrear o indexar contenido para poder encontrarlo más tarde | Generalmente vale la pena permitir páginas de descubrimiento público |
 | Agente | Automatización dirigida por el usuario que visita un sitio para completar una tarea | Necesita UX, permisos y manejo de errores seguros para la acción |
 | Formación | Rastreo de contenido para entrenar o ajustar modelos | A menudo necesita una decisión legal, de licencia o de monetización por separado |
@@ -52,13 +49,10 @@ El detalle que los equipos AEO no deben perderse: los rastreadores multipropósi
 
 Eso crea un riesgo real para el SEO. Un editor puede intentar bloquear la capacitación pero restringir accidentalmente un rastreador que también admite el descubrimiento de búsqueda.
 
-## Política de rastreador recomendada por tipo de página| Tipo de página | Buscar | Agente | Formación | Notas |
-|
----|
----:|
----:|
----:|
----|
+## Política de rastreador recomendada por tipo de página
+
+| Tipo de página | Buscar | Agente | Formación | Notas |
+|---|---:|---:|---:|---|
 | Página de inicio pública | Permitir | Generalmente permitir | Decidir por modelo de negocio | Mantenga la marca visible |
 | Páginas de productos | Permitir | Permitir con límites de tarifa | Generalmente restringir o licenciar | Los datos del producto deben estar actualizados |
 | Documentación | Permitir | Permitir | Decidir | Los agentes necesitan documentos para completar tareas |

@@ -35,10 +35,7 @@ Aus diesem Grund benötigt die AEO-SEO-Messung mehr als einen Bericht.
 ## Messebenen
 
 | Schicht | Tool oder Datenquelle | Welche Antworten |
-|
----|
----|
----|
+|---|---|---|
 | Suchanfrage | Suchkonsole | Welche Suchanfragen und Seiten sind sichtbar? |
 | Sichtbarkeit der KI-Reaktion | Manuelle Prüfungen und KI-Sichtbarkeitstools | Wird die Marke zitiert oder zusammengefasst? |
 | KI-Referenzen | Webanalyse und Serverprotokolle | Welche KI-Systeme senden Datenverkehr? |
@@ -80,10 +77,8 @@ Der [AEO SEO Implementation Plan](/de/docs/aeo-seo-implementation-plan/) macht d
 ## Erwartete Zuordnungslücken
 
 | Lücke | Warum es passiert | Praktische Antwort |
-|
----|
----|
----|| No-Click-KI-Reaktion | Der Benutzer erhält genügend Antwort in der Schnittstelle | Impression-Tracking- und Marken-Tracking-Abfragen |
+|---|---|---|
+| No-Click-KI-Reaktion | Der Benutzer erhält genügend Antwort in der Schnittstelle | Impression-Tracking- und Marken-Tracking-Abfragen |
 | Fehlender Referrer | Application Strips Quelle oder Assistent | Verwenden Sie Serverprotokolle und Landingpage-Muster |
 | Direkter Traffic nach Einsatz von AI | Der Benutzer kommt später zurück | Vergleichen Sie das Abfragewachstum und die Conversion-Pfade |
 | Agentenaktion ohne Seitenaufruf | Der Agent verwendet einen Endpunkt oder eine strukturierte Datei | Verfolgung von llms.txt, API und Aktionsprotokollen |

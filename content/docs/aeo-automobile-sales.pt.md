@@ -61,10 +61,7 @@ OEMs e grandes grupos de revendedores que adotam a pilha completa de AEO captura
 ## Comparação: Automotivo Tradicional vs. Pronto para AEO
 
 | Aparência | Site tradicional de revendedor/OEM | Plataforma automotiva pronta para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Configurações | Ferramenta interativa com muito JavaScript | Feed de dados estruturados para cada variante |
 | Preços | Formulário "Solicitar orçamento" | API de preços em tempo real com números exatos |
 | Inventário | Botão "Verificar disponibilidade" | Endpoint de estoque em tempo real por distribuidor |

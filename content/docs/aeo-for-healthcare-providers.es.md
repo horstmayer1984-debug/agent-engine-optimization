@@ -29,10 +29,7 @@ La [guía qué es AEO](/es/docs/what-is-aeo/) explica el marco general. Los prov
 ## Tareas de agentes que los sitios de atención médica pueden admitir
 
 | Tarea del agente | Se necesitan datos públicos | Acción de la capa de ejecución |
-|
----|
----|
----|
+|---|---|---|
 | Encuentre una clínica | Ubicaciones, especialidades, horarios de apertura, idiomas aceptados | Volver ubicaciones coincidentes |
 | Comparar servicios | Páginas de servicio, reglas de referencia, pasos de preparación | Ajuste del servicio de devolución y siguiente paso |
 | Consultar opciones de cita | Disponibilidad de proveedor, tipo de cita, ubicación | Iniciar reserva o solicitar devolución de llamada |
@@ -65,11 +62,7 @@ La [guía de implementación](/es/docs/implement-aeo/) cubre la lista de verific
 La mayoría de los proveedores de atención médica no deberían comenzar con la reserva de citas de forma totalmente autónoma. Un camino más seguro es gradual.
 
 | Fase | Capacidad | Nivel de riesgo | Notas |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 1 | Servicio público y descubrimiento de ubicaciones | Bajo | No se requieren datos personales |
 | 2 | Admisión de solicitud de cita | Medio | Recopile sólo los campos mínimos necesarios |
 | 3 | Acciones del portal autenticado | Alto | Requiere identidad, control de acceso, pistas de auditoría |

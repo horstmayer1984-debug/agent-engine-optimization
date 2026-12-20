@@ -5,29 +5,29 @@ date: 2026-05-25
 lastmod: 2026-11-28
 weight: 152
 category: "Architecture"
-description: "Descubra como a autenticação de agente está surgindo para o comércio, como FIDO, AP2 e Verifiable Intent oferecem suporte à compra delegada e o que deveriam."
-metaDescription: "Por que o compartilhamento de credenciais falha para agentes de IA e como FIDO, AP2 e Verifiable Intent viabilizam compras delegadas (regras bancárias nov. 2026)."
-summary: "Um guia para autenticação de agentes no comércio, abrangendo grupos de trabalho FIDO, mandatos AP2, intenção verificável da Mastercard, identidade, privacidade e confiança do comerciante."
+description: "Entenda como FIDO, AP2 e Verifiable Intent estruturam a autenticação de agentes no comércio digital e protegem compras delegadas."
+metaDescription: "Por que compartilhar senhas falha com agentes de IA e como FIDO, AP2 e Verifiable Intent viabilizam compras delegadas seguras no varejo digital."
+summary: "Guia prático sobre autenticação de agentes no e-commerce: passkeys FIDO, mandatos AP2, Verifiable Intent da Mastercard, privacidade, LGPD e confiança do lojista."
 keywords:
-  - "comércio de autenticação de agente"
-  - "Autenticação do agente FIDO"
-  - "Intenção verificável"
-  - "Pagamentos de Agente AP2"
-  - "negociação de identidade de agente"
+  - "autenticação de agentes no comércio"
+  - "FIDO para agentes de IA"
+  - "Verifiable Intent Mastercard"
+  - "pagamentos com agentes AP2"
+  - "identidade e delegação de compra"
 ---
 # Autenticação de agentes para comércio: FIDO, AP2 e intenção
 
-A autenticação do agente é a camada de confiança que demonstra que um usuário autorizou um agente de IA a agir. É importante porque o comércio movimenta dinheiro real, estoque, fidelidade e responsabilidade. O trabalho de autenticação de agente AP2, Verifiable Intent e FIDO converge em torno de uma necessidade central: tornar a intenção delegada explícita, verificável, privada e auditável.
+A autenticação de agentes é a camada de confiança que comprova que um usuário real autorizou um agente de IA a agir em seu nome. No comércio digital, isso é crítico porque envolve dinheiro, estoque, programas de fidelidade e responsabilidade jurídica — inclusive em mercados com alta adoção de pagamentos instantâneos como Pix no Brasil ou MB WAY em Portugal. As iniciativas AP2, Verifiable Intent e FIDO convergem para o mesmo objetivo: tornar a intenção delegada explícita, verificável, privada e auditável.
 
-## Por que o login normal não é suficiente
+## Por que o login tradicional não basta
 
-O pagamento tradicional pressupõe a presença do ser humano. Eles fazem login, clicam em comprar, autenticam e pagam. A negociação de agentes muda isso. O agente pode pesquisar, criar um carrinho e executá-lo dentro das regras do usuário.
+O checkout tradicional parte do princípio de que uma pessoa humana está diante da tela: ela faz login, clica em comprar, confirma o segundo fator e paga. O comércio agêntico quebra esse modelo, porque o agente pesquisa, monta o carrinho e executa o pedido dentro de limites definidos pelo usuário.
 
-Isso levanta novas questões:
+Isso levanta novas perguntas:
 
--Quem autorizou o agente?
-- O que exatamente o agente foi autorizado a fazer?
-- O usuário estava presente ou não?
+- Quem autorizou o agente?
+- O que exatamente o agente recebeu permissão para fazer?
+- O usuário estava presente no momento da confirmação?
 - O comerciante recebeu a mesma intenção que o usuário deu?
 - Que provas existem se a transação for contestada?
 
@@ -50,9 +50,7 @@ Para os comerciantes, o sinal é claro: a identidade do agente e a autenticaçã
 ## AP2 vs Intenção Verificável vs FIDO
 
 | Camada | Função |
-|
----|
----|
+|---|---|
 | AP2 | Protocolo de autorização de pagamento com pagamento e mandatos de pagamento |
 | Intenção verificável | Camada de confiança que vincula identidade, intenção e ação em um registro que preserva a privacidade |
 | FIDO | Organismo de padronização para trabalho de autenticação e interação com agentes |
@@ -78,9 +76,7 @@ Este não é apenas um recurso pago. Afeta suporte, fraude, reembolsos, fidelida
 ## Tabela de preparação de autenticação
 
 | Pergunta do comerciante | Por que é importante |
-|
----|
----|
+|---|---|
 | Podemos distinguir uma sessão humana de uma sessão de agente? | A política e o risco diferem || Podemos verificar quem autorizou o agente? | A compra delegada necessita de prova |
 | Podemos ver o alcance da intenção? | Os agentes devem permanecer dentro das limitações |
 | Podemos armazenar evidências de auditoria? | As disputas precisam de fatos |

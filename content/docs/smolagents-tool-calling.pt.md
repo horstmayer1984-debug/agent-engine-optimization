@@ -27,10 +27,7 @@ O plug-in GitHub também trouxe à tona o ecossistema de agentes Hugging Face, i
 ## CodeAgent vs ToolCallingAgent para AEO
 
 | Tipo de agente | Como funciona | Requisito do site |
-|
----|
----|
----|
+|---|---|---|
 | Agente de código | Gerar código para chamar ferramentas ou calcular | Exemplos claros, sandboxes seguras, resultados determinísticos |
 | Agente de chamada de ferramenta | Emitir chamadas estruturadas para ferramentas | Nomes de ferramentas, esquemas JSON, validação, mensagens de erro |
 | Agente do navegador | Operar páginas visuais | UI semântica, rótulos, formulários estáveis, estados claros |
@@ -54,9 +51,7 @@ Para obter orientação em nível de protocolo, consulte [Recursos MCP x Ferrame
 smolagents não é uma ferramenta de otimização de sites. É um sinal de como pensam os criadores de agentes. Eles não querem páginas vagas. Eles precisam de ações concretas.
 
 | Tipo de página | Lista de agentes aprimorada |
-|
----|
----|
+|---|---|
 | Documentos API | Adicione exemplos de operação, erros e estados de autenticação. |
 | Página de preços | Publique os limites do plano em uma tabela de comparação. |
 | Página de comércio eletrônico | Exiba variantes, estoque, preço, frete e devoluções. |

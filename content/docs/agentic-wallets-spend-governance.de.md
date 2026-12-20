@@ -34,9 +34,7 @@ Die Agentic Payments Suite und Mastercard Agent Pay von Fireblocks weisen auf di
 ## Ausgaben-Governance-Kontrollen
 
 | Kontrolle | Beispiel |
-|
----|
----|
+|---|---|
 | Betragslimit | Der Agent kann bis zu 50 $ pro Einkauf ausgeben |
 | Kommerzieller Bereich | Agent kann nur bei zugelassenen Lieferanten kaufen |
 | Kategorieumfang | Der Agent kann Büromaterial kaufen, keine Elektronik |
@@ -51,10 +49,7 @@ Diese Steuerelemente sind für die [Ausführungsschicht](/de/docs/execution-laye
 ## Kartentoken vs. Stablecoin-Wallets
 
 | Modell | Stärke | Einschränkung |
-|
----|
----|
----|
+|---|---|---|
 | Kartennetzwerk-Tokenisierung | Akzeptanz von Familienunternehmen, Emittentenkontrollen, Streitbeilegungsregeln | Benötigen Sie Autorisierungszeichen und Agentenidentität |
 | Stablecoin-Wallet | Programmierbare Abwicklung und native Maschinenflüsse | Erfordert Compliance-, Verwahrungs- und Abstimmungskontrollen |
 | Kontoguthaben | Nützlich für SaaS und API | Auf eine Plattform beschränkt |

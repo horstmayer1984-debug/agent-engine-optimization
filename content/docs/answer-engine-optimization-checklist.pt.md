@@ -59,11 +59,11 @@ As perguntas frequentes devem responder a perguntas reais de acompanhamento. Nã
 
 O conteúdo otimizado para respostas deve orientar os usuários adiante. A próxima etapa poderia ser: ler um [guia de implantação](/pt/docs/implement-aeo/), comparar conceitos relacionados, executar o [verificador de prontidão](/tools/aeo-readiness-checker.html) ou solicitar uma [auditoria](/pt/docs/audit/).
 
-## Referência rápida| Etapa | Consulte | Impacto |
-|
----|
----|
----|| 1 | Responda nas primeiras 80 palavras | Alta: prioridade de extração |
+## Referência rápida
+
+| Etapa | Consulte | Impacto |
+|---|---|---|
+| 1 | Responda nas primeiras 80 palavras | Alta: prioridade de extração |
 | 2 | Intenção Primária Única | Alto: reduz a confusão |
 | 3 | H2s descritivos | Médio: melhora a navegação |
 | 4 | Definições de termos-chave | Alto: reduz a ambiguidade |

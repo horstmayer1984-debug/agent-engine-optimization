@@ -54,7 +54,9 @@ A2A sem MCP e x402 significa que os agentes podem solicitar tarefas, mas não po
 
 A pilha completa cria um sistema de negociação autônomo completo. A descoberta leva à execução. A execução leva à colaboração. O pagamento fecha o círculo.
 
-##Comparação: pilha parcial vs pilha completa| Camada | Sem esta camada | Com esta camada |
+## Comparação: pilha parcial vs pilha completa
+
+| Camada | Sem esta camada | Com esta camada |
 |---|---|---|
 | Descoberta (llms.txt, cartão de agente) | Os agentes não conseguem encontrar você | Agentes descobrem você em buscas e buscas |
 | Execução (MCP) | Agentes leem, mas não podem agir | Os agentes ligam diretamente para suas ferramentas |

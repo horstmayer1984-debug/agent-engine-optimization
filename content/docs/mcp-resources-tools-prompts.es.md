@@ -33,11 +33,7 @@ Para un contexto más amplio, consulte [MCP vs API para agentes](/es/docs/mcp-vs
 ## Tabla comparativa
 
 | Característica | Mejor uso | Quién suele iniciarlo | Ejemplo |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Recursos | Exponer datos y contexto | Aplicación cliente o host | Archivo, esquema, catálogo de productos, README |
 | Herramientas | Ejecutar acciones o cálculos | Modelo, con control usuario/cliente | Crear ticket, consultar base de datos, calcular cotización |
 | Indicaciones | Ofrezca flujos de trabajo reutilizables | Comando o selección controlados por el usuario | "Revisar este código" o "Borrador de notas de la versión" |
@@ -88,10 +84,7 @@ No oculte la ejecución en las indicaciones. Si algo cambia de estado, pertenece
 ## Errores de diseño a evitar
 
 | Error | Por qué causa problemas | Mejor diseño |
-|
----|
----|
----|
+|---|---|---|
 | Exponiendo las acciones como recursos | La lectura de datos puede provocar efectos secundarios | Utilice herramientas para acciones |
 | Uso de mensajes como envoltorios de API | El modelo puede inferir parámetros de forma vaga | Utilice una herramienta con esquema |
 | Poner todo el contexto en las descripciones de las herramientas | Las descripciones se vuelven infladas | Exponer recursos |

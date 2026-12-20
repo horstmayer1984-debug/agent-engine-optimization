@@ -44,11 +44,7 @@ Se todos forem parecidos, o proprietário do site terá apenas escolhas rígidas
 ## Web Bot Auth versus métodos de verificação comuns
 
 | Método | O que isso prova | Força | Fraqueza |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | String do agente do usuário | O que afirma o requerente | Fácil de ler | Fácil de falsificar |
 | DNS reverso | Se o IP pertencer a um fornecedor conhecido | Maduro para grandes rastreadores | Faixas de IP e mudança de infraestrutura |
 | Lista de permissões de IP | A solicitação vem de endereços permitidos | Simples para casais estáveis ​​| Frágil e difícil de escalar |
@@ -87,9 +83,7 @@ Isso se conecta diretamente à [camada de execução](/pt/docs/execution-layer/)
 ## Layout de acesso recomendado
 
 | Área do local | Política de acesso sugerida |
-|
----|
----|
+|---|---|
 | Guias públicos | Permitir rastreadores credenciados; volume de controle |
 | llms.txt e mapa do site | Mantenha acessível |
 | Documentos de referência da API | Permitir descoberta; proteger credenciais e execução |

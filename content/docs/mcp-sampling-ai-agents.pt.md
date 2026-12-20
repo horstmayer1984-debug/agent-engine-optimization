@@ -37,12 +37,8 @@ A amostragem cria um caminho intermediário. O servidor pode solicitar trabalho 
 
 ## Amostragem versus ferramentas versus recursos
 
-| Função MCP | Quem o controla? Objetivo principal | Exemplo |
-|
----|
----|
----|
----|
+| Função MCP | Quem controla | Objetivo principal | Exemplo |
+|---|---|---|---|
 | Ferramentas | O modelo invoca a ação do servidor | Execute um recurso | "Criar um ticket" |
 | Recursos | O servidor expõe o contexto | Fornecer dados para o modelo | "Leia o esboço do projeto" |
 | Direções | Servidor expõe modelos | Guie um fluxo de trabalho controlado pelo usuário | "Executar mensagem de revisão de código" |
@@ -67,11 +63,10 @@ Padrões úteis incluem:
 
 A especificação da amostragem enfatiza a revisão humana. As inscrições devem facilitar a revisão de solicitações de amostra, a edição de solicitações antes de enviá-las e a revisão das respostas geradas antes da entrega.
 
-Essa é uma exigência séria. Caso contrário, a amostragem pode se tornar uma chamada de modelo oculta acionada por um servidor que o usuário mal entende.| Risco | Por que é importante | Corrimão |
-|
----|
----|
----|
+Essa é uma exigência séria. Caso contrário, a amostragem pode se tornar uma chamada de modelo oculta acionada por um servidor que o usuário mal entende.
+
+| Risco | Por que é importante | Corrimão |
+|---|---|---|
 | Injeção rápida oculta | O servidor pode incluir instruções inseguras | Mostrar instruções antes da execução |
 | Vazamento de dados | O contexto pode conter informações confidenciais | Permitir que os usuários revisem o contexto compartilhado |
 | Surpresas de custos | Chamadas de modelo podem consumir tokens pagos | Modelo de visualização e política de custos |

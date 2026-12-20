@@ -36,9 +36,7 @@ Dies ist das Verhalten der Ausführungsschicht. Es gehört zusammen mit [Ausfüh
 ## Ereignisse nach dem Kauf, die Agenten benötigen
 
 | Veranstaltung | Verwendung des Agenten |
-|
----|
----|
+|---|---|
 | Bestellung angenommen | Bestätigen Sie, dass der Kauf vorhanden ist |
 | Zahlung erfasst | Geldbewegung bestätigen |
 | Reservierter Bestand | Reduziert das Stornorisiko |
@@ -70,10 +68,7 @@ Der [Universal Cart Guide](/de/docs/universal-cart-agentic-commerce/) deckt die 
 ## Compliance-Risikotabelle
 
 | Risiko | Auswirkungen | Fix |
-|
----|
----|
----|
+|---|---|---|
 | Vage Befehlszustände | Der Agent kann sich nicht erklären, was passiert ist | Verwenden Sie explizite Statuscodes |
 | Nachverfolgung fehlt | Der Agent muss den Benutzer zur Website des Betreibers weiterleiten Ereignisse und Tracking-URLs verfügbar machen || Unklarheiten bezüglich der Rückgabebedingungen | Der Agent kann die Berechtigung nicht ermitteln | Fensterstruktur und Rückgabebedingungen |
 | Loyalitätsinkongruenz | Benutzer verliert Vorteile | Unterstützt Identitätsverknüpfung, sofern verfügbar |

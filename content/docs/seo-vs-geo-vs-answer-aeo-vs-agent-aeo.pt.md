@@ -51,12 +51,7 @@ Esta é a camada que transforma um site de uma superfície de publicação em um
 ## Comparação detalhada
 
 | Aparência | SEO | GEO | Resposta AEO | Agente AEO |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | Público principal | Pesquisa Humana | Resumidor de IA | Mecanismo de resposta de IA | Agente autônomo |
 | Objetivo principal | Cliques e tráfego | Citações em respostas de IA | Espaço de resposta em destaque | Conclusão da tarefa |
 | Técnicas principais | Backlinks, velocidade, conteúdo | Sinais de autoridade, EAT | Esboço de perguntas frequentes, respostas concisas | API, endpoints, ciclos de feedback |

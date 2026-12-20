@@ -1,6 +1,6 @@
 ---
-title: "eコマースブランドにAEOが必要な理由。"
-metaTitle: "eコマースブランドにAEOが必要な理由。"
+title: "eコマースブランドにAEOが必要な理由"
+metaTitle: "eコマースブランドにAEOが必要な理由"
 date: 2026-03-22
 weight: 33
 category: "Analysis"

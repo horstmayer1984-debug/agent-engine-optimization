@@ -29,9 +29,7 @@ Para una comparación más amplia, consulte [CMS sin cabeza vs CMS tradicional](
 ## Tabla de decisiones
 
 | Necesidad | Mejor ajuste |
-|
----|
----|
+|---|---|
 | Sitio web sencillo de la empresa | CMS sin cabeza |
 | Blog con equipo pequeño | CMS sin cabeza |
 | Plataforma de contenidos multipaís | CMS sin cabeza |
@@ -66,10 +64,7 @@ Pero los sitios no headless aún pueden funcionar bien cuando las páginas son c
 ## Comparación de costos
 
 | Factor de costo | CMS sin cabeza | CMS sin cabeza |
-|
----|
----|
----|
+|---|---|---|
 | Construcción inicial | Generalmente más bajo | Generalmente más alto |
 | Alojamiento | A menudo más sencillo | CMS más alojamiento frontend |
 | Necesidad de desarrollador | Inferior | Superior |

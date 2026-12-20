@@ -23,9 +23,7 @@ Eine AEO-SEO-Checkliste sollte drei Ebenen abdecken: klassisches SEO, Lesbarkeit
 Die SEO-Dokumentation von Google beginnt immer noch mit den Grundlagen: Sie helfen Suchmaschinen beim Crawlen, Indexieren, Verstehen und Anzeigen Ihrer Inhalte. Überspringen Sie diese Ebene nicht.
 
 | Konsultieren | Genehmigungsbedingung |
-|
----|
----|
+|---|---|
 | 1. Rückverfolgbarkeit | Wichtige URLs geben 200 zurück und sind nicht blockiert |
 | 2. Indexierbarkeit | Wichtige Seiten haben keinen Index |
 | 3. Kanonische Texte | Jede Seite hat eine korrekte kanonische URL |
@@ -42,9 +40,7 @@ Für einen vollständigen Prüfungsablauf verwenden Sie [AEO-Vorbereitungsprüfu
 KI-Reaktionssysteme benötigen eine abnehmbare Struktur. Das bedeutet nicht, dass Roboter schreiben. Es bedeutet klare Antworten, gute Titel und durch Quellen untermauerte Aussagen.
 
 | Konsultieren | Genehmigungsbedingung |
-|
----|
----|
+|---|---|
 | 9. Direkte Antwort | Die ersten 80 Wörter beantworten die Hauptfrage |
 | 10. Fragen H2 | Abschnitte entsprechen echten Folgefragen |
 | 11. Tabellen | Vergleiche und Kriterien sind strukturiert |
@@ -61,9 +57,7 @@ Das [AI Search Optimization Framework](/de/docs/ai-search-optimization/) erklär
 Die Optimierung der Agent Engine beginnt, wenn das System genutzt und nicht nur gelesen werden kann.
 
 | Konsultieren | Genehmigungsbedingung |
-|
----|
----|
+|---|---|
 | 17. llms.txt | Wichtige Seiten zur Agentenerkennung werden aufgelistet |
 | 18. Maschinenlesbare Richtlinien | Rendite, Preise, Berechtigung und Limits sind klar |
 | 19. Produkt- oder Dienstleistungsdaten | Agenten können Attribute vergleichen, ohne zu raten |

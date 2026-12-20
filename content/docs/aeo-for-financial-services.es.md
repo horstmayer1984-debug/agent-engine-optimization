@@ -39,10 +39,7 @@ La [guía de capa de ejecución](/es/docs/execution-layer/) explica por qué los
 ## Casos de uso de AEO financieros
 
 | Caso de uso | Qué necesita el agente | Primera acción más segura |
-|
----|
----|
----|
+|---|---|---|
 | Comparar cuentas bancarias | Tarifas, límites, reglas de depósito, características de la cuenta | Recomendar una página de producto |
 | Opciones de préstamos equivalentes | Elegibilidad, rango de APR, plazo, documentos requeridos | Verificación previa de ruta, no aprobación |
 | Encuentre servicios de asesoría | Credenciales, modelo de servicio, mínimos, ubicación | Agendar consulta |
@@ -75,10 +72,7 @@ Para los sistemas de búsqueda y respuesta de IA, utilice títulos concisos, blo
 No exponga una acción financiera de alto riesgo antes de que la organización tenga un modelo de autorización, registro y revisión.
 
 | Capacidad | Bueno para los primeros AEO | Necesita una gobernanza más sólida |
-|
----|
----|
----|
+|---|---|---|
 | API de descubrimiento de productos | Sí | Bajo riesgo cuando es público |
 | API de tarifas y tarifas | Sí | Debe estar actualizado y versionado |
 | Verificación previa de elegibilidad | Quizás | Evite convertirlo en un reclamo de aprobación |

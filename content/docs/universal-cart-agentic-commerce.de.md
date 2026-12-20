@@ -31,9 +31,7 @@ Dies stellt eine direkte Verbindung zu [Die 5 Ebenen des Agentenhandels] (/docs/
 Im herkömmlichen E-Commerce kontrolliert der Händler die Produktseite, den Warenkorb, Upsells, Versandoptionen und den Checkout-Weg. Beim Agentenhandel werden einige dieser Entscheidungen vorgelagert.
 
 | Traditioneller Wagen | Universalwagen oder Agent |
-|
----|
----|
+|---|---|
 | Lebe in einem Gewerbegebiet | Kann zu Flächen und Einzelhändlern hinzugefügt werden |
 | Optimiert für die menschliche Konvertierung | Es muss für Agenten und Menschen verständlich sein |
 | Verwendet standortspezifische Sitzungslogik | Benötigen Sie tragbare Daten zu Artikeln, Preisen und Richtlinien |
@@ -57,11 +55,10 @@ Händler müssen Folgendes vorbereiten:
 
 Die Seite [Strukturierte Produktdaten für KI-Einkäufer] (/docs/product-structured-data-ai-shopping/) deckt die Produktschicht ab. Diese Seite deckt die Warenkorbebene ab.
 
-## Zu berücksichtigende Risiken| Risiko | Warum ist es wichtig | Fix |
-|
----|
----|
----|
+## Zu berücksichtigende Risiken
+
+| Risiko | Warum ist es wichtig | Fix |
+|---|---|---|
 | Veralteter Bestand | Agent fügt nicht verfügbare Elemente hinzu | Aktuelle Verfügbarkeit anzeigen |
 | Preisdrift | Der Agent gibt einen Preis an, die Zahlung zeigt einen anderen | Gültigkeitsfenster für den Rückgabepreis |
 | Politische Ambiguität | Der Agent kann Rücksendungen oder Versand nicht beurteilen | Machen Sie Richtlinien explizit und strukturiert |

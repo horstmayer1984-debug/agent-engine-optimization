@@ -30,9 +30,7 @@ Fontes primárias:
 ## Por que os registros são importantes
 
 | Sem registro | Com registro |
-|
----|
----|
+|---|---|
 | Descoberta depende de documentos dispersos | Discovery pode usar metadados estruturados |
 | As etapas de instalação variam muito | As instruções de instalação tornam-se explícitas |
 | A avaliação da capacidade é lenta | Os clientes podem inspecionar os metadados primeiro |
@@ -56,9 +54,7 @@ Para o AEO, a lição é mais ampla: se uma máquina deve decidir se o seu servi
 ## Registro x llms.txt x cartões de agente
 
 | Artefato | O melhor para |
-|
----|
----|
+|---|---|
 | Entrada de registro do MCP | Descobrindo servidores MCP públicos |
 | `llms.txt` | Descoberta de conteúdo com curadoria em nível de site |
 | Cartão de agente | Declarar as capacidades de um agente para interação ponto a ponto |

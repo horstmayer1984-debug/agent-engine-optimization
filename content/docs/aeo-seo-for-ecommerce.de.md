@@ -40,10 +40,7 @@ Lesen Sie die bestehende Seite [AEO eCommerce-Anwendungsfälle](/de/docs/aeo-use
 ## E-Commerce-SEO vs. E-Commerce-AEO-SEO
 
 | Bereich | E-Commerce-SEO | E-Commerce AEO SEO |
-|
----|
----|
----|
+|---|---|---|
 | Produktseite | Ranking und Klicks verdienen | Von Agenten verglichen und ausgewählt werden |
 | Strukturierte Daten | Rich-Suchergebnisse mit Produkten aktivieren | Bereitstellung zuverlässiger, maschinenlesbarer Daten |
 | Richtlinien | Helfen Sie Benutzern bei der Entscheidung | Helfen Sie Agenten, Risiken und Einschränkungen einzuschätzen |
@@ -89,10 +86,10 @@ Auf den Seiten [Universal Cart Guide](/de/docs/universal-cart-agentic-commerce/)
 
 ## E-Commerce-SEO AEO messen
 
-Verfolgen Sie mehr als nur organische Sitzungen:| Metrisch | Warum ist es wichtig |
-|
----|
----|
+Verfolgen Sie mehr als nur organische Sitzungen:
+
+| Metrisch | Warum ist es wichtig |
+|---|---|
 | Search Console-Produktimpressionen | Zeigt die Suchanfrage | an
 | Produkt-CTR | Auszug/Titeleinstellung anzeigen |
 | KI-Referenzsitzungen | Präsentiert KI-gestützte Entdeckung |

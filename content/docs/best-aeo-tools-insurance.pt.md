@@ -19,9 +19,7 @@ As melhores ferramentas AEO para seguradoras ajudam os agentes de IA a entender 
 ## Categorias de ferramentas
 
 | Categoria | O que isso resolve |
-|
----|
----|
+|---|---|
 | Geradores de esquema | Sinalize produtos, perguntas frequentes, organizações e serviços |
 | Ferramentas de documentação de API | Tornar a listagem, as reivindicações e os pontos de extremidade de elegibilidade compreensíveis |
 | Ferramentas da base de conhecimento | Estruturar explicações políticas e conteúdo de apoio |
@@ -39,9 +37,7 @@ Leia a seguir: [AEO para Seguradoras](/pt/docs/aeo-insurance-carriers/), [Camada
 Não selecione uma ferramenta AEO apenas em uma lista de recursos. Experimente com uma comparação real de políticas, solicitação de orçamento e fluxo de trabalho de recebimento de sinistros. A ferramenta deve preservar exclusões e regras de elegibilidade na transformação de conteúdo ou na geração de dados estruturados.
 
 | Critério | O que verificar |
-|
----|
----|
+|---|---|
 | Fidelidade política | Coberturas, exclusões, limites e datas de vigência permanecem explícitas |
 | Controle de fluxo de trabalho | Ações de alto impacto podem exigir verificações de identidade ou aprovação humana |
 | Evidência | Os resultados gerados podem ser rastreados até uma fonte política autorizada |

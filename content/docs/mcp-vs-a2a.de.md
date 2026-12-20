@@ -29,10 +29,7 @@ Primärquellen:
 - [Google Developer Blog: A2A an die Linux Foundation gespendet](https://developers.googleblog.com/google-cloud-donates-a2a-to-linux-foundation/)
 
 | Frage | PCM | A2A |
-|
----|
----|
----|
+|---|---|---|
 | Wer spricht mit wem? | Agent-Client-zu-Server-Tools | Von Agent zu Agent |
 | Hauptobjekt | Werkzeug, Ressource, Hinweis | Aufgabe |
 | Das Beste für | Zugriffsmöglichkeiten | Koordinationsarbeit |
@@ -73,9 +70,7 @@ Der [Multi-Agent-AEO-Leitfaden](/de/docs/multi-agent-aeo/) erklärt, warum dies 
 ## Warum viele Systeme beides brauchen
 
 | Schicht | Wahrscheinliches Protokoll |
-|
----|
----|
+|---|---|
 | Agent liest oder führt ein Tool aus | PCM |
 | Agent delegiert einen Auftrag an einen anderen Agenten | A2A |
 | Agent zahlt für eine Dienstleistung | x402, UCP, ACP oder andere Zahlungsschicht |
@@ -94,9 +89,7 @@ Stellen Sie sich einen B2B-Beschaffungsworkflow vor:
 ## Entscheidungstabelle
 
 | Wenn Sie brauchen... | Beginnen Sie mit... |
-|
----|
----|
+|---|---|
 | Ein Agent ruft Ihre Produkttools | an PCM |
 | Zusammenarbeit zwischen Agenten zwischen Unternehmen | A2A |
 | Aufgabenstatus und Delegation | A2A |

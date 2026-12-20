@@ -49,10 +49,7 @@ As empresas de CRE que pilotam o AEO relatam que 40 a 60 por cento das consultas
 ## Comparação: CRE tradicional vs. pronto para AEO
 
 | Aparência | Listagem CRE Tradicional | Propriedade pronta para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Descoberta | Lista do portal com fotos e PDF | Dados estruturados com cada métrica consultável |
 | Devida diligência | Sala de dados PDF bloqueada | Índice de documentos legível por máquina com acesso programático |
 | Consulta | E-mail para corretor | Endpoint de API estruturado |

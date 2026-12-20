@@ -23,10 +23,7 @@ Die Verwirrung entsteht durch das Wort „Zahlung“. Bei AP2 geht es um Erlaubn
 ## Die Kurzversion
 
 | Kriterium | AP2 | x402 |
-|
----|
----|
----|
+|---|---|---|
 | Hauptfunktion | Zeigt die Autorisierung und Absicht des Benutzers | Zahlung per HTTP anfordern und verifizieren |
 | Hauptartefakt | Befehle und kryptografischer Beweis | HTTP 402-Zahlungsanforderung und Zahlungsnachweis |
 | Beste Passform | Agentenzahlung, delegierter Handel, Überprüfbarkeit | Kostenpflichtige APIs, MCP-Tools, Datenzugriff, Mikrotransaktionen |

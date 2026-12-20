@@ -37,12 +37,8 @@ El muestreo crea un camino intermedio. El servidor puede solicitar trabajo model
 
 ## Muestreo versus herramientas versus recursos
 
-| Función MCP | ¿Quién lo controla? Propósito principal | Ejemplo |
-|
----|
----|
----|
----|
+| Función MCP | ¿Quién lo controla? | Propósito principal | Ejemplo |
+|---|---|---|---|
 | Herramientas | El modelo invoca la acción del servidor | Ejecutar una capacidad | "Crear un ticket" |
 | Recursos | El servidor expone el contexto | Proporcionar datos para el modelo | "Leer esquema del proyecto" |
 | Indicaciones | Servidor expone plantillas | Guíe un flujo de trabajo controlado por el usuario | "Ejecutar mensaje de revisión de código" |
@@ -70,10 +66,7 @@ La especificación de muestreo enfatiza la revisión humana. Las aplicaciones de
 Ésa es una exigencia seria. De lo contrario, el muestreo puede convertirse en una llamada de modelo oculta activada por un servidor que el usuario apenas comprende.
 
 | Riesgo | Por qué es importante | Barandilla |
-|
----|
----|
----|
+|---|---|---|
 | Inyección rápida oculta | El servidor puede incluir instrucciones no seguras | Mostrar indicaciones antes de la ejecución |
 | Fuga de datos | El contexto puede contener información confidencial | Permitir a los usuarios revisar el contexto compartido |
 | Sorpresas de costos | Las llamadas de modelos pueden consumir tokens pagados | Modelo de visualización y política de costes |

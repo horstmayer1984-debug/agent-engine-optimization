@@ -29,10 +29,7 @@ O [guia sobre o que é AEO](/pt/docs/what-is-aeo/) explica a estrutura geral. Os
 ##Tarefas do agente que os sites de saúde podem oferecer suporte
 
 | Tarefa do Agente | São necessários dados públicos | Ação da camada de execução |
-|
----|
----|
----|
+|---|---|---|
 | Encontre uma clínica | Locais, especialidades, horários, idiomas aceitos | Retornar locais correspondentes |
 | Comparar serviços | Páginas de serviço, regras de referência, etapas de preparação | Ajuste do serviço de retorno e próximo passo |
 | Consulte opções de agendamento | Disponibilidade do fornecedor, tipo de consulta, localização | Iniciar reserva ou solicitar retorno de chamada |
@@ -62,12 +59,10 @@ O [guia de implementação](/pt/docs/implement-aeo/) cobre a lista de verificaç
 
 ## Requisitos da camada de execução
 
-A maioria dos prestadores de cuidados de saúde não deve começar a marcar consultas de forma totalmente autónoma. Um caminho mais seguro é gradual.| Fase | Capacidade | Nível de risco | Notas |
-|
----|
----|
----|
----|
+A maioria dos prestadores de cuidados de saúde não deve começar a marcar consultas de forma totalmente autónoma. Um caminho mais seguro é gradual.
+
+| Fase | Capacidade | Nível de risco | Notas |
+|---|---|---|---|
 | 1 | Serviço público e descoberta de localização | Baixo | Não são necessários dados pessoais |
 | 2 | Admissão de pedido de marcação | Médio | Colete apenas os campos mínimos necessários |
 | 3 | Ações autenticadas do portal | Alto | Requer identidade, controle de acesso, trilhas de auditoria |

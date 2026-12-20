@@ -69,10 +69,7 @@ O [artigo de estratégia de conteúdo AEO](/pt/docs/aeo-content-strategy/) cobre
 ## Comparação: engenharia rápida vs engenharia de contexto
 
 | Aparência | Engenharia rápida | Engenharia de contexto |
-|
----|
----|
----|
+|---|---|---|
 | Foco | Escrita inteligente de instruções | Seleção e compactação dinâmica de dados |
 | Eficiência simbólica | Elevado desperdício devido ao contexto estático | Redução de 40 para 60 por cento |
 | Precisão em várias etapas | Ele se degrada a cada passo | Mantém 92 a 97 por cento através da gestão |

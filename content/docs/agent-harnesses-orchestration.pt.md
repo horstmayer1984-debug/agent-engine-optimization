@@ -58,10 +58,7 @@ O [Guia de pilha de marketing nativo do agente](/pt/docs/agent-native-marketing-
 ##Comparação: Agente Único vs. Multiagente Aproveitado
 
 | fator | Agente Único | Alavancado multiagente |
-|
----|
----|
----|
+|---|---|---|
 | Confiabilidade | 60 a 70 por cento em tarefas complexas | 92 por cento ou mais com novas tentativas e monitoramento |
 | Complexidade da tarefa | Tarefas simples e lineares | Fluxos de trabalho completos com ramificação e delegação |
 | Tratamento de falhas | Bloquear e redefinir | Ponto de verificação, tente novamente e continue |

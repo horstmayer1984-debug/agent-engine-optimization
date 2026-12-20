@@ -29,9 +29,7 @@ Ein umfassenderes Thema finden Sie unter [AI Multi-Agent Management](/de/docs/ma
 ## Was rollenbasierte Agenten von Websites benötigen
 
 | Agentenrolle | Website-Anforderung |
-|
----|
----|
+|---|---|
 | Ermittlungsbeamter | Klare Definitionen, Quellen, Vergleichstabellen |
 | Planungsagent | Schrittweise Arbeitsabläufe und Teilnahmebedingungen |
 | Vollstreckungsbeamter | APIs, Formulare, Tools und Bestätigungsstatus |
@@ -55,9 +53,7 @@ Dies steht im Zusammenhang mit [Beweis für Agentengeschäftsstreitigkeiten](/de
 ## Multi-Agent-Risiken
 
 | Risiko | Schadensbegrenzung |
-|
----|
----|
+|---|---|
 | Widersprüchliche Anweisungen | Veröffentlichen Sie eine kanonische Richtlinienquelle. |
 | Fehlender Kontext | Verwenden Sie stabile Aufgaben-IDs und Statusseiten. |
 | Unsichere Ausführung | Erfordern Umfangsgenehmigungen und Genehmigungen. |

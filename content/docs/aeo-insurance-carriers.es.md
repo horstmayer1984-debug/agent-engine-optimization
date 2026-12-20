@@ -63,10 +63,7 @@ Los operadores que implementan la pila completa de AEO reportan conversiones de 
 ## Comparación: transportista tradicional versus transportista preparado para AEO
 
 | Aspecto | Sitio web del operador tradicional | Transportista preparado para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Descubrimiento de productos | Páginas de marketing con archivos PDF descargables | Datos de políticas estructuradas con marcado de esquema |
 | Citando | Formulario de captura de clientes potenciales con devolución de llamada humana | API en tiempo real que devuelve cotizaciones estructuradas |
 | Solicitud | Formulario web de varias páginas | Punto final API determinista |

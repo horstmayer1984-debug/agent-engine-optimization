@@ -29,10 +29,7 @@ Für einen umfassenderen Architekturvergleich beginnen Sie mit [Headless CMS vs.
 ## Positive SEO-Auswirkungen
 
 | Nutzen | Wie es SEO hilft | Was soll umgesetzt werden |
-|
----|
----|
----|
+|---|---|---|
 | Schnellere Schnittstelle | Bessere Benutzererfahrung und Crawl-Effizienz | Statische Generierung, Caching, optimierte Assets |
 | Strukturierter Inhalt | Einfachere Wiederverwendung über Seiten und Kanäle hinweg | Modelle und Inhaltsfelder löschen |
 | Benutzerdefinierte Metadaten | Präzise Titel, Beschreibungen, Kanonika, Diagramme | SEO-Felder im CMS und Frontend-Rendering |
@@ -56,12 +53,10 @@ Häufige SEO-Fehler sind praktisch:
 
 Googles [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) erklärt, warum gerenderte Inhalte, blockiertes JavaScript, Statuscodes und Indexierungssignale immer noch wichtig sind. Headless beseitigt diese Regeln nicht.
 
-## Wo Headless CMS SEO normalerweise scheitert| Bereich | Herkömmlicher CMS-Standard | Headless CMS-Risiko | Fix |
-|
----|
----|
----|
----|
+## Wo Headless CMS SEO normalerweise scheitert
+
+| Bereich | Herkömmlicher CMS-Standard | Headless CMS-Risiko | Fix |
+|---|---|---|---|
 | Titel | Plugin- oder Seiteneinstellungen | Das Feld existiert, wird aber nicht dargestellt | Erforderliches Titelfeld und Vorlagenausgabe hinzufügen || Meta-Beschreibung | Plugin- oder Seiteneinstellungen | Fehlende Schnittstelle | Stellen Sie eindeutige Beschreibungen pro Route dar |
 | Kanonisch | Wird oft von Plugins | verwaltet Falsch zwischen Gebietsschemas oder Vorschauen | Zentrale kanonische Funktion |
 | Sitemap | Generiert durch Plugin | Nicht mit Inhaltsveröffentlichungsereignissen verbunden | Automatisch aus CMS-Eingaben generieren |

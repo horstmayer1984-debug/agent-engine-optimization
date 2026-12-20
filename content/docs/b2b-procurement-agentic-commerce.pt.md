@@ -36,9 +36,7 @@ Isso torna o B2B um caminho prático para a autonomia dos níveis 3 e 4 nos [cin
 ## Tabela de preparação de fornecedores
 
 | Requisito | Por que os agentes precisam disso |
-|
----|
----|
+|---|---|
 | Catálogo legível por máquina | Comparação de produtos e serviços |
 | Preços contratuais | Cotação correta e verificação de orçamento |
 | Estoque e prazo de entrega | Conformidade viável |
@@ -81,10 +79,7 @@ Para [Agent Engine Optimization](/pt/docs/what-is-aeo/), isso transforma o site 
 ## Riscos
 
 | Risco | Por que é importante | Mitigação |
-|
----|
----|
----|
+|---|---|---|
 | Seleção incorreta de fornecedores | Agente entende mal a elegibilidade | Publicar regras aprovadas para fornecedores || Superação do orçamento | Agente não possui campos de custo total | Inclui frete, impostos, taxas e prazos |
 | Falta de conformidade | Certificações exigidas ocultas em arquivos PDF | Campos de conformidade de estrutura |
 | Falha na entrega | Prazo de entrega desactualizado | Expor a disponibilidade em tempo real |

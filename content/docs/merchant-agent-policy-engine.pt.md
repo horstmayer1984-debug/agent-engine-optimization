@@ -36,9 +36,7 @@ A pesquisa de comerciantes do PayPal mostra que as empresas já estão se prepar
 ##Domínios de política
 
 | Domínio | Regra de exemplo |
-|
----|
----|
+|---|---|
 | Descoberta | Permitir que os agentes leiam páginas e feeds de produtos |
 | Catálogo | Expor apenas SKUs elegíveis ao pagamento do agente |
 | Preço | Exigir janelas de validade de preços |
@@ -53,9 +51,7 @@ A pesquisa de comerciantes do PayPal mostra que as empresas já estão se prepar
 ##Mecanismo de política versus mecanismo de fraude
 
 | Sistema | Questão principal |
-|
----|
----|
+|---|---|
 | Mecanismo de fraude | Esta transação é suspeita? |
 | Mecanismo de Política | Permitimos o comportamento deste agente? |
 | Autorização de pagamento | O pagamento é válido e autorizado? |

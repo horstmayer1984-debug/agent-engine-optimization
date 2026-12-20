@@ -23,12 +23,7 @@ Dies ist für die Agent Engine-Optimierung wichtig, da Zahlungen nicht mehr nur 
 ## Schneller Vergleich
 
 | Protokoll oder System | Hauptsponsoren | Beste Passform | Zahlungsmethode | Typisches Papier im Stapel |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | x402 | Coinbase, Cloudflare, Stripe, Linux Foundation-Ökosystem | Pay-per-Request-API und Agentendienste | HTTP 402-Abwicklung, oft Stablecoins | Siedlungsschicht |
 | AKP | OpenAI und Stripe | Zahlung im Kontext durch KI-Agenten | Händlerzahlung und Shared Payment Tokens | Handelsfluss |
 | MPP | Linie und Tempo | Laufende automatische Zahlungen und API-Nutzung | Sitzungen, Streaming, nutzungsbasierte Abrechnung | Maschinelle Zahlungsschicht |
@@ -91,10 +86,7 @@ Nevermined ist nicht nur ein Protokoll. Es handelt sich um eine Infrastruktur f�
 Das macht Nevermined für Teams relevant, die eine praktische Zahlungsebene für Agenten wünschen, ohne alle Komponenten selbst erstellen zu müssen.## Welches Protokoll sollte ein Unternehmen wählen?
 
 | Unternehmensart | Erstes auszuwertendes Protokoll | Warum |
-|
----|
----|
----|
+|---|---|---|
 | Zahlungs-API oder Datenanbieter | x402 oder MPP | Auf Wunsch und dosierte Nutzung sind selbstverständliche Möglichkeiten |
 | E-Commerce-Händler | ACP oder UCP | Produktfindung und Bezahlung sind wichtiger als Bruttoabrechnung |
 | Enterprise Procurement Workflow | AP2 weitere bestehende Zahlungsmethoden | Autorisierung und Prüfbarkeit stehen im Mittelpunkt |

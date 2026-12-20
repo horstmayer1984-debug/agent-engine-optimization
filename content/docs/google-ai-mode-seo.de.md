@@ -31,10 +31,7 @@ Primärquellen:
 ##KI-Modus versus klassisches SEO
 
 | Bereich | Klassische Suche | KI-Modus |
-|
----|
----|
----|
+|---|---|---|
 | Beratungsformular | Oft eine Abfrage | Kann auf verwandte Unterabfragen erweitert werden |
 | Ergebnistyp | Klassifizierte Links | Zusammengefasste Antwort plus unterstützende Links |
 | Seitenmöglichkeit | Beste Gesamtseite | Beste Seite für nützliche Teilantworten |
@@ -60,9 +57,8 @@ Das [AI Search Optimization Framework](/de/docs/ai-search-optimization/) erklär
 ##Was auf der Seite verbessert werden kann
 
 | Element | Best Practices für den KI-Modus |
-|
----|
----|| Titel | Entspricht der tatsächlichen Suchanfrage, nicht einer vagen Markenphrase |
+|---|---|
+| Titel | Entspricht der tatsächlichen Suchanfrage, nicht einer vagen Markenphrase |
 | Einführung | Beantworten Sie die Frage in den ersten 60 bis 80 Wörtern |
 | H2 | Teilen Sie das Thema in echte Unterfragen auf |
 | Tabellen | Vergleichen Sie Optionen, Kriterien oder Kompromisse übersichtlich |

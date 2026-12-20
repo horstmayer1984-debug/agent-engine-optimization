@@ -41,9 +41,7 @@ Para un contexto más amplio, consulte [Optimización generativa del motor](/es/
 ## Visibilidad de la marca Adobe en una sola tabla
 
 | Dimensión | Qué significa para los especialistas en marketing |
-|
----|
----|
+|---|---|
 | Inteligencia rápida | Las marcas pueden inspeccionar cómo aparecen en grandes conjuntos de datos en lugar de depender únicamente de la clasificación de las palabras clave. |
 | Visibilidad competitiva | El porcentaje de voz pasa de las posiciones SERP a la presencia de respuestas de IA, el contexto de recomendación y las menciones de la competencia. |
 | Acciones de contenido | La herramienta está orientada a cerrar el ciclo desde la comprensión hasta la mejora del contenido. |
@@ -69,9 +67,7 @@ La secuencia práctica se trata en [Plan de implementación de AEO SEO](/es/docs
 Una herramienta de visibilidad de IA puede mostrar lagunas, pero no puede hacer que un sitio web sea utilizable por los agentes automáticamente.
 
 | Brecha | Por qué todavía necesita un trabajo separado |
-|
----|
----|
+|---|---|
 | Ejecución del agente | Las citas de IA no significan que los agentes puedan completar formularios, carritos, reservas o tareas de API. |
 | Datos comerciales estructurados | Los datos de productos, disponibilidad, devoluciones y envío aún necesitan una implementación limpia. |
 | Gobernanza | Los equipos necesitan reglas para reclamos, ciclos de actualización, muestreo rápido y aprobación de origen. |

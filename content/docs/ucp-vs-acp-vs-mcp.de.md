@@ -65,11 +65,7 @@ Eine vollständige, für Agenten bereite Infrastruktur könnte alle drei nutzen:
 ## Protokollvergleich
 
 | Aussehen | PCM | UCP | AKP |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Entwickler | Anthropo (Linux Foundation) | Google mit Shopify und Partnern | OpenAI mit Streifen |
 | Hauptzweck | Zugriff auf Daten und Tools | Vollständiger Handelslebenszyklus | Zahlung im Chat |
 | Technische Basis | JSON-RPC 2.0 | Kapazitätserklärung plus AP2 | Geteilter Zahlungstoken |

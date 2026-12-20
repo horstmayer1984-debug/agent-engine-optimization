@@ -56,9 +56,8 @@ LLM SEO mejora la comprensión. [Optimización del motor de agente](/es/docs/wha
 Mantenga un registro interno para cada organización, producto, protocolo o concepto importante. Incluya el nombre canónico, la definición, los alias, las relaciones, la URL autorizada, el propietario y la fecha de actualización. Los editores pueden utilizar el registro para mantener la terminología coherente en todo el sitio.
 
 | Campo | Propósito |
-|
----|
----|| Nombre canónico | Evita el cambio de nombre accidental |
+|---|---|
+| Nombre canónico | Evita el cambio de nombre accidental |
 | Definición | Mantiene el alcance estable |
 | Entidades relacionadas | Hace explícitas las relaciones |
 | URL de origen | Admite verificación |

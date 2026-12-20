@@ -42,11 +42,10 @@ Em seguida, aplique camadas de Agent Engine Optimization à medida que a infraes
 
 Tentar pular a otimização do mecanismo de resposta e ir direto para a otimização do mecanismo do agente é um erro. A camada de leitura deve ser robusta antes que a camada de execução possa funcionar. Um agente que não consegue ler com precisão os dados do seu produto não tentará comprar em sua loja.
 
-## Tabela comparativa| Aparência | Otimização do mecanismo de resposta | Otimização do mecanismo do agente |
-|
----|
----|
----|
+## Tabela comparativa
+
+| Aparência | Otimização do mecanismo de resposta | Otimização do mecanismo do agente |
+|---|---|---|
 | Meta | Seja citado em respostas de IA | Transacione usando agentes de IA |
 | Camada | Ler camada | Camada de execução |
 | Base técnica | Marcação de esquema, conteúdo estruturado | API, endpoints determinísticos, protocolos |

@@ -30,9 +30,7 @@ Primärquellen:
 ## ACP im Vergleich zu nahegelegenen Protokollen
 
 | Protokoll | Hauptberuf |
-|
----|
----|
+|---|---|
 | AKP | Kontextbezogene Zahlung für KI-Agentenerfahrungen |
 | UCP | Umfassenderer Geschäftslebenszyklus und Aushandlung von Fähigkeiten |
 | PCM | Zugriff auf Tools und Daten für Agenten |
@@ -54,9 +52,7 @@ Dieser letzte Punkt wird leicht unterschätzt. Die Zahlung ersetzt keine fehlerh
 ##Was sollten Händler zuerst vorbereiten?
 
 | Vorbereitungsbereich | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Produktdetails | Agenten benötigen Daten, bevor sie etwas empfehlen oder kaufen |
 | Preis und Verfügbarkeit | Veraltete Daten zerstören sofort das Vertrauen |
 | Rücksendungen und Versand | Käuferbeschränkungen umfassen normalerweise beide |
@@ -65,10 +61,10 @@ Dieser letzte Punkt wird leicht unterschätzt. Die Zahlung ersetzt keine fehlerh
 
 ACP kann die Reibung im Checkout-Prozess reduzieren, aber die [Ausführungsschicht](/de/docs/execution-layer/) benötigt weiterhin zuverlässige Backend-Statusübergänge.
 
-## ACP versus traditionelle E-Commerce-Zahlung| Traditionelle Box | Ablauf im ACP-Stil |
-|
----|
----|
+## ACP versus traditionelle E-Commerce-Zahlung
+
+| Traditionelle Box | Ablauf im ACP-Stil |
+|---|---|
 | Der Käufer durchsucht das Fenster | Der Käufer kann im AI-Interface | bleiben
 | Sitzung und Benutzeroberfläche dominieren | Sie dominieren das Protokoll und den strukturierten Staat
 | Die Konvertierung hängt vom Seitenfluss ab | Die Konvertierung hängt vom Kontext und der Datenqualität ab |

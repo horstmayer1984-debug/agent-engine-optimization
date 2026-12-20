@@ -29,9 +29,7 @@ Esto amplía las ideas de [Orquestación y arneses de agentes](/es/docs/agent-ha
 ## Implicaciones AEO de los agentes basados en gráficos
 
 | Concepto estilo LangGraph | Implicación del sitio web |
-|
----|
----|
+|---|---|
 | Estado | Las páginas deben revelar el estado actual de la tarea y las próximas acciones permitidas. |
 | Nodos | Los flujos de trabajo deben descomponerse en pasos explícitos. |
 | Bordes | Las condiciones para pasar de un paso a otro deben ser claras. |
@@ -56,9 +54,7 @@ Para el comercio, esto se conecta a [Atribución de comercio agente](/es/docs/ag
 ## Lista de verificación de SEO del flujo de trabajo
 
 | Elemento SEO | Adición del flujo de trabajo del agente |
-|
----|
----|
+|---|---|
 | Título y H1 | Indique claramente el resultado de la tarea. |
 | Enlaces internos | Vincula el siguiente paso de la tarea, no solo los artículos relacionados. |
 | Datos estructurados | Haga coincidir entidades y acciones visibles. |

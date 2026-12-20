@@ -29,9 +29,7 @@ A pesquisa comercial do PayPal observa que as empresas estão se preparando para
 ## O que os comerciantes devem atribuir
 
 | Sinal | Por que é importante |
-|
----|
----|
+|---|---|
 | Fonte de IA ou Superfície do Agente | Mostra onde ocorreu a descoberta |
 | Categoria de intenção do usuário | Distinguir pesquisa, carrinho, novo pedido, suporte ou reembolso |
 | ID dos produtos mostrados ao agente | Conecte a exposição do catálogo às vendas |
@@ -61,9 +59,7 @@ Isso está mais próximo do rastreamento de transações do que do rastreamento 
 ## Métricas AEO para negociação de agentes
 
 | Métrica | O que isso diz a você |
-|
----|
----|
+|---|---|
 | Sessões indicadas pelo agente | Com que frequência os sistemas de IA enviam tráfego?
 | Taxa do carrinho de origem do agente | Se os agentes puderem construir carros com sucesso |
 | Cobertura de catálogo estruturado | Quanto inventário pode ser lido por máquina?

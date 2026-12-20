@@ -58,11 +58,7 @@ Relevancia AEO: máxima. Sus sistemas deben admitir consultas de monitoreo conti
 ## Cómo se relacionan los niveles con la inversión AEO
 
 | Nivel | Rol del agente | Prioridad AEO | Infraestructura clave |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 0 Sólo humanos | Ninguno | Ninguno | Comercialización tradicional |
 | 1 asistido | Asesor de investigación | Leer capa (GEO) | Contenido estructurado, esquema, preguntas frecuentes |
 | 2 Semiautónomas | Investigador más constructor de carritos | Leer más capa de ejecución | Datos estructurados, criterios de comparación |

@@ -38,10 +38,7 @@ Leia [Headless CMS vs CMS tradicional](/pt/docs/headless-cms-vs-traditional-cms/
 ## Comparação de desempenho
 
 | fator | CMS Tradicional | CMS sem cabeça |
-|
----|
----|
----|
+|---|---|---|
 | Configuração inicial | Muitas vezes é bastante rápido com uma boa hospedagem | Depende da construção da interface |
 | Entrega estática | Possível com cache/plugins | Comum com geração estática |
 | Peso JavaScript | Depende do tema/plugin | Depende da estrutura/componente |
@@ -78,10 +75,7 @@ A documentação do Next.js diz que a geração estática pode pré-renderizar p
 ## Riscos de desempenho de SEO
 
 | Risco | Arquitetura afetada | Impacto SEO |
-|
----|
----|
----|
+|---|---|---|
 | Plug-ins pesados ​​| CMS Tradicional | Páginas mais lentas e recursos de bloqueio de renderização |
 | Hidratação intensa | CMS sem cabeça | Mais JavaScript e interação mais lenta |
 | Imagens não otimizadas | Ambos | Pior LCP e largura de banda |

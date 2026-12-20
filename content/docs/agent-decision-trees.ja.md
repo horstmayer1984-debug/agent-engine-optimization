@@ -1,6 +1,6 @@
 ---
-title: "決定論的意思決定ツリー: AI エージェントの仕組み。"
-metaTitle: "AI エージェントのデシジョン ツリー: 評価ガイド。"
+title: "決定論的意思決定ツリー: AI エージェントの判断設計"
+metaTitle: "AI エージェントのデシジョン ツリー: 評価ガイド"
 date: 2026-04-14
 weight: 92
 category: "Architecture"

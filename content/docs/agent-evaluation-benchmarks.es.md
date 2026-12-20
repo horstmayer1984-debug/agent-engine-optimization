@@ -74,10 +74,7 @@ La [guía de KPI de AEO](/es/docs/aeo-kpis-measurement/) cubre el marco de medic
 ## Comparación: pruebas ad hoc versus evaluación estructurada
 
 | Enfoque | Pruebas ad hoc | Evaluación estructurada |
-|
----|
----|
----|
+|---|---|---|
 | Frecuencia | Cuando algo se rompe | Continuo (automatizado diario más manual quincenal) |
 | Cobertura | Lo que sea que pienses probar | Sistemático en todas las páginas clave y puntos finales |
 | Detección de regresión | Lento, a menudo pasado por alto | Inmediato, automatizado |

@@ -51,10 +51,7 @@ Las empresas de CRE que ponen a prueba AEO informan que entre el 40 y el 60 por 
 ## Comparación: CRE tradicional versus preparada para AEO
 
 | Aspecto | Listado CRE tradicional | Propiedad lista para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Descubrimiento | Listado del portal con fotos y PDF | Datos estructurados con cada métrica consultable |
 | Debida diligencia | Sala de datos PDF bloqueada | Índice de documentos legible por máquina con acceso programático |
 | Consulta | Correo electrónico al corredor | Punto final API estructurado |

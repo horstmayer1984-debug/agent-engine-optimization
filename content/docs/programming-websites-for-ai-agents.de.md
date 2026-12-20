@@ -78,10 +78,7 @@ Dies verhindert ungewöhnliches Verhalten, das auftritt, wenn Agenten mehrere un
 ## Vergleich: Traditionelle Architektur versus agentenoptimierte Architektur
 
 | Aussehen | Traditionelle Website | Agentenoptimierte Website |
-|
----|
----|
----|
+|---|---|---|
 | Entdeckung | robots.txt und Sitemap | llms.txt plus Agentenkarte plus MCP-Registrierung |
 | Interaktion | Browserbasierte menschliche Benutzeroberfläche | MCP plus REST plus WebSocket |
 | Sicherheit | Statische API-Schlüssel | Agentenspezifische Authentifizierung plus Agentengebühren |

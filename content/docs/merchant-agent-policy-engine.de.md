@@ -36,9 +36,7 @@ Untersuchungen von PayPal-Händlern zeigen, dass sich Unternehmen bereits auf de
 ##Richtliniendomänen
 
 | Domäne | Beispielregel |
-|
----|
----|
+|---|---|
 | Entdeckung | Agenten erlauben, Produktseiten und Feeds zu lesen |
 | Katalog | Nur berechtigte SKUs der Agentenzahlung aussetzen |
 | Preis | Preisgültigkeitsfenster erforderlich |
@@ -53,9 +51,7 @@ An dieser Stelle bewegt sich [AEO](/de/docs/what-is-aeo/) vom Inhalt zur Governa
 ##Richtlinien-Engine versus Betrugs-Engine
 
 | System | Hauptfrage |
-|
----|
----|
+|---|---|
 | Betrugsmaschine | Ist diese Transaktion verdächtig? |
 | Richtlinien-Engine | Erlauben wir das Verhalten dieses Agenten? |
 | Zahlungsautorisierung | Ist die Zahlung gültig und autorisiert? |

@@ -45,9 +45,7 @@ Lassen Sie diese Felder für Vorlagen, die auf der organischen Suche basieren, n
 ##Rendering-Checkliste
 
 | Anforderung | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Vom Server gerendertes oder statisch generiertes HTML | Suchmaschinen und KI-Crawler können Inhalte lesen, ohne auf den Nur-Client-Status warten zu müssen |
 | Selbstreferenzielles Kanonisches | Vermeiden Sie doppelte URLs und Vorschaulecks |
 | Eindeutiger Titel und Beschreibung | Relevanz und Klickrate verbessern |
@@ -88,9 +86,7 @@ Der [AEO Content Strategy Guide](/de/docs/aeo-content-strategy/) erklärt, warum
 ## Checkliste für interne Links
 
 | Linktyp | CMS-Modellierungsansatz |
-|
----|
----|
+|---|---|
 | Körperlinks | Speichern Sie nach Möglichkeit Verweise auf Inhaltseinträge |
 | Verwandte Artikel | Manuelle und regelbasierte verwandte Inhaltsfelder hinzufügen |
 | Semmelbrösel | Aus Abschnitt Taxonomie generieren |

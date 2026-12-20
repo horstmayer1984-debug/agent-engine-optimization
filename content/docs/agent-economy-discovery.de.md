@@ -41,10 +41,8 @@ Das Problem wird dadurch verschärft, dass die Agenten mit hoher Geschwindigkeit
 SEO gelöste Entdeckung für Menschen. Es löst nicht die Entdeckung der Maschinen. Die Unterschiede sind struktureller Natur.
 
 | Aussehen | Menschliche Entdeckung (SEO) | Agent Discovery (AEO) |
-|
----|
----|
----|| Publikum | Mensch liest eine Ergebnisseite | Automatische Analyse strukturierter Daten |
+|---|---|---|
+| Publikum | Mensch liest eine Ergebnisseite | Automatische Analyse strukturierter Daten |
 | Entscheidungskriterien | Markenvertrauen, Design, Bewertungen | Exakte Abstimmung von Kapazität, Preis und Latenz |
 | Entscheidungsgeschwindigkeit | Minuten zu Tagen | Millisekunden |
 | Inhaltsformat | Ansprechende Texte, Bilder und CTAs | Strukturierter Code, Typoskript-Schemata, API |

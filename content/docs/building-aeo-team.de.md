@@ -92,12 +92,7 @@ Auch die Analyse des Verhaltens der Agenten ist rar. Traditionelle Webanalyseexp
 ## Vergleich: Teamentwicklung
 
 | Phase | Teamgröße | Schlüsselrolle | Hauptfokus | Typische monatliche Kosten |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | 1 Stiftung | 1 | AEO-Generalist | Inhalt, Gliederung, Zitate | 5.000 bis 8.000 Euro (Gehalt) |
 | 2 Messung | 2 bis 3 | Plus Analyst oder Ingenieur | Analytics- oder API-Endpunkte | 12.000 bis 20.000 Euro |
 | 3 Komplettes Team | 4 bis 8 | Die vier Domänen | Weitere Ausführungsebenen lesen | 25.000 bis 50.000 Euro |

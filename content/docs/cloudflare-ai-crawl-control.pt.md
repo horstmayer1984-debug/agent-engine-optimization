@@ -34,10 +34,7 @@ Fontes primárias:
 Não existe uma resposta universal de “bloquear toda a IA” ou “permitir toda a IA”. O AEO exige uma política mais matizada.
 
 | Política | Benefício | Risco |
-|
----|
----|
----|
+|---|---|---|
 | Permitir todos os rastreadores de IA | Máxima visibilidade potencial | Menos controle sobre reutilização e largura de banda |
 | Bloquear todos os rastreadores de IA | Controle forte | Pesquisa de IA reduzida e capacidade de descoberta de agentes |
 | Permitir rastreadores de pesquisa, bloquear rastreadores de treinamento | Descoberta e controle equilibrados | Requer classificação do rastreador |
@@ -63,9 +60,7 @@ Para o AEO, o segredo é evitar bloquear acidentalmente os rastreadores e sistem
 ## Política de rastreador recomendada por tipo de site
 
 | Tipo de site | Postura sugerida |
-|
----|
----|
+|---|---|
 | Comércio eletrônico | Permitir rastreadores de pesquisa e descoberta de produtos; proteger URLs privados e facetados |
 | Documentos SaaS | Permitir rastreadores e respostas de pesquisa confiáveis; monitorar raspagem de alto volume |
 | Editor de notícias | Pesquisa de segmento, entrada de IA e uso de treinamento; avaliar pagamento para rastreamento || Site de pesquisa pago | Proteja conteúdo premium; postar resumos e referências públicas |

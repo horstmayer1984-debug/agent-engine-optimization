@@ -1,6 +1,6 @@
 ---
-title: "ヘッドレス CMS を使用する場合: SEO とチェックリスト。"
-metaTitle: "ヘッドレス CMS を使用する場合: SEO とチェックリスト。"
+title: "ヘッドレス CMS を使用する場合: SEO とチェックリスト"
+metaTitle: "ヘッドレス CMS を使用する場合: SEO とチェックリスト"
 date: 2026-05-23
 weight: 148
 category: "Guide"

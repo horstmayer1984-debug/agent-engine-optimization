@@ -42,9 +42,7 @@ Las conversaciones sobre IA conducen cada vez más a la acción. Un usuario pued
 Comience con las preguntas que hacen los clientes antes de confiar en una recomendación. Para cada pregunta, identifique la página a la que pertenece la respuesta y la evidencia que la respalda. Una página debe ser la fuente canónica para cada afirmación material.
 
 | Tipo de pregunta | Evidencias que la página necesita |
-|
----|
----|
+|---|---|
 | Definición | Una explicación directa y límites claros |
 | Comparación | Criterios consistentes, compensaciones y fecha de actualización |
 | Recomendación | Público, limitaciones y motivos de la elección |

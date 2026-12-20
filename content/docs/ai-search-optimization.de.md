@@ -43,11 +43,10 @@ Das [AI Optimization Maturity Model](/de/docs/ai-optimization-maturity-model/) b
 
 ---
 
-## Messen Sie jede Entdeckungsoberfläche separat. Die KI-Suche ist kein einzelner Kanal. Eine Seite kann bei der klassischen Suche eine gute Leistung erbringen, in generierten Antworten angezeigt werden und dennoch fehlschlagen, wenn ein Agent versucht, ihre Daten zu verwenden. Erstellen Sie eine Messansicht, die diese Ergebnisse trennt.| Schicht | Hauptfrage | Nützliche Beweise |
-|
----|
----|
----|
+## Messen Sie jede Entdeckungsoberfläche separat. Die KI-Suche ist kein einzelner Kanal. Eine Seite kann bei der klassischen Suche eine gute Leistung erbringen, in generierten Antworten angezeigt werden und dennoch fehlschlagen, wenn ein Agent versucht, ihre Daten zu verwenden. Erstellen Sie eine Messansicht, die diese Ergebnisse trennt.
+
+| Schicht | Hauptfrage | Nützliche Beweise |
+|---|---|---|
 | Suche | Können Benutzer die Seite finden? | Impressionen, Rankings, Klicks, Indexierungsstatus |
 | Antwort | Wird die Seite korrekt wiedergegeben? | Zitationen, Erwähnungen, Qualität der extrahierten Antworten |
 | Agent | Kann eine Aufgabe erledigt werden? | Toolaufrufe, Validierungsfehler, Abschlussrate |

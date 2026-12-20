@@ -69,10 +69,7 @@ Der [Artikel zur AEO-Inhaltsstrategie](/de/docs/aeo-content-strategy/) behandelt
 ## Vergleich: Rapid Engineering vs. Context Engineering
 
 | Aussehen | Schnelles Engineering | Kontext-Engineering |
-|
----|
----|
----|
+|---|---|---|
 | Fokus | Intelligentes Verfassen von Anweisungen | Dynamische Datenauswahl und -komprimierung |
 | Symbolische Effizienz | Hohe Verschwendung aufgrund statischen Kontexts | Reduzierung von 40 auf 60 Prozent |
 | Mehrstufige Präzision | Es verschlechtert sich mit jedem Schritt | Hält 92 bis 97 Prozent durch Management |

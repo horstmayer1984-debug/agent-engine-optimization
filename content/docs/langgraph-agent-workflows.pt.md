@@ -29,9 +29,7 @@ Isso expande as ideias de [Orquestração e chicotes de agentes](/pt/docs/agent-
 ## Implicações AEO de agentes baseados em gráficos
 
 | Conceito de estilo LangGraph | Envolvimento do site |
-|
----|
----|
+|---|---|
 | Estado | As páginas devem revelar o status atual da tarefa e as próximas ações permitidas. |
 | Nós | Os fluxos de trabalho devem ser decompostos em etapas explícitas. |
 | Fronteiras | As condições para passar de uma etapa a outra devem ser claras. |
@@ -56,9 +54,7 @@ Para negociação, isso se conecta a [Atribuição de Agente Comercial](/pt/docs
 ##Lista de verificação de SEO para fluxo de trabalho
 
 | Elemento SEO | Adicionando fluxo de trabalho do agente |
-|
----|
----|
+|---|---|
 | Título e H1 | Indique claramente o resultado da tarefa. |
 | Links internos | Link para a próxima etapa da tarefa, não apenas para artigos relacionados. |
 | Dados estruturados | Combine entidades e ações visíveis. |

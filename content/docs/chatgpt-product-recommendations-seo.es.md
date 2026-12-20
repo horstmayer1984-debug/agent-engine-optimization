@@ -35,9 +35,7 @@ El SEO de comercio electrónico tradicional intenta clasificar las páginas de c
 Eso cambia el objetivo de optimización:
 
 | SEO tradicional | Descubrimiento de productos ChatGPT |
-|
----|
----|
+|---|---|
 | Clasificar una página | Ser seleccionado como recomendación |
 | Concordancia de palabras clave | Coincidencia de restricciones |
 | Clic en la página | Mención o enlace del producto |
@@ -49,9 +47,7 @@ La [guía AEO de comercio electrónico](/es/docs/aeo-ecommerce/) explica el camb
 ## Lista de verificación básica
 
 | Requisito | Por qué es importante |
-|
----|
----|
+|---|---|
 | Permitir OAI-SearchBot | ChatGPT Search necesita acceso de rastreo |
 | Datos estructurados del producto | Las máquinas necesitan precio, disponibilidad, reseñas e identificadores |
 | Borrar títulos de productos | Ayuda a igualar la intención específica del comprador |
@@ -118,9 +114,7 @@ OpenAI menciona metadatos estructurados de proveedores y comerciantes. Los datos
 Para las tiendas, utilice ambos cuando sea posible:
 
 | Fuente de datos | Uso |
-|
----|
----|
+|---|---|
 | HTML de la página del producto | Hechos legibles por humanos y rastreadores |
 | Datos estructurados del producto | Atributos del producto legibles por máquina |
 | Feed de comerciantes | Datos escalables del catálogo de productos |

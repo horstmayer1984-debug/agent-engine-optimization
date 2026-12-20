@@ -31,10 +31,7 @@ Fontes primárias:
 ## O que o relatório mede
 
 | Métrica | O que isso diz a você | Como usar |
-|
----|
----|
----|
+|---|---|---|
 | Total de agendamentos | Com que frequência seu conteúdo é mostrado como fonte nas respostas de IA | Acompanhe a visibilidade geral da IA ​​|
 | Número médio de páginas citadas | Quantas páginas exclusivas são citadas por dia? Identificar se a visibilidade é concentrada ou ampla |
 | Consultas de aterramento | Frases usadas na recuperação do conteúdo citado | Encontre oportunidades de expansão de conteúdo |
@@ -58,9 +55,7 @@ O relatório do Bing ajuda a responder três questões práticas:
 As consultas informadas são especialmente úteis porque revelam a linguagem de recuperação por trás das respostas da IA. Elas podem ser diferentes das palavras-chave que você segmenta no SEO tradicional.
 
 | Se a consulta mostrar... | Faça isso |
-|
----|
----|
+|---|---|
 | Um conceito que você aborda levemente | Adicione uma seção mais profunda ou uma página independente |
 | Uma intenção de comparação | Adicionar uma tabela e estrutura de decisão |
 | Um nome de produto ou protocolo | Adicionar contexto de entidade e links de origem || Um avaliador local ou do setor | Adicione exemplos de casos de uso específicos |
@@ -95,9 +90,7 @@ O [guia IndexNow para pesquisa de IA](/pt/docs/indexnow-ai-search-visibility/) c
 As equipes devem separar os relatórios de visibilidade de IA dos relatórios clássicos de SEO.
 
 | Relatório SEO clássico | Relatório de visibilidade de IA |
-|
----|
----|
+|---|---|
 | classificações | páginas citadas |
 | cliques | convocações e viagens assistidas |
 | consultas de pesquisa | consultas de aterramento |

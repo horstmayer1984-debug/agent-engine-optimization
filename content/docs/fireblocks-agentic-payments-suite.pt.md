@@ -46,10 +46,7 @@ Sem esses controles, a negociação de agentes não pode passar de demonstraçõ
 ## Fireblocks Suite vs camada de protocolo
 
 | Camada | O que impulsiona | Exemplo de necessidade |
-|
----|
----|
----|
+|---|---|---|
 | Protocolo | Solicitação de pagamento e padrão de resposta | fluxo de pagamento necessário estilo x402 |
 | Infraestrutura de carteira | Fundos, assinatura, delegação | O agente pode pagar dentro de limites |
 | Aceitação do Comerciante | Recepção e reconciliação de fundos | PSP aceita pagamentos de agente |
@@ -70,10 +67,10 @@ O Agent Engine Optimization possui uma camada de execução. Se um site quiser s
 
 Isso significa que a prontidão para pagamento precisa estar próxima dos dados do produto, do design da API e da documentação de pagamento legível por máquina. O [guia de negociação do agente](/pt/docs/agentic-commerce/) explica a jornada mais ampla do comprador.
 
-## Casos de uso que podem ser beneficiados| Caso de uso | Por que os pagamentos dos agentes são importantes |
-|
----|
----|
+## Casos de uso que podem ser beneficiados
+
+| Caso de uso | Por que os pagamentos dos agentes são importantes |
+|---|---|
 | Uso de API | Os agentes podem pagar por solicitação ou por tarefa |
 | Reserva de viagens | Os agentes podem reservar dentro do orçamento e da política |
 | Aquisições | Os agentes podem reordenar suprimentos aprovados |
@@ -88,10 +85,7 @@ Nem todos estão igualmente preparados. O caminho de adoção a curto prazo cons
 Os pagamentos dos agentes precisam de mais do que um bom diagrama de protocolo.
 
 | Risco | Por que é importante | Mitigação |
-|
----|
----|
----|
+|---|---|---|
 | Despesas não autorizadas | Agentes podem cometer erros ou ser manipulados | Limites, aprovações, revogação |
 | Fraude | Os fluxos de pagamento podem atrair abusos automatizados | Triagem e detecção de anomalias |
 | Confusão comercial | O processo de pagamento existente pressupõe que humanos | Excluir terminais de pagamento do agente |

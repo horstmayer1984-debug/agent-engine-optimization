@@ -52,9 +52,7 @@ Las citas de IA crean visibilidad, pero la visibilidad por sí sola no es un res
 Elija las páginas a las que desea que hagan referencia los motores de respuesta y luego clasifique cada afirmación importante en esas páginas. Una afirmación puede ser una definición, una observación respaldada por una fuente nombrada, un resultado de su propio método documentado o una recomendación editorial. Si no encaja en ninguna de esas categorías, reescríbalo o elimínelo.
 
 | Tipo de declaración | Lo que debería mostrar la página |
-|
----|
----|
+|---|---|
 | Definición | Alcance claro y distinción de términos relacionados || Hecho externo | Enlace a la fuente principal y fecha relevante |
 | Hallazgo original | Método, muestra, limitaciones y fecha de actualización |
 | Recomendación | Criterios de decisión y compensaciones conocidas |

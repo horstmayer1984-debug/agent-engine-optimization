@@ -29,9 +29,7 @@ Para los equipos de sitios web, la señal es simple: los agentes están siendo e
 ## Por qué los puntos de referencia son importantes para los AEO
 
 | Concepto de referencia | Implicación del sitio web |
-|
----|
----|
+|---|---|
 | Estado del medio ambiente | Las páginas deben exponer claramente el estado actual. |
 | Simulación de acción | Los agentes necesitan resultados predecibles de sus acciones. |
 | Recompensas | Los sitios web necesitan estados de éxito mensurables. |
@@ -57,9 +55,7 @@ Para la medición operativa, utilice [AEO KPI](/es/docs/aeo-kpis-measurement/).
 Qwen AgentWorld no demuestra que todos los agentes puedan utilizar todos los sitios web. Muestra hacia dónde se dirige la investigación de modelos: los agentes necesitan entornos donde las acciones puedan simularse, calificarse y mejorarse.
 
 | Mala inferencia | Mejor interpretación |
-|
----|
----|
+|---|---|
 | "Las pruebas comparativas de los agentes resuelven la UX del sitio web". | Exponen dónde fallan los flujos de trabajo del sitio web a los agentes. |
 | "Una etiqueta de modelo garantiza la disponibilidad para la producción." | Trate los metadatos del modelo como contexto de investigación y evaluación. |
 | "AEO es sólo contenido". | La evaluación de los agentes incluye acciones y resultados. |

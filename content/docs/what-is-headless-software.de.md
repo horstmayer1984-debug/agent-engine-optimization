@@ -33,10 +33,7 @@ Aus diesem Grund ist Headless-Software für die [Agent Engine Optimization](/de/
 Die meisten Headless-Systeme kommunizieren über eine API. MDN definiert eine API als eine Reihe von Funktionen und Regeln, die es Software ermöglichen, mit Software zu interagieren und nicht nur über eine menschliche Schnittstelle. In der Headless-Architektur ist die API die Brücke zwischen dem Backend und jedem Konsumkanal.
 
 | Schicht | Traditionelle Software | Headless-Software |
-|
----|
----|
----|
+|---|---|---|
 | Präsentation | Integriert in das Hauptsystem | Separat gebaut oder durch Werkzeuge ersetzt |
 | Inhalt oder Daten | Normalerweise an eine Schnittstelle | gebunden Wiederverwendung auf Websites, Apps, Agenten und Arbeitsabläufen |
 | Zugriff | Menschliche Klicks und Formulare | APIs, Skripte, CLI, MCP-Tools oder benutzerdefinierte Schnittstellen |
@@ -82,10 +79,7 @@ Für [Ausführungsschicht](/de/docs/execution-layer/) ist der wichtige Vorteil d
 Headless-Software ist nicht automatisch besser. Dadurch wird die Komplexität der Plattform häufig auf die Integrationsebene verlagert.
 
 | Risiko | Was es bedeutet | So reduzieren Sie es |
-|
----|
----|
----|
+|---|---|---|
 | SEO-Lücken | Metadaten, interne Links, kanonische Dateien oder gerendertes HTML können verloren gehen | Definieren Sie SEO-Felder und Rendering-Anforderungen vor dem Start |
 | Redaktionelle Reibung | Redakteure verlieren möglicherweise einfache Vorschauen oder Seitensteuerelemente | Erstellen Sie klare Vorschau-Workflows und Inhaltsmodelle || Integrationskosten | APIs, Hosting, Authentifizierung und Bereitstellung müssen gewartet werden | Beginnen Sie mit einer Pipeline oder einem Workflow, bevor Sie skalieren |
 | Sicherheitsausstellung | APIs und Token werden kritisch | Verwenden Sie Least Privilege, Protokollierung, Ratenbegrenzung und Secret Management |

@@ -70,10 +70,7 @@ O [guia de loop de feedback](/pt/docs/agent-feedback-loops/) cobre toda a arquit
 ## Comparação: aplicativo Web tradicional versus aplicativo Web pronto para agente
 
 | Elemento | Abordagem tradicional | Abordagem de agente pronto |
-|
----|
----|
----|
+|---|---|---|
 | Interface principal | Interface de usuário frontal | API mais MCP |
 | Ferramentas para desenvolvedores | Painel de controle CLI mais | API escrita mais SDKs gerados |
 | Autenticação | Sessões de usuário | OAuth2 ou DID por agente |

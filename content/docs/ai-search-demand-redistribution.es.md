@@ -31,9 +31,7 @@ Trate esto como un análisis de la industria, no como un reemplazo de sus propio
 Los informes de SEO clásicos suelen preguntar: "¿Seguimos clasificando?" En 2026, eso no será suficiente.
 
 | Vieja pregunta | Mejor pregunta para 2026 |
-|
----|
----|
+|---|---|
 | ¿Bajaron las clasificaciones? | ¿La consulta aún generó clics? |
 | ¿Subieron las impresiones? | ¿Las impresiones provienen de variantes con menor intención? |
 | ¿El tráfico disminuyó? | ¿La demanda pasó a respuestas, foros, vídeos o nuevas consultas de IA? |
@@ -45,9 +43,7 @@ Es por eso que [AEO SEO](/es/docs/aeo-seo/) necesita tanto métricas de búsqued
 ## Qué medir por grupo de consultas
 
 | Tipo de consulta | Qué comprobar |
-|
----|
----|
+|---|---|
 | Informativo | Presencia de descripción general de IA, riesgo de clic cero, citas |
 | Comparación | Citas en modo de razonamiento, fuentes de revisión, claridad de entidad |
 | De marca | Precisión, vínculos a sitios, coherencia del conocimiento |

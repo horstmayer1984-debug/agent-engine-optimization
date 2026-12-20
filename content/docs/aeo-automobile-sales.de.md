@@ -61,10 +61,7 @@ OEMs und große Händlergruppen, die den vollständigen AEO-Stack übernehmen, e
 ## Vergleich: Traditionell vs. AEO Ready Automotive
 
 | Aussehen | Traditionelle Händler-/OEM-Website | AEO-fähige Automobilplattform |
-|
----|
----|
----|
+|---|---|---|
 | Einstellungen | Interaktives Tool mit viel JavaScript | Strukturierter Datenfeed für jede Variante |
 | Preise | Formular „Angebot anfordern“ | Echtzeit-Preis-API mit genauen Zahlen |
 | Inventar | Schaltfläche „Verfügbarkeit prüfen“ | Echtzeit-Bestandsendpunkt nach Händler |

@@ -45,10 +45,7 @@ Si un agente solo ve puntos finales individuales, debe inferir la secuencia. Est
 ## OpenAPI frente a Arazzo frente a MCP
 
 | Capa | Trabajo principal | Beneficio del agente |
-|
----|
----|
----|
+|---|---|---|
 | API abierta | Describe las operaciones API | Comprender los puntos finales disponibles |
 | Arazzo | Describe los flujos de trabajo en todas las operaciones | Comprender cómo completar una tarea |
 | PCM | Expone herramientas y recursos invocables | Invocar acciones a través de una interfaz de agente |
@@ -70,9 +67,7 @@ Arazzo admite los pasos 2 a 5 al hacer explícitos los flujos de trabajo de vari
 ## Casos de uso sólidos
 
 | Caso de uso | Por qué ayuda Arazzo |
-|
----|
----|
+|---|---|
 | Pago de comercio electrónico | El carrito, el envío, los impuestos, el pago y la confirmación suceden en secuencia |
 | Solicitud de cotización B2B | La elegibilidad, la configuración, los precios y el envío dependen unos de otros |
 | Reserva de viajes | Se ordena disponibilidad, reglas tarifarias, datos de pasajeros y confirmación |
@@ -102,10 +97,7 @@ Los criterios de éxito son especialmente importantes. Los agentes necesitan sab
 Para una API de reserva de citas:
 
 | Paso | Operación | Salida utilizada más tarde |
-|
----|
----|
----|
+|---|---|---|
 | 1 | `list_services` | `service_id` |
 | 2 | `list_available_slots` | `slot_id` |
 | 3 | `create_booking` | `booking_id` |

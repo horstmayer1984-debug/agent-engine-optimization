@@ -46,11 +46,7 @@ Las acciones tienen estados de confirmación claros. Los errores son comprensibl
 ## Comparación de vencimientos
 
 | Nivel | Nombre | Pregunta principal | Capa de optimización |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 1 | Arrastrable | ¿Pueden los rastreadores acceder al contenido? | SEO técnico |
 | 2 | Comprensible | ¿Pueden los sistemas de IA entender el tema? | SEO de contenidos |
 | 3 | Responsable | ¿Puede la página responder a una pregunta específica? | Optimización del motor de respuesta |
@@ -69,9 +65,7 @@ El [AEO Readiness Checker](/tools/aeo-readiness-checker.html) prueba los fundame
 No avance un sitio porque un equipo completó una lista de tareas. Avance cuando el nivel inferior funcione bajo prueba. Por ejemplo, una página no es "comprensible" simplemente porque existe un esquema. Su texto visible, metadatos, esquema y datos vinculados deben describir la misma entidad sin valores conflictivos.
 
 | Transición | Prueba de salida mínima |
-|
----|
----|
+|---|---|
 | Rastreable a comprensible | Un rastreador recupera la página canónica y extrae la entidad correcta |
 | De comprensible a responsable | La pregunta principal puede responderse a partir de uno o dos pasajes independientes |
 | Respondible a citable | Afirmaciones importantes tienen fuentes nombradas, fechas y atribución clara |

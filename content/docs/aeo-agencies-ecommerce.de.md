@@ -86,12 +86,7 @@ Für die Ebenen 2 und 3 (Technik- und Ausführungsebene) ist der Aufbau interner
 ## Vergleich: Agenturebenen
 
 | Ebene | Fokus | Typische Kosten pro Monat | Erforderliche Fähigkeiten | Zeit, Ergebnisse zu erzielen |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | 1 Leseschicht | Inhalt, Gliederung, Zitate | 2.000 bis 8.000 Euro | Content-Strategie, SEO | 4 bis 8 Wochen |
 | 2 technische AEO | Produkt-Feeds, API-Dokumente, Audits | 5.000 bis 15.000 Euro | Inhalt plus Technik | 2 bis 3 Monate |
 | 3 Ausführungsschicht | Protokolle, Endpunkte, Zahlungen | 10.000 bis 30.000 Euro | Komplettes Engineering-Team | 3 bis 6 Monate |

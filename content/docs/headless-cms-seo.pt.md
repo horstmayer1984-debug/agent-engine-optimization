@@ -45,9 +45,7 @@ Não deixe esses campos opcionais para modelos que dependem de pesquisa orgânic
 ##Lista de verificação de renderização
 
 | Requisito | Por que é importante |
-|
----|
----|
+|---|---|
 | HTML renderizado pelo servidor ou gerado estaticamente | Mecanismos de pesquisa e rastreadores de IA podem ler conteúdo sem esperar pelo status somente do cliente |
 | Canônico autorreferencial | Evite URLs duplicados e vazamentos de visualização |
 | Título e descrição exclusivos | Melhorar a relevância e a taxa de cliques |
@@ -88,9 +86,7 @@ O [Guia de estratégia de conteúdo AEO](/pt/docs/aeo-content-strategy/) explica
 ## Lista de verificação de links internos
 
 | Tipo de vínculo | Abordagem de modelagem CMS |
-|
----|
----|
+|---|---|
 | Ligações corporais | Armazene referências a entradas de conteúdo sempre que possível |
 | Artigos relacionados | Adicionar campos de conteúdo relacionados manuais e baseados em regras |
 | Pão ralado | Gerar a partir da seção taxonomia |

@@ -31,10 +31,7 @@ Fontes primárias:
 ##Modo AI versus SEO clássico
 
 | Área | Pesquisa Clássica | Modo IA |
-|
----|
----|
----|
+|---|---|---|
 | Formulário de consulta | Muitas vezes uma consulta | Pode ser expandido para subconsultas relacionadas |
 | Tipo de resultado | Links classificados | Resposta sintetizada mais links de apoio |
 | Oportunidade de página | Melhor página geral | Melhor página para subrespostas úteis |
@@ -60,9 +57,8 @@ A [estrutura de otimização de pesquisa de IA](/pt/docs/ai-search-optimization/
 ##O que melhorar na página
 
 | Elemento | Melhores práticas para o modo AI |
-|
----|
----|| Título | Corresponda à consulta real, não a uma frase vaga da marca |
+|---|---|
+| Título | Corresponda à consulta real, não a uma frase vaga da marca |
 | Introdução | Responda à pergunta com as primeiras 60 a 80 palavras |
 | H2 | Divida o tópico em subquestões reais |
 | Tabelas | Compare claramente opções, critérios ou compromissos |

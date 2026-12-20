@@ -31,9 +31,7 @@ Primärquellen:
 ## UCP in einer Tabelle
 
 | CPU-Kapazität | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Dynamische Verhandlung | Agenten und Händler können erklären, was jede Partei unterstützt |
 | Standardisierte Operationen | Gemeinsame Abläufe wie Zahlungen und Bestellungen werden wiederverwendbar |
 | Benutzerdefinierte Erweiterungen | Händler können Rabatte, Compliance oder Sonderregeln aussprechen |
@@ -51,9 +49,7 @@ Der [Agent Trading Guide] (/docs/agentic-commerce/) erklärt den strategischen W
 ## UCP vs. gewöhnliche APIs
 
 | Gewöhnliche API-Integration | UCP-Ansatz |
-|
----|
----|
+|---|---|
 | Händlerspezifische Endpunkte | Semantik des Shared Commerce |
 | Maßgeschneiderte Entdeckung | Aushandlung von Fähigkeiten |
 | Häufig werden Zahlungsannahmen berücksichtigt | Offene Zahlungsabwickler |
@@ -74,10 +70,10 @@ UCP macht gute APIs nicht überflüssig. Es bietet Handelsabläufen eine gemeins
 
 Diese Vorbereitung überschneidet sich stark mit dem [AEO-E-Commerce-Leitfaden](/de/docs/aeo-ecommerce/), da ein Broker den Handel nicht sicher abschließen kann, wenn die zugrunde liegenden Daten vage sind.
 
-## Wo passt UCP in den Stapel?| Schicht | Beispielrolle |
-|
----|
----|
+## Wo passt UCP in den Stapel?
+
+| Schicht | Beispielrolle |
+|---|---|
 | Ebene lesen | Produktseiten, strukturierte Daten, „llms.txt“ |
 | Kapazitätsschicht | UCP-Händlerprofil und unterstützte Trades |
 | Ausführungsschicht | Zahlung, Bestellversand, Erfüllungsaktualisierungen |

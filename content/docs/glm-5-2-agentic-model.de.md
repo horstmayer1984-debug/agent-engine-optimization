@@ -27,9 +27,7 @@ Der GLM-Forschungspfad umfasst [GLM-5: From Vibe Coding to Agent Engineering] (h
 ## Warum Modelltrends für AEOs wichtig sind
 
 | Modelltrend | Website-Einbindung |
-|
----|
----|
+|---|---|
 | Größte Agentenmodelle | Agenten können längere Arbeitsabläufe bewältigen, benötigen aber dennoch klare Quelldaten. |
 | Lokale Varianten von GGUF | Einige Agenten werden möglicherweise lokal ausgeführt und haben unterschiedliche Navigationsbeschränkungen. |
 | Codierungsansatz | Entwicklerdokumente und APIs werden zu wichtigen Einstiegspunkten. |
@@ -58,10 +56,7 @@ Beachten Sie beim Crawlen den [2026 Google Generative AI Search Guide](/de/docs/
 ## GLM-5.2 versus lokale Agentenbereitstellung
 
 | Frage | Gehostetes Modell | Lokales Modell oder GGUF |
-|
----|
----|
----|
+|---|---|---|
 | Wer kontrolliert die Ausführung? | Anbieter oder Anwendung | Lokale oder Benutzerlaufzeit |
 | Können Sie navigieren? | Hängt vom Produkt ab | Hängt von der lokalen Werkzeugkonfiguration ab |
 | Verwenden Sie Ihre „llms.txt“? | Es kommt auf die Implementierung an | Hängt vom lokalen Agenten-Workflow ab |

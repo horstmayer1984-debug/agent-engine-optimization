@@ -40,9 +40,7 @@ Los agentes de IA pueden razonar sobre las tareas, pero necesitan herramientas p
 Ejemplos:
 
 | Tarea del agente | Por qué ayuda un navegador sin cabeza |
-|
----|
----|
+|---|---|
 | Compruebe si funciona un flujo de pago | El navegador puede añadir al carrito, continuar y detectar errores |
 | Auditar una página con mucho JavaScript | El navegador ve el contenido renderizado, no sólo HTML sin formato |
 | Comparar precios públicos | El navegador puede cargar páginas de productos y capturar pruebas |
@@ -72,10 +70,7 @@ Lectura del sitio relacionado: [Programación de sitios web para agentes de IA](
 ## Dramaturgo vs titiritero
 
 | Criterio | Dramaturgo | Titiritero |
-|
----|
----|
----|
+|---|---|---|
 | Soporte del navegador | Cromo, Firefox, WebKit | Fuerte enfoque en Chrome y Chromium |
 | Funciones de prueba | Creado para pruebas modernas de extremo a extremo | API de automatización fuerte |
 | Soporte sin cabeza | Admite modos sin cabeza y proyectos de navegador | Se lanza sin cabeza por defecto |
@@ -103,10 +98,7 @@ Si existe una API, utilícela primero. Las API suelen ser más rápidas, más ec
 ## Puntos de falla comunes
 
 | Fracaso | Causa | Arreglar |
-|
----|
----|
----|
+|---|---|---|
 | Pruebas escamosas | Esperando el tiempo en lugar del estado | Espere selectores, estado de la red o afirmaciones |
 | Selectores rotos | El rediseño cambia la estructura DOM | Utilice atributos de datos estables |
 | Diferente comportamiento sin cabeza | El modo de navegador difiere del modo de encabezado | Pruebe flujos críticos en ambos modos |

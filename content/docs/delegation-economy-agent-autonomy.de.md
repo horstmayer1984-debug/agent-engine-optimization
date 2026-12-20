@@ -56,11 +56,7 @@ AEO-Relevanz: maximal. Ihre Systeme müssen kontinuierliche Überwachungsabfrage
 ## Wie sich die Niveaus auf AEO-Investitionen auswirken
 
 | Ebene | Agentenrolle | AEO-Priorität | Schlüsselinfrastruktur |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 0 Nur Menschen | Keine | Keine | Traditionelles Marketing |
 | 1 besucht | Forschungsberater | Leseschicht (GEO) | Strukturierter Inhalt, Gliederung, FAQ |
 | 2 Teilautonom | Forscher und Wagenbauer | Lesen Sie mehr über die Ausführungsschicht | Strukturierte Daten, Vergleichskriterien |

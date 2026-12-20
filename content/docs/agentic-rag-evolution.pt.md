@@ -67,10 +67,7 @@ O [guia de mapeamento de recursos](/pt/docs/entity-mapping-semantic-aeo/) aborda
 ## Comparação: RAG básico vs agente
 
 | Aparência | RAG BÁSICO | Agente RAG |
-|
----|
----|
----|
+|---|---|---|
 | Controle de recuperação | Orientado pelo sistema, em uma etapa | Orientado por agente, iterativo |
 | Gerenciamento de consultas | Consulta fixa, resultados fixos | Reformulação de consulta adaptativa |
 | Correções de bugs | Nenhum | Autocorreção por meio de recuperação |

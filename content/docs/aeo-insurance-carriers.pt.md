@@ -61,10 +61,7 @@ As operadoras que implantam a pilha completa de AEO relatam conversões de polí
 ## Comparação: operadora tradicional vs. operadora pronta para AEO
 
 | Aparência | Site tradicional da operadora | Transportadora pronta para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Descoberta de produto | Páginas de marketing com arquivos PDF para download | Dados de política estruturados com marcação de esquema |
 | Citação | Formulário de captura de leads com retorno de chamada humano | API em tempo real retornando cotações estruturadas |
 | Aplicação | Formulário web de várias páginas | Endpoint determinístico da API |

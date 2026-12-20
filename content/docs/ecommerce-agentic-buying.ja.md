@@ -1,6 +1,6 @@
 ---
-title: "最適化と購入に関する e コマース ガイド。"
-metaTitle: "最適化と購入に関する e コマース ガイド。"
+title: "最適化と購入に関する e コマース ガイド"
+metaTitle: "最適化と購入に関する e コマース ガイド"
 date: 2026-03-22
 weight: 21
 category: "Industry"

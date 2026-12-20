@@ -33,10 +33,7 @@ Fontes primárias:
 Bots diferentes fazem trabalhos diferentes. OpenAI diz que `OAI-SearchBot` é usado para exibir sites no ChatGPT Search e não é o rastreador usado para treinar modelos básicos. Essa distinção é importante porque os proprietários de sites podem querer visibilidade de pesquisa enquanto aplicam regras diferentes a outros usos automatizados.
 
 | Categoria Robô | Objetivo principal | Pergunta típica de editor |
-|
----|
----|
----|
+|---|---|---|
 | Rastreador de pesquisa | Descubra páginas para responder ou buscar experiências | Eu quero que eles me encontrem? |
 | Rastreador de treino | Coletar conteúdo para desenvolvimento de modelo | Permito a reutilização? |
 | Rastreador de comércio | Leia os dados e disponibilidade do produto | Quero visibilidade de compra? |
@@ -49,9 +46,7 @@ Tratar todos os bots como idênticos geralmente leva a políticas inadequadas. P
 Comece com a intenção comercial:
 
 | Meta | Direção sensata |
-|
----|
----|
+|---|---|
 | Maximize a visibilidade da pesquisa | Permitir rastreadores de pesquisa em páginas públicas |
 | Proteja conteúdo exclusivo para membros | Use autenticação, não apenas robots.txt |
 | Excluir URLs temporários ou facetados | Bloquear ou canonizar rotas de baixo valor |
@@ -76,10 +71,10 @@ Não copie as regras cegamente. Valide o que o rastreador realmente recebe por m
 
 O [Guia de controle de rastreamento de IA da Cloudflare](/pt/docs/cloudflare-ai-crawl-control/) cobre o lado da política de perímetro. A [Lista de verificação de recomendações de produtos ChatGPT](/pt/docs/chatgpt-product-recommendations-seo/) mostra por que o acesso ao rastreador é importante para a descoberta de comércio eletrônico.
 
-## O que monitorar| Sinal | Por que é importante |
-|
----|
----|
+## O que monitorar
+
+| Sinal | Por que é importante |
+|---|---|
 | Logs do servidor por agente de usuário | Mostre se os bots realmente buscam suas páginas |
 | Referências de pesquisa | Mostra se a visibilidade gera tráfego |
 | Eventos de bloqueio de bot | Revelar conflitos de CDN ou WAF |

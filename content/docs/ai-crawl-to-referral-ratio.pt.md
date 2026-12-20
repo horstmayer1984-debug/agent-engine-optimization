@@ -45,9 +45,7 @@ Isso se conecta diretamente a [Atribuição de referência de IA para AEO SEO](/
 ## O que medir
 
 | Métrica | Por que é importante |
-|
----|
----|
+|---|---|
 | Solicitações de rastreador de IA | Mostra o uso de recursos e o apetite por rastreamento |
 | Referências de IA | Mostra o tráfego direto retornado de superfícies de IA |
 | URLs citados | Mostra quais páginas são usadas nas respostas |
@@ -67,11 +65,10 @@ O painel Cloudflare é útil se o seu site usa Cloudflare Bot Management. Caso c
 5. Combine cuidadosamente a família do rastreador com a família de referência. Não presuma que toda solicitação "OpenAI" cria todas as referências ChatGPT.
 6. Calcule proporções por bot, seção e tipo de página. O resultado será imperfeito, mas mais útil do que adivinhar.
 
-## Tabela de decisão| Padrão de proporção | Interpretação possível | Ação |
-|
----|
----|
----|
+## Tabela de decisão
+
+| Padrão de proporção | Interpretação possível | Ação |
+|---|---|---|
 | Baixo traço, alta referência | Descoberta eficiente | Manter o acesso aberto e melhorar as páginas citadas |
 | Alto rastreamento, alta referência | útil, mas caro | Permitir, monitorar largura de banda, otimizar cache |
 | Traço alto, referência baixa | Risco de extração | Limitar, restringir ou negociar o acesso |

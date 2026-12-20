@@ -72,10 +72,7 @@ La [guía de bucles de retroalimentación](/es/docs/agent-feedback-loops/) cubre
 ## Comparación: aplicación web tradicional vs lista para agentes
 
 | Elemento | Enfoque tradicional | Enfoque listo para el agente |
-|
----|
----|
----|
+|---|---|---|
 | Interfaz principal | Interfaz de usuario frontal | API más MCP |
 | Herramientas para desarrolladores | CLI más panel de control | API escrita más SDK generados |
 | Autenticación | Sesiones de usuario | OAuth2 o DID por agente |

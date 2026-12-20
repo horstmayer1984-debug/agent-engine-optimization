@@ -69,10 +69,7 @@ Realice un seguimiento de las citas, las referencias de agentes, las llamadas AP
 Un consejo es útil sólo cuando un revisor puede decidir si se ha implementado. Convierta cada recomendación en una prueba binaria y conserve la evidencia con la auditoría. Esto evita que los equipos marquen tareas amplias como "mejorar datos estructurados" como completadas sin verificar la página generada.
 
 | Área de prueba | Condición de aprobación | Evidencia |
-|
----|
----|
----|
+|---|---|---|
 | Respuesta directa | La pregunta principal se responde antes de respaldar los detalles | Extracto HTML renderizado |
 | Descubrimiento | La página está vinculada desde un centro o índice rastreable | Página de origen y URL de destino |
 | Estructura | Los datos clave están disponibles como texto, listas o tablas | Inspección HTML |

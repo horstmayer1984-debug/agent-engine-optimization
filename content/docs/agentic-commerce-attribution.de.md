@@ -29,9 +29,7 @@ Deshalb benötigt [AEO-Messung](/de/docs/aeo-kpis-measurement/) mehr als Ranking
 ## Was sollten Händler zuordnen?
 
 | Signal | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | KI-Quelle oder Agentenoberfläche | Zeigt an, wo die Entdeckung stattgefunden hat |
 | Benutzerabsichtskategorie | Unterscheiden Sie zwischen Recherche, Warenkorb, Nachbestellung, Support und Rückerstattung |
 | ID der dem Agenten angezeigten Produkte | Katalogpräsenz mit Verkäufen verbinden |
@@ -61,9 +59,7 @@ Dies kommt der Transaktionsverfolgung näher als der Kampagnenverfolgung.
 ## AEO-Metriken für Agentenhandel
 
 | Metrisch | Was es Ihnen sagt |
-|
----|
----|
+|---|---|
 | Vom Agenten empfohlene Sitzungen | Wie oft senden KI-Systeme Datenverkehr?
 | Gebühr für den Agent-Ursprungswagen | Wenn Agenten erfolgreich Autos bauen können |
 | Strukturierte Katalogabdeckung | Wie viel Inventar ist maschinenlesbar?

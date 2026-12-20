@@ -23,10 +23,7 @@ O pagamento conforme o uso é a ideia de que um mecanismo de resposta compensa o
 Pague taxas de rastreamento para acessar. Pague taxas de uso pelo valor entregue em uma experiência responsiva. A diferença importa:
 
 | Modelo | Por que você paga | Principal fraqueza |
-|
----|
----|
----|
+|---|---|---|
 | Pagamento por rastreamento | Obtendo conteúdo | Um rastreador pode pagar por conteúdo que nunca usa |
 | Pague por uso | Use em um resultado de resposta ou recuperação | A atribuição deve ser confiável e mensurável |
 | Contrato de licença | Acesso em massa ou direitos de formação | Editoras menores podem ser excluídas |
@@ -53,9 +50,7 @@ Consulte também [Otimização do mecanismo de resposta](/pt/docs/answer-engine-
 ## O que os editores devem preparar
 
 | Preparação | Por que é importante |
-|
----|
----|
+|---|---|
 | Páginas de origem canônicas | Os sistemas de resposta precisam de uma URL estável para atribuir |
 | Excluir autor e atualizar datas | Sinais de frescor e confiança são importantes |
 | Resumos estruturados | Os sistemas de recuperação precisam de respostas curtas e extraíveis |

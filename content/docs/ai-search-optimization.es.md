@@ -46,10 +46,7 @@ El [Modelo de madurez de optimización de la IA](/es/docs/ai-optimization-maturi
 ## Mida cada superficie de descubrimiento por separadoLa búsqueda por IA no es un solo canal. Una página puede funcionar bien en la búsqueda clásica, aparecer en las respuestas generadas y aun así fallar cuando un agente intenta utilizar sus datos. Cree una vista de medición que separe esos resultados.
 
 | Capa | Pregunta principal | Evidencias útiles |
-|
----|
----|
----|
+|---|---|---|
 | Buscar | ¿Pueden los usuarios encontrar la página? | Impresiones, rankings, clics, estado indexado |
 | Respuesta | ¿Está la página representada con precisión? | Citas, menciones, calidad de las respuestas extraídas |
 | Agente | ¿Se puede completar una tarea? | Llamadas a herramientas, errores de validación, tasa de finalización |

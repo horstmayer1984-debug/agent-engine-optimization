@@ -85,10 +85,7 @@ Anbieter, die auf Plattformen mit guten APIs für Agenten gelistet sind, sind vo
 ## Vergleich: Traditionelles Reisen vs. AEO Ready Travel
 
 | Aussehen | Traditionelle Reise-Website | AEO-fähiges Reisesystem |
-|
----|
----|
----|
+|---|---|---|
 | Verfügbarkeit | Kalender-Widget für menschliche Klicks | Echtzeit-API, die strukturierte Daten zurückgibt |
 | Preise | Wird nach der Suche mit visuellen Filtern angezeigt | Durchsuchbarer Endpunkt mit genauen Preisen |
 | Reservieren | Mehrstufiges Formular mit menschlicher Interaktion | Deterministische API, die strukturierte Parameter akzeptiert |

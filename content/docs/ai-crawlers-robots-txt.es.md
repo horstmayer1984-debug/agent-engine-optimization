@@ -33,10 +33,7 @@ Fuentes primarias:
 Diferentes bots realizan diferentes trabajos. OpenAI dice que `OAI-SearchBot` se utiliza para mostrar sitios web en ChatGPT Search y no es el rastreador utilizado para entrenar modelos básicos. Esa distinción es importante porque los propietarios de sitios pueden querer visibilidad de búsqueda mientras aplican reglas diferentes a otros usos automatizados.
 
 | Categoría de robot | Propósito principal | Pregunta típica del editor |
-|
----|
----|
----|
+|---|---|---|
 | Rastreador de búsqueda | Descubra páginas para responder o buscar experiencias | ¿Quiero que me encuentren? |
 | Rastreador de entrenamiento | Recopilar contenido para el desarrollo de modelos | ¿Permito la reutilización? |
 | Rastreador de comercio | Leer datos de producto y disponibilidad | ¿Quiero visibilidad de compras? |
@@ -49,9 +46,7 @@ Tratar a todos los bots como idénticos suele generar una mala política. Puede 
 Empiece por la intención comercial:
 
 | Gol | Dirección sensata |
-|
----|
----|
+|---|---|
 | Maximizar la visibilidad de búsqueda | Permitir rastreadores de búsqueda en páginas públicas |
 | Proteger el contenido exclusivo para miembros | Utilice autenticación, no sólo robots.txt |
 | Excluir URL provisionales o facetadas | Bloquear o canonicalizar rutas de bajo valor |
@@ -79,9 +74,7 @@ La [guía de control de rastreo de IA de Cloudflare](/es/docs/cloudflare-ai-craw
 ## Qué monitorear
 
 | Señal | Por qué es importante |
-|
----|
----|
+|---|---|
 | Registros del servidor por agente de usuario | Muestra si los bots realmente recuperan tus páginas |
 | Buscar referencias | Muestra si la visibilidad genera tráfico |
 | Eventos de bloqueo de bots | Revela conflictos CDN o WAF |

@@ -36,9 +36,7 @@ Este es el comportamiento de la capa de ejecución. Pertenece junto a [ejecució
 ## Eventos posteriores a la compra que los agentes necesitan
 
 | Evento | Uso del agente |
-|
----|
----|
+|---|---|
 | Pedido aceptado | Confirma que la compra existe |
 | Pago capturado | Confirma movimiento de dinero |
 | Inventario reservado | Reduce el riesgo de cancelación |
@@ -70,10 +68,7 @@ La [Guía del carrito universal](/es/docs/universal-cart-agentic-commerce/) cubr
 ## Tabla de riesgo de cumplimiento
 
 | Riesgo | Impacto | Arreglar |
-|
----|
----|
----|
+|---|---|---|
 | Estados de orden vagos | El agente no puede explicar lo que pasó | Utilice códigos de estado explícitos |
 | Falta seguimiento | El agente debe enviar al usuario al sitio del operador | Exponer eventos y URL de seguimiento || Ambigüedad de la política de devolución | El agente no puede determinar la elegibilidad | Estructura ventanas y condiciones de devolución |
 | Desajuste de lealtad | Usuario pierde beneficios | Admite vinculación de identidades cuando esté disponible |

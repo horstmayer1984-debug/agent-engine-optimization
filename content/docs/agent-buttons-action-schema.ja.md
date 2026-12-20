@@ -1,6 +1,6 @@
 ---
-title: "AEO のエージェント ボタン、API、およびアクション スキーム。"
-metaTitle: "AEO のエージェント ボタン、API、およびアクション スキーム。"
+title: "AEO のエージェント ボタン、API、およびアクション スキーム"
+metaTitle: "AEO のエージェント ボタン、API、およびアクション スキーム"
 date: 2026-04-12
 weight: 57
 category: "Architecture"

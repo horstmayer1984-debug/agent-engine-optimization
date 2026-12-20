@@ -56,10 +56,7 @@ O principal requisito: o preço cotado através da API deve corresponder ao pre�
 ## Comparação: Companhia Aérea Tradicional vs AEO Ready
 
 | Aparência | Site tradicional de companhia aérea | Sistema aéreo pronto para AEO |
-|
----|
----|
----|
+|---|---|---|
 | Pesquisa de taxas | Formulário de pesquisa visual com calendário | API em tempo real com parâmetros flexíveis |
 | Preços | Exibido após uma pesquisa em várias etapas | Resposta estruturada com detalhamento completo |
 | Auxiliares | Revelado durante o fluxo de reservas | Preços antecipados como linhas de ordem estruturadas |

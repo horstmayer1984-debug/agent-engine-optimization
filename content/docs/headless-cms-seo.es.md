@@ -45,9 +45,7 @@ No deje estos campos opcionales para las plantillas que dependen de la búsqueda
 ## Lista de verificación de renderizado
 
 | Requisito | Por qué es importante |
-|
----|
----|
+|---|---|
 | HTML renderizado por servidor o generado estáticamente | Los motores de búsqueda y los rastreadores de inteligencia artificial pueden leer contenido sin esperar al estado de solo cliente |
 | Canónico autorreferencial | Evita URL duplicadas y fugas de vista previa |
 | Título y descripción únicos | Mejora la relevancia y la tasa de clics |
@@ -90,9 +88,7 @@ La interfaz debe ensamblar JSON-LD a partir de campos de CMS y configuraciones d
 ## Lista de verificación de enlaces internos
 
 | Tipo de enlace | Enfoque de modelado CMS |
-|
----|
----|
+|---|---|
 | Enlaces corporales | Almacenar referencias a entradas de contenido siempre que sea posible |
 | Artículos relacionados | Agregar campos de contenido relacionado manuales y basados ​​en reglas |
 | Pan rallado | Generar a partir de taxonomía de sección |

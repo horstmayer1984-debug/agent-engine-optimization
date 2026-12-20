@@ -52,10 +52,7 @@ Keines der beiden Modelle gewinnt standardmäßig SEO. Die Suchleistung hängt v
 Nützliche Inhalte sollten die eigentliche Frage beantworten, das Thema angemessen abdecken, für den Leser strukturiert sein und einzigartig bleiben. Dies gilt unabhängig davon, ob die Website unter WordPress, Contentful, Sanity, Adobe Experience Manager oder einem benutzerdefinierten Stack ausgeführt wird.
 
 | SEO-Faktor | Traditionelles CMS | Headless CMS |
-|
----|
----|
----|
+|---|---|---|
 | Titel- und Metabeschreibungen | Normalerweise über Plugins oder integrierte Felder verfügbar | Muss vom Frontend modelliert und gerendert werden |
 | Crawlbares HTML | Im Allgemeinen standardmäßig vorhanden | Hängt von der Rendering-Strategie ab |
 | Interne Links | Einfach für Redakteure, kann aber kompliziert sein | Sollte in Modelle und Inhaltskomponenten integriert werden || Leistung | Mit gutem Hosting und Caching kann es schnell gehen | Es kann sehr schnell gehen, aber nicht automatisch |
@@ -77,10 +74,7 @@ Der Kompromiss ist die Wartung. Eine Headless-Site benötigt normalerweise separ
 ## Kosten und Wartung
 
 | Kostenbereich | Traditionelles CMS | Headless CMS |
-|
----|
----|
----|
+|---|---|---|
 | Erster Bau | Niedriger für Standardseiten | Höher, da Frontend und CMS getrennt sind |
 | Ausbildung von Redakteuren | Im Allgemeinen einfacher | Hängt von der Qualität des Inhaltsmodells ab |
 | Entwicklerabhängigkeit | Untere | Oben |

@@ -36,9 +36,7 @@ Este é o comportamento da camada de execução. Pertence junto com [execução 
 ## Eventos pós-compra que os agentes precisam
 
 | Evento | Usando o agente |
-|
----|
----|
+|---|---|
 | Encomenda aceite | Confirme se a compra existe |
 | Pagamento capturado | Confirmar movimentação de dinheiro |
 | Inventário reservado | Reduz o risco de cancelamento |
@@ -70,10 +68,7 @@ O [Guia do carrinho universal](/pt/docs/universal-cart-agentic-commerce/) cobre 
 ## Tabela de risco de conformidade
 
 | Risco | Impacto | Correção |
-|
----|
----|
----|
+|---|---|---|
 | Estados de ordem vagos | O agente não consegue explicar o que aconteceu | Use códigos de status explícitos |
 | Falta acompanhamento | O agente deve encaminhar o usuário ao site da operadora | Expor eventos e URLs de rastreamento || Ambiguidade da Política de Devolução | O agente não consegue determinar a elegibilidade | Estrutura da janela e condições de retorno |
 | Incompatibilidade de lealdade | Usuário perde benefícios | Suporta vinculação de identidade quando disponível |

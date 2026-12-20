@@ -23,9 +23,7 @@ Os agentes de compras de IA precisam de dados de produtos em que possam confiar:
 O Google distingue entre snippets de produtos e listagens de comerciantes:
 
 | Tipo de marcação | O melhor para |
-|
----|
----|
+|---|---|
 | Trechos de produtos | Páginas editoriais ou de produtos sem compra |
 | Listagens de comerciantes | Páginas onde os compradores podem comprar o produto diretamente |
 
@@ -53,9 +51,7 @@ A [Lista de verificação de recomendações de produtos ChatGPT] (/docs/chatgpt
 ## Principais campos para se sair bem
 
 | Campo | Por que os agentes se importam |
-|
----|
----|
+|---|---|
 | `nome` | Identifique o item real |
 | `imagem` | Suporta correspondência visual e resultados mais ricos |
 | `ofertas.preço` | Permite comparar preços |
@@ -71,9 +67,7 @@ O Google recomenda colocar dados estruturados de `Produto` no HTML inicial para 
 ## Dados estruturados x feeds
 
 | Fonte de dados | Força |
-|
----|
----|
+|---|---|
 | Dados estruturados na página | Vinculado diretamente ao URL canônico do produto |
 | Notícias do Merchant Center | Atualizações em nível de catálogo de escala |
 | HTML visível | Fornece confirmação legível a humanos e agentes |

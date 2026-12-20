@@ -1,6 +1,6 @@
 ---
-title: "Agentic Web のマーケティング戦略。"
-metaTitle: "Agentic Web のマーケティング戦略。"
+title: "Agentic Web のマーケティング戦略"
+metaTitle: "Agentic Web のマーケティング戦略"
 date: 2026-03-22
 weight: 23
 category: "Guide"

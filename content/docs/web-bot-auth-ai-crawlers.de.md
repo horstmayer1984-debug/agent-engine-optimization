@@ -44,11 +44,7 @@ Wenn sie alle gleich aussehen, hat ein Websitebesitzer nur eine schwierige Wahl:
 ## Web-Bot-Authentifizierung im Vergleich zu gängigen Verifizierungsmethoden
 
 | Methode | Was es beweist | Stärke | Schwäche |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Benutzeragentenzeichenfolge | Was der Antragsteller behauptet | Leicht zu lesen | Leicht zu fälschen |
 | Reverse-DNS | Wenn die IP zu einem bekannten Anbieter gehört | Reif für große Tracker | IP-Bereiche und Infrastrukturänderungen |
 | IP-Zulassungsliste | Die Anfrage kommt von erlaubten Adressen | Einfach für stabile Paare | Zerbrechlich und schwer zu klettern |
@@ -87,9 +83,7 @@ Dies stellt eine direkte Verbindung zur [Ausführungsebene](/de/docs/execution-l
 ## Empfohlenes Zugangslayout
 
 | Site-Bereich | Vorgeschlagene Zugriffsrichtlinie |
-|
----|
----|
+|---|---|
 | Öffentliche Reiseführer | Akkreditierte Tracker zulassen; Lautstärke regeln |
 | llms.txt und Sitemap | Zugänglich bleiben |
 | API-Referenzdokumente | Entdeckung zulassen; Anmeldeinformationen und Ausführung schützen |

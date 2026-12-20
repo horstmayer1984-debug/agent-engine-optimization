@@ -45,10 +45,7 @@ Cada flujo de trabajo necesita una respuesta clara: ¿para quién actúa el agen
 ## MCP público frente a MCP restringido
 
 | Tipo de servidor MCP | Ejemplo | Necesidad de autorización |
-|
----|
----|
----|
+|---|---|---|
 | Público de sólo lectura | Catálogo de productos, búsqueda de documentos, precios públicos | Generalmente ninguno |
 | Acción pública | Suscripción al boletín, solicitud de cotización pública | Controles antiabuso de baja fricción |
 | Lectura de ámbito de usuario | Datos de cuenta, estado del pedido | OAuth y consentimiento del usuario |
@@ -60,9 +57,7 @@ La mayoría de las empresas deberían comenzar con acciones públicas de solo le
 ## Conceptos clave de autorización
 
 | Concepto | Significado de agentes |
-|
----|
----|
+|---|---|
 | Propietario del recurso | El usuario u organización para la que actúa el agente |
 | Cliente MCP | El cliente agente que solicita acceso |
 | Servidor de autorización | El sistema que otorga tokens |
@@ -85,9 +80,7 @@ La [guía de observabilidad y barreras de seguridad del agente](/es/docs/agent-o
 ## Ejemplo de diseño de alcance
 
 | Mal alcance | Mejores alcances |
-|
----|
----|
+|---|---|
 | `account_access` | `orders.read`, `orders.cancel`, `invoices.read` |
 | `booking` | `availability.read`, `booking.create`, `booking.cancel` |
 | `admin` | `users.invite`, `billing.read`, `settings.update` |
@@ -110,9 +103,7 @@ Agregue enlaces a esos documentos desde [llms.txt](/es/docs/programming-llms-txt
 ## Errores comunes
 
 | Error | Por qué falla |
-|
----|
----|
+|---|---|
 | Un token amplio para todas las herramientas | Demasiada agencia y débil auditabilidad |
 | No hay documentación de capacidad pública | Los agentes no pueden planificar el acceso |
 | Tokens de larga duración para acciones de escritura | Mayor daño si se ve comprometido |

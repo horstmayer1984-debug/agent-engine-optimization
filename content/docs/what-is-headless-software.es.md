@@ -33,10 +33,7 @@ Es por eso que el software headless es importante para [Agent Engine Optimizatio
 La mayoría de los sistemas headless se comunican a través de una API. MDN define una API como un conjunto de características y reglas que permiten que el software interactúe con el software en lugar de hacerlo únicamente a través de una interfaz humana. En la arquitectura headless, la API es el puente entre el backend y cada canal de consumo.
 
 | Capa | Software tradicional | Software sin cabeza |
-|
----|
----|
----|
+|---|---|---|
 | Presentación | Integrado en el sistema principal | Construido por separado o reemplazado por herramientas |
 | Contenido o datos | Generalmente vinculado a una interfaz | Reutilizado en sitios web, aplicaciones, agentes y flujos de trabajo |
 | Acceso | Clics y formularios humanos | API, scripts, CLI, herramientas MCP o interfaces personalizadas |
@@ -84,10 +81,7 @@ Para la [capa de ejecución](/es/docs/execution-layer/), el beneficio importante
 El software headless no es automáticamente mejor. A menudo traslada la complejidad de la plataforma a la capa de integración.
 
 | Riesgo | Lo que significa | Cómo reducirlo |
-|
----|
----|
----|
+|---|---|---|
 | Brechas de SEO | Es posible que se pierdan metadatos, enlaces internos, archivos canónicos o HTML renderizado | Defina los campos de SEO y los requisitos de renderizado antes del lanzamiento |
 | Fricción editorial | Los editores pueden perder vistas previas sencillas o controles de página | Cree flujos de trabajo de vista previa y modelos de contenido claros || Costo de integración | Las API, el alojamiento, la autenticación y la implementación necesitan mantenimiento | Comience con un canal o flujo de trabajo antes de escalar |
 | Exposición de seguridad | Las API y los tokens se vuelven críticos | Utilice privilegios mínimos, registros, límites de velocidad y manejo de secretos |

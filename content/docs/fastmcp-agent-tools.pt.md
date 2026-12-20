@@ -29,10 +29,7 @@ Para obter informações básicas sobre o protocolo, leia [Recursos MCP versus F
 ## O que deve se tornar uma ferramenta MCP?
 
 | Tarefa de site ou aplicativo | Bom candidato para uma ferramenta MCP? | Razão |
-|
----|
----:|
----|
+|---|---:|---|
 | Pesquisar documentos | Sim | Baixo risco e alta utilidade. |
 | Obtenha a disponibilidade do produto | Sim | Os agentes precisam de dados estruturados atuais. |
 | Crie um ticket de suporte | Sim, com validação | Ele muda de estado, mas pode ser limitado. |
@@ -55,9 +52,7 @@ Para obter informações básicas sobre o protocolo, leia [Recursos MCP versus F
 ## Ferramentas MCP versus páginas do site
 
 | Foco na primeira página | Primeira abordagem da ferramenta |
-|
----|
----|
+|---|---|
 | O agente lê e adivinha o próximo passo | Agente recebe uma operação declarada |
 | Mudanças na IU podem atrapalhar os fluxos de trabalho | Esquema de ferramentas pode permanecer estável |
 | Mais difícil de auditar a intenção | Chamadas de ferramentas podem ser gravadas |

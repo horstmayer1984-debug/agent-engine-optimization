@@ -25,10 +25,7 @@ Der AWS MCP-Server ist ein Remote-Modellkontextprotokollserver, der im Agent Too
 Die GA-Version fügt mehrere produktionsorientierte Funktionen hinzu:
 
 | Kapazität | Was macht es | Warum es für AEOs wichtig ist |
-|
----|
----|
----|
+|---|---|---|
 | `call_aws` | Ermöglicht Agenten den Aufruf von AWS-APIs über eine einzige Tooloberfläche | Reduzieren Sie fragile Single-Agent-Integrationen |
 | Ausführen von Skripten in der Sandbox | Führen Sie mehrstufige Python-Logik ohne Zugriff auf die lokale Shell oder das Dateisystem aus | Macht komplexe Agentenaktionen deterministischer |
 | Agentenfähigkeiten | Ersetzt SOP Statische Aufladung durch On-Demand-Anleitung | Reduziert den Kontext-Overhead und bewahrt gleichzeitig die Verfahrensqualität |
@@ -48,10 +45,7 @@ Für Leser, die mit dem Thema noch nicht vertraut sind, beginnen Sie mit [Agent 
 ## MCP Server GA vs. klassische API-Bereitstellung
 
 | Frage | Klassisches Direct-API-Muster | AWS MCP Server GA-Muster |
-|
----|
----|
----|
+|---|---|---|
 | Wie erkennt der Agent Fähigkeiten? | Durch Integrationen oder vorgefertigte Dokumente | Durch MCP-Tools und -Fähigkeiten || Wie wird die Ausführung eingeschränkt? | Benutzerdefinierte Middleware | IAM, Tool-Limits, Plattformkontrollen |
 | Wie wird das Verhalten beobachtet? | Ad-hoc-Registrierungen | CloudWatch-Metriken plus CloudTrail |
 | Wie werden mehrstufige Aufgaben gehandhabt? | Benutzerdefinierte Orchestrierung | Sandboxed Scripting und Fähigkeiten |
@@ -74,9 +68,7 @@ In den Leitfäden der zugehörigen Website zu [KI-Agent-Protokollen](/de/docs/pr
 Die leistungsstärksten Anwendungsfälle sind keine generischen Chatbots. Es handelt sich um technische Arbeitsabläufe mit hohem Kontext, bei denen der Agent prüfen, entscheiden und handeln muss:
 
 | Anwendungsfall | Warum der MCP-Server hilft |
-|
----|
----|
+|---|---|
 | Infrastrukturüberprüfung | Agenten können Ressourcen mithilfe des kontrollierten Zugriffs auf AWS | überprüfen
 | Implementierungsunterstützung | Fähigkeiten können wiederholbare, mehrstufige Änderungen leiten |
 | Kosten- oder Zuverlässigkeitsdiagnose | Metriken und Protokolle liefern Agenten überprüfbare Beweise |

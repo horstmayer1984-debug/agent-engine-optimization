@@ -1,6 +1,6 @@
 ---
-title: "加盟店ブランド向けの AI を活用した AEO アプローチ。"
-metaTitle: "加盟店ブランド向けの AI を活用した AEO アプローチ。"
+title: "加盟店ブランド向けの AI を活用した AEO アプローチ"
+metaTitle: "加盟店ブランド向けの AI を活用した AEO アプローチ"
 date: 2026-03-22
 weight: 32
 category: "Analysis"

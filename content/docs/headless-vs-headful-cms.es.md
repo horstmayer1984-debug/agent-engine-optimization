@@ -43,10 +43,7 @@ Lea [¿Qué es el software sin cabeza?](/es/docs/what-is-headless-software/) par
 ## Comparación sin cabeza versus con cabeza
 
 | Área | CMS con cabeza | CMS sin cabeza |
-|
----|
----|
----|
+|---|---|---|
 | Interfaz | Integrado en CMS | Construido por separado |
 | Edición | Más fácil por defecto | Requiere diseño de vista previa |
 | Valores predeterminados de SEO | A menudo, impulsado por complementos o plataformas | Implementación personalizada |

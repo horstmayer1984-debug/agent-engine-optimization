@@ -42,10 +42,7 @@ Una página que solo se dirige al "protocolo de pago de agentes" puede ser demas
 ## Búsqueda por voz clásica frente a Search Live
 
 | Tipo de búsqueda | Comportamiento típico | Implicación de contenido |
-|
----|
----|
----|
+|---|---|---|
 | Búsqueda por voz clásica | Respuesta corta a una pregunta | Definiciones directas y hechos locales |
 | Modo IA | Respuesta exploratoria con enlaces de apoyo | Páginas estructuradas y cobertura de subtemas |
 | Buscar en vivo | Conversación de voz multiturno | Clústeres listos para el seguimiento y próximos pasos claros |
@@ -79,9 +76,7 @@ La [capa de ejecución](/es/docs/execution-layer/) es donde el descubrimiento al
 ## Lista de verificación de optimización
 
 | Elemento de página | Buscar Mejora amigable en vivo |
-|
----|
----|
+|---|---|
 | H1 | Coincide con el tema real, no con un eslogan interno |
 | Introducción | Responde la pregunta principal en las primeras 80 palabras |
 | H2 | Utilice preguntas de seguimiento como lógica de sección |

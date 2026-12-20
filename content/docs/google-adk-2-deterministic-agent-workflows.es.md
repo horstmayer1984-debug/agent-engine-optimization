@@ -29,10 +29,7 @@ Google también anunció [ADK Go 2.0](https://developers.googleblog.com/announci
 Muchas tareas web no deben improvisarse. Un reembolso, un pago, una solicitud de cotización, un reclamo de seguro o una escalada de soporte necesitan un camino predecible.
 
 | Comportamiento del agente | Bueno para | Riesgo |
-|
----|
----|
----|
+|---|---|---|
 | Razonamiento de forma libre | Investigación, comparación, resumen | Ruta de ejecución poco clara |
 | Llamada de herramientas | Obteniendo datos o realizando un paso | Mal uso de herramientas sin limitaciones |
 | Flujo de trabajo determinista | Procesos de varios pasos conocidos | Requiere modelado inicial |
@@ -60,9 +57,7 @@ Esto se conecta a [Agent UX y Human-in-the-Loop Design](/es/docs/agent-ux-human-
 ## Ejemplo: reserva de cita
 
 | Paso | Requisito determinista |
-|
----|
----|
+|---|---|
 | Seleccionar servicio | Utilice una identificación de servicio estable, no solo el texto de la página |
 | Consultar disponibilidad | Volver franjas horarias actuales |
 | Recopilar datos de usuario | Validar campos obligatorios |

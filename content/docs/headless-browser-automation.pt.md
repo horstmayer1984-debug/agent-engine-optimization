@@ -40,9 +40,7 @@ Os agentes de IA podem raciocinar sobre as tarefas, mas precisam de ferramentas 
 Exemplos:
 
 | Tarefa do Agente | Por que um navegador sem cabeça ajuda |
-|
----|
----|
+|---|---|
 | Verifique se um fluxo de pagamento funciona | O navegador pode adicionar ao carrinho, continuar e detectar erros |
 | Audite uma página com muito JavaScript | O navegador vê conteúdo renderizado, não apenas HTML simples |
 | Compare preços públicos | Navegador pode carregar páginas de produtos e capturar testes |
@@ -69,11 +67,10 @@ Verificações úteis de SEO incluem:
 
 Leitura de sites relacionados: [Programação de site do agente AI](/pt/docs/programming-websites-for-ai-agents/), [Auditoria de prontidão AEO](/pt/docs/audit/) e [O que é software sem cabeça?](/pt/docs/what-is-headless-software/).
 
-## Dramaturgo vs marionetista| Critério | Dramaturgo | Marionetista |
-|
----|
----|
----|
+## Dramaturgo vs marionetista
+
+| Critério | Dramaturgo | Marionetista |
+|---|---|---|
 | Suporte ao navegador | Chrome, Firefox, WebKit | Forte foco no Chrome e no Chromium |
 | Recursos de teste | Construído para testes modernos de ponta a ponta | API de automação forte |
 | Suporte sem cabeça | Suporta modos headless e projetos de navegador | Inicia sem cabeça por padrão |
@@ -101,10 +98,7 @@ Se existir uma API, use-a primeiro. As APIs são normalmente mais rápidas, mais
 ## Pontos de falha comuns
 
 | Falha | Causa | Correção |
-|
----|
----|
----|
+|---|---|---|
 | Testes instáveis ​​| Esperando pelo tempo em vez do status | Aguarde seletores, status de rede ou asserções |
 | Seletores quebrados | O redesenho altera a estrutura do DOM | Use atributos de dados estáveis ​​|
 | Comportamento diferente sem cabeça | O modo navegador difere do modo cabeçalho | Testar fluxos críticos em ambos os modos |

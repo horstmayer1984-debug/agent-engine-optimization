@@ -1,6 +1,6 @@
 ---
-title: "WPVibe WordPress MCP サーバー – その意味。"
-metaTitle: "WordPress WPVibe および AEO MCP サーバー。"
+title: "WPVibe WordPress MCP サーバー – その意味"
+metaTitle: "WordPress WPVibe および AEO MCP サーバー"
 date: 2026-07-02
 weight: 197
 category: "Tool"

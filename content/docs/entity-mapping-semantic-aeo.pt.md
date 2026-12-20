@@ -62,10 +62,7 @@ O [guia de implementação do AEO](/pt/docs/implement-aeo/) abrange a implementa
 ##Comparação: otimização de palavras-chave versus mapeamento de entidades
 
 | Foco | Otimização de palavras-chave | Mapeamento de entidades |
-|
----|
----|
----|
+|---|---|---|
 | O que isso diz à IA | Quais palavras aparecem na página | Quais conceitos a página cobre e como eles estão relacionados |
 | Precisão de namoro | Baixo, pode corresponder a consultas incorretas | Alto, corresponde com precisão a consultas de entidades específicas |
 | Autoridade temática | Ampla cobertura de palavras-chave | Cobertura profunda de entidades com relacionamentos explícitos |

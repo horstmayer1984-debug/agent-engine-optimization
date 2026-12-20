@@ -31,10 +31,7 @@ Fuentes primarias:
 ## Qué mide el informe
 
 | Métrica | Lo que te dice | Cómo usarlo |
-|
----|
----|
----|
+|---|---|---|
 | Citas totales | Con qué frecuencia su contenido se muestra como fuente en las respuestas de IA | Seguimiento de la visibilidad general de la IA |
 | Promedio de páginas citadas | ¿Cuántas páginas únicas se citan por día? Identificar si la visibilidad es concentrada o amplia |
 | Consultas de puesta a tierra | Frases utilizadas al recuperar contenido citado | Encuentre oportunidades de expansión de contenido |
@@ -58,9 +55,7 @@ El informe de Bing ayuda a responder tres preguntas prácticas:
 Las consultas fundamentadas son especialmente útiles porque revelan el lenguaje de recuperación detrás de las respuestas de la IA. Pueden diferir de las palabras clave a las que apunta en el SEO tradicional.
 
 | Si la consulta muestra... | Haz esto |
-|
----|
----|
+|---|---|
 | Un concepto que cubres a la ligera | Agregue una sección más profunda o una página independiente |
 | Una intención de comparación | Agregar una tabla y un marco de decisión |
 | Un nombre de producto o protocolo | Agregar contexto de entidad y enlaces de origen || Un calificador local o de la industria | Agregar ejemplos específicos de casos de uso |
@@ -97,9 +92,7 @@ La [guía IndexNow para búsqueda de IA](/es/docs/indexnow-ai-search-visibility/
 Los equipos deben separar los informes de visibilidad de IA de los informes de SEO clásicos.
 
 | Informe SEO clásico | Informe de visibilidad de la IA |
-|
----|
----|
+|---|---|
 | clasificaciones | páginas citadas |
 | clics | citaciones y viajes asistidos |
 | consultas de búsqueda | consultas de puesta a tierra |

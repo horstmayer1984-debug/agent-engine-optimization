@@ -29,9 +29,7 @@ Für Website-Teams ist das Signal einfach: Agenten werden in Umgebungen getestet
 ## Warum Benchmarks für AEOs wichtig sind
 
 | Referenzkonzept | Website-Einbindung |
-|
----|
----|
+|---|---|
 | Zustand der Umwelt | Auf den Seiten sollte der aktuelle Status klar erkennbar sein. |
 | Aktionssimulation | Agenten benötigen vorhersehbare Ergebnisse ihrer Aktionen. |
 | Belohnungen | Websites brauchen messbare Erfolgsstatus. |
@@ -57,9 +55,7 @@ Verwenden Sie für die Betriebsmessung [AEO KPI](/de/docs/aeo-kpis-measurement/)
 Qwen AgentWorld weist nicht nach, dass alle Agenten alle Websites nutzen können. Es zeigt, wohin die Modellierungsforschung geht: Agenten benötigen Umgebungen, in denen Aktionen simuliert, bewertet und verbessert werden können.
 
 | Schlechte Schlussfolgerung | Beste Leistung |
-|
----|
----|
+|---|---|
 | „Agent-Benchmarking löst Website-UX.“ | Sie zeigen Agenten auf, wo Website-Workflows fehlschlagen. |
 | „Ein Modelletikett garantiert die Verfügbarkeit für die Produktion.“ | Behandeln Sie Modellmetadaten als Forschungs- und Bewertungskontext. |
 | „AEO ist einfach zufrieden.“ | Die Agentenbewertung umfasst Aktionen und Ergebnisse. |

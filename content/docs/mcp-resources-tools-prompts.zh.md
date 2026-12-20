@@ -13,6 +13,8 @@ keywords:
   - MCP prompts
   - Model Context Protocol 特性
   - 智能体集成
+aliases:
+  - /zh/docs/mcp-guide/
 ---
 
 # MCP Resources vs Tools vs Prompts：实际差异解析

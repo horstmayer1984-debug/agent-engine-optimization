@@ -33,11 +33,7 @@ Weitere Informationen finden Sie unter [MCP vs. Agent API](/de/docs/mcp-vs-api-f
 ## Vergleichstabelle
 
 | Funktion | Beste Verwendung | Wer startet normalerweise | Beispiel |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Ressourcen | Daten und Kontext offenlegen | Client- oder Hostanwendung | Datei, Schaltplan, Produktkatalog, README |
 | Werkzeuge | Aktionen oder Berechnungen ausführen | Modell, mit Benutzer-/Client-Steuerung | Ticket erstellen, Datenbank konsultieren, Angebot berechnen |
 | Wegbeschreibung | Bereitstellung wiederverwendbarer Workflows | Benutzergesteuerter Befehl oder Auswahl | „Diesen Code überprüfen“ oder „Versionshinweise entwerfen“ |
@@ -86,10 +82,7 @@ Die Anweisungen sind nützlich, wenn:
 ## Designfehler, die es zu vermeiden gilt
 
 | Fehler | Warum es Probleme verursacht | Bestes Design |
-|
----|
----|
----|
+|---|---|---|
 | Aktionen als Ressourcen verfügbar machen | Das Auslesen von Daten kann Nebenwirkungen verursachen | Werkzeuge für Aktionen nutzen |
 | Nachrichten als API-Wrapper verwenden | Das Modell kann Parameter | vage ableiten Verwenden Sie ein Werkzeug mit Umriss |
 | Fügen Sie den gesamten Kontext in die Werkzeugbeschreibungen ein | Beschreibungen werden aufgeblasen | Ressourcen verfügbar machen |

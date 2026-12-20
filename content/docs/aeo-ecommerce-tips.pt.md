@@ -87,10 +87,7 @@ Uma auditoria mensal leva menos de duas horas e revela problemas antes que se to
 ## Comparação: SEO tradicional vs AEO para comércio eletrônico
 
 | Aparência | SEO tradicional | OEA |
-|
----|
----|
----|
+|---|---|---|
 | Meta | Classificação nos resultados de pesquisa | Seja citado em respostas de IA |
 | Estrutura de conteúdo | Palavra-chave otimizada | Responda primeiro com dados estruturados |
 | Métrica de sucesso | Cliques orgânicos | Namoro AI mais taxa de conversão |

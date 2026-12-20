@@ -51,12 +51,7 @@ Dies ist die Ebene, die eine Website von einer Veröffentlichungsoberfläche in 
 ## Detaillierter Vergleich
 
 | Aussehen | SEO | GEO | AEO-Antwort | AEO-Agent |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | Hauptpublikum | Menschliche Suche | KI-Zusammenfassung | KI-Reaktions-Engine | Freiberuflicher Agent |
 | Hauptziel | Klicks und Traffic | Zitate in KI-Antworten | Empfohlener Antwortbereich | Aufgabenerledigung |
 | Schlüsseltechniken | Backlinks, Geschwindigkeit, Inhalt | Zeichen der Autorität, E-E-A-T | FAQ-Übersicht, prägnante Antworten | API, Endpunkte, Feedbackschleifen |

@@ -42,10 +42,7 @@ La [economía de delegación](/es/docs/delegation-economy-agent-autonomy/) expli
 No todas las respuestas deberían conducir directamente a la ejecución. Clasificar acciones antes de exponerlas a un agente.
 
 | Nivel de riesgo | Comportamiento de ejemplo | Controlar |
-|
----|
----|
----|
+|---|---|---|
 | Sólo lectura | Recuperar disponibilidad o texto de política | Fuente de registro y marca de tiempo |
 | reversibles | Guarde una lista corta o redacte una solicitud | Mostrar el estado guardado |
 | Consecuente | Enviar una solicitud o realizar un pedido | Requerir autorización explícita |

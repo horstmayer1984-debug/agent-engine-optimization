@@ -33,11 +33,7 @@ Verwandte Site-Guides:
 ## KI-Labyrinth im Vergleich zu anderen Kriechsteuerungen
 
 | Kontrolle | Hauptrolle | Gut für | AEO-Risiko |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | robots.txt | Tracking-Präferenz | Kooperative Tracker | Nicht alleine ausführbar |
 | llms.txt | Für Agenten lesbarer Leitfaden | Inhaltserkennung und Zusammenfassung | Kein Verriegelungsmechanismus |
 | CDN-Bot-Regeln | Zugangskontrolle | Bekannter schlimmer Menschenhandel und Missbrauch | Kann nützliche Tracker blockieren, wenn sie zu breit sind |
@@ -78,9 +74,7 @@ Für viele kleine Unternehmen reicht eine weniger strenge Bot-Richtlinie aus. De
 ## Empfohlene Richtlinie nach Inhaltstyp
 
 | Inhaltstyp | Empfohlene Haltung |
-|
----|
----|
+|---|---|
 | Öffentliche Bildungsführer | Seriöse Suchcrawler und Antworten zulassen |
 | Produktseiten | Entdeckung zulassen; Warenkorb, Konto und Facetten-URLs schützen |
 | API-Dokumente | Öffentliche Dokumente zulassen; erfordert eine Authentifizierung zur Ausführung |

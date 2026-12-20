@@ -1,6 +1,6 @@
 ---
-title: "ベースの x402: すべての AEO サイトが必要とする支払いレイヤー。"
-metaTitle: "ベースの x402: すべての AEO サイトが必要とする支払いレイヤー。"
+title: "ベースの x402: すべての AEO サイトが必要とする支払いレイヤー"
+metaTitle: "ベースの x402: すべての AEO サイトが必要とする支払いレイヤー"
 date: 2026-04-12
 weight: 72
 category: "Architecture"

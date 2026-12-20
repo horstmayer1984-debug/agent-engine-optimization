@@ -35,10 +35,7 @@ La página existente [Agent UX and Human-in-the-Loop Design](/es/docs/agent-ux-h
 ## UX humana versus UX del agente
 
 | Elemento de experiencia de usuario | Meta humana | Objetivo del agente |
-|
----|
----|
----|
+|---|---|---|
 | Jerarquía de títulos | Escanea la página | Inferir tema y significado de sección |
 | Tablas de productos | Comparar visualmente | Extraer atributos |
 | Botones | Haga clic en una acción clara | Identificar una acción estable |

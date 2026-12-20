@@ -42,11 +42,7 @@ Dies ist wichtig für die [Agent Engine Optimization](/de/docs/what-is-aeo/), da
 Stripes jährlicher Brief für 2025 beschreibt fünf Ebenen des Agentenhandels, vom einfachen Ausfüllen von Formularen bis hin zu Vorabkäufen. Die nützliche Version für Händler ist:
 
 | Ebene | Autonomiemuster | Was Menschen tun | Was der Agent tut |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 1 | Vollständiges Formular | Wählen Sie, was Sie kaufen möchten | Vollständige Zahlungs- und Versanddetails |
 | 2 | Beschreibende Suche | Beschreiben Sie eine Situation | Optionen finden und erklären |
 | 3 | Anhaltende Präferenz | Wählen Sie aus benutzerdefinierten Optionen | Denken Sie an Einschränkungen und Vorlieben |
@@ -57,11 +53,10 @@ Stripe stellt außerdem fest, dass die Branche insgesamt immer noch nahe an der 
 
 ## Die Lebenszyklus-Heatmap
 
-Der Agentenhandel lässt sich am besten anhand der Lebenszyklusphase bewerten. Bei dieser Tabelle handelt es sich um eine Schätzung der redaktionellen Reife basierend auf den aktuellen Protokollfunktionen und öffentlichen Produktankündigungen, es handelt sich jedoch nicht um eine universelle Messgröße für alle Händler.| Lebenszyklusphase | Aktuelle Autonomie | Warum |
-|
----|
----:|
----|
+Der Agentenhandel lässt sich am besten anhand der Lebenszyklusphase bewerten. Bei dieser Tabelle handelt es sich um eine Schätzung der redaktionellen Reife basierend auf den aktuellen Protokollfunktionen und öffentlichen Produktankündigungen, es handelt sich jedoch nicht um eine universelle Messgröße für alle Händler.
+
+| Lebenszyklusphase | Aktuelle Autonomie | Warum |
+|---|---:|---|
 | Entdeckung | Level 2 bis 3 | KI-Systeme vergleichen bereits Produkte, Attribute, Bewertungen und Vorlieben || Referenz und Namensnennung | Level 1 bis 2 | Links können Kontext enthalten, aber Standards für die Herkunftszuordnung von Agenten stecken noch in den Kinderschuhen |
 | Absicht | Stufe 1 | Befehle im AP2-Stil formalisieren die Benutzerabsicht, aber eine breite Live-Akzeptanz ist noch in der Entwicklung |
 | Delegation | Stufe 1 | Es gibt Identitäts- und Autorisierungsprotokolle, aber die durchgängige Geschäftsunterstützung ist uneinheitlich |
@@ -157,9 +152,7 @@ Ohne diese Kontrollen ist Level 5 keine kommerzielle Infrastruktur. Es ist Risik
 ##Was Händler jetzt aufbauen sollten
 
 | Priorität | Warum ist es wichtig |
-|
----|
----|
+|---|---|
 | Produkt- und Angebotsdaten bereinigen | Agenten brauchen Fakten, bevor sie vergleichen können |
 | llms.txt und Sitemap-Hygiene | Discovery-Systeme benötigen Einstiegspunkte |
 | Richtlinienseiten im maschinenlesbaren Format | Agenten brauchen Einschränkungen, keine vage Prosa || Katalogisierung und Inventarisierung in Echtzeit | Agenten können veralteten Produktdaten nicht vertrauen |
@@ -174,9 +167,7 @@ Der [Agent Commerce Execution Guide](/de/docs/agentic-commerce-execution/) befas
 Die schwierigen Probleme sind nicht nur technischer Natur.
 
 | Lücke | Warum es eine größere Autonomie blockiert |
-|
----|
----|
+|---|---|
 | Multiprotokoll-Identität | Agent, Benutzer, Wallet, Händler und PSP können verschiedene Teile des Flusses sehen |
 | Verantwortung | Fehlkäufe brauchen klare Verantwortung |
 | Rückbuchungen und Tests | Netzwerke und Händler benötigen ein zuverlässiges Transaktionsprotokoll |

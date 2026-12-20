@@ -25,10 +25,7 @@ El servidor AWS MCP es un servidor de protocolo de contexto de modelo remoto adm
 La versión GA agrega varias capacidades orientadas a la producción:
 
 | Capacidad | Qué hace | Por qué es importante para los AEO |
-|
----|
----|
----|
+|---|---|---|
 | `call_aws` | Permite a los agentes invocar las API de AWS a través de una sola superficie de herramientas | Reduce las frágiles integraciones de agentes únicos |
 | Ejecución de scripts en espacio aislado | Ejecuta lógica Python de varios pasos sin acceso al shell local ni al sistema de archivos | Hace que las acciones complejas de los agentes sean más deterministas |
 | Habilidades del agente | Reemplaza la carga estática de SOP con orientación bajo demanda | Reduce la sobrecarga del contexto y al mismo tiempo preserva la calidad del procedimiento |
@@ -48,10 +45,7 @@ Para los lectores nuevos en el tema, comience con [Optimización de Agent Engine
 ## MCP Server GA frente a exposición a la API clásica
 
 | Pregunta | Patrón API directo clásico | Patrón GA del servidor AWS MCP |
-|
----|
----|
----|
+|---|---|---|
 | ¿Cómo descubre el agente las capacidades? | A través de integraciones o documentos preescritos | A través de herramientas y habilidades de MCP || ¿Cómo se restringe la ejecución? | Middleware personalizado | IAM, límites de herramientas, controles de plataforma |
 | ¿Cómo se observa el comportamiento? | Registros ad hoc | Métricas de CloudWatch más CloudTrail |
 | ¿Cómo se manejan las tareas de varios pasos? | Orquestación personalizada | Habilidades y ejecución de scripts en espacio aislado |
@@ -76,9 +70,7 @@ Las guías del sitio relacionado sobre [protocolos de agentes de IA](/es/docs/pr
 Los casos de uso más potentes no son los chatbots genéricos. Son flujos de trabajo técnicos de alto contexto donde el agente debe inspeccionar, decidir y actuar:
 
 | Caso de uso | Por qué ayuda el servidor MCP |
-|
----|
----|
+|---|---|
 | Revisión de infraestructura | Los agentes pueden inspeccionar recursos mediante acceso controlado a AWS |
 | Asistencia de implementación | Las habilidades pueden guiar cambios repetibles de varios pasos |
 | Diagnóstico de coste o fiabilidad | Las métricas y los registros brindan a los agentes evidencia verificable |

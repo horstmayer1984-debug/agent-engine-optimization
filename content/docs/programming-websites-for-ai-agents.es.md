@@ -82,10 +82,7 @@ Esto evita el comportamiento inusual que se produce cuando los agentes realizan 
 ## Comparación: arquitectura tradicional versus arquitectura optimizada para agentes
 
 | Aspecto | Sitio web tradicional | Sitio web optimizado para agentes |
-|
----|
----|
----|
+|---|---|---|
 | Descubrimiento | robots.txt y mapa del sitio | llms.txt más Tarjeta de agente más registro MCP |
 | Interacción | UI humana basada en navegador | MCP más REST más WebSocket |
 | Seguridad | Claves API estáticas | Autenticación específica del agente más cuotas por agente |

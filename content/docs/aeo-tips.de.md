@@ -69,10 +69,7 @@ Verfolgen Sie Termine, Agentenempfehlungen, API-Aufrufe, abgeschlossene Aktionen
 Ein Tipp ist nur dann sinnvoll, wenn ein Gutachter entscheiden kann, ob er umgesetzt wurde. Wandeln Sie jede Empfehlung in einen binären Test um und sichern Sie die Beweise mit dem Audit. Dies verhindert, dass Teams umfassende Aufgaben wie „Strukturierte Daten verbessern“ als abgeschlossen markieren, ohne die generierte Seite zu überprüfen.
 
 | Testbereich | Genehmigungsbedingung | Beweise |
-|
----|
----|
----|
+|---|---|---|
 | Direkte Antwort | Die Hauptfrage wird beantwortet, bevor die Details gestützt werden | Gerenderter HTML-Extrakt |
 | Entdeckung | Die Seite ist über einen crawlbaren Hub oder Index | verlinkt Quellseite und Ziel-URL |
 | Struktur | Kennzahlen sind als Text, Listen oder Tabellen verfügbar | HTML-Inspektion |

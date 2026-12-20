@@ -35,9 +35,7 @@ Ausführlichere Anleitungen zu CMS finden Sie unter [Headless CMS SEO](/de/docs/
 ##Headless SEO-Prioritäten
 
 | Priorität | Was ist zu überprüfen |
-|
----|
----|
+|---|---|
 | Tracking-Kapazität | Wichtige Seiten geben 200 zurück, sind verlinkt und nicht blockiert |
 | Darstellung | Der Hauptinhalt liegt im anfänglichen HTML-Format oder in der Ausgabe eines vertrauenswürdigen Servers | vor
 | Metadaten | Titel, Beschreibung, kanonische, Roboter- und soziale Tags, die pro Seite gerendert werden |
@@ -52,10 +50,7 @@ Ausführlichere Anleitungen zu CMS finden Sie unter [Headless CMS SEO](/de/docs/
 Die Rendering-Strategie ist das Herzstück von Headless SEO.
 
 | Strategie | SEO-Tuning | Das Beste für |
-|
----|
----|
----|
+|---|---|---|
 | Statische Erzeugung | Stark, wenn Inhalte vorab erstellt werden können | Blogs, Dokumente, Landingpages |
 | Serverseitiges Rendering | Stark, wenn sich Inhalte häufig ändern | Preise, Verfügbarkeit, personalisierte, aber indexierbare Seiten |
 | Inkrementelle Regeneration | Stark für große Websites mit häufigen Updates | Große Kataloge und Content Center |

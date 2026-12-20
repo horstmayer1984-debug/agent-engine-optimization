@@ -33,10 +33,7 @@ Primärquellen:
 Verschiedene Bots erledigen unterschiedliche Aufgaben. Laut OpenAI wird „OAI-SearchBot“ zum Anzeigen von Websites in der ChatGPT-Suche verwendet und ist nicht der Crawler, der zum Trainieren grundlegender Modelle verwendet wird. Diese Unterscheidung ist wichtig, da Websitebesitzer möglicherweise Sichtbarkeit in der Suche wünschen und gleichzeitig andere Regeln für andere automatisierte Nutzungen anwenden möchten.
 
 | Roboterkategorie | Hauptzweck | Typische Editor-Frage |
-|
----|
----|
----|
+|---|---|---|
 | Such-Tracker | Entdecken Sie Seiten zum Beantworten oder Suchen nach Erfahrungen | Möchte ich, dass sie mich finden? |
 | Trainings-Tracker | Sammeln Sie Inhalte für die Modellentwicklung | Erlaube ich die Wiederverwendung? |
 | Handels-Tracker | Produktdaten und Verfügbarkeit lesen | Möchte ich Sichtbarkeit beim Einkauf? |
@@ -49,9 +46,7 @@ Die Behandlung aller Bots als identisch führt oft zu einer schlechten Politik. 
 Beginnen Sie mit der Geschäftsabsicht:
 
 | Ziel | Sinnvolle Richtung |
-|
----|
----|
+|---|---|
 | Maximieren Sie die Sichtbarkeit der Suche | Such-Crawler auf öffentlichen Seiten zulassen |
 | Inhalte nur für Mitglieder schützen | Verwenden Sie Authentifizierung, nicht nur robots.txt |
 | Staging- oder Facetten-URLs ausschließen | Routen mit geringem Wert blockieren oder kanonisieren |
@@ -76,10 +71,10 @@ Kopieren Sie die Regeln nicht blind. Überprüfen Sie, was der Crawler tatsächl
 
 Der [Cloudflare AI Crawl Control Guide](/de/docs/cloudflare-ai-crawl-control/) deckt die Seite der Perimeter-Richtlinie ab. Die [ChatGPT-Produktempfehlungs-Checkliste](/de/docs/chatgpt-product-recommendations-seo/) zeigt, warum der Tracker-Zugriff für die E-Commerce-Erkennung wichtig ist.
 
-## Was zu überwachen ist| Signal | Warum ist es wichtig |
-|
----|
----|
+## Was zu überwachen ist
+
+| Signal | Warum ist es wichtig |
+|---|---|
 | Serverprotokolle pro Benutzeragent | Zeigen Sie an, ob Bots Ihre Seiten wirklich abrufen |
 | Referenzen suchen | Zeigt an, ob Sichtbarkeit Traffic generiert |
 | Bot-Blockierungsereignisse | CDN- oder WAF-Konflikte aufdecken |

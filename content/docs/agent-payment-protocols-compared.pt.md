@@ -23,12 +23,7 @@ Isso é importante para o Agent Engine Optimization porque os pagamentos não s�
 ## Comparação rápida
 
 | Protocolo ou sistema | Principais patrocinadores | Melhor ajuste | Abordagem de pagamento | Papel típico em pilha |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | x402 | Ecossistema Coinbase, Cloudflare, Stripe, Linux Foundation | API Pay Per Request e serviços de agente | Liquidação HTTP 402, geralmente stablecoins | Camada de liquidação |
 | ACP | OpenAI e Stripe | Pagamento em contexto através de agentes de IA | Pagamento Comerciante e Tokens de Pagamento Compartilhados | Fluxo comercial |
 | MPP | Linha e andamento | Pagamentos automáticos contínuos e uso de API | Sessões, streaming, cobrança baseada no uso | Camada de pagamento por máquina |
@@ -91,10 +86,7 @@ Nevermined não é apenas um protocolo. É uma infraestrutura para acesso pago a
 Isso torna o Nevermined relevante para equipes que desejam uma camada de pagamento de agente conveniente, sem ter que construir todos os componentes por conta própria.## Qual protocolo uma empresa deve escolher?
 
 | Tipo de negócio | Primeiro protocolo a avaliar | Por que |
-|
----|
----|
----|
+|---|---|---|
 | API de pagamento ou provedor de dados | x402 ou MPP | Mediante solicitação e uso medido são opções naturais |
 | Comerciante de comércio eletrônico | ACP ou UCP | A descoberta e o pagamento do produto são mais importantes do que a liquidação bruta |
 | Fluxo de trabalho de compras empresariais | AP2 mais métodos de pagamento existentes | A autorização e a auditabilidade são fundamentais |

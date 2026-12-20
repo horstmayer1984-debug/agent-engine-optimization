@@ -1,6 +1,6 @@
 ---
-title: "Lighthouse Agentic Navigation 監査ガイド。"
-metaTitle: "Lighthouse Agentic Navigation Audit: AEO ガイド。"
+title: "Lighthouse Agentic Browsing 監査ガイド"
+metaTitle: "Lighthouse Agentic Navigation Audit: AEO ガイド"
 date: 2026-05-17
 weight: 110
 category: "Guide"
@@ -14,7 +14,7 @@ keywords:
   - "SEOエージェントのナビゲーション"
   - "AEO監査"
 ---
-# Lighthouse Agentic Navigation 監査ガイド。
+# Lighthouse Agentic Browsing 監査ガイド。
 
 Chrome Lighthouse エージェント ナビゲーション カテゴリは、従来の開発者監査ワークフローにエージェントの準備状況チェックを組み込むため、重要です。現在のテストは実験的なものですが、Web がどこに向かっているのかを示しています。AI エージェントには、機械可読な概要、検出可能なツール、決定論的な対話面が必要です。
 
@@ -31,10 +31,7 @@ Chrome for Developers では、エージェントのナビゲーションに関�
 ## 監査で証明されること
 
 |監査 |意味 | AEO の実践的な回答 |
-|
----|
----|
----|
+|---|---|---|
 | llms.txt |サイトのルートが機械可読な概要を提供しているかどうかを確認します。重要なリンクを含む簡潔な `llms.txt` を投稿します。
 |登録済み WebMCP ツール |ページがブラウザ エージェントに公開するツールをリストします。明確なツール名とアクションの説明を追加します。
 |エージェントのナビゲーション カテゴリ |承認/拒否シグナルと情報準備を表示 |ランキングスコアではなく、技術的なチェックリストとして使用 |
@@ -80,11 +77,10 @@ Chrome の `llms.txt` ドキュメントでは重要な違いが示されてい�
 
 [WebMCP ガイド](/ja/docs/webmcp-agent-ready-websites/) では、ページ レベルのツールとサーバー側 MCP をいつ使用するかについて説明しています。
 
-## 推奨されるワークフロー|ステップ |アクション |出力 |
-|
----|
----|
----|
+## 推奨されるワークフロー
+
+|ステップ |アクション |出力 |
+|---|---|---|
 | 1 |ホームページと重要なテンプレートで Lighthouse を実行する |ナビゲーション サイン紹介エージェント |
 | 2 | `llms.txt` 応答エラーを修正 |安定した機械可読ルートの概要 |
 | 3 | WebMCP を低リスク アクション ページに追加する |登録されたツールが表示されます |

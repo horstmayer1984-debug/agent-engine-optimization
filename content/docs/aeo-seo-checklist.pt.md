@@ -23,9 +23,7 @@ Uma lista de verificação de SEO AEO deve cobrir três camadas: SEO clássico, 
 A documentação de SEO do Google ainda começa com o básico: ajudar os mecanismos de pesquisa a rastrear, indexar, compreender e exibir seu conteúdo. Não pule essa camada.
 
 | Consulte | Condição de aprovação |
-|
----|
----|
+|---|---|
 | 1. Rastreabilidade | URLs importantes retornam 200 e não são bloqueadas |
 | 2. Indexabilidade | Páginas importantes não possuem índice |
 | 3. Canônicos | Cada página possui um URL canônico correto |
@@ -42,9 +40,7 @@ Para um fluxo de auditoria completo, use [Auditoria de Preparação AEO](/pt/doc
 Os sistemas de resposta de IA precisam de uma estrutura removível. Isso não significa escrita robótica. Significa respostas claras, bons títulos e declarações apoiadas por fontes.
 
 | Consulte | Condição de aprovação |
-|
----|
----|
+|---|---|
 | 9. Resposta direta | As primeiras 80 palavras respondem à consulta principal |
 | 10. Questões H2 | As seções correspondem a perguntas reais de acompanhamento |
 | 11. Tabelas | Comparações e critérios são estruturados |
@@ -61,9 +57,7 @@ A [estrutura de otimização de pesquisa de IA](/pt/docs/ai-search-optimization/
 A Otimização do Agent Engine começa quando o sistema pode ser usado, não apenas lido.
 
 | Consulte | Condição de aprovação |
-|
----|
----|
+|---|---|
 | 17.llms.txt | Estão listadas páginas importantes para descoberta de agentes |
 | 18. Políticas legíveis por máquina | Retornos, preços, elegibilidade e limites são claros |
 | 19. Dados de produtos ou serviços | Os agentes podem comparar atributos sem adivinhar |

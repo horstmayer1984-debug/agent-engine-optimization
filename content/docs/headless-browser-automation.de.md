@@ -40,9 +40,7 @@ KI-Agenten können über Aufgaben nachdenken, aber sie benötigen Werkzeuge, um 
 Beispiele:
 
 | Agentenaufgabe | Warum ein Headless-Browser hilft |
-|
----|
----|
+|---|---|
 | Überprüfen Sie, ob ein Zahlungsfluss funktioniert | Browser kann zum Warenkorb hinzufügen, fortfahren und Fehler erkennen |
 | Prüfen Sie eine Seite mit viel JavaScript | Der Browser sieht gerenderte Inhalte, nicht nur einfaches HTML |
 | Öffentliche Preise vergleichen | Der Browser kann Produktseiten laden und Tests erfassen |
@@ -69,11 +67,10 @@ Zu den nützlichen SEO-Checks gehören:
 
 Verwandte Seitenlektüre: [AI Agent Website Programming](/de/docs/programming-websites-for-ai-agents/), [AEO Readiness Audit](/de/docs/audit/) und [Was ist Headless Software?](/de/docs/what-is-headless-software/).
 
-## Dramatiker vs. Puppenspieler| Kriterium | Dramatiker | Puppenspieler |
-|
----|
----|
----|
+## Dramatiker vs. Puppenspieler
+
+| Kriterium | Dramatiker | Puppenspieler |
+|---|---|---|
 | Browser-Unterstützung | Chrome, Firefox, WebKit | Starker Fokus auf Chrome und Chromium |
 | Testfunktionen | Gebaut für moderne End-to-End-Tests | Starke Automatisierungs-API |
 | Kopfloser Ständer | Unterstützt Headless-Modi und Browser-Projekte | Startet standardmäßig kopflos |
@@ -101,10 +98,7 @@ Wenn eine API vorhanden ist, verwenden Sie diese zuerst. APIs sind in der Regel 
 ## Häufige Fehlerquellen
 
 | Fehler | Ursache | Fix |
-|
----|
----|
----|
+|---|---|---|
 | Flockentests | Warten auf Zeit statt Status | Auf Selektoren, Netzwerkstatus oder Behauptungen warten |
 | Defekte Selektoren | Das Redesign ändert die DOM-Struktur | Stabile Datenattribute verwenden |
 | Unterschiedliches Headless-Verhalten | Der Browsermodus unterscheidet sich vom Headermodus | Testen Sie kritische Flüsse in beiden Modi |

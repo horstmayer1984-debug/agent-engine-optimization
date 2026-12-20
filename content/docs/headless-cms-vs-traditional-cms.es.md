@@ -52,10 +52,7 @@ Ninguno de los modelos gana SEO por defecto. El rendimiento de la búsqueda depe
 El contenido útil debe responder a la pregunta real, cubrir el tema adecuadamente, estar estructurado para los lectores y seguir siendo único. Esto sigue siendo cierto ya sea que el sitio se ejecute en WordPress, Contentful, Sanity, Adobe Experience Manager o una pila personalizada.
 
 | Factor SEO | CMS tradicional | CMS sin cabeza |
-|
----|
----|
----|
+|---|---|---|
 | Título y meta descripciones | Generalmente disponible a través de complementos o campos integrados | Debe ser modelado y renderizado por el frontend |
 | HTML rastreable | Generalmente presente por defecto | Depende de la estrategia de renderizado |
 | Enlaces internos | Fácil para los editores, pero puede resultar complicado | Debe diseñarse en modelos y componentes de contenido || Rendimiento | Puede ser rápido con un buen alojamiento y almacenamiento en caché | Puede ser muy rápido, pero no automáticamente |
@@ -79,10 +76,7 @@ La compensación es el mantenimiento. Un sitio sin cabeza generalmente necesita 
 ## Costo y mantenimiento
 
 | Área de costos | CMS tradicional | CMS sin cabeza |
-|
----|
----|
----|
+|---|---|---|
 | Construcción inicial | Más bajo para sitios estándar | Más alto porque el frontend y el CMS están separados |
 | Formación de redactores | Generalmente más fácil | Depende de la calidad del modelo de contenido |
 | Dependencia del desarrollador | Inferior | Superior |

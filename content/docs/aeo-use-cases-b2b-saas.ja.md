@@ -1,6 +1,6 @@
 ---
-title: "B2B SaaS のエージェント エンジン最適化の使用例。"
-metaTitle: "B2B SaaS のエージェント エンジン最適化の使用例。"
+title: "B2B SaaS のエージェント エンジン最適化の使用例"
+metaTitle: "B2B SaaS のエージェント エンジン最適化の使用例"
 date: 2026-03-19
 weight: 21
 category: "Guide"

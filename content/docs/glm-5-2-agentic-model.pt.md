@@ -27,9 +27,7 @@ O caminho de pesquisa do GLM inclui [GLM-5: From Vibe Coding to Agent Engineerin
 ## Por que as tendências dos modelos são importantes para os AEOs
 
 | Tendência do modelo | Envolvimento do site |
-|
----|
----|
+|---|---|
 | Maiores modelos de agentes | Os agentes podem lidar com fluxos de trabalho mais longos, mas ainda precisam de dados de origem claros. |
 | Variantes locais do GGUF | Alguns agentes podem ser executados localmente e ter limites de navegação diferentes. |
 | Abordagem de codificação | Os documentos e APIs do desenvolvedor tornam-se pontos de entrada importantes. |
@@ -58,10 +56,7 @@ Para rastreamento, considere o [Guia de pesquisa de IA generativa do Google 2026
 ## GLM-5.2 versus implantação de agente local
 
 | Pergunta | Modelo Hospedado | Modelo local ou GGUF |
-|
----|
----|
----|
+|---|---|---|
 | Quem controla a execução? | Provedor ou aplicativo | Tempo de execução local ou de usuário |
 | Você consegue navegar? | Depende do produto | Depende da configuração da ferramenta local |
 | Você usa seu `llms.txt`? | Depende da implementação | Depende do fluxo de trabalho do agente local |

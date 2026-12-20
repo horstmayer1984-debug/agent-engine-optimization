@@ -27,10 +27,7 @@ SMB AEO ist praktisch und nicht exotisch. Der [Leitfaden zu AEO](/de/docs/what-i
 ## Die AEO-Checkliste für KMU
 
 | Bereich | Was zu beheben ist | Warum Agenten sich darum kümmern |
-|
----|
----|
----|
+|---|---|---|
 | Geschäftsidentität | Name, Adresse, Telefon, Kategorie, Einzugsgebiet | Vertrauen des Unternehmens |
 | Serviceseiten | Eine Seite pro Hauptdienst | Abfrageabgleich |
 | Preiskontext | Anfangspreise, Spannen oder Listungskriterien | Vergleich |

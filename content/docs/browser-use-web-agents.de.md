@@ -27,9 +27,7 @@ Die Positionierung des Repositorys ist einfach: Websites für KI-Agenten zugäng
 ## Was Browser-Agenten über Websites verraten
 
 | Website-Problem | Warum Browser-Agenten Schwierigkeiten haben |
-|
----|
----|
+|---|---|
 | Mehrdeutige Schaltflächen | „Weiter“ oder „Weiter“ zeigt möglicherweise nicht die tatsächliche Aktion an. |
 | Versteckte Formularfehler | Agenten bemerken möglicherweise nur visuelle Validierungsmeldungen nicht. |
 | Nur JavaScript-Inhalte | Agenten benötigen möglicherweise einen gerenderten Status, kein einfaches HTML. |
@@ -54,10 +52,7 @@ Technische Informationen finden Sie unter [Headless Browser Automation](/de/docs
 ## Browsernutzung vs. WebMCP
 
 | Dimension | Browser-Nutzungsstil | WebMCP-Stil |
-|
----|
----|
----|
+|---|---|---|
 | Agenteninteraktion | Bedienen Sie die Seite über einen Browser | Verwenden Sie strukturierte Website-Tools |
 | Funktioniert auf vorhandenen Websites | Ja | Nur bei Implementierung |
 | Zuverlässigkeit | Hängt von der Übersichtlichkeit der Benutzeroberfläche ab | Hängt von Werkzeugschemata ab |

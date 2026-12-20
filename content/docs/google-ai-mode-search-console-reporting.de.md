@@ -34,10 +34,7 @@ Eine ausführlichere Optimierungsanleitung finden Sie in den Leitfäden zu [Goog
 ## Was Sie messen können und was nicht
 
 | Messfrage | Antwort der Search Console (Dezember 2026) | Praktische Lösung |
-|
----|
----|
----|
+|---|---|---|
 | Hat sich der Google-Suchverkehr geändert? | Ja, durch Web-Performance-Daten und Property-Gruppen | Vergleichen Sie Suchgruppen und Zielseiten im Zeitverlauf |
 | Wie viele Klicks und welche CTR kamen aus KI-Funktionen der Suche? | Weltweit im Bericht für generative KI-Funktionen verfügbar (AI Overviews und AI Mode gemeinsam) sowie für Discover | Seiten filtern und mit Analytics-Conversions verknüpfen; AI Mode bleibt mit AI Overviews gebündelt |
 | Welche KI-Suchthemen bringen Sichtbarkeit? | Über die schrittweise ausgerollte Insights-Karte mit KI-Suchgruppen und 5-stufigem Impression Share (>100 Impressionen) | Suchgruppentrends nach Freischaltung beobachten und mit Long-Tail-Seitenanalyse kombinieren |
@@ -80,10 +77,7 @@ KI-Funktionen können die CTR in beide Richtungen verändern. Eine Seite kann Im
 Diagnostizieren Sie die Auswirkungen des KI-Modus nicht anhand einer einzelnen Metrik. Verwenden Sie ein kleines Panel:
 
 | Signal | Mögliche Interpretation | Was Sie als Nächstes überprüfen sollten |
-|
----|
----|
----|
+|---|---|---|
 | Impressionen steigen, Klicks verschwinden | Mehr Präsenz, aber weniger Nachfrage nach Klicks | Verbessern Sie Titel, Meta-Beschreibung und Tiefe der Antworten |
 | Reduzierte Klicks, stabile Conversions | Weniger gelegentliche Besuche, mehr qualifizierte Besuche | Messen Sie engagierte Sitzungen und Leads |
 | Long-Tail-Anfragen nehmen zu | Die Verteilung der Abfragen erscheint möglicherweise in Unterthemen | Unterstützende Seiten und interne Links hinzufügen |

@@ -38,10 +38,7 @@ Lesen Sie [Headless CMS vs. traditionelles CMS](/de/docs/headless-cms-vs-traditi
 ## Leistungsvergleich
 
 | Faktor | Traditionelles CMS | Headless CMS |
-|
----|
----|
----|
+|---|---|---|
 | Ersteinrichtung | Mit gutem Hosting geht es oft recht schnell | Es kommt auf den Aufbau der Schnittstelle | an
 | Statische Lieferung | Möglich mit Caching/Plugins | Gemeinsam mit der statischen Generierung |
 | JavaScript-Gewicht | Hängt vom Theme/Plugin ab | Hängt vom Framework/der Komponente ab |
@@ -78,10 +75,7 @@ In der Next.js-Dokumentation heißt es, dass die statische Generierung Seiten zu
 ## SEO-Leistungsrisiken
 
 | Risiko | Betroffene Architektur | SEO-Auswirkungen |
-|
----|
----|
----|
+|---|---|---|
 | Schwere Plugins | Traditionelles CMS | Langsamere Seiten und Rendering blockierende Ressourcen |
 | Intensive Feuchtigkeitsversorgung | Headless CMS | Mehr JavaScript und langsamere Interaktion |
 | Nicht optimierte Bilder | Beide | Schlechtester LCP und schlechteste Bandbreite |

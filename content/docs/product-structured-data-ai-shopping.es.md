@@ -23,9 +23,7 @@ Los agentes de compras de IA necesitan datos del producto en los que puedan conf
 Google distingue entre fragmentos de productos y listados de comerciantes:
 
 | Tipo de marcado | Lo mejor para |
-|
----|
----|
+|---|---|
 | Fragmentos de productos | Páginas editoriales o de productos sin compra |
 | Listados de comerciantes | Páginas donde los compradores pueden comprar el producto directamente |
 
@@ -53,9 +51,7 @@ La [lista de verificación de recomendaciones de productos ChatGPT] (/docs/chatg
 ## Campos principales para hacerlo bien
 
 | Campo | Por qué les importa a los agentes |
-|
----|
----|
+|---|---|
 | `name` | Identifica el artículo real |
 | `image` | Admite coincidencias visuales y resultados más completos |
 | `offers.price` | Permite comparar precios |
@@ -71,9 +67,7 @@ Google recomienda colocar datos estructurados `Product` en el HTML inicial para 
 ## Datos estructurados frente a feeds
 
 | Fuente de datos | Fuerza |
-|
----|
----|
+|---|---|
 | Datos estructurados en la página | Vinculado directamente a la URL del producto canónico |
 | Noticias de Merchant Center | Actualizaciones a nivel de catálogo de básculas |
 | HTML visible | Proporciona a humanos y agentes una confirmación legible |

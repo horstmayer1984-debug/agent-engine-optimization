@@ -22,10 +22,7 @@ Esa distinción es importante porque la mayoría de los comerciantes ya operan c
 ## Comparación rápida
 
 | Criterio | Protocolo de agente de confianza de Visa | Pago del agente de Mastercard |
-|
----|
----|
----|
+|---|---|---|
 | Propósito principal | Ayudar a los comerciantes a identificar agentes de IA legítimos y pasar el contexto de credenciales | Habilite transacciones agentes a través de capacidades de red de pago y tokenización de Mastercard |
 | Mecanismo central | Identidad del agente y contexto de solicitud confiable | Mastercard Agentic Tokens y credenciales de pago tokenizadas |
 | Mejor ajuste | Confianza del comerciante, verificación del agente, contexto de pago | Compras de agentes basadas en tarjetas y autorización controlada por red |
@@ -51,9 +48,7 @@ La idea central no es reemplazar la red de tarjetas. Su objetivo es hacer que lo
 x402 es nativo de la web y, a menudo, está orientado a monedas estables. Visa TAP y Mastercard Agent Pay están orientadas a la red de tarjetas.
 
 | Caso de uso | Mejor primer ajuste |
-|
----|
----|
+|---|---|
 | Pago por solicitud de API | x402 |
 | Agente de IA compra en un gran minorista con pago con tarjeta | Pago del agente Visa TAP o Mastercard |
 | Comerciante quiere señales de identidad del agente antes del pago | Visa TAP |

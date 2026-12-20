@@ -33,10 +33,7 @@ Die nützliche Schlussfolgerung ist einfach: KI-Agenten und -Systeme werden zu e
 ## KI-Agent-Verkehr im Vergleich zu normalem Bot-Verkehr
 
 | Verkehrstyp | Typische Absicht | Website-Antwort |
-|
----|
----|
----|
+|---|---|---|
 | Such-Tracker | Indexseiten für Suchergebnisse | Wichtige Seiten zulassen, Crawl-Budget verwalten |
 | KI-Tracker | Inhalte für KI-Systeme sammeln oder abrufen | Entscheiden Sie, was erlaubt werden soll, überwachen Sie die Lautstärke und behalten Sie den Zugriff auf nützliche Inhalte bei |
 | Browser-Agent | Im Namen eines Benutzers handeln | Formulare, Aktionen und Bestätigungen klären |
@@ -58,11 +55,10 @@ Beginnen Sie mit einem kleinen Messaufbau:
 
 Verwenden Sie für die SEO-Nebenmessung [AI Referral Attribution for AEO SEO](/de/docs/ai-referral-attribution-seo/). Informationen zur Zugriffskontrollrichtlinie finden Sie unter [AI Crawlers and robots.txt](/de/docs/ai-crawlers-robots-txt/) und [Web Bot Auth for AI Crawlers](/de/docs/web-bot-auth-ai-crawlers/).
 
-## Entscheidungen zur Zugangskontrolle| Entscheidung | Verwenden Sie wann | Risiko |
-|
----|
----|
----|
+## Entscheidungen zur Zugangskontrolle
+
+| Entscheidung | Verwenden Sie wann | Risiko |
+|---|---|---|
 | Erlauben | Der Agent hilft Benutzern, Ihre Website zu entdecken oder zu nutzen Erhöhte Infrastrukturbelastung |
 | Ratenlimit | Verkehr ist nützlich, aber zu häufig | Bei einigen Agenten können Aufgaben fehlschlagen |
 | Authentifizierung erforderlich | Die Aufgabe umfasst Konten, Preise, private Daten oder Aktionen | Mehr Integrationsarbeit |

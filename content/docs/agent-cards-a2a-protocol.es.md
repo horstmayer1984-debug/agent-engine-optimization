@@ -76,10 +76,7 @@ Para la mayoría de los sitios, el sandboxing se vuelve relevante cuando expone 
 ## Comparación: MCP frente a A2A
 
 | Aspecto | PCM | A2A |
-|
----|
----|
----|
+|---|---|---|
 | Propósito | Comunicación agente-herramienta | Comunicación de agente a agente |
 | Descubrimiento | Esquemas de herramientas | Tarjetas de agente |
 | Patrón de interacción | Solicitud-respuesta única | Ciclo de vida de la tarea con seguimiento de estado |

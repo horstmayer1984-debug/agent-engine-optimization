@@ -42,11 +42,7 @@ Esto es importante para [Optimización del motor de agentes](/es/docs/what-is-ae
 La carta anual de Stripe para 2025 describe cinco niveles de comercio de agentes, desde el simple llenado de formularios hasta compras anticipadas. La versión útil para comerciantes es:
 
 | Nivel | Patrón de autonomía | Lo que hace el humano | Qué hace el agente |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | 1 | Completar formulario | Elige qué comprar | Completa los detalles de pago y envío |
 | 2 | Búsqueda descriptiva | Describe una situación | Encuentra y explica opciones |
 | 3 | Preferencia persistente | Elige entre opciones personalizadas | Recuerda limitaciones y preferencias |
@@ -60,10 +56,7 @@ Stripe también señala que la industria todavía está cerca del límite de los
 La mejor manera de evaluar el comercio de agentes es por etapa del ciclo de vida. Esta tabla es una estimación de madurez editorial basada en las capacidades del protocolo actual y los anuncios públicos de productos, no una medida universal para todos los comerciantes.
 
 | Etapa del ciclo de vida | Autonomía actual | Por qué |
-|
----|
----:|
----|
+|---|---:|---|
 | Descubrimiento | Nivel 2 a 3 | Los sistemas de IA ya comparan productos, atributos, reseñas y preferencias || Referencia y atribución | Nivel 1 a 2 | Los enlaces pueden contener contexto, pero los estándares para la atribución del origen del agente aún son incipientes |
 | Intención | Nivel 1 | Los mandatos estilo AP2 formalizan la intención del usuario, pero aún se está desarrollando una amplia adopción en vivo |
 | Delegación | Nivel 1 | Existen protocolos de identidad y autorización, pero el soporte comercial de un extremo a otro es desigual |
@@ -161,9 +154,7 @@ Sin esos controles, el Nivel 5 no es infraestructura comercial. Es riesgo.
 ## Lo que los comerciantes deberían construir ahora
 
 | Prioridad | Por qué es importante |
-|
----|
----|
+|---|---|
 | Limpiar datos de productos y ofertas | Los agentes necesitan hechos antes de poder comparar |
 | llms.txt y higiene del mapa del sitio | Los sistemas de descubrimiento necesitan puntos de entrada |
 | Páginas de políticas en formato legible por máquina | Los agentes necesitan limitaciones, no prosa vaga || Catálogo e inventario en tiempo real | Los agentes no pueden confiar en datos de productos obsoletos |
@@ -178,9 +169,7 @@ La [guía de ejecución de comercio agente](/es/docs/agentic-commerce-execution/
 Los problemas difíciles no son sólo técnicos.
 
 | Brecha | Por qué bloquea una mayor autonomía |
-|
----|
----|
+|---|---|
 | Identidad multiprotocolo | El agente, el usuario, la billetera, el comerciante y el PSP pueden ver diferentes partes del flujo |
 | Responsabilidad | Las compras equivocadas necesitan una responsabilidad clara |
 | Devoluciones de cargo y pruebas | Las redes y los comerciantes necesitan un registro de transacciones confiable |

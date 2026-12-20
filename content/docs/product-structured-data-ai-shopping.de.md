@@ -23,9 +23,7 @@ KI-Einkäufer benötigen Produktdaten, denen sie vertrauen können: Name, Preis,
 Google unterscheidet zwischen Produkt-Snippets und Händlereinträgen:
 
 | Markierungstyp | Das Beste für |
-|
----|
----|
+|---|---|
 | Produktausschnitte | Redaktions- oder Produktseiten ohne Kauf |
 | Händlereinträge | Seiten, auf denen Käufer das Produkt direkt kaufen können |
 
@@ -53,9 +51,7 @@ Die [Checkliste für ChatGPT-Produktempfehlungen] (/docs/chatgpt-product-recomme
 ## Hauptbereiche, in denen man gut abschneiden kann
 
 | Feld | Warum Agenten sich darum kümmern |
-|
----|
----|
+|---|---|
 | `Name` | Identifizieren Sie den tatsächlichen Artikel |
 | `Bild` | Unterstützt visuelles Matching und umfassendere Ergebnisse |
 | `Angebote.Preis` | Ermöglicht den Preisvergleich |
@@ -71,9 +67,7 @@ Google empfiehlt, strukturierte „Produkt“-Daten im anfänglichen HTML-Code f
 ## Strukturierte Daten vs. Feeds
 
 | Datenquelle | Stärke |
-|
----|
----|
+|---|---|
 | Strukturierte Daten auf der Seite | Direkt mit der kanonischen Produkt-URL verlinkt |
 | Merchant Center-Neuigkeiten | Aktualisierungen auf Katalogebene skalieren |
 | Sichtbares HTML | Bietet Menschen und Agenten eine lesbare Bestätigung |

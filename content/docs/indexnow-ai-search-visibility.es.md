@@ -49,10 +49,7 @@ Si una respuesta de IA cita una página desactualizada, el usuario puede recibir
 ## IndexNow vs mapa del sitio vs rastreo
 
 | Mecanismo | Qué hace | Mejor uso |
-|
----|
----|
----|
+|---|---|---|
 | Mapa del sitio XML | Enumera las URL canónicas para su descubrimiento | Estructura completa del sitio |
 | línea del mapa del sitio robots.txt | Ayuda a los rastreadores a localizar el mapa del sitio | Descubrimiento a nivel de host |
 | Rastreo normal | Los motores de búsqueda vuelven a visitar las páginas según su propio horario | Contenido estable |
@@ -63,9 +60,7 @@ Para AEO, utilícelos todos. Un mapa del sitio proporciona el mapa. IndexNow env
 ## Dónde encaja IndexNow en un flujo de trabajo AEO
 
 | Tarea AEO | Rol de IndexNow |
-|
----|
----|
+|---|---|
 | Publicar una nueva guía | Notificar la nueva URL |
 | Actualizar estado del protocolo | Notificar a la página actualizada |
 | Cambiar un precio o póliza | Notificar a las páginas afectadas |
@@ -127,9 +122,7 @@ No espere cambios instantáneos en la clasificación. El beneficio es una concie
 ## Errores comunes
 
 | Error | Por qué duele |
-|
----|
----|
+|---|---|
 | Envío de URL no canónicas | Diluye las señales |
 | Enviar páginas sin cambios constantemente | Crea ruido |
 | Olvidar URL eliminadas | Deja referencias obsoletas |

@@ -29,10 +29,7 @@ Para uma comparação de arquitetura mais ampla, comece com [CMS sem cabeça vs.
 ## Impacto positivo de SEO
 
 | Benefício | Como isso ajuda o SEO | O que deve ser implementado |
-|
----|
----|
----|
+|---|---|---|
 | Interface mais rápida | Melhor experiência do usuário e eficiência de rastreamento | Geração estática, cache, ativos otimizados |
 | Conteúdo estruturado | Reutilização mais fácil em páginas e canais | Excluir modelos e campos de conteúdo |
 | Metadados personalizados | Títulos precisos, descrições, canônicos, diagramas | Campos de SEO no CMS e renderização de frontend |
@@ -56,12 +53,10 @@ Erros comuns de SEO são práticos:
 
 O [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) do Google explica por que conteúdo renderizado, JavaScript bloqueado, códigos de status e sinais de indexação ainda são importantes. Headless não elimina essas regras.
 
-## Onde Headless CMS SEO geralmente falha| Área | Padrão de CMS tradicional | Risco de CMS sem cabeça | Correção |
-|
----|
----|
----|
----|
+## Onde Headless CMS SEO geralmente falha
+
+| Área | Padrão de CMS tradicional | Risco de CMS sem cabeça | Correção |
+|---|---|---|---|
 | Títulos | Configurações de plug-in ou página | O campo existe mas não está representado | Adicione o campo de título obrigatório e a saída do modelo || Meta descrição | Configurações de plug-in ou página | Falta de interface | Representa descrições exclusivas por rota |
 | Canônico | Frequentemente gerenciado por plugins | Incorreto entre localidades ou visualizações | Função canônica central |
 | Mapa do site | Gerado pelo plugin | Não conectado a eventos de publicação de conteúdo | Gerar automaticamente a partir de entradas do CMS |

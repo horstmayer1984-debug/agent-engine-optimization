@@ -74,10 +74,7 @@ Para a maioria dos sites, o sandbox se torna relevante quando você expõe endpo
 ## Comparação: MCP vs A2A
 
 | Aparência | PCM | A2A |
-|
----|
----|
----|
+|---|---|---|
 | Finalidade | Comunicação agente-ferramenta | Comunicação entre agentes |
 | Descoberta | Esquemas de ferramentas | Cartões de Agente |
 | Padrão de interação | Pedido-resposta único | Ciclo de vida da tarefa com rastreamento de status |

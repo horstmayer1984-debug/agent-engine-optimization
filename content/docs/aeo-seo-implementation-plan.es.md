@@ -29,9 +29,7 @@ Para obtener una guía más amplia, lea la [Guía paso a paso de optimización d
 ## Día 1 al 5: Diagnosticar la consulta
 
 | Tarea | Salida |
-|
----|
----|
+|---|---|
 | Exportar datos de consultas y páginas | Lista de páginas que reciben impresiones |
 | Identificar la intención | Definición, comparación, lista de verificación, comercio electrónico, implementación |
 | Consultar CTR | Páginas con impresiones pero clics débiles |

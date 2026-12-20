@@ -20,9 +20,7 @@ KI-Agentenprotokolle definieren, wie autonome Systeme Fähigkeiten entdecken, Ko
 ## Kernprotokolle
 
 | Protokoll | Rolle bei AEO |
-|
----|
----|
+|---|---|
 | PCM | Werkzeug- und Kontextverbindungsschicht |
 | A2A / Agentenkarten | Agentenerkennung und Zusammenarbeit |
 | x402 | Native Maschinenzahlungen und Zahlungs-API-Zugriff |
@@ -40,9 +38,7 @@ Lesen Sie weiter: [MCP vs. Agent API](/de/docs/mcp-vs-api-for-agents/), [Agent C
 Wählen Sie nicht ein Protokoll für die gesamte Agentenreise. Wählen Sie die kleinste Schnittstelle aus, die jede Verantwortung hat.
 
 | Verantwortung | Geeigneter Ausgangspunkt |
-|
----|
----|
+|---|---|
 | Beschreiben Sie eine vorhandene HTTP-API | API öffnen |
 | Kontextbezogene Tools oder Ressourcen verfügbar machen | PCM |
 | Entdecken und koordinieren Sie unabhängige Agenten | A2A- und Agentenkarten |

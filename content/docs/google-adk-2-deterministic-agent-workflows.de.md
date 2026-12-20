@@ -29,10 +29,7 @@ Google kündigte außerdem [ADK Go 2.0](https://developers.googleblog.com/announ
 Viele Webaufgaben sollten nicht improvisiert werden. Eine Rückerstattung, eine Zahlung, eine Angebotsanfrage, ein Versicherungsanspruch oder eine Support-Eskalation erfordert einen vorhersehbaren Weg.
 
 | Agentenverhalten | Gut für | Risiko |
-|
----|
----|
----|
+|---|---|---|
 | Freiformargumentation | Recherche, Vergleich, Zusammenfassung | Unklarer Ausführungspfad |
 | Werkzeugaufruf | Daten abrufen oder einen Schritt ausführen | Missbrauch von Werkzeugen ohne Einschränkungen |
 | Deterministischer Workflow | Bekannte mehrstufige Prozesse | Erfordert anfängliche Modellierung |
@@ -60,9 +57,7 @@ Dies verbindet sich mit [Agent UX und Human-in-the-Loop Design](/de/docs/agent-u
 ## Beispiel: Terminbuchung
 
 | Schritt | Deterministische Anforderung |
-|
----|
----|
+|---|---|
 | Wählen Sie Dienst | aus Verwenden Sie eine stabile Service-ID, nicht nur den Seitentext |
 | Verfügbarkeit prüfen | Aktuelle Zeitfenster zurückgeben |
 | Benutzerdaten sammeln | Erforderliche Felder validieren |

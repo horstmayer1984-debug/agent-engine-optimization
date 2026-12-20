@@ -1,6 +1,6 @@
 ---
-title: "Google AI の最適化の概要: lo。"
-metaTitle: "Google AI の概要最適化ガイド。"
+title: "Google AI の最適化の概要: lo"
+metaTitle: "Google AI の概要最適化ガイド"
 date: 2026-04-29
 weight: 127
 category: "Guide"

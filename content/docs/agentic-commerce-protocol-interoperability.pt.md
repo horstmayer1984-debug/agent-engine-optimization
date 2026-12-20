@@ -29,10 +29,7 @@ A página existente [UCP vs ACP vs MCP](/pt/docs/ucp-vs-acp-vs-mcp/) compara tr�
 ## Mapa de funções do protocolo
 
 | Protocolo ou camada | Papel principal | Estágio de negociação |
-|
----|
----|
----|
+|---|---|---|
 | PCU | Capacidade de comércio, carrinho, checkout, interoperabilidade pós-compra | Descoberta através do ciclo de vida do pedido |
 | AP2 | Autorização e mandatos de pagamento verificáveis ​​| Intenção, pagamento, pagamento |
 | PCM | Acesso a ferramentas e contexto | Fluxos de trabalho de agentes internos e externos |
@@ -71,10 +68,10 @@ Não espere que um padrão “ganhe”. Em vez disso, projete sistemas internos 
 
 Em seguida, mapeie esses conceitos para protocolos à medida que amadurecem.
 
-## Lista de verificação de interoperabilidade | Objeto interno | Precisa enfrentar o protocolo |
-|
----|
----|
+## Lista de verificação de interoperabilidade
+
+| Objeto interno | Precisa enfrentar o protocolo |
+|---|---|
 | Produto | Esquema, feed, catálogo de API, UCP |
 | Carrinho | API do carrinho UCP ou carrinho comercial |
 | Intenção | Mandato AP2 ou intenção verificável |

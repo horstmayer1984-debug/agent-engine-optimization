@@ -33,10 +33,7 @@ Hier kommt es auf die CMS-Architektur an. Lesen Sie die umfassenderen Leitfäden
 ##Architekturvergleich für KI-Systeme
 
 | Anforderung | Traditionelles CMS | Headless CMS |
-|
----|
----|
----|
+|---|---|---|
 | Crawlbares HTML | Standardmäßig oft stark | Hängt von der Frontdarstellung ab |
 | Strukturierter Inhalt | Blöcke von Innenseiten werden oft gemischt | Stark, wenn Inhaltsmodelle gut gestaltet sind |
 | Wiederverwendung auf allen Kanälen | Begrenzt | Stark |
@@ -81,9 +78,7 @@ Häufige Fehler:
 ## Beste Inhaltsmodelle für die KI-Suche
 
 | Inhaltstyp | KI-freundliche Felder |
-|
----|
----|
+|---|---|
 | Leitfaden | Frage, kurze Antwort, Schritte, Quellen, verwandte Seiten |
 | Produkt | Name, Kategorie, Preis, Einschränkungen, Verfügbarkeit, Vergleiche |
 | Häufig gestellte Fragen | Frage, direkte Antwort, Quelle der Unterstützung |

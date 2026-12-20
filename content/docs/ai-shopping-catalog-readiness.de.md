@@ -29,9 +29,7 @@ Lesen Sie den zugehörigen [Leitfaden zu strukturierten Produktdaten](/de/docs/p
 ## Mindestkatalogfelder
 
 | Feld | Warum Agenten es brauchen |
-|
----|
----|
+|---|---|
 | Produktidentifikation | Stabile Übereinstimmung zwischen Feed, Seite, Warenkorb und Bestellung |
 | Name | Primäres Entitäts-Tag |
 | Kategorie | Vergleich und Filterung |
@@ -47,9 +45,7 @@ Lesen Sie den zugehörigen [Leitfaden zu strukturierten Produktdaten](/de/docs/p
 ## Feed, Schema, API oder UCP?
 
 | Oberfläche | Bestes Papier |
-|
----|
----|
+|---|---|
 | Produktseite HTML | Entdeckung von Menschen und Fährtenlesern |
 | Schema.org/Product | Strukturierte Suche und Interpretation |
 | Händler-/Produkt-Feed | Plattformverteilung |

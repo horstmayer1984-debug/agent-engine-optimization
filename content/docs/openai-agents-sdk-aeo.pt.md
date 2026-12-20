@@ -29,9 +29,7 @@ Isso se conecta diretamente a [A camada de execução](/pt/docs/execution-layer/
 ##Lições AEO do Agent SDK Design
 
 | Padrão SDK | Implicações do AEO para websites |
-|
----|
----|
+|---|---|
 | Ferramentas | Publique ações, parâmetros, limites e resultados claros. |
 | Transferências | Defina quando um agente, equipe ou fluxo de trabalho deve passar o controle para outro. |
 | Corrimãos | Adicione verificações de políticas antes de ações arriscadas, como compras ou alterações de conta. |
@@ -58,9 +56,7 @@ Cada ação deve ter entradas, saídas, estados permitidos e tratamento de erros
 ## Lista de verificação de implantação
 
 | Tarefa | Por que é importante |
-|
----|
----|
+|---|---|
 | Criar URL de tarefa estável | Os agentes precisam de pontos de entrada canônicos. |
 | Documentar operações de API | Os agentes que usam ferramentas precisam de esquemas claros. |
 | Adicionar status de aprovação humana | Ações arriscadas não devem ser executadas silenciosamente. |

@@ -35,9 +35,7 @@ Para obter orientações mais detalhadas sobre CMS, leia [Headless CMS SEO](/pt/
 ##Prioridades de SEO sem cabeça
 
 | Prioridade | O que verificar |
-|
----|
----|
+|---|---|
 | Capacidade de rastreamento | Páginas importantes retornam 200, estão vinculadas e não bloqueadas |
 | Representação | O conteúdo principal existe no HTML inicial ou na saída do servidor confiável |
 | Metadados | Título, descrição, tags canônicas, robóticas e sociais renderizadas por página |
@@ -52,10 +50,7 @@ Para obter orientações mais detalhadas sobre CMS, leia [Headless CMS SEO](/pt/
 A estratégia de renderização está no cerne do SEO sem cabeça.
 
 | Estratégia | Ajuste de SEO | O melhor para |
-|
----|
----|
----|
+|---|---|---|
 | Geração estática | Forte quando o conteúdo pode ser pré-criado | Blogs, documentos, landing pages |
 | Renderização do lado do servidor | Forte quando o conteúdo muda com frequência | Preços, disponibilidade, páginas personalizadas mas indexáveis ​​|
 | Regeneração incremental | Forte para sites grandes com atualizações frequentes | Grandes catálogos e centros de conteúdo |

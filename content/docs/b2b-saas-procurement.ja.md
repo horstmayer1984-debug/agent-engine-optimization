@@ -1,6 +1,6 @@
 ---
-title: "B2B SaaS 調達: 購入エージェントの作り方。"
-metaTitle: "AI 購買エージェント向けの B2B SaaS 調達。"
+title: "B2B SaaS 調達: 購入エージェントの作り方"
+metaTitle: "AI 購買エージェント向けの B2B SaaS 調達"
 date: 2026-03-22
 weight: 21
 category: "Industry"

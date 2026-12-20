@@ -43,10 +43,7 @@ Lesen Sie [Was ist Headless-Software?](/de/docs/what-is-headless-software/), um 
 ##Headless vs. Headed Vergleich
 
 | Bereich | CMS mit Kopf | Headless CMS |
-|
----|
----|
----|
+|---|---|---|
 | Schnittstelle | Integriert in CMS | Separat gebaut |
 | Auflage | Standardmäßig einfacher | Erfordert Vorschaulayout |
 | SEO-Standards | Wird oft durch Plugins oder Plattformen unterstützt | Benutzerdefinierte Implementierung |

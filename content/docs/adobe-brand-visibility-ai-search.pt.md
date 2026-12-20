@@ -41,9 +41,7 @@ Para um contexto mais amplo, consulte [Otimização de mecanismo generativo](/pt
 ## Visibilidade da marca Adobe em uma única tabela
 
 | Dimensão | O que isso significa para os profissionais de marketing |
-|
----|
----|
+|---|---|
 | Inteligência rápida | As marcas podem inspecionar como aparecem em grandes conjuntos de dados, em vez de depender apenas de classificações de palavras-chave. |
 | Visibilidade competitiva | A participação de voz muda das posições SERP para a presença de respostas de IA, contexto de recomendação e menções de concorrentes. |
 | Ações de conteúdo | A ferramenta tem como objetivo fechar o ciclo da compreensão ao aprimoramento do conteúdo. |
@@ -67,9 +65,7 @@ A sequência prática é abordada em [Plano de implementação de SEO do AEO](/p
 Uma ferramenta de visibilidade de IA pode mostrar lacunas, mas não pode tornar um site automaticamente utilizável pelos agentes.
 
 | Lacuna | Por que você ainda precisa de um emprego separado |
-|
----|
----|
+|---|---|
 | Execução de Agente | Os compromissos de IA não significam que os agentes possam preencher formulários, carrinhos, reservas ou tarefas de API. |
 | Dados empresariais estruturados | Os dados de produtos, disponibilidade, devoluções e remessas ainda precisam de uma implementação limpa. |
 | Governança | As equipes precisam de regras para reclamações, ciclos de atualização, amostragem rápida e aprovação de origem. |

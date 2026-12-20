@@ -36,9 +36,7 @@ Tanto o AP2 quanto o Verifiable Intent se concentram em tornar a intenção e a 
 ##Camadas de evidências
 
 | Camada | Provas necessárias |
-|
----|
----|
+|---|---|
 | Instruções para o usuário | O que o usuário permitiu |
 | Ação do Agente | O que o agente solicitou |
 | Resposta do comerciante | Carrinho, preço, tarifas, condições e disponibilidade |

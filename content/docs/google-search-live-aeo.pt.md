@@ -42,10 +42,7 @@ Uma página que aborda apenas “protocolo de pagamento do agente” pode ser mu
 ## Pesquisa por voz clássica versus pesquisa ao vivo
 
 | Tipo de pesquisa | Comportamento típico | Envolvimento de conteúdo |
-|
----|
----|
----|
+|---|---|---|
 | Pesquisa por voz clássica | Resposta curta a uma pergunta | Definições diretas e fatos locais |
 | Modo IA | Resposta exploratória com links de apoio | Páginas estruturadas e cobertura de subtópicos |
 | Pesquisar ao vivo | Conversa por voz multivoltas | Clusters prontos para monitoramento e próximos passos claros |
@@ -76,10 +73,10 @@ O Search Live torna três requisitos AEO mais importantes:1. **Clareza da entida
 
 A [camada de execução](/pt/docs/execution-layer/) é onde a descoberta no estilo Search Live pode eventualmente levar a ferramentas, APIs, pagamento, reserva ou fluxos de trabalho de suporte.
 
-## Lista de verificação de otimização| Elemento de página | Melhoria ao vivo amigável para pesquisa |
-|
----|
----|
+## Lista de verificação de otimização
+
+| Elemento de página | Melhoria ao vivo amigável para pesquisa |
+|---|---|
 | H1 | Corresponde ao tema real, não a um slogan interno |
 | Introdução | Responda à pergunta principal nas primeiras 80 palavras |
 | H2 | Use perguntas de acompanhamento como lógica de seção |

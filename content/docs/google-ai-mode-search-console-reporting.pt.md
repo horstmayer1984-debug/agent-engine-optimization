@@ -34,10 +34,7 @@ Para orientações mais amplas de otimização, consulte [Google AI Mode SEO](/p
 ## O que você pode e não pode medir
 
 | Pergunta de medição | Resposta do Search Console (dezembro de 2026) | Solução prática |
-|
----|
----|
----|
+|---|---|---|
 | O tráfego da Pesquisa Google mudou? | Sim, pelos dados de desempenho web e grupos de propriedades | Compare grupos de consulta e páginas de destino ao longo do tempo |
 | Quantos cliques e qual CTR vieram de recursos de IA na Pesquisa? | Disponível globalmente nos relatórios de desempenho em IA generativa (AI Overviews e AI Mode juntos) e no Discover | Filtre páginas e cruze com conversões analíticas; o AI Mode não é separado do AI Overviews |
 | Quais tópicos de consultas de IA geram visibilidade? | Liberação gradual via grupos de consultas do Insights e participação de impressões em 5 faixas (>100 impressões) | Monitore tendências por grupo após a liberação na propriedade e combine com análise de páginas long-tail |
@@ -80,10 +77,7 @@ Os recursos de IA podem alterar a CTR em ambas as direções. Uma página pode g
 Não diagnostique o impacto do modo IA a partir de uma métrica. Use um pequeno painel:
 
 | Sinal | Interpretação possível | O que verificar a seguir |
-|
----|
----|
----|
+|---|---|---|
 | Impressões aumentando, cliques estáveis ​​| Mais exposição, mas menos demanda por cliques | Melhore o título, a meta descrição e a profundidade das respostas |
 | Cliques reduzidos, conversões estáveis ​​| Visitas menos ocasionais, visitas mais qualificadas | Avalie sessões e leads engajados |
 | Aumentam as consultas de cauda longa | A distribuição das consultas pode estar aparecendo em subtópicos | Adicione páginas de suporte e links internos |

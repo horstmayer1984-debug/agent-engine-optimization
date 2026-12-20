@@ -33,9 +33,7 @@ Páginas relacionadas:
 ## Qué necesitan los agentes de codificación de un repositorio
 
 | Elemento de repositorio | Por qué es importante para los agentes |
-|
----|
----|
+|---|---|
 | LÉAME | Establece propósito y configuración |
 | Notas de arquitectura | Muestra dónde vive la lógica importante |
 | Comandos de prueba | Permite a los agentes verificar los cambios |
@@ -80,10 +78,7 @@ Comience con lo básico:
 ## Repositorio listo para el agente versus sitio web listo para el agente
 
 | Necesidad | Ejemplo de repositorio | Ejemplo de sitio web |
-|
----|
----|
----|
+|---|---|---|
 | Descubrimiento | README y árbol de archivos | Mapa del sitio, navegación, llms.txt |
 | Contexto | Notas de arquitectura | Páginas pilares y enlaces internos |
 | Acciones | Comandos de prueba y compilación | API, formularios, pago, herramientas |

@@ -87,10 +87,7 @@ Ein monatliches Audit dauert weniger als zwei Stunden und deckt Probleme auf, be
 ## Vergleich: Traditionelles SEO vs. AEO für E-Commerce
 
 | Aussehen | Traditionelles SEO | AEO |
-|
----|
----|
----|
+|---|---|---|
 | Ziel | Ranking in den Suchergebnissen | Lassen Sie sich in KI-Antworten zitieren |
 | Inhaltsstruktur | Keyword-optimiert | Reagieren Sie zuerst mit strukturierten Daten |
 | Erfolgsmetrik | Organische Klicks | KI-Dating plus Conversion-Rate |

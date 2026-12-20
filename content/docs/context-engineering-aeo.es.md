@@ -71,10 +71,7 @@ El [artículo sobre estrategia de contenido de AEO](/es/docs/aeo-content-strateg
 ## Comparación: ingeniería rápida vs ingeniería de contexto
 
 | Aspecto | Ingeniería rápida | Ingeniería de contexto |
-|
----|
----|
----|
+|---|---|---|
 | Enfoque | Redacción inteligente de las instrucciones | Selección y compresión dinámica de datos |
 | Eficiencia simbólica | Alto desperdicio debido al contexto estático | Reducción del 40 al 60 por ciento |
 | Precisión de varios pasos | Se degrada con cada paso | Mantiene del 92 al 97 por ciento a través de la gestión |

@@ -13,6 +13,8 @@ keywords:
   - 2026 AEO 对比
   - 四种搜索优化类型
   - AI 优化对比
+aliases:
+  - /zh/docs/seo-geo-aeo/
 ---
 
 SEO、GEO、Answer Engine Optimization（答案引擎优化）和 Agent Engine Optimization（智能体引擎优化）是四个截然不同的学科，它们共享共同的基础，但瞄准根本不同的结果。理解各自适用的场景，决定了你的优化工作最终带来的是排名、引用、精选答案还是已完成的交易。

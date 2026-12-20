@@ -36,9 +36,7 @@ Esto convierte al B2B en un camino práctico hacia la autonomía de Nivel 3 y 4 
 ## Tabla de preparación de proveedores
 
 | Requisito | Por qué los agentes lo necesitan |
-|
----|
----|
+|---|---|
 | Catálogo legible por máquina | Comparación de productos y servicios |
 | Precios de contrato | Correcta cotización y verificación de presupuesto |
 | Inventario y plazo de entrega | Cumplimiento factible |
@@ -81,10 +79,7 @@ Para [Optimización del motor de agentes](/es/docs/what-is-aeo/), esto convierte
 ## Riesgos
 
 | Riesgo | Por qué es importante | Mitigación |
-|
----|
----|
----|
+|---|---|---|
 | Selección de proveedor incorrecta | El agente malinterpreta la elegibilidad | Publicar reglas de proveedores aprobados || Sobrepaso del presupuesto | El agente carece de campos de costo total | Incluya envío, impuestos, tarifas y términos |
 | Falta de cumplimiento | Certificaciones requeridas ocultas en archivos PDF | Campos de cumplimiento de estructura |
 | Fallo en la entrega | Plazo de entrega no actual | Exponer disponibilidad en tiempo real |

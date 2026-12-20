@@ -30,9 +30,7 @@ Fuentes primarias:
 ## Por qué es importante la identidad del agente de confianza
 
 | Sin señalización de agente de confianza | Con señalización de agente de confianza |
-|
----|
----|
+|---|---|
 | Comerciante ve tráfico de bots genéricos | El comerciante puede distinguir los flujos de agentes admitidos |
 | Las reglas de los bots se vuelven contundentes | Las políticas pueden volverse más selectivas |
 | Los equipos antifraude infieren la intención tarde | Los sistemas pueden evaluar la intención antes |
@@ -67,9 +65,7 @@ Si esos conceptos básicos son débiles, las señales de los agentes confiables 
 ## TAP comparado con capas relacionadas
 
 | Capa | Ejemplo |
-|
----|
----|
+|---|---|
 | Descubrimiento | `llms.txt`, páginas de productos, datos estructurados |
 | Identidad y confianza del agente | Visa TAP |
 | Ciclo de vida del comercio | UCP || Experiencia de pago | ACP |

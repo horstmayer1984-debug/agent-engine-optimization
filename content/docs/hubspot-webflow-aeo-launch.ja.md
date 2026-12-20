@@ -1,6 +1,6 @@
 ---
 title: "HubSpot と Webflow が AEO ツールを起動: その意味"
-metaTitle: "HubSpot と Webflow AEO ツールについて説明しました。"
+metaTitle: "HubSpot と Webflow AEO ツールについて説明しました"
 date: 2026-04-14
 weight: 103
 category: "Analysis"

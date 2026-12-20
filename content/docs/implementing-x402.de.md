@@ -56,12 +56,7 @@ Mit Nevermined Agent Card Payments (gestartet am 9. April 2026) können Agenten 
 ##Vergleich: Traditionelle API-Monetarisierung vs. x402
 
 | Methode | Rüstzeit | Agentenreibung | Erlösmodell | Mindestzahlung |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | API-Schlüssel mit Abonnements | Tage | Stopp (Kontoerstellung) | Monatliche Raten | Dollar pro Monat |
 | x402 | Stunden | Null | Zahlung pro Anfrage | Bruchteile eines Cent |
 

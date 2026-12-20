@@ -29,9 +29,7 @@ La nueva API de agentes está marcada como vista previa en TypeScript y Go. Ese 
 Genkit empaqueta los requisitos comunes de los agentes en un marco de desarrollo:
 
 | Patrón Genkit | Implicación de la preparación del sitio web |
-|
----|
----|
+|---|---|
 | Bucle de herramientas | Los sitios web necesitan acciones claras y aportaciones estables |
 | Historial de mensajes | Los agentes necesitan estado en una tarea, no lecturas de páginas aisladas |
 | Transmisión | Los usuarios necesitan ver el progreso durante las tareas largas de los agentes |
@@ -57,10 +55,7 @@ Esa es la [Capa de ejecución](/es/docs/execution-layer/) en la práctica.
 ## Genkit vs optimización de página ordinaria
 
 | Requisito | Página de SEO | Superficie de tareas lista para agentes |
-|
----|
----|
----|
+|---|---|---|
 | Objetivo principal | Clasificar y atraer clics | Completar una tarea de usuario |
 | Entrada | Consulta y haz clic | Intención del usuario más parámetros de la herramienta |
 | Salida | Vista de página | Resultado verificado o siguiente paso |

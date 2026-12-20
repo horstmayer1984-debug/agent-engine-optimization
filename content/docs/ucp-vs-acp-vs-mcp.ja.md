@@ -1,6 +1,6 @@
 ---
-title: "UCP、ACP、MCP: 推進する 3 つのプロトコル。"
-metaTitle: "UCP vs ACP vs MCP: プロトコルの比較。"
+title: "UCP、ACP、MCP: 推進する 3 つのプロトコル"
+metaTitle: "UCP vs ACP vs MCP: プロトコルの比較"
 date: 2026-04-14
 lastmod: 2026-11-28
 weight: 90
@@ -65,11 +65,7 @@ ACP は、ChatGPT 専用のインターフェイス層を提供します。安�
 ## プロトコルの比較
 
 |外観 | PCM | UCP | ACP |
-|
----|
----|
----|
----|
+|---|---|---|---|
 |開発者 | Anthropo (Linux Foundation) | Google と Shopify およびパートナー | OpenAI とストライプ |
 |主な目的 |データとツールへのアクセス |完全なコマース ライフサイクル |チャットでの支払い |
 |技術的根拠 | JSON-RPC 2.0 |キャパシティ ステートメントと AP2 |共有支払いトークン |

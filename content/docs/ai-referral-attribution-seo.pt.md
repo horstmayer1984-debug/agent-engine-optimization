@@ -35,10 +35,7 @@ Mas o Search Console não mostra todos os tours de IA:
 ## Camadas de medição
 
 | Camada | Ferramenta ou fonte de dados | O que responde |
-|
----|
----|
----|
+|---|---|---|
 | Solicitação de pesquisa | Console de pesquisa | Quais consultas e páginas estão visíveis? |
 | Visibilidade da resposta de IA | Verificações manuais e ferramentas de visibilidade de IA | A marca é citada ou resumida? |
 | Referências de IA | Análise da Web e registros do servidor | Quais sistemas de IA enviam tráfego? |
@@ -80,10 +77,8 @@ O [Plano de implementação de SEO AEO](/pt/docs/aeo-seo-implementation-plan/) t
 ## Lacunas de atribuição esperadas
 
 | Lacuna | Por que isso acontece | Resposta prática |
-|
----|
----|
----|| Resposta de IA sem clique | O usuário obtém resposta suficiente na interface | Consultas de rastreamento de impressão e rastreamento de marca |
+|---|---|---|
+| Resposta de IA sem clique | O usuário obtém resposta suficiente na interface | Consultas de rastreamento de impressão e rastreamento de marca |
 | Referenciador ausente | Fonte ou Assistente de Tiras de Aplicação | Use logs de servidor e padrões de páginas de destino |
 | Tráfego direto após usar IA | O usuário volta mais tarde | Compare o crescimento da consulta e os caminhos de conversão |
 | Ação do agente sem visualização de página | O agente usa um endpoint ou um arquivo estruturado | Rastreamento de llms.txt, API e logs de ação |

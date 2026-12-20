@@ -35,9 +35,7 @@ Dies ist eine Untersuchung durch Dritte, kein universelles Gesetz. Aber es ist n
 Viele Teams testen die KI-Sichtbarkeit mit einer Nachricht, einem Modell und einem Antwortmodus. Das ist zu eng.
 
 | Testvariable | Warum verändert es die Ergebnisse |
-|
----|
----|
+|---|---|
 | Tiefe der Argumentation | Mehr Argumentation kann mehr Suchanfragen und Quellen auslösen |
 | Schnelles Schreiben | Käuferabsicht ändert Schriftartenauswahl |
 | Frischeeinstellung | Aktuelle Ereignisse erfordern Wiederherstellung |
@@ -62,9 +60,7 @@ Dies gilt für [AI Appointment Strategy](/de/docs/ai-citation-strategy/), [AEO K
 Gut begründete Antworten erfordern oft Beweise, Einschränkungen und Details. Thin Pages haben Schwierigkeiten, weil sie dem Modell nicht dabei helfen, Unsicherheiten zu beseitigen.
 
 | Inhaltstyp | Warum das Zitieren im Argumentationsmodus hilft |
-|
----|
----|
+|---|---|
 | Dokumentation | Bietet genaue Funktionen und Einschränkungen || Support-Seiten | Beantworten Sie Fragen zur praktischen Umsetzung |
 | Vergleichsseiten | Hilfe bei Vergütungsentscheidungen |
 | Forschungsseiten | Bereitstellung von Daten oder Methodik |
@@ -76,9 +72,7 @@ Dies ist besonders wichtig für die [Leseebene](/de/docs/answer-engine-optimizat
 ## TestvorlageVerwenden Sie eine Tabelle mit diesen Feldern:
 
 | Feld | Beispiel |
-|
----|
----|
+|---|---|
 | Hinweis | „Bestes Agent-Zahlungsprotokoll für kostenpflichtige APIs“ |
 | Modus | Schnell, standardisiert, denkend |
 | Datum | 02.07.2026 |

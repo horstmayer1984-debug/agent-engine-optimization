@@ -1,6 +1,6 @@
 ---
-title: "エージェント UX と人間参加型の設計: インターフェイスの作成。"
-metaTitle: "エージェント UX と人間参加型の設計。"
+title: "エージェント UX と人間参加型の設計: インターフェイスの作成"
+metaTitle: "エージェント UX と人間参加型の設計"
 date: 2026-04-12
 weight: 86
 category: "Guide"

@@ -31,10 +31,7 @@ Im Moment braucht der Agent mehr als nur Inhalte. Sie benötigen Daten, Regeln, 
 ## Vergleich
 
 | Schicht | GEO | Agent Engine-Optimierung |
-|
----|
----|
----|
+|---|---|---|
 | Hauptziel | In KI-Antworten einbezogen werden | Von autonomen Agenten nutzbar sein |
 | Hauptausgabe | Erwähnung, Zitat, Zusammenfassung | Aufgabenerledigung, Transaktion, Anfrage |
 | Hauptvorteile | Inhalt, Entitäten, Autorität | Inhalte, Daten, API, Richtlinien, Workflows |
@@ -55,10 +52,10 @@ Das [AI Search Optimization Framework](/de/docs/ai-search-optimization/) erklär
 
 ## Entscheiden Sie, ob die Lücke in der Sichtbarkeit oder der Ausführung liegt
 
-Nutzen Sie die fehlgeschlagene User Journey, um die Disziplin auszuwählen. Wenn in einer KI-Antwort das Branding fehlt oder es falsch beschrieben wird, prüfen Sie die Klarheit der Entität, die Qualität der Quelle, interne Links und GEO-Zitiersignale. Wenn das Flag empfohlen wird, der Agent aber die Verfügbarkeit nicht überprüfen, keine Gesamtsumme berechnen oder die Aufgabe abschließen kann, liegt die Lücke in der Ausführungsschicht.| Beobachteter Fehler | Primäre Antwort |
-|
----|
----|
+Nutzen Sie die fehlgeschlagene User Journey, um die Disziplin auszuwählen. Wenn in einer KI-Antwort das Branding fehlt oder es falsch beschrieben wird, prüfen Sie die Klarheit der Entität, die Qualität der Quelle, interne Links und GEO-Zitiersignale. Wenn das Flag empfohlen wird, der Agent aber die Verfügbarkeit nicht überprüfen, keine Gesamtsumme berechnen oder die Aufgabe abschließen kann, liegt die Lücke in der Ausführungsschicht.
+
+| Beobachteter Fehler | Primäre Antwort |
+|---|---|
 | Die Marke kommt in den entsprechenden Antworten nicht vor | GEO und thematische Autoritätsarbeit |
 | Fakten werden falsch zitiert | Klarheit der Quellen und strukturierte Inhalte |
 | Agent kann Optionen nicht vergleichen | Deterministische Felder und Einschränkungen |

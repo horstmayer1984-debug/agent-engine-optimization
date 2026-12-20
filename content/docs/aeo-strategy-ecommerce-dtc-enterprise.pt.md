@@ -73,11 +73,7 @@ Substitua “solicitar uma demonstração” por ações específicas escritas: 
 ## Comparação: estratégia por tipo de negócio
 
 | Aparência | Comércio eletrônico tradicional | Marcas DTC | Empresa |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | Superfície competitiva primária | Preço e disponibilidade | Marca e qualidade do produto | Capacidade e conformidade |
 | OEA de primeira prioridade | Estrutura de dados do produto | Clareza da entidade | Documentação legível por máquina |
 | Sinal de chave de confiança | Precisão de inventário | Qualidade da revisão | Postura de conformidade |

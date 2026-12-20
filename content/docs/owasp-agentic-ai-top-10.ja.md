@@ -1,6 +1,6 @@
 ---
-title: "OWASP Agentic AI Top 10 および AEO セキュリティ。"
-metaTitle: "OWASP Agentic AI Top 10 および AEO セキュリティ。"
+title: "OWASP Agentic AI Top 10 および AEO セキュリティ"
+metaTitle: "OWASP Agentic AI Top 10 および AEO セキュリティ"
 date: 2026-05-17
 weight: 117
 category: "Guide"
@@ -48,10 +48,7 @@ SEO の従来のリスクは主に評判とインデックスです。 AEO リ�
 ## AEOセキュリティ管理マップ
 
 | AEO表面 |秘密の質問 |最小限の制御 |
-|
----|
----|
----|
+|---|---|---|
 |公開コンテンツ |エージェントは彼を信頼できるでしょうか? |出典、日付、実体の明確さ |
 | llms.txt |エージェントを安全にガイドしますか? |安定した関連リソースのみをリンクする |
 | MCP ツール |誰が彼らに電話できるでしょうか？ |権限と範囲 |

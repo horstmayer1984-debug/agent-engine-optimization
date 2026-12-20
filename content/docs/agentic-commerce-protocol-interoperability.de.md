@@ -29,10 +29,7 @@ Die bestehende Seite [UCP vs. ACP vs. MCP](/de/docs/ucp-vs-acp-vs-mcp/) vergleic
 ## Protokollrollenzuordnung
 
 | Protokoll oder Schicht | Hauptrolle | Handelsphase |
-|
----|
----|
----|
+|---|---|---|
 | UCP | Handelsfähigkeit, Warenkorb, Kasse, Interoperabilität nach dem Kauf | Entdeckung während des Auftragslebenszyklus |
 | AP2 | Autorisierung und nachweisbare Zahlungsmandate | Absicht, Zahlung, Zahlung |
 | PCM | Zugriff auf Tools und Kontext | Interne und externe Agenten-Workflows |
@@ -71,10 +68,10 @@ Warten Sie nicht darauf, dass ein Standard „siegt“. Entwerfen Sie stattdesse
 
 Ordnen Sie diese Konzepte dann im Laufe ihrer Reife den Protokollen zu.
 
-## Interoperabilitäts-Checkliste| Internes Objekt | Müssen sich dem Protokoll stellen |
-|
----|
----|
+## Interoperabilitäts-Checkliste
+
+| Internes Objekt | Müssen sich dem Protokoll stellen |
+|---|---|
 | Produkt | Schema, Feed, API-Katalog, UCP |
 | Warenkorb | UCP Cart API oder Business Cart |
 | Absicht | AP2-Mandat oder überprüfbare Absicht |

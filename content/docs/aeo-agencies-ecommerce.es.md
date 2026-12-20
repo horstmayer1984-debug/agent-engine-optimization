@@ -88,12 +88,7 @@ Para los niveles 2 y 3 (capa técnica y de ejecución), desarrollar capacidad in
 ## Comparación: niveles de agencia
 
 | Nivel | Enfoque | Costo típico por mes | Habilidades requeridas | Tiempo para obtener resultados |
-|
----|
----|
----|
----|
----|
+|---|---|---|---|---|
 | 1 Leer capa | Contenido, esquema, citas | 2.000 a 8.000 euros | Estrategia de contenidos, SEO | 4 a 8 semanas |
 | 2 AEO técnico | Feeds de productos, documentos API, auditorías | 5.000 a 15.000 euros | Contenido más ingeniería | 2 a 3 meses |
 | 3 Capa de ejecución | Protocolos, endpoints, pagos | 10.000 a 30.000 euros | Equipo completo de ingeniería | 3 a 6 meses |

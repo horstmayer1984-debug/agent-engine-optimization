@@ -44,9 +44,7 @@ Inclui:
 ##Modelo de problema pronto para agente
 
 | Campo do problema | Por que isso ajuda |
-|
----|
----|
+|---|---|
 | Declaração do problema | Evita desvios amplos |
 | Escopo | Define o que deve e o que não deve mudar |
 | Critérios de aceitação | Dá ao agente uma linha de chegada |
@@ -72,10 +70,10 @@ O problema é o aviso, mas também é um artefato do gerenciamento de projetos. 
 
 O [guia do desenvolvedor AEO](/pt/docs/developers-guide-aeo/) usa o mesmo princípio: tornar o sistema autoexplicativo.
 
-## Como é diferente da experiência clássica do desenvolvedorA experiência do desenvolvedor se concentra em ajudar os humanos a trabalhar mais rápido. A experiência do desenvolvedor pronto para agente também ajuda as máquinas a evitar suposições errôneas.| DX clássico | Agente pronto DX |
-|
----|
----|
+## Como é diferente da experiência clássica do desenvolvedorA experiência do desenvolvedor se concentra em ajudar os humanos a trabalhar mais rápido. A experiência do desenvolvedor pronto para agente também ajuda as máquinas a evitar suposições errôneas.
+
+| DX clássico | Agente pronto DX |
+|---|---|
 | O humano pode perguntar a um companheiro de equipe | Agente precisa de contexto escrito |
 | Conhecimento informal de configuração pode funcionar | A configuração deve ser reproduzível |
 | Revisor descobre evidências faltantes mais tarde | O agente precisa de um comando de teste com antecedência |

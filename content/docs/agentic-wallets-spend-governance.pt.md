@@ -34,9 +34,7 @@ Agentic Payments Suite e Mastercard Agent Pay da Fireblocks apontam para essa mu
 ## Controles de governança de gastos
 
 | Controle | Exemplo |
-|
----|
----|
+|---|---|
 | Limite de montante | Agente pode gastar até US$ 50 por compra |
 | Área comercial | Agente só pode comprar de fornecedores aprovados |
 | Escopo da categoria | Agente pode comprar material de escritório, não eletrônicos |
@@ -51,10 +49,7 @@ Esses controles são essenciais para a [camada de execução](/pt/docs/execution
 ## Tokens de cartão vs. carteiras Stablecoin
 
 | Modelo | Força | Restrição |
-|
----|
----|
----|
+|---|---|---|
 | Tokenização de rede de cartões | Aceitação de Empresa Familiar, Controles do Emissor, Regras de Disputas | Precisa de sinais de autorização e identidade do agente |
 | Carteira Stablecoin | Liquidação programável e fluxos de máquinas nativas | Requer controles de conformidade, custódia e reconciliação |
 | Crédito em conta | Útil para SaaS e API | Limitado a uma plataforma |

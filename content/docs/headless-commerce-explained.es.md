@@ -48,10 +48,7 @@ El objetivo no es "quedarse sin cabeza". El objetivo es una experiencia comercia
 ## Beneficios y riesgos
 
 | Área | Beneficio | Riesgo |
-|
----|
----|
----|
+|---|---|---|
 | Diseño | Control total del escaparate | Más ingeniería frontend |
 | Rendimiento | Las páginas estáticas o renderizadas por el servidor pueden ser rápidas | Un JavaScript deficiente puede hacer que las páginas sean más lentas |
 | Multicanal | Un backend puede servir a muchos frontends | Más trabajo de coherencia de datos |

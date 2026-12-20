@@ -38,10 +38,7 @@ O Circle Agent Stack fica diretamente nessa [camada de execução](/pt/docs/exec
 ## Componentes principais e implicações do AEO
 
 | Componente | O que isso faz | Implicação do AEO |
-|
----|
----|
----|
+|---|---|---|
 | Carteiras de Agentes | Permitir que os agentes mantenham e transacionem fundos dentro de políticas definidas | Os agentes podem pagar sem expor chaves privadas brutas ou depender de pagamento humano |
 | Círculo CLI | Fornece a corretores e desenvolvedores uma interface de comando para carteiras, transferências, swaps e APIs compatíveis com x402 | Ferramentas de agente tornam-se programáveis ​​e mais fáceis de testar |
 | Mercado de Agentes | Ajuda os agentes a descobrirem serviços pelos quais podem avaliar e pagar | A visibilidade do mercado torna-se outra camada de descoberta |
@@ -65,10 +62,7 @@ O pagamento tradicional é muito pesado para essas tarefas. Um formulário de ca
 Circle Agent Stack não significa que todos os sites precisam aceitar USDC amanhã. Isso significa que as equipes devem separar três camadas em seu roteiro.
 
 | Camada | O que preparar | Exemplo |
-|
----|
----|
----|
+|---|---|---|
 | Ler camada | Páginas claras, dados estruturados, restrições de produtos/serviços | Uma página de preços com unidades de uso exatas |
 | Camada de capacidade | APIs e ações legíveis por máquina | `get_price`, `create_order`, `verify_access` |
 | Camada de pagamento | Via de pagamento utilizável pelo agente | x402 ou uma API de pagamento que retorna confirmação determinística |

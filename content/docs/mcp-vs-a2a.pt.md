@@ -29,10 +29,7 @@ Fontes primárias:
 - [Blog do desenvolvedor do Google: A2A doada à Linux Foundation](https://developers.googleblog.com/google-cloud-donates-a2a-to-linux-foundation/)
 
 | Pergunta | PCM | A2A |
-|
----|
----|
----|
+|---|---|---|
 | Quem fala com quem? | Ferramentas do agente cliente para servidor | De agente para agente |
 | Objeto principal | Ferramenta, recurso, aviso | Tarefa |
 | O melhor para | Capacidades de acesso | Trabalho de coordenação |
@@ -73,9 +70,7 @@ O [guia AEO multiagente](/pt/docs/multi-agent-aeo/) explica por que isso é impo
 ## Por que muitos sistemas precisam de ambos
 
 | Camada | Protocolo provável |
-|
----|
----|
+|---|---|
 | Agente lê ou executa uma ferramenta | PCM |
 | Agente delega uma tarefa a outro agente | A2A |
 | Agente paga por um serviço | x402, UCP, ACP ou outra camada de pagamento |
@@ -94,9 +89,7 @@ Imagine um fluxo de trabalho de compras B2B:
 ## Tabela de decisão
 
 | Se precisar... | Comece com... |
-|
----|
----|
+|---|---|
 | Um agente ligando para as ferramentas do seu produto | PCM |
 | Colaboração entre agentes entre empresas | A2A |
 | Status e delegação de tarefas | A2A |

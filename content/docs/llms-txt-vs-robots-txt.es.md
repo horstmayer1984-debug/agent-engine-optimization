@@ -21,11 +21,7 @@ keywords:
 ## La breve comparación
 
 | Archivo | Trabajo principal | Lector típico | Estado de las normas |
-|
----|
----|
----|
----|
+|---|---|---|---|
 | `robots.txt` | Reglas de permiso de rastreo | Búsqueda y otros rastreadores | Protocolo establecido interpretado por los principales rastreadores |
 | `llms.txt` | Resumen del sitio seleccionado y enlaces clave | Herramientas y agentes orientados a LLM | Convención emergente |
 
@@ -65,9 +61,7 @@ La [guía llms.txt](/es/docs/programming-llms-txt/) cubre los detalles de implem
 Los nombres de archivos parecen similares y ambos se encuentran en la raíz del dominio. Pero responden a preguntas diferentes:
 
 | Pregunta | Archivo correcto |
-|
----|
----|
+|---|---|
 | ¿Puede este robot rastrear `/private/`? | `robots.txt` |
 | ¿Qué documentos debería leer primero un agente? | `llms.txt` |
 | ¿Dónde está el mapa del sitio? | Generalmente `robots.txt`, a veces también vinculado en `llms.txt` |
