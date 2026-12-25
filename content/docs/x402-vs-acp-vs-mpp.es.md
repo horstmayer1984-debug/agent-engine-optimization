@@ -2,7 +2,7 @@
 title: "x402 vs ACP vs MPP: capa de pago, capa de pago, capa de pago"
 metaTitle: "x402 vs ACP vs MPP: Comparación de protocolos"
 date: 2026-05-08
-weight: 119
+weight: 130
 category: "Architecture"
 description: "Compare x402, ACP y MPP para pagos de agentes con IA, incluidos micropagos HTTP, pago de agentes, sesiones, streaming, monedas fiduciarias y monedas estables."
 metaDescription: "Compare x402, ACP y MPP para pagos de agentes con IA, incluidos micropagos HTTP, pago de agentes, sesiones, streaming, monedas fiduciarias y monedas estables."

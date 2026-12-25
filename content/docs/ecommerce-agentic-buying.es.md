@@ -2,7 +2,7 @@
 title: "La guía de comercio electrónico para la optimización y la compra"
 metaTitle: "La guía de comercio electrónico para la optimización y la compra"
 date: 2026-03-22
-weight: 21
+weight: 25
 category: "Industry"
 description: "Cómo las tiendas en línea deben reestructurar los datos de productos, los sistemas de inventario, los flujos de pago y las políticas para vender directamente."
 metaDescription: "Cómo las tiendas en línea deben reestructurar los datos de productos, los sistemas de inventario, los flujos de pago y las políticas para vender directamente."

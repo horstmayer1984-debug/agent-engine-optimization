@@ -2,7 +2,7 @@
 title: "12 praktische AEO-Tipps für vorbereitete Websites"
 metaTitle: "12 praktische AEO-Tipps für vorbereitete Websites"
 date: 2026-05-08
-weight: 116
+weight: 124
 category: "Guide"
 description: "Nutzen Sie 12 praktische Tipps von AEO, um es KI-Agenten zu erleichtern, Websites zu entdecken, zu verstehen, zu überprüfen, ihnen zu vertrauen und darauf zu reagieren."
 metaDescription: "Nutzen Sie 12 praktische Tipps von AEO, um es KI-Agenten zu erleichtern, Websites zu entdecken, zu verstehen, zu überprüfen, ihnen zu vertrauen und darauf zu"

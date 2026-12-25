@@ -2,7 +2,7 @@
 title: "SEO sem cabeça: como otimizar sites desacoplados"
 metaTitle: "SEO sem cabeça: como otimizar sites desacoplados"
 date: 2026-05-23
-weight: 141
+weight: 173
 category: "Guide"
 description: "Headless SEO explica como otimizar CMS, comércio e arquiteturas de aplicativos da web dissociadas para rastreabilidade, metadados e desempenho."
 metaDescription: "Headless SEO explica como otimizar CMS, comércio e arquiteturas de aplicativos da web dissociadas para rastreabilidade, metadados e desempenho."
@@ -18,7 +18,7 @@ keywords:
 
 Headless SEO é a prática de tornar sites desacoplados rastreáveis, indexáveis, rápidos e compreensíveis. Aplica-se quando o back-end de conteúdo ou comércio é separado do front-end. A regra principal é simples: a interface deve entregar um documento completo e pesquisável, e não apenas um aplicativo que busca conteúdo após o carregamento.
 
-##O que o SEO sem cabeça cobre
+## O que o SEO sem cabeça cobre
 
 Headless SEO é mais amplo do que Headless CMS SEO. Pode incluir:
 
@@ -32,7 +32,7 @@ Headless SEO é mais amplo do que Headless CMS SEO. Pode incluir:
 
 Para obter orientações mais detalhadas sobre CMS, leia [Headless CMS SEO](/pt/docs/headless-cms-seo/). Veja [impacto do headless CMS no SEO](/pt/docs/headless-cms-impact-on-seo/). Para negociação, leia [Explicação sobre negociação sem cabeça](/pt/docs/headless-commerce-explained/).
 
-##Prioridades de SEO sem cabeça
+## Prioridades de SEO sem cabeça
 
 | Prioridade | O que verificar |
 |---|---|
@@ -58,9 +58,9 @@ A estratégia de renderização está no cerne do SEO sem cabeça.
 
 A documentação do Next.js descreve a geração estática e a renderização do lado do servidor como opções oficiais de renderização. A escolha certa depende dos requisitos de frescor, escala e rastreamento.
 
-##O problema do shell do aplicativo
+## O problema do shell do aplicativo
 
-Muitos sites headless enviam acidentalmente o shell de um aplicativo: um cabeçalho, um estado de carregamento e JavaScript que então preenche o conteúdo. Isso pode funcionar para usuários com navegadores modernos, mas é frágil para extração de SEO e IA. O [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) do Google explica que a pesquisa processa JavaScript, mas as páginas ainda podem travar quando os recursos são bloqueados, os códigos de status estão incorretos ou o conteúdo fica indisponível após a renderização.
+Muitos sites headless enviam acidentalmente o shell de um aplicativo: um cabeçalho, um estado de carregamento e JavaScript que então preenche o conteúdo. Isso pode funcionar para usuários com navegadores modernos, mas é frágil para extração de SEO e IA. O [JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) do Google explica que a pesquisa processa JavaScript, mas as páginas ainda podem travar quando os recursos são bloqueados, os códigos de status estão incorretos ou o conteúdo fica indisponível após a renderização.
 
 Para páginas de pesquisa importantes, torne o HTML útil antes de hidratá-lo.
 
@@ -109,4 +109,4 @@ Sim, quando o site expõe conteúdo estruturado, baseado em fontes e rastreável
 
 ## Fontes
 
-Principais referências: [Google JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [Documentação de renderização Next.js] (https://nextjs.org/docs/pages/building-your-application/rendering) e [Estratégias de renderização SEO Next.js] (https://nextjs.org/learn/seo/rendering-strategies).
+Principais referências: [Google JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [Documentação de renderização Next.js](https://nextjs.org/docs/pages/building-your-application/rendering) e [Estratégias de renderização SEO Next.js](https://nextjs.org/learn/seo/rendering-strategies).

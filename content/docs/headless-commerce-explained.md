@@ -2,7 +2,7 @@
 title: "Headless Commerce Explained: Benefits, Risks, SEO, and Best Use Cases"
 metaTitle: "Headless Commerce: Benefits, Risks, and SEO"
 date: 2026-05-13
-weight: 123
+weight: 140
 category: "Guide"
 description: "Learn what headless commerce is, how it works, when it helps online shops, and when it creates unnecessary cost and complexity."
 metaDescription: "Learn what headless commerce is, how it works, when it helps online shops, and when it creates unnecessary cost and complexity."

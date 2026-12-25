@@ -2,7 +2,7 @@
 title: "Headless CMS vs. traditionelles CMS: Was ist besser?"
 metaTitle: "Headless CMS vs. klassisches CMS: Unterschiede, SEO, Kosten"
 date: 2026-11-25
-weight: 122
+weight: 138
 category: "Guide"
 aliases:
   - /de/docs/cms-vs-headless-cms/

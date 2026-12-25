@@ -2,7 +2,7 @@
 title: "Cloudflare Monetization Gateway と x402: それが意味するもの"
 metaTitle: "Cloudflare収益化ゲートウェイとx402"
 date: 2026-07-02
-weight: 191
+weight: 215
 category: "Analysis"
 description: "CloudflareのMonetization Gatewayは、x402を使用してページ、API、データセット、MCPツールの料金を請求します。 AEO と支払いの影響について学びます。"
 metaDescription: "CloudflareのMonetization Gatewayは、x402を使用してページ、API、データセット、MCPツールの料金を請求します。 AEO と支払いの影響について学びます。"

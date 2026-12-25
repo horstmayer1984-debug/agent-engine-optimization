@@ -2,7 +2,7 @@
 title: "x402 vs. ACP vs. MPP: Zahlungsschicht, Zahlungsschicht, Zahlungsschicht"
 metaTitle: "x402 vs. ACP vs. MPP: Vergleich der Protokolle"
 date: 2026-05-08
-weight: 119
+weight: 130
 category: "Architecture"
 description: "Vergleichen Sie x402, ACP und MPP für KI-Agentenzahlungen, einschließlich HTTP-Mikrozahlungen, Agentenzahlungen, Sitzungen, Streaming, Fiat-Währungen und Stablecoins."
 metaDescription: "Vergleichen Sie x402, ACP und MPP für KI-Agentenzahlungen, einschließlich HTTP-Mikrozahlungen, Agentenzahlungen, Sitzungen, Streaming, Fiat-Währungen und"

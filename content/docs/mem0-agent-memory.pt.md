@@ -2,7 +2,7 @@
 title: "mem0 Memória do agente: por que o contexto é persistente"
 metaTitle: "mem0 Memória do agente: AEO, consentimento e personalização"
 date: 2026-06-28
-weight: 181
+weight: 207
 category: "Architecture"
 description: "mem0 é uma camada de memória popular para agentes de IA. Aprenda como a memória persistente altera o AEO, a personalização e o consentimento."
 metaDescription: "mem0 é uma camada de memória popular para agentes de IA. Aprenda como a memória persistente altera o AEO, a personalização e o consentimento."
@@ -26,7 +26,7 @@ Para a AEO, a questão importante não é qual sistema de memória vence. É o q
 
 Leia isto em conjunto com [Engenharia de contexto para AEO](/pt/docs/context-engineering-aeo/) e [Loops de feedback do agente](/pt/docs/agent-feedback-loops/).
 
-##Qual agente altera a memória?
+## Qual agente altera a memória?
 
 | Tipo de memória | Envolvimento do site |
 |---|---|

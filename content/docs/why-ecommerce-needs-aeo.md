@@ -2,7 +2,7 @@
 title: "Why Ecommerce Brands Need AEO: Strategy and Implementation for 2026"
 metaTitle: "Why Ecommerce Brands Need AEO for AI Agents"
 date: 2026-03-22
-weight: 33
+weight: 38
 category: "Analysis"
 description: "Ecommerce brands that ignore AEO lose visibility in AI-generated answers. A four-phase implementation strategy from schema foundations to agentic readiness."
 metaDescription: "Ecommerce brands that ignore AEO lose visibility in AI-generated answers. A four-phase implementation strategy from schema foundations to agentic readiness."

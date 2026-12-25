@@ -11,7 +11,7 @@ keywords:
   - "Jina Reader"
   - "extração AEO"
 date: 2026-11-22
-weight: 210
+weight: 234
 category: "Código Aberto"
 ---
 

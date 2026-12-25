@@ -2,7 +2,7 @@
 title: "Circle Agent Stack: o que significa para a AEO"
 metaTitle: "Circle Agent Stack e AEO"
 date: 2026-05-17
-weight: 108
+weight: 110
 category: "Analysis"
 description: "Circle Agent Stack oferece carteiras de agentes de IA, pagamentos x402, ferramentas CLI e mercados. Saiba o que está mudando para AEOs e negociação de agentes."
 metaDescription: "Circle Agent Stack oferece carteiras de agentes de IA, pagamentos x402, ferramentas CLI e mercados. Saiba o que está mudando para AEOs e negociação de"
@@ -57,7 +57,7 @@ Para o AEO, isso é importante porque muitas tarefas do agente são granulares:-
 
 O pagamento tradicional é muito pesado para essas tarefas. Um formulário de cartão, fatura ou chamada de vendas não é adequado para um agente que precisa concluir uma tarefa em segundos.
 
-##O que os proprietários de sites devem fazer agora
+## O que os proprietários de sites devem fazer agora
 
 Circle Agent Stack não significa que todos os sites precisam aceitar USDC amanhã. Isso significa que as equipes devem separar três camadas em seu roteiro.
 

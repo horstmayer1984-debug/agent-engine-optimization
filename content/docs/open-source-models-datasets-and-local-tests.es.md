@@ -13,7 +13,7 @@ keywords:
   - "GEO-bench"
   - "Mind2Web"
 date: 2026-11-22
-weight: 214
+weight: 238
 category: "Código Abierto"
 ---
 

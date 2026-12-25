@@ -2,7 +2,7 @@
 title: "Lista de verificación para la optimización del motor"
 metaTitle: "Lista de verificación de optimización del motor de respuestas"
 date: 2026-04-29
-weight: 130
+weight: 152
 category: "Guide"
 description: "Utilice esta lista de verificación de optimización del motor de respuesta para que su contenido sea más claro, más extraíble y más útil para los sistemas."
 metaDescription: "Utilice esta lista de verificación de optimización del motor de respuesta para que su contenido sea más claro, más extraíble y más útil para los sistemas."

@@ -11,7 +11,7 @@ keywords:
   - "agentenfähige Infrastruktur"
 date: 2026-11-25
 lastmod: 2026-11-28
-weight: 3
+weight: 4
 category: "Architecture"
 sitemap:
   priority: 0.8

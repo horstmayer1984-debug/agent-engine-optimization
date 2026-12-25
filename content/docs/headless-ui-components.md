@@ -3,7 +3,7 @@ title: "Headless UI Components: Meaning, Benefits, Risks, and Use Cases"
 metaTitle: "What Is Headless UI? Meaning, Components & Examples (2026)"
 date: 2026-05-13
 lastmod: 2026-12-13
-weight: 125
+weight: 144
 category: "Guide"
 description: "Headless UI components provide state, keyboard navigation, focus management, and ARIA accessibility without forcing visual CSS. Compare styled vs. headless UI libraries."
 metaDescription: "What does headless UI mean? Unstyled components that manage ARIA, focus, and keyboard logic while you own the CSS. Compare trade-offs, React/SaaS use cases, and SEO."

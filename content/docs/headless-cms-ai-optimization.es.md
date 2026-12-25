@@ -2,7 +2,7 @@
 title: "CMS sin cabeza para la optimización de la IA: tradicional frente"
 metaTitle: "CMS sin cabeza para la optimización de la IA: tradicional frente"
 date: 2026-05-23
-weight: 143
+weight: 174
 category: "Analysis"
 description: "Descubra en qué se diferencian las arquitecturas de CMS sin cabeza y CMS tradicionales en cuanto a optimización de IA, búsqueda de IA, contenido estructurado."
 metaDescription: "Descubra en qué se diferencian las arquitecturas de CMS sin cabeza y CMS tradicionales en cuanto a optimización de IA, búsqueda de IA, contenido estructurado."

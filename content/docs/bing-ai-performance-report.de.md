@@ -2,7 +2,7 @@
 title: "Bing AI-Leistungsbericht für GEO"
 metaTitle: "Bing AI-Leistungsbericht: GEO- und AEO-Leitfaden"
 date: 2026-05-17
-weight: 111
+weight: 115
 category: "Guide"
 description: "Bing Webmaster Tools AI Performance zeigt AI-Zitate, unterstützte Abfragen und zitierte Seiten an. Erfahren Sie, wie Sie es für GEO und AEO verwenden."
 metaDescription: "Bing Webmaster Tools AI Performance zeigt AI-Zitate, unterstützte Abfragen und zitierte Seiten an. Erfahren Sie, wie Sie es für GEO und AEO verwenden."

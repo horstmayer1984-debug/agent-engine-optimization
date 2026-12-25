@@ -2,7 +2,7 @@
 title: "Lista de verificação AEO SEO: 25 verificações"
 metaTitle: "Lista de verificação AEO SEO: 25 verificações prontas"
 date: 2026-06-16
-weight: 161
+weight: 192
 category: "Guide"
 description: "Use esta lista de verificação AEO SEO para melhorar a rastreabilidade, citações de IA, conteúdo estruturado e links internos."
 metaDescription: "Use esta lista de verificação AEO SEO para melhorar a rastreabilidade, citações de IA, conteúdo estruturado e links internos."
@@ -100,4 +100,4 @@ Repita após grandes alterações de conteúdo, atualizações de protocolo, lan
 
 ## Fontes
 
-Principais fontes: [Guia de primeiros passos do Google SEO] (https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [Documentação de recursos de IA do Google] (https://developers.google.com/search/docs/appearance/ai-features) e [Documentação do relatório de desempenho do Search Console] (https://support.google.com/webmasters/answer/7576553).
+Principais fontes: [Guia de primeiros passos do Google SEO](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [Documentação de recursos de IA do Google](https://developers.google.com/search/docs/appearance/ai-features) e [Documentação do relatório de desempenho do Search Console](https://support.google.com/webmasters/answer/7576553).

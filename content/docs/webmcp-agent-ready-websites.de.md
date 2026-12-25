@@ -3,7 +3,7 @@ title: "WebMCP für agentenbereite Websites"
 metaTitle: "WebMCP für agentenbereite Websites: Leitfaden"
 date: 2026-05-17
 lastmod: 2026-11-28
-weight: 109
+weight: 111
 category: "Architecture"
 description: "WebMCP ermöglicht es Websites, native Browser-Tools KI-Agenten zur Verfügung zu stellen. Erfahren Sie, wann Sie WebMCP verwenden sollten und wie es sich von MCP unterscheidet."
 metaDescription: "WebMCP ermöglicht Websites browser-native Tools. Behandelt experimentelle Tools (AI SDK, mcp-handler, agent-browser) und Chrome-Test-Flags (Nov. 2026)."
@@ -39,7 +39,7 @@ Primärquellen:
 | Entdeckungsmethode | MCP Server kündigt Tools an | Seite registriert Tools deklarativ oder mit JavaScript |
 | AEO-Funktion | Ausführungsschicht für APIs und Dienste | Ausführungsschicht für Webschnittstellen |
 
-Der [MCP vs. API-Leitfaden] (/docs/mcp-vs-api-for-agents/) erklärt MCP auf der Serverseite. WebMCP fügt eine Ebene auf Seitenebene für Websites hinzu, bei denen der Browser noch Teil der Benutzerreise ist.
+Der [MCP vs. API-Leitfaden](/docs/mcp-vs-api-for-agents/) erklärt MCP auf der Serverseite. WebMCP fügt eine Ebene auf Seitenebene für Websites hinzu, bei denen der Browser noch Teil der Benutzerreise ist.
 
 ## Warum WebMCP AEO ändert
 
@@ -99,7 +99,7 @@ toolname="request_audit"
 tooldescription="Request an AEO readiness audit for a website. Use when the user wants a human review of AI search, crawler, and execution-layer readiness."
 ```
 
-Agenten benötigen Absichten, erforderliche Eingaben und erwartete Ergebnisse. Das [Agent Buttons and Action Outline Guide] (/docs/agent-buttons-action-schema/) behandelt das gleiche Prinzip für Aktionsanweisungen über WebMCP hinaus.
+Agenten benötigen Absichten, erforderliche Eingaben und erwartete Ergebnisse. Das [Agent Buttons and Action Outline Guide](/docs/agent-buttons-action-schema/) behandelt das gleiche Prinzip für Aktionsanweisungen über WebMCP hinaus.
 
 ## SEO- und AEO-Auswirkungen
 

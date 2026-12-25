@@ -2,7 +2,7 @@
 title: "Multi-Agent Systems and AEO: Optimizing for Orchestrated AI Workflows"
 metaTitle: "Multi-Agent Systems and AEO: Website Readiness Guide"
 date: 2026-03-18
-weight: 13
+weight: 14
 category: "Architecture"
 description: "Learn how Multi-Agent AEO structures content, tools, permissions, and workflows for coordinated machine-to-machine interaction."
 metaDescription: "Learn how websites should support coordinated machine interaction when multiple AI agents plan, compare, delegate, and execute tasks together."

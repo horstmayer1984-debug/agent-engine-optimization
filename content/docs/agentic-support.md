@@ -2,7 +2,7 @@
 title: "Agentic Customer Support: From Knowledge Retrieval to Executable Resolution"
 metaTitle: "Agentic Customer Support: Execution Guide"
 date: 2026-03-22
-weight: 22
+weight: 27
 category: "Analysis"
 description: "Better retrieval helps AI agents understand support issues. It does not resolve them. How to build executable support workflows with bounded actions, policy."
 metaDescription: "Build executable support workflows with bounded actions, policy awareness, state visibility, escalation rules, and verification, not retrieval alone."

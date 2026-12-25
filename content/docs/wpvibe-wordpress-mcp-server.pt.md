@@ -2,7 +2,7 @@
 title: "Servidor MCP WordPress da WPVibe: o que significa para fluxos CMS prontos para agentes"
 metaTitle: "Servidor MCP WordPress da WPVibe"
 date: 2026-07-02
-weight: 197
+weight: 221
 category: "Tool"
 description: "WPVibe conecta WordPress a clientes de IA compatíveis com MCP. Saiba o que isso significa para operações, aprovações e AEO de CMS prontos para agentes."
 metaDescription: "WPVibe conecta WordPress a clientes de IA compatíveis com MCP. Saiba o que isso significa para operações, aprovações e AEO de CMS prontos para agentes."
@@ -50,7 +50,7 @@ Isso se conecta a [API MCP vs Agente](/pt/docs/mcp-vs-api-for-agents/), [Como im
 
 ## O padrão de aprovação é o verdadeiro sinal
 
-A postagem do WPVibe de 1º de julho de 2026 sobre [aprovações visíveis] (https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/) destaca um problema central para sites prontos para agentes: IA com acesso de gravação precisa de portas de aprovação, não de confiança cega.
+A postagem do WPVibe de 1º de julho de 2026 sobre [aprovações visíveis](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/) destaca um problema central para sites prontos para agentes: IA com acesso de gravação precisa de portas de aprovação, não de confiança cega.
 
 Bons fluxos de trabalho de agente-CMS devem:
 
@@ -62,7 +62,7 @@ Bons fluxos de trabalho de agente-CMS devem:
 6. tornar as credenciais revogáveis
 7. Separe a inspeção somente leitura das ações de gravação
 
-Estes são controles [humanos no circuito] (/docs/agent-ux-human-in-the-loop/), e não polimento opcional.
+Estes são controles [humanos no circuito](/docs/agent-ux-human-in-the-loop/), e não polimento opcional.
 
 ## Quando um servidor WordPress MCP faz sentido
 
@@ -104,4 +104,4 @@ Não diretamente. Pode melhorar a qualidade do fluxo de trabalho e a manutençã
 
 ## Fontes
 
-Principais fontes: [WPVibe](https://wpvibe.ai/), [plugin Vibe AI no WordPress.org](https://wordpress.org/plugins/vibe-ai/) e [atualização de aprovações visíveis do WPVibe](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/). Contexto do protocolo: [Documentação do protocolo de contexto do modelo] (https://modelcontextprotocol.io/docs/getting-started/intro).
+Principais fontes: [WPVibe](https://wpvibe.ai/), [plugin Vibe AI no WordPress.org](https://wordpress.org/plugins/vibe-ai/) e [atualização de aprovações visíveis do WPVibe](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/). Contexto do protocolo: [Documentação do protocolo de contexto do modelo](https://modelcontextprotocol.io/docs/getting-started/intro).

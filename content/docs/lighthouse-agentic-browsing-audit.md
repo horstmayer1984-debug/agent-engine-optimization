@@ -2,7 +2,7 @@
 title: "Lighthouse Agentic Browsing Audit Guide"
 metaTitle: "Lighthouse Agentic Browsing Audit: AEO Guide"
 date: 2026-05-17
-weight: 110
+weight: 113
 category: "Guide"
 description: "Chrome Lighthouse now includes experimental agentic browsing checks. Learn what llms.txt, WebMCP, and agent readiness audits mean."
 metaDescription: "Chrome Lighthouse now includes experimental agentic browsing checks. Learn what llms.txt, WebMCP, and agent readiness audits mean."

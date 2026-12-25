@@ -2,7 +2,7 @@
 title: "Der E-Commerce-Leitfaden zur Optimierung und zum Einkauf"
 metaTitle: "Der E-Commerce-Leitfaden zur Optimierung und zum Einkauf"
 date: 2026-03-22
-weight: 21
+weight: 25
 category: "Industry"
 description: "Wie Online-Shops Produktdaten, Bestandssysteme, Zahlungsflüsse und Richtlinien neu strukturieren müssen, um direkt verkaufen zu können."
 metaDescription: "Wie Online-Shops Produktdaten, Bestandssysteme, Zahlungsflüsse und Richtlinien neu strukturieren müssen, um direkt verkaufen zu können."

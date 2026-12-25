@@ -62,7 +62,7 @@ Até o final de 2026, espera-se a integração entre o x402 e o Agent Payments P
 | Risco do vendedor | Bloquear | Neutro e interoperável |
 | Resolução de litígios | Política da empresa | Garantia de contrato inteligente mais processo comunitário |
 
-O [artigo do Universal Control Plane] (/docs/universal-control-plane/) explica como a governança x402 se integra à governança mais ampla da camada de execução.
+O [artigo do Universal Control Plane](/docs/universal-control-plane/) explica como a governança x402 se integra à governança mais ampla da camada de execução.
 
 ---
 

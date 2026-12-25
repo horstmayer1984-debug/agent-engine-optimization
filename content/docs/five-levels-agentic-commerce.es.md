@@ -2,7 +2,7 @@
 title: "Los 5 niveles del comercio agente: un modelo de ciclo de vida"
 metaTitle: "Los 5 niveles del comercio agente: un modelo de ciclo de vida"
 date: 2026-05-23
-weight: 149
+weight: 180
 category: "Framework"
 description: "Comprenda los cinco niveles del comercio de agentes: descubrimiento, intención, delegación, carrito, pago, política, cumplimiento y lealtad."
 metaDescription: "Comprenda los cinco niveles del comercio de agentes: descubrimiento, intención, delegación, carrito, pago, política, cumplimiento y lealtad."

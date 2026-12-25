@@ -2,7 +2,7 @@
 title: "Fireblocks Agentic Payments Suite: o que significa para o comércio de agentes"
 metaTitle: "Fireblocks Agentic Payments Suite"
 date: 2026-05-23
-weight: 132
+weight: 158
 category: "Analysis"
 description: "Fireblocks lançou um pacote de pagamentos de agentes para pagamentos de agentes baseados em stablecoin. Descubra como ele se encaixa em x402, MPP, carteiras e governança."
 metaDescription: "Fireblocks lançou um pacote de pagamentos de agentes para pagamentos de agentes baseados em stablecoin. Descubra como ele se encaixa em x402, MPP, carteiras"
@@ -26,7 +26,7 @@ A Fireblocks também afirma que o pacote oferece suporte a padrões emergentes d
 
 Para contextualizar, consulte os guias existentes para [protocolos de pagamento de agente](/pt/docs/agent-payment-protocols-compared/), [pagamentos de agente x402](/pt/docs/x402-agent-payments/) e [Pilha de agente circular](/pt/docs/circle-agent-stack-agent-payments/).
 
-##Por que isso é diferente de uma carteira normal?
+## Por que isso é diferente de uma carteira normal?
 
 Uma carteira normal pressupõe que um ser humano aprova a transação diretamente. Os pagamentos aos agentes introduzem um problema de delegação: um agente de IA pode ser autorizado a gastar apenas sob regras específicas.
 

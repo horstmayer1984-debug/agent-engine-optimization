@@ -2,7 +2,7 @@
 title: "eコマース、DTCブランド、企業向けのAEO戦略"
 metaTitle: "EC・DTC・企業向けAEO戦略：違いと優先順位"
 date: 2026-04-19
-weight: 112
+weight: 116
 category: "Guide"
 description: "従来の電子商取引、消費者直販ブランド、企業組織の 3 つのタイプのビジネス向けのカスタム AEO 戦略。"
 metaDescription: "EC、DTCブランド、大企業向けのAEO戦略を比較。共通のフレームワークの中で優先順位がどう変わるかを解説します。"

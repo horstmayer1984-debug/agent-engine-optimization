@@ -3,7 +3,7 @@ title: "Agentenauthentifizierung für den Handel: FIDO, AP2 und Absicht"
 metaTitle: "Agentenauthentifizierung für den Handel"
 date: 2026-05-25
 lastmod: 2026-11-28
-weight: 152
+weight: 183
 category: "Architecture"
 description: "Erfahren Sie, wie sich die Agentenauthentifizierung für den Handel entwickelt, wie FIDO, AP2 und Verifiable Intent den delegierten Einkauf unterstützen und was sie tun sollten."
 metaDescription: "Warum Zugangsdatenaustausch bei KI-Agenten scheitert und wie FIDO, AP2 und Verifiable Intent delegiertes Kaufen sichern – inkl. US-Bankregeln Nov. 2026."

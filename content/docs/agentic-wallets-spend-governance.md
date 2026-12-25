@@ -2,7 +2,7 @@
 title: "Agentic Wallets and Spend Governance: How AI Agents Pay Safely"
 metaTitle: "Agentic Wallets and Spend Governance"
 date: 2026-05-25
-weight: 153
+weight: 184
 category: "Architecture"
 description: "Learn how agentic wallets, spend limits, tokenization, audit trails, and policy controls make AI-agent payments safer for merchants and users."
 metaDescription: "Learn how agentic wallets, spend limits, tokenization, audit trails, and policy controls make AI-agent payments safer for merchants and users."

@@ -2,7 +2,7 @@
 title: "Fluxos de trabalho multiagentes da CrewAI: o que deveriam"
 metaTitle: "Fluxos de trabalho da CrewAI: preparação do site"
 date: 2026-06-28
-weight: 180
+weight: 206
 category: "Architecture"
 description: "CrewAI é uma estrutura multiagente popular. Descubra o que os fluxos de trabalho de agentes baseados em funções significam para a estrutura do AEO."
 metaDescription: "CrewAI é uma estrutura multiagente popular. Descubra o que os fluxos de trabalho de agentes baseados em funções significam para a estrutura do AEO."

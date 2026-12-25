@@ -2,7 +2,7 @@
 title: "Motores de políticas de agentes comerciales: reglas para vender"
 metaTitle: "Motores de políticas de agentes comerciales: reglas y controles"
 date: 2026-05-25
-weight: 154
+weight: 185
 category: "Guide"
 description: "Descubra por qué los comerciantes necesitan motores de políticas para los agentes de IA, qué reglas definir y cómo la política del agente se conecta."
 metaDescription: "Descubra por qué los comerciantes necesitan motores de políticas para los agentes de IA, qué reglas definir y cómo la política del agente se conecta."
@@ -57,7 +57,7 @@ Aquí es donde [AEO](/es/docs/what-is-aeo/) pasa del contenido a la gobernanza.
 | Autorización de pago | ¿El pago es válido y autorizado? |
 | Sistema de cumplimiento | ¿Podemos entregar este pedido según lo prometido? |
 
-Los sistemas de fraude son necesarios, pero no definen su postura comercial hacia los agentes de IA. Los [cinco niveles de comercio de agentes] (/docs/five-levels-agentic-commerce/) muestran por qué esa postura debería cambiar a medida que los agentes pasan de la investigación a la compra delegada.
+Los sistemas de fraude son necesarios, pero no definen su postura comercial hacia los agentes de IA. Los [cinco niveles de comercio de agentes](/docs/five-levels-agentic-commerce/) muestran por qué esa postura debería cambiar a medida que los agentes pasan de la investigación a la compra delegada.
 
 ## Lista de verificación de implementación
 
@@ -69,7 +69,7 @@ Los sistemas de fraude son necesarios, pero no definen su postura comercial haci
 6. Registre las decisiones de políticas con códigos de motivo.7. Publicar resúmenes de políticas públicas cuando sea útil.
 8. Revisar las reglas después de cada nueva integración de protocolo.
 
-La [guía de ejecución de comercio agente] (/docs/agentic-commerce-execution/) explica cómo la política se adapta a los flujos de transacciones.
+La [guía de ejecución de comercio agente](/docs/agentic-commerce-execution/) explica cómo la política se adapta a los flujos de transacciones.
 
 ## Implicaciones AEO
 

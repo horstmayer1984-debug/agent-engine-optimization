@@ -2,7 +2,7 @@
 title: "Otimizar as Google AI Overviews: o que os donos de sites devem fazer"
 metaTitle: "Otimizar as Google AI Overviews"
 date: 2026-04-29
-weight: 127
+weight: 146
 category: "Guide"
 description: "A otimização das visões gerais de IA do Google começa com um SEO forte, conteúdo útil, estrutura clara e informações confiáveis. Não são necessários truques."
 metaDescription: "A otimização das visões gerais de IA do Google começa com um SEO forte, conteúdo útil, estrutura clara e informações confiáveis. Não são necessários truques."

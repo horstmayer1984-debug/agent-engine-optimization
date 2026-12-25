@@ -2,7 +2,7 @@
 title: "How Developers Can Build Websites for Agent Engine Optimization"
 metaTitle: "Developer Guide to AEO and Agent-Ready Sites"
 date: 2026-03-22
-weight: 20
+weight: 22
 category: "Guide"
 description: "A technical guide for developers building agent-ready websites. Covers structured data, API design, sandbox testing, authentication, and server optimization."
 metaDescription: "Build agent-ready websites with structured data, API design, sandbox testing, authentication, server optimization, and clear execution paths."

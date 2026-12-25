@@ -54,7 +54,7 @@ Diese Notizen überdauern das Zurücksetzen des Kontextfensters und verringern d
 
 Geben Sie zuerst den minimalen Kontext ein. Erweitern Sie die Option nur, wenn der Agent angibt, dass er weitere Details benötigt. Für einen Produktvergleich sind keine vollständigen Spezifikationen im Vorfeld erforderlich. Sie benötigen zunächst zusammengefasste Attribute mit der Möglichkeit, spezifische Details der besten Kandidaten aufzuschlüsseln.Seitenarchitektur, die dieses Muster unterstützt: Zusammenfassungsblöcke oben, detaillierte Abschnitte unten, mit einer klaren semantischen Struktur, damit Agenten zu der Detailebene navigieren können, die sie benötigen.
 
-##Wie dies Ihren AEO-Ansatz verändert
+## Wie dies Ihren AEO-Ansatz verändert
 
 Context Engineering hat direkte Auswirkungen auf die Art und Weise, wie Website-Inhalte strukturiert sind.
 

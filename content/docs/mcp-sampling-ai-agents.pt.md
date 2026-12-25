@@ -2,7 +2,7 @@
 title: "Amostragem MCP explicada: como os servidores solicitam"
 metaTitle: "Amostragem MCP explicada: como os servidores solicitam"
 date: 2026-05-23
-weight: 133
+weight: 161
 category: "Architecture"
 description: "A amostragem MCP permite que os servidores solicitem gerações de modelos por meio de um cliente. Descubra como funciona, onde ajuda e por que é importante."
 metaDescription: "A amostragem MCP permite que os servidores solicitem gerações de modelos por meio de um cliente. Descubra como funciona, onde ajuda e por que é importante."

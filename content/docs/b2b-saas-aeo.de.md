@@ -2,7 +2,7 @@
 title: "Optimierung von B2B-SaaS-Plattformen für die Entdeckung"
 metaTitle: "B2B SaaS AEO für die Erkennung von KI-Agenten"
 date: 2026-03-22
-weight: 22
+weight: 28
 category: "Industry"
 description: "Wie B2B-SaaS-Unternehmen Preise, Funktionen, Erfüllungsdaten und Buchungsabläufe strukturieren können, damit KI-Agenten sie auswerten können."
 metaDescription: "Wie B2B-SaaS-Unternehmen Preise, Funktionen, Erfüllungsdaten und Buchungsabläufe strukturieren können, damit KI-Agenten sie auswerten können."

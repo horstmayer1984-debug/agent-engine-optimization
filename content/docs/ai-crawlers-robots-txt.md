@@ -2,7 +2,7 @@
 title: "AI Crawlers and robots.txt: What to Allow, Block, and Monitor"
 metaTitle: "AI Crawlers and robots.txt: Access Control Guide"
 date: 2026-05-17
-weight: 129
+weight: 149
 category: "Guide"
 description: "Learn how robots.txt affects AI crawlers, why OAI-SearchBot matters for ChatGPT Search, and how publishers can choose a practical crawl policy."
 metaDescription: "Learn how robots.txt affects AI crawlers, why OAI-SearchBot matters for ChatGPT Search, and how publishers can choose a practical crawl policy."

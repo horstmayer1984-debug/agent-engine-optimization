@@ -11,7 +11,7 @@ keywords:
   - "ferramentas AEO"
   - "código aberto"
 date: 2026-11-22
-weight: 209
+weight: 233
 category: "Código Aberto"
 ---
 

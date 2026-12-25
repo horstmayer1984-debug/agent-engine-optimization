@@ -2,7 +2,7 @@
 title: "AEO-SEO-Checkliste: 25 Prüfungen für agentenfähige Sichtbarkeit"
 metaTitle: "AEO-SEO-Checkliste: 25 Prüfungen"
 date: 2026-06-16
-weight: 161
+weight: 192
 category: "Guide"
 description: "Verwenden Sie diese AEO-SEO-Checkliste, um die Crawlbarkeit, KI-Zitate, strukturierte Inhalte und interne Verlinkungen zu verbessern."
 metaDescription: "Verwenden Sie diese AEO-SEO-Checkliste, um die Crawlbarkeit, KI-Zitate, strukturierte Inhalte und interne Verlinkungen zu verbessern."

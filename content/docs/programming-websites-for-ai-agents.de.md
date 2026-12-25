@@ -61,7 +61,7 @@ Eine einfache Agentenkarte enthält den Namen und die Beschreibung Ihres Dienste
 
 Durch die Veröffentlichung einer Agentenkarte verdoppelt sich Ihre Auffindbarkeit in Workflows mit mehreren Agenten, da Agenten, die Ihre Website entdecken, sie anderen Agenten im selben Workflow empfehlen können.
 
-Die [A2A Agent and Guide Cards] (/docs/agent-cards-a2a-protocol/) decken die vollständige Spezifikation ab.
+Die [A2A Agent and Guide Cards](/docs/agent-cards-a2a-protocol/) decken die vollständige Spezifikation ab.
 
 ## Neues Muster: Agent-SandboxProduktionsagentensysteme müssen isoliert werden. Wenn ein externer Agent Code ausführt oder Daten in Ihrer Infrastruktur verarbeitet, muss er eingedämmt werden.
 
@@ -85,7 +85,7 @@ Dies verhindert ungewöhnliches Verhalten, das auftritt, wenn Agenten mehrere un
 | Datenlieferung | HTML zum Rendern | Strukturiertes JSON plus semantisches HTML |
 | Erfolgsmetrik | Seitenaufrufe und Klicks | Abschluss und Aufbewahrung von Agentenaufgaben |
 
-Der [Leitfaden zur Ausführungsebene] (/docs/execution-layer/) erläutert die Architekturprinzipien. Der [AEO-Implementierungsleitfaden] (/docs/implement-aeo/) deckt den gesamten Optimierungspfad ab.
+Der [Leitfaden zur Ausführungsebene](/docs/execution-layer/) erläutert die Architekturprinzipien. Der [AEO-Implementierungsleitfaden](/docs/implement-aeo/) deckt den gesamten Optimierungspfad ab.
 
 ---
 

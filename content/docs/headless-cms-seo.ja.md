@@ -2,7 +2,7 @@
 title: "ヘッドレス SEO CMS: 完全な技術チェックリスト"
 metaTitle: "ヘッドレス SEO CMS: 完全な技術チェックリスト"
 date: 2026-05-23
-weight: 140
+weight: 172
 category: "Guide"
 description: "このヘッドレス CMS SEO チェックリストを使用して、メタデータ、レンダリング、正規、サイトマップ、内部リンク、スキーマを制御します。"
 metaDescription: "このヘッドレス CMS SEO チェックリストを使用して、メタデータ、レンダリング、正規、サイトマップ、内部リンク、スキーマを制御します。"
@@ -42,7 +42,7 @@ keywords:
 
 オーガニック検索に依存するテンプレートでは、これらのフィールドをオプションのままにしないでください。
 
-##レンダリングのチェックリスト
+## レンダリングのチェックリスト
 
 |要件 |なぜそれが重要なのか |
 |---|---|
@@ -55,7 +55,7 @@ keywords:
 | HTTP 状態の精度 |ソフト 404 およびインデックス作成エラーを防止 |
 | XML サイトマップの自動化 |公開後もディスカバリを最新の状態に保ちます |
 
-CMS がヘッドレスであっても、Google の [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) は依然として有効です。 Google は JavaScript をレンダリングできますが、ブロックされたスクリプト、コンテンツの欠落、または不正なステータス コードにより、インデックス作成の問題が発生する可能性があります。
+CMS がヘッドレスであっても、Google の [JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) は依然として有効です。 Google は JavaScript をレンダリングできますが、ブロックされたスクリプト、コンテンツの欠落、または不正なステータス コードにより、インデックス作成の問題が発生する可能性があります。
 
 ## 編集ワークフローのチェックリスト
 

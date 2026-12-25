@@ -2,7 +2,7 @@
 title: "Optimización de búsqueda con IA: el marco completo para SEO, AEO, GEO y preparación para agentes"
 metaTitle: "Optimización de búsqueda con IA"
 date: 2026-04-29
-weight: 123
+weight: 139
 category: "Framework"
 description: "AI Search Optimization conecta SEO, Answer Engine Optimization, GEO y Agent Engine Optimization en un marco práctico. La pila de optimización de IA."
 metaDescription: "Comprenda la optimización de búsqueda con IA en SEO, GEO, optimización del motor de respuesta y optimización del motor de agentes en un solo marco."

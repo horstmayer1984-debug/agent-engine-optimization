@@ -2,7 +2,7 @@
 title: "AEO for Ecommerce: 10 Strategies for AI Shopping Agents"
 metaTitle: "AEO for Ecommerce: 10 Strategies for AI Shopping Agents"
 date: 2026-03-18
-weight: 11
+weight: 12
 category: "Industry"
 description: "Ten AEO strategies for ecommerce, covering product data, comparison readiness, checkout paths, inventory trust, and post-purchase verification."
 metaDescription: "Ten AEO strategies for ecommerce, covering product data, comparison readiness, checkout paths, inventory trust, and post-purchase verification."

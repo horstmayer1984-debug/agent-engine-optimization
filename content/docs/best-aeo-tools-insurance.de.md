@@ -1,7 +1,7 @@
 ---
 title: "Die besten AEO-Tools für Versicherungsunternehmen"
 date: 2026-05-08
-weight: 117
+weight: 126
 category: "Industry"
 metaTitle: "Die besten AEO-Tools für Versicherungsunternehmen"
 description: "Vergleichen Sie AEO-Tools für Versicherungsunternehmen, Makler und Insurtech-Teams, die Policendaten, Angebotsströme und Flüsse vorbereiten."

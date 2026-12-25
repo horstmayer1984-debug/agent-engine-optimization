@@ -2,7 +2,7 @@
 title: "Ist ein herkömmliches CMS schneller als ein Headless CMS?"
 metaTitle: "Ist ein herkömmliches CMS schneller als ein Headless CMS?"
 date: 2026-05-23
-weight: 147
+weight: 178
 category: "Analysis"
 description: "Vergleichen Sie die Leistung von herkömmlichem CMS und Headless-CMS für SEO, einschließlich Caching, statischer Generierung und Rendering."
 metaDescription: "Vergleichen Sie die Leistung von herkömmlichem CMS und Headless-CMS für SEO, einschließlich Caching, statischer Generierung und Rendering."

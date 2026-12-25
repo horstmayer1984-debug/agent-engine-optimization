@@ -2,7 +2,7 @@
 title: "OWASP Agentic AI Top 10 および AEO セキュリティ"
 metaTitle: "OWASP Agentic AI Top 10 および AEO セキュリティ"
 date: 2026-05-17
-weight: 117
+weight: 127
 category: "Guide"
 description: "OWASP Agentic AI Top 10 では、自律エージェントのリスクについて説明しています。 AEO チームが代理店、ツール、メモリをどのように扱うべきかを調べてください。"
 metaDescription: "OWASP Agentic AI Top 10 では、自律エージェントのリスクについて説明しています。 AEO チームが代理店、ツール、メモリをどのように扱うべきかを調べてください。"
@@ -59,7 +59,7 @@ SEO の従来のリスクは主に評判とインデックスです。 AEO リ�
 
 [エージェント可観測性ガイド](/ja/docs/agent-observability-guardrails/) では、監視についてさらに詳しく説明しています。
 
-##過剰な主体性
+## 過剰な主体性
 
 過剰なエージェンシーは、エージェントがユーザーまたは企業が意図した以上のことを実行できる場合に発生します。 AEOの用語では、これは「空室状況を確認する」と「確認せずに予約して支払う」の違いです。
 
@@ -71,7 +71,7 @@ SEO の従来のリスクは主に評判とインデックスです。 AEO リ�
 - 本番前のサンドボックス
 - 取り返しのつかない行為に直面した場合の人間の承認
 
-[MCP 認証ガイド] (/docs/mcp-authorization-oauth-ai-agents/) では、スコープがツールの制限を維持するのにどのように役立つかについて説明しています。
+[MCP 認証ガイド](/docs/mcp-authorization-oauth-ai-agents/) では、スコープがツールの制限を維持するのにどのように役立つかについて説明しています。
 
 ## ツールとワークフロー RisksAgent ツールは、デモのショートカットではなく、運用 API として設計される必要があります。
 

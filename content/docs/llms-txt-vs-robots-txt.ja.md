@@ -2,7 +2,7 @@
 title: "llms.txt と robots.txt: AEO の実質的な違い"
 metaTitle: "llms.txt と robots.txt: AEO の実質的な違い"
 date: 2026-05-17
-weight: 130
+weight: 154
 category: "Guide"
 description: "llms.txt と robots.txt を比較し、それぞれのファイルが何をするのか、どのように異なるのか、Web サイト所有者が混同せずに両方を使用する方法について説明します。"
 metaDescription: "llms.txt と robots.txt を比較し、それぞれのファイルが何をするのか、どのように異なるのか、Web サイト所有者が混同せずに両方を使用する方法について説明します。"

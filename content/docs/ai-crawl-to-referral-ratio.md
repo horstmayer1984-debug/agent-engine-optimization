@@ -2,7 +2,7 @@
 title: "AI Crawl-to-Referral Ratio: How to Measure Crawler Value"
 metaTitle: "AI Crawl-to-Referral Ratio for AEO"
 date: 2026-07-02
-weight: 190
+weight: 214
 category: "Guide"
 description: "AI crawl-to-referral ratio shows whether crawlers return value. Learn how to measure AI crawler traffic before blocking or monetizing it."
 metaDescription: "AI crawl-to-referral ratio shows whether crawlers return value. Learn how to measure AI crawler traffic before blocking or monetizing it."

@@ -2,7 +2,7 @@
 title: "AI Agent Web Traffic in 2026: What Website Owners Should Track"
 metaTitle: "AI Agent Web Traffic 2026: Metrics and Bot Analysis"
 date: 2026-06-28
-weight: 172
+weight: 198
 category: "Analysis"
 description: "AI agent web traffic is rising fast in 2026. Learn what the data means, which claims to treat carefully, and how to track agent visits."
 metaDescription: "AI agent web traffic is rising fast in 2026. Learn what the data means, which claims to treat carefully, and how to track agent visits."

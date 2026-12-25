@@ -3,7 +3,7 @@ title: "Paid vs. Cited in ChatGPT: Ads, Organic & Attribution"
 metaTitle: "Paid vs. Cited in ChatGPT: Ads, Organic & Attribution"
 date: 2026-11-28
 lastmod: 2026-11-28
-weight: 215
+weight: 239
 category: "Analysis"
 description: "Paid ads vs. organic citations in ChatGPT: Similarweb data shows 1 in 3 Free/Go users see ads, while only 8.8% of AI-influenced visits show as AI."
 metaDescription: "Paid ads vs. organic citations in ChatGPT: Similarweb data shows 1 in 3 Free/Go users see ads, while only 8.8% of AI-influenced visits show as AI."

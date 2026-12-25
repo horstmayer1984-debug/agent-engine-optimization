@@ -2,7 +2,7 @@
 title: "Google Search Live und AEO: Wie Echtzeit-KI-Suche Inhalte verändert"
 metaTitle: "Google Search Live und AEO"
 date: 2026-05-23
-weight: 138
+weight: 170
 category: "Analysis"
 description: "Google Search Live bringt sprachgesteuerte KI-Interaktionen in die Suche. Finden Sie heraus, was es für AEO, Inhaltsstruktur und Absicht bedeutet."
 metaDescription: "Google Search Live bringt sprachgesteuerte KI-Interaktionen in die Suche. Finden Sie heraus, was es für AEO, Inhaltsstruktur und Absicht bedeutet."
@@ -20,9 +20,9 @@ Google Search Live treibt die Suche in Richtung bidirektionaler, gesprochener Er
 
 ## Was ist Google Search Live?
 
-Google hat die [Live-Suche mit Spracheingabe im KI-Modus] (https://blog.google/products/search/search-live-ai-mode/) eingeführt, um Nutzern die Möglichkeit zu geben, sich mit der Suche hin und her zu unterhalten und Links im gesamten Web zu erkunden. Laut Google nutzt Search Live den KI-Modus und die Abfrageverteilung, um eine breitere Palette nützlicher Webinhalte anzuzeigen.
+Google hat die [Live-Suche mit Spracheingabe im KI-Modus](https://blog.google/products/search/search-live-ai-mode/) eingeführt, um Nutzern die Möglichkeit zu geben, sich mit der Suche hin und her zu unterhalten und Links im gesamten Web zu erkunden. Laut Google nutzt Search Live den KI-Modus und die Abfrageverteilung, um eine breitere Palette nützlicher Webinhalte anzuzeigen.
 
-In der ausführlicheren [Dokumentation zu KI-Funktionen] (https://developers.google.com/search/docs/appearance/ai-features) von Google wird außerdem erläutert, dass der KI-Modus komplexe Vergleiche und explorative Fragen bewältigen kann.
+In der ausführlicheren [Dokumentation zu KI-Funktionen](https://developers.google.com/search/docs/appearance/ai-features) von Google wird außerdem erläutert, dass der KI-Modus komplexe Vergleiche und explorative Fragen bewältigen kann.
 
 Für den Kontext lesen Sie [Google AI SEO](/de/docs/google-ai-mode-seo/), [AI Search Optimization](/de/docs/ai-search-optimization/) und [Action Responses](/de/docs/from-answers-to-actions/).
 

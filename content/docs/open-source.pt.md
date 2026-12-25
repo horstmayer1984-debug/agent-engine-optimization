@@ -11,7 +11,7 @@ keywords:
   - "Model Context Protocol"
   - "Web Bot Auth"
 date: 2026-11-22
-weight: 208
+weight: 232
 category: "Código Aberto"
 ---
 

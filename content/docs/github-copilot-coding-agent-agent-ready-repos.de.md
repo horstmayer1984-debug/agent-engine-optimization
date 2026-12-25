@@ -2,7 +2,7 @@
 title: "GitHub Copilot Coding Agent: So bereiten Sie sich vor"
 metaTitle: "GitHub Copilot Coding Agent-Repositorys"
 date: 2026-05-23
-weight: 137
+weight: 168
 category: "Guide"
 description: "Der GitHub Copilot Coding Agent bringt asynchrone Agentenarbeit in GitHub-Workflows. Erfahren Sie, wie Sie Repositorys strukturieren."
 metaDescription: "Der GitHub Copilot Coding Agent bringt asynchrone Agentenarbeit in GitHub-Workflows. Erfahren Sie, wie Sie Repositorys strukturieren."
@@ -41,7 +41,7 @@ Beinhaltet:
 - Sicherer Umgang mit Geheimnissen
 - Überprüfen Sie die Regeln für die generierten Änderungen
 
-##Agentenbereite Problemvorlage
+## Agentenbereite Problemvorlage
 
 | Problemfeld | Warum es hilft |
 |---|---|

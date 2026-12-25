@@ -3,7 +3,7 @@ title: "AP2 vs x402: capa de autorización versus capa de liquidación"
 metaTitle: "AP2 vs x402: capa de autorización versus capa de liquidación"
 date: 2026-05-08
 lastmod: 2026-11-28
-weight: 120
+weight: 132
 category: "Architecture"
 description: "Comparación de AP2 y x402 para pagos de agentes de IA: mandatos, confianza, autorización, liquidación HTTP 402, monedas estables y pilas híbridas."
 metaDescription: "Compara la autorización AP2 y la liquidación de pagos x402. Actualizado en nov. 2026 con facturación en USD en AWS Marketplace vía AgentCore sin criptocarteras."

@@ -2,7 +2,7 @@
 title: "Der KI-gestützte AEO-Ansatz für Handelsmarken"
 metaTitle: "Der KI-gestützte AEO-Ansatz für Handelsmarken"
 date: 2026-03-22
-weight: 32
+weight: 37
 category: "Analysis"
 description: "Wie E-Commerce-Marken Wissensgraphen, Entitätsoptimierung und automatisierte Content-Generierungssysteme nutzen."
 metaDescription: "Wie E-Commerce-Marken Wissensgraphen, Entitätsoptimierung und automatisierte Content-Generierungssysteme nutzen."

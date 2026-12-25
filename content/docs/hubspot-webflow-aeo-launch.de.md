@@ -2,7 +2,7 @@
 title: "HubSpot und Webflow führen AEO-Tools ein: was sie bedeuten"
 metaTitle: "HubSpot- und Webflow-AEO-Tools erklärt"
 date: 2026-04-14
-weight: 103
+weight: 105
 category: "Analysis"
 description: "Informieren Sie sich über die AEO-Funktionen von HubSpot und Webflow, ihre Grenzen und darüber, was Teams noch für KI-Sichtbarkeit und Agentenzugriff benötigen."
 metaDescription: "Informieren Sie sich über die AEO-Funktionen von HubSpot und Webflow, ihre Grenzen und darüber, was Teams noch für KI-Sichtbarkeit und Agentenzugriff"

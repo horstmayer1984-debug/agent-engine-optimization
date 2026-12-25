@@ -2,7 +2,7 @@
 title: "SEO en modo IA de Google: lo que deben hacer los propietarios"
 metaTitle: "SEO en modo IA de Google: lo que deben hacer los propietarios"
 date: 2026-05-17
-weight: 128
+weight: 148
 category: "Guide"
 description: "Descubra cómo funciona Google AI Mode, qué cambios en la distribución de consultas y qué prácticas de SEO ayudan a que las páginas sigan siendo elegibles."
 metaDescription: "Descubra cómo funciona Google AI Mode, qué cambios en la distribución de consultas y qué prácticas de SEO ayudan a que las páginas sigan siendo elegibles."
@@ -54,7 +54,7 @@ Eso significa que su sitio se beneficia de:
 
 El [marco de optimización de búsqueda de IA](/es/docs/ai-search-optimization/) explica la pila más amplia. La [guía de estrategia de contenido de AEO](/es/docs/aeo-content-strategy/) muestra cómo estructurar grupos para que los agentes puedan pasar de una capa de decisión a la siguiente.
 
-##Qué mejorar en la página
+## Qué mejorar en la página
 
 | Elemento | Buenas prácticas para el modo AI |
 |---|---|

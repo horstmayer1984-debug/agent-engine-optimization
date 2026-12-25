@@ -2,7 +2,7 @@
 title: "Die 5 Ebenen des Agentenhandels: ein Lebenszyklusmodell"
 metaTitle: "Die 5 Ebenen des Agentenhandels: ein Lebenszyklusmodell"
 date: 2026-05-23
-weight: 149
+weight: 180
 category: "Framework"
 description: "Verstehen Sie die fünf Ebenen des Agentenhandels: Entdeckung, Absicht, Delegation, Warenkorb, Kasse, Richtlinie, Erfüllung und Loyalität."
 metaDescription: "Verstehen Sie die fünf Ebenen des Agentenhandels: Entdeckung, Absicht, Delegation, Warenkorb, Kasse, Richtlinie, Erfüllung und Loyalität."
@@ -71,7 +71,7 @@ Das [Delegationsökonomie-Framework](/de/docs/delegation-economy-agent-autonomy/
 
 Mehrere Entwicklungen machen dieses Problem dringlich:
 
-– Google hat das [Universal Commerce Protocol] (https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/) als offenen Standard für den Agent-Commerce bei der Erkennung, beim Kauf und beim Support nach dem Kauf eingeführt.
+– Google hat das [Universal Commerce Protocol](https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/) als offenen Standard für den Agent-Commerce bei der Erkennung, beim Kauf und beim Support nach dem Kauf eingeführt.
 – Die UCP-Dokumentation beschreibt Funktionen des Handelslebenszyklus wie Katalogsuche, Warenkorberstellung, Identitätsverknüpfung, Kaufabwicklung und Auftragsverwaltung.
 – Google hat [Universal Cart](https://blog.google/products-and-platforms/products/shopping/google-shopping-cart/) als Einkaufszentrum auf allen Google-Oberflächen eingeführt.
 - Die AP2-Dokumentation beschreibt überprüfbare digitale Anmeldeinformationen, Zahlungsanweisungen, Zahlungsmandate und Prüfprotokolle für Agentenzahlungen.
@@ -149,7 +149,7 @@ Dies bleibt das spekulativste Niveau. Sie benötigen:
 
 Ohne diese Kontrollen ist Level 5 keine kommerzielle Infrastruktur. Es ist Risiko.
 
-##Was Händler jetzt aufbauen sollten
+## Was Händler jetzt aufbauen sollten
 
 | Priorität | Warum ist es wichtig |
 |---|---|

@@ -2,7 +2,7 @@
 title: "Die Agentenökonomie in Zahlen: 480.000 aktive Agenten und das Discovery-Problem"
 metaTitle: "Agentenökonomie: 480.000 Agenten"
 date: 2026-04-19
-weight: 115
+weight: 121
 category: "Analysis"
 description: "Die Agentenökonomie verarbeitet bereits 165 Millionen Transaktionen im Wert von 50 Millionen US-Dollar. Sondern Entdeckung und Berichterstattung."
 metaDescription: "Die Agentenökonomie verarbeitet bereits 165 Millionen Transaktionen im Wert von 50 Millionen US-Dollar. Sondern Entdeckung und Berichterstattung."

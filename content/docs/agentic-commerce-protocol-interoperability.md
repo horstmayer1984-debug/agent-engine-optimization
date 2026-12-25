@@ -2,7 +2,7 @@
 title: "Agentic Commerce Protocol Interoperability Guide"
 metaTitle: "Agentic Commerce Protocol Interoperability Guide"
 date: 2026-05-25
-weight: 159
+weight: 190
 category: "Architecture"
 description: "Compare how UCP, AP2, MCP, A2A, x402, and card-network trust layers fit together across discovery, cart, payment, and fulfillment."
 metaDescription: "Compare how UCP, AP2, MCP, A2A, x402, and card-network trust layers fit together across discovery, cart, payment, and fulfillment."

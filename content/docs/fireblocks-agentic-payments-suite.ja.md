@@ -2,7 +2,7 @@
 title: "Fireblocks Agentic Payments Suite: その意味"
 metaTitle: "Fireblocks Agentic Payments Suite: AEO ガイド"
 date: 2026-05-23
-weight: 132
+weight: 158
 category: "Analysis"
 description: "Fireblocks は、ステーブルコインベースのエージェント支払いのためのエージェント支払いスイートを開始しました。それが x402、MPP、ウォレット、ガバナンスにどのように適合するかを調べてください。"
 metaDescription: "Fireblocks は、ステーブルコインベースのエージェント支払いのためのエージェント支払いスイートを開始しました。それが x402、MPP、ウォレット、ガバナンスにどのように適合するかを調べてください。"
@@ -26,7 +26,7 @@ Fireblocks はまた、このスイートは、定義された制御と監査証
 
 コンテキストについては、[エージェント支払いプロトコル](/ja/docs/agent-payment-protocols-compared/)、[x402 エージェント支払い](/ja/docs/x402-agent-payments/)、および [循環エージェント スタック](/ja/docs/circle-agent-stack-agent-payments/) の既存のガイドを参照してください。
 
-##これが普通の財布と違うのはなぜですか?
+## これが普通の財布と違うのはなぜですか?
 
 通常のウォレットは、人間がトランザクションを直接承認することを前提としています。エージェントへの支払いは委任の問題を引き起こします。AI エージェントは特定のルールの下でのみ支出を許可される場合があります。
 

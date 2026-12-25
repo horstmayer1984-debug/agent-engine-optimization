@@ -2,7 +2,7 @@
 title: "MCP-Ressourcen vs. Tools vs. Eingabeaufforderungen"
 metaTitle: "MCP-Ressourcen vs. Tools vs. Eingabeaufforderungen"
 date: 2026-05-23
-weight: 135
+weight: 165
 category: "Guide"
 description: "Vergleichen Sie MCP-Ressourcen, Tools und Eingabeaufforderungen. Erfahren Sie, was die einzelnen Funktionen bewirken, wann Sie sie verwenden und wie Sie klarere Agentenintegrationen entwerfen."
 metaDescription: "Vergleichen Sie MCP-Ressourcen, Tools und Eingabeaufforderungen. Erfahren Sie, was die einzelnen Funktionen bewirken, wann Sie sie verwenden und wie Sie"

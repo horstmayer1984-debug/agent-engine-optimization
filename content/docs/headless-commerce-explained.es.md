@@ -2,7 +2,7 @@
 title: "Explicación del comercio sin cabeza: beneficios, riesgos, SEO"
 metaTitle: "Headless commerce explicado: beneficios, riesgos y SEO"
 date: 2026-05-13
-weight: 123
+weight: 140
 category: "Guide"
 description: "Descubra qué es el comercio headless, cómo funciona, cuándo ayuda a las tiendas online y cuándo genera costes y complejidad innecesarios."
 metaDescription: "Descubra qué es el comercio headless, cómo funciona, cuándo ayuda a las tiendas online y cuándo genera costes y complejidad innecesarios."
@@ -101,9 +101,8 @@ Por lo general, no vale la pena para una tienda pequeña con páginas de product
 
 Antes de quedarse sin cabeza, responda estas preguntas:
 
-| Pregunta | Si la respuesta es no ||
----|
----|
+| Pregunta | Si la respuesta es no |
+|---|---|
 | ¿Necesitamos un escaparate que un tema no puede proporcionar? | Utilice primero un tema comercial estándar |
 | ¿Tenemos desarrolladores para el mantenimiento? | Evite el uso sin cabeza o utilice un socio de implementación administrado |
 | ¿Se modelarán y representarán los campos de SEO? | No iniciar todavía |

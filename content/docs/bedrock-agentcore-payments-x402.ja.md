@@ -2,7 +2,7 @@
 title: "Amazon Bedrock AgentCore Payments: なぜ取引するのか"
 metaTitle: "Bedrock AgentCore および x402 支払い"
 date: 2026-05-12
-weight: 120
+weight: 133
 category: "Architecture"
 description: "Amazon Bedrock AgentCore Payments プレビューでは、マネージド x402 処理、ウォレット接続、支出制限、オブザーバビリティが追加されています。"
 metaDescription: "Amazon Bedrock AgentCore Payments プレビューでは、マネージド x402 処理、ウォレット接続、支出制限、オブザーバビリティが追加されています。"

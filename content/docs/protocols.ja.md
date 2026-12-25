@@ -2,7 +2,7 @@
 title: "エンジン最適化のための AI エージェント プロトコル"
 metaTitle: "AEO の AI エージェント プロトコル: MCP、A2A、x402、UCP"
 date: 2026-05-08
-weight: 115
+weight: 123
 category: "Architecture"
 description: "MCP、A2A、x402、UCP、OpenAPI、およびエージェント対応 API を比較して、どのプロトコルがエージェント エンジン最適化インフラストラクチャを強化しているかを理解します。"
 metaDescription: "MCP、A2A、x402、UCP、OpenAPI、およびエージェント対応 API を比較して、どのプロトコルがエージェント エンジン最適化インフラストラクチャを強化しているかを理解します。"

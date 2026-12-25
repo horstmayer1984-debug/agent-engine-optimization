@@ -2,7 +2,7 @@
 title: "Lista de verificación de SEO AEO: 25 comprobaciones"
 metaTitle: "Lista de verificación de SEO AEO: 25 comprobaciones listas"
 date: 2026-06-16
-weight: 161
+weight: 192
 category: "Guide"
 description: "Utilice esta lista de verificación de SEO AEO para mejorar la capacidad de rastreo, las citas de IA, el contenido estructurado, los enlaces internos."
 metaDescription: "Utilice esta lista de verificación de SEO AEO para mejorar la capacidad de rastreo, las citas de IA, el contenido estructurado, los enlaces internos."

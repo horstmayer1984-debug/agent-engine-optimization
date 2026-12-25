@@ -2,7 +2,7 @@
 title: "従来の CMS はヘッドレス CMS よりも高速ですか?"
 metaTitle: "従来の CMS はヘッドレス CMS よりも高速ですか?"
 date: 2026-05-23
-weight: 147
+weight: 178
 category: "Analysis"
 description: "キャッシュ、静的生成、レンダリングを含む、SEO 向けの従来の CMS とヘッドレス CMS のパフォーマンスを比較します。"
 metaDescription: "キャッシュ、静的生成、レンダリングを含む、SEO 向けの従来の CMS とヘッドレス CMS のパフォーマンスを比較します。"

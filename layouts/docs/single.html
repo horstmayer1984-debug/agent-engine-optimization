@@ -5,6 +5,13 @@
   {{ if $hasMarkdownH1 }}
   {{ $bodyContent = replaceRE "(?s)^<h1[^>]*>.*?</h1>" "" .Content 1 }}
   {{ end }}
+  <nav class="doc-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ "/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Startseite{{ else if eq .Language.Lang "es" }}Inicio{{ else if eq .Language.Lang "pt" }}Início{{ else if eq .Language.Lang "ja" }}ホーム{{ else if eq .Language.Lang "ru" }}Главная{{ else if eq .Language.Lang "zh" }}首页{{ else if eq .Language.Lang "pl" }}Strona główna{{ else }}Home{{ end }}</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ "/docs/" | relLangURL }}">{{ if eq .Language.Lang "de" }}Dokumentation{{ else if eq .Language.Lang "es" }}Documentación{{ else if eq .Language.Lang "pt" }}Documentação{{ else if eq .Language.Lang "ja" }}ドキュメント{{ else if eq .Language.Lang "ru" }}Документация{{ else if eq .Language.Lang "zh" }}文档{{ else if eq .Language.Lang "pl" }}Dokumentacja{{ else }}Docs{{ end }}</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ .Title }}</span>
+  </nav>
   <header class="subpage-hero">
     {{ if .Params.category }}
     <div class="page-meta">{{ .Params.category }}</div>
@@ -15,9 +22,18 @@
     {{ with .Description }}
     <p class="page-lede">{{ . }}</p>
     {{ end }}
-    {{ if .Date }}
-    <p class="page-date">{{ if eq .Language.Lang "de" }}Aktualisiert am {{ .Date.Format "02.01.2006" }}{{ else if eq .Language.Lang "ja" }}更新日 {{ .Date.Format "2006年1月2日" }}{{ else if eq .Language.Lang "es" }}Actualizado el {{ .Date.Format "02/01/2006" }}{{ else if eq .Language.Lang "pt" }}Atualizado em {{ .Date.Format "02/01/2006" }}{{ else if eq .Language.Lang "ru" }}Обновлено {{ .Date.Format "02.01.2006" }}{{ else if eq .Language.Lang "zh" }}更新于 {{ .Date.Format "2006年1月2日" }}{{ else if eq .Language.Lang "pl" }}Zaktualizowano {{ .Date.Format "02.01.2006" }}{{ else }}Updated {{ .Date.Format "January 2, 2006" }}{{ end }}</p>
-    {{ end }}
+    {{- $rt := .ReadingTime -}}
+    {{- if lt $rt 1 -}}{{- $rt = 1 -}}{{- end -}}
+    {{- $rtLabel := printf "%d min read" $rt -}}
+    {{- if eq .Language.Lang "de" -}}{{- $rtLabel = printf "%d Min. Lesezeit" $rt -}}
+    {{- else if eq .Language.Lang "es" -}}{{- $rtLabel = printf "%d min de lectura" $rt -}}
+    {{- else if eq .Language.Lang "pt" -}}{{- $rtLabel = printf "%d min de leitura" $rt -}}
+    {{- else if eq .Language.Lang "ja" -}}{{- $rtLabel = printf "約%d分で読めます" $rt -}}
+    {{- else if eq .Language.Lang "ru" -}}{{- $rtLabel = printf "%d мин. чтения" $rt -}}
+    {{- else if eq .Language.Lang "zh" -}}{{- $rtLabel = printf "约 %d 分钟阅读" $rt -}}
+    {{- else if eq .Language.Lang "pl" -}}{{- $rtLabel = printf "%d min czytania" $rt -}}
+    {{- end -}}
+    <p class="page-date">{{ if .Date }}{{ if eq .Language.Lang "de" }}Aktualisiert am {{ .Date.Format "02.01.2006" }}{{ else if eq .Language.Lang "ja" }}更新日 {{ .Date.Format "2006年1月2日" }}{{ else if eq .Language.Lang "es" }}Actualizado el {{ .Date.Format "02/01/2006" }}{{ else if eq .Language.Lang "pt" }}Atualizado em {{ .Date.Format "02/01/2006" }}{{ else if eq .Language.Lang "ru" }}Обновлено {{ .Date.Format "02.01.2006" }}{{ else if eq .Language.Lang "zh" }}更新于 {{ .Date.Format "2006年1月2日" }}{{ else if eq .Language.Lang "pl" }}Zaktualizowano {{ .Date.Format "02.01.2006" }}{{ else }}Updated {{ .Date.Format "January 2, 2006" }}{{ end }} · {{ end }}{{ $rtLabel }}</p>
     <div class="page-actions">
       <button class="action-btn" type="button" id="copy-markdown-btn" aria-label="Copy page as Markdown">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>

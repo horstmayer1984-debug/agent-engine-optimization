@@ -2,7 +2,7 @@
 title: "Rastreadores de IA e robots.txt: o que permitir, bloquear"
 metaTitle: "Rastreadores de IA e robots.txt: o que permitir e bloquear"
 date: 2026-05-17
-weight: 129
+weight: 149
 category: "Guide"
 description: "Descubra como o arquivo robots.txt afeta os rastreadores de IA, por que o OAI-SearchBot é importante para a pesquisa ChatGPT e como os editores podem fazer isso."
 metaDescription: "Como o robots.txt afeta os rastreadores de IA, por que o OAI-SearchBot importa para o ChatGPT Search e como escolher uma política de rastreamento prática."
@@ -26,9 +26,9 @@ Fontes primárias:
 
 - [Documentação dos robôs do Google.txt](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec)
 - [OpenAI: Ajude o ChatGPT a descobrir seus produtos](https://openai.com/chatgpt/search-product-discovery/)
-- [Ajuda OpenAI: Pesquisa ChatGPT] (https://help.openai.com/en/articles/9237897-chatgpt-search)
+- [Ajuda OpenAI: Pesquisa ChatGPT](https://help.openai.com/en/articles/9237897-chatgpt-search)
 
-##Rastreadores de IA não são uma coisa só
+## Rastreadores de IA não são uma coisa só
 
 Bots diferentes fazem trabalhos diferentes. OpenAI diz que `OAI-SearchBot` é usado para exibir sites no ChatGPT Search e não é o rastreador usado para treinar modelos básicos. Essa distinção é importante porque os proprietários de sites podem querer visibilidade de pesquisa enquanto aplicam regras diferentes a outros usos automatizados.
 

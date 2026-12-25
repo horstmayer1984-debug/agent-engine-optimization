@@ -2,7 +2,7 @@
 title: "AWS MCP Server GA: What It Changes for Agent-Readable Cloud Infrastructure"
 metaTitle: "AWS MCP Server GA: AEO Infrastructure Guide"
 date: 2026-05-12
-weight: 119
+weight: 129
 category: "Architecture"
 description: "AWS MCP Server GA gives AI coding agents controlled AWS access through MCP, IAM guardrails, CloudWatch metrics, CloudTrail logs, and on-demand skills."
 metaDescription: "AWS MCP Server GA gives AI coding agents controlled AWS access through MCP, IAM guardrails, CloudWatch metrics, CloudTrail logs, and on-demand skills."

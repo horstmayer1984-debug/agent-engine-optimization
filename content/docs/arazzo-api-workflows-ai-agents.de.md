@@ -2,7 +2,7 @@
 title: "Arazzo-API-Workflows für KI-Agenten"
 metaTitle: "Arazzo API-Workflows für KI-Agenten: Leitfaden"
 date: 2026-05-17
-weight: 115
+weight: 122
 category: "Architecture"
 description: "Arazzo definiert maschinenlesbare API-Workflows auf Basis von OpenAPI. Finden Sie heraus, warum es für KI-, MCP- und SEO-Agenten auf der Ebene wichtig ist."
 metaDescription: "Arazzo definiert maschinenlesbare API-Workflows auf Basis von OpenAPI. Finden Sie heraus, warum es für KI-, MCP- und SEO-Agenten auf der Ebene wichtig ist."
@@ -28,7 +28,7 @@ Primärquellen:
 - [Arazzo-Spezifikation](https://spec.openapis.org/arazzo/latest.html)
 - [OpenAPI-Spezifikation](https://spec.openapis.org/oas/v3.1.0.html)
 
-##Warum OpenAPI allein nicht ausreicht
+## Warum OpenAPI allein nicht ausreicht
 
 OpenAPI eignet sich hervorragend zur Beschreibung von Endpunkten. Es teilt einem Entwickler oder einer Maschine mit, welche Vorgänge vorhanden sind, welche Parameter sie akzeptieren und welche Antworten sie zurückgeben.
 

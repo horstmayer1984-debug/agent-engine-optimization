@@ -2,7 +2,7 @@
 title: "Google Search Live y AEO: cómo la búsqueda con IA en tiempo real cambia el contenido"
 metaTitle: "Google Search Live y AEO"
 date: 2026-05-23
-weight: 138
+weight: 170
 category: "Analysis"
 description: "Google Search Live incorpora interacciones en modo AI dirigidas por voz a la Búsqueda. Descubra lo que significa para AEO, estructura de contenido, intención."
 metaDescription: "Google Search Live incorpora interacciones en modo AI dirigidas por voz a la Búsqueda. Descubra lo que significa para AEO, estructura de contenido, intención."

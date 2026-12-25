@@ -2,7 +2,7 @@
 title: "ChatGPT 思考モードの引用: SEO チームが押さえるべき変化"
 metaTitle: "ChatGPT および AEO 思考モードでのデート"
 date: 2026-07-02
-weight: 195
+weight: 219
 category: "Analysis"
 description: "ChatGPT 思考モードでは、軽量モードとは異なるソースを引用できます。 SEO チームと AEO チームがどのようにテストを行うべきかを確認してください。"
 metaDescription: "ChatGPT 思考モードでは、軽量モードとは異なるソースを引用できます。 SEO チームと AEO チームがどのようにテストを行うべきかを確認してください。"
@@ -55,7 +55,7 @@ ChatGPT 思考モードは、より軽い応答モードとは異なる発見面
 
 これは、[AI 予約戦略](/ja/docs/ai-citation-strategy/)、[AEO KPI と測定](/ja/docs/aeo-kpis-measurement/)、および [生成エンジンの最適化](/ja/docs/generative-engine-optimization/) に適合します。
 
-##より深い引用が含まれるコンテンツはどれですか?
+## より深い引用が含まれるコンテンツはどれですか?
 
 合理的な回答には、多くの場合、証拠、制限、詳細が必要です。薄いページはモデルの不確実性の解決に役立たないため、問題が発生します。
 

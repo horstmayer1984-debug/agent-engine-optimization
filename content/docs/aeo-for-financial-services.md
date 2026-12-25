@@ -3,7 +3,7 @@ title: "AEO for Financial Services: Agent Readiness"
 metaTitle: "AEO for Financial Services: Agent Readiness"
 date: 2026-05-13
 lastmod: 2026-11-28
-weight: 105
+weight: 107
 category: "Industry"
 description: "How banks, fintechs, advisors, and financial platforms can prepare content, disclosures, APIs, and trust signals for AI agents."
 metaDescription: "How banks and fintechs prepare APIs and governance for AI agents. Updated Nov 2026 with Chase and Wells Fargo third-party AI agent restrictions."

@@ -2,7 +2,7 @@
 title: "OpenAI エージェント SDK と AEO: Web サイト チームが行うこと"
 metaTitle: "AEO ガイドと OpenAI エージェント SDK"
 date: 2026-06-28
-weight: 176
+weight: 202
 category: "Architecture"
 description: "AEO、エージェント対応 Web サイト、ツール設計、ガードレール、トラッキング、SEO に関して OpenAI Agents SDK が何を言っているかを学びましょう。"
 metaDescription: "AEO、エージェント対応 Web サイト、ツール設計、ガードレール、トラッキング、SEO に関して OpenAI Agents SDK が何を言っているかを学びましょう。"
@@ -26,7 +26,7 @@ GitHub プラグインは、著名なエージェント フレームワーク �
 
 これは、[実行層](/ja/docs/execution-layer/)、[UX および AEO SEO エージェント](/ja/docs/agent-ux-aeo-seo/)、[AEO の実装方法](/ja/docs/implement-aeo/) に直接接続します。
 
-##エージェント SDK 設計から得た AEO の教訓
+## エージェント SDK 設計から得た AEO の教訓
 
 | SDK パターン | AEO がウェブサイトに与える影響 |
 |---|---|
@@ -81,4 +81,4 @@ API 指向の作業の場合は、これを [MCP vs Agent API](/ja/docs/mcp-vs-a
 
 ## ソース
 
-主なソース: [OpenAI Agents Python リポジトリ] (https://github.com/openai/openai-agents-python)、[OpenAI Agents SDK ドキュメント] (https://openai.github.io/openai-agents-python/)、および [Model Context Protocol ドキュメント] (https://modelcontextprotocol.io/docs/getting-started/intro)。
+主なソース: [OpenAI Agents Python リポジトリ](https://github.com/openai/openai-agents-python)、[OpenAI Agents SDK ドキュメント](https://openai.github.io/openai-agents-python/)、および [Model Context Protocol ドキュメント](https://modelcontextprotocol.io/docs/getting-started/intro)。

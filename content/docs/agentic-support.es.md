@@ -2,7 +2,7 @@
 title: "Atención al cliente agente: de la recuperación de conocimientos"
 metaTitle: "Atención al cliente de Agentic: Guía de ejecución"
 date: 2026-03-22
-weight: 22
+weight: 27
 category: "Analysis"
 description: "Una mejor recuperación ayuda a los agentes de IA a comprender los problemas de soporte. No los resuelve. Cómo crear flujos de trabajo de soporte ejecutables."
 metaDescription: "Cree flujos de trabajo de soporte ejecutables con acciones limitadas, conocimiento de políticas, visibilidad del estado, reglas de escalamiento."

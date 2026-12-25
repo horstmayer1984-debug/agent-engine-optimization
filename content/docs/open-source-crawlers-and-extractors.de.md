@@ -13,7 +13,7 @@ keywords:
   - "Readability"
   - "AEO Extraktion"
 date: 2026-11-22
-weight: 210
+weight: 234
 category: "Open Source"
 ---
 

@@ -2,7 +2,7 @@
 title: "Impacto do CMS Headless no SEO: benefícios, riscos"
 metaTitle: "Impacto do headless CMS no SEO: benefícios e riscos"
 date: 2026-05-23
-weight: 139
+weight: 171
 category: "Guide"
 description: "Descubra como um CMS headless afeta o SEO, onde eles podem melhorar as classificações, quais riscos técnicos prejudicam a visibilidade e como lançar sem ele."
 metaDescription: "Como um headless CMS afeta o SEO: onde o ranking pode melhorar, que riscos técnicos prejudicam a visibilidade e como lançar sem perder tráfego."
@@ -51,7 +51,7 @@ Erros comuns de SEO são práticos:
 - URLs de visualização são indexados
 - URLs facetados ou localizados criam duplicatas
 
-O [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) do Google explica por que conteúdo renderizado, JavaScript bloqueado, códigos de status e sinais de indexação ainda são importantes. Headless não elimina essas regras.
+O [JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) do Google explica por que conteúdo renderizado, JavaScript bloqueado, códigos de status e sinais de indexação ainda são importantes. Headless não elimina essas regras.
 
 ## Onde Headless CMS SEO geralmente falha
 
@@ -111,4 +111,4 @@ Pode ser, porque o conteúdo é estruturado e reutilizável. Mas os sistemas de 
 
 ## Fontes
 
-Principais referências: [Google JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [Next.js Static Site Generation] (https://nextjs.org/docs/pages/building-your-application/rendering/static-site-generation) e [Content SEO Guide] (https://www.contentful.com/seo-guide/).
+Principais referências: [Google JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [Next.js Static Site Generation](https://nextjs.org/docs/pages/building-your-application/rendering/static-site-generation) e [Content SEO Guide](https://www.contentful.com/seo-guide/).

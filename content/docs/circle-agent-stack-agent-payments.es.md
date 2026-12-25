@@ -2,7 +2,7 @@
 title: "Circle Agent Stack: qué significa para la AEO"
 metaTitle: "Circle Agent Stack y AEO"
 date: 2026-05-17
-weight: 108
+weight: 110
 category: "Analysis"
 description: "Circle Agent Stack ofrece a los agentes de IA billeteras, pagos x402, herramientas CLI y mercados. Conozca qué cambia para los AEO y el comercio de agentes."
 metaDescription: "Circle Agent Stack ofrece a los agentes de IA billeteras, pagos x402, herramientas CLI y mercados. Conozca qué cambia para los AEO y el comercio de agentes."

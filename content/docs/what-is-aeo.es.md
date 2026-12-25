@@ -11,7 +11,7 @@ keywords:
   - capa de ejecución
   - agentes de IA 2026
 date: 2026-11-25
-weight: 1
+weight: 2
 category: "Framework"
 sitemap:
   priority: 0.9

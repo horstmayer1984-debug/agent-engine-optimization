@@ -2,7 +2,7 @@
 title: "Plano de control universal: gobernanza para la capa de ejecución"
 metaTitle: "Plano de control universal: gobernanza para la capa de ejecución"
 date: 2026-03-22
-weight: 24
+weight: 34
 category: "Architecture"
 description: "La capa de ejecución se vuelve peligrosa sin gobernanza. Cómo construir un plano de control que separe la lectura de la ejecución, aplique políticas y maneje."
 metaDescription: "Cree un plano de control para los agentes de IA: separe la lectura de la ejecución, aplique políticas, maneje los reintentos y mantenga los flujos de trabajo."
@@ -66,7 +66,7 @@ Desde una perspectiva de SEO, este tema es importante porque ahora más comprado
 
 El contenido sobre planos de control, gobernanza de ejecución, aplicación de políticas y semántica de fallas responde directamente a esa demanda. También indica que la empresa comprende la diferencia entre publicar contenido con sabor a IA y sistemas operativos listos para agentes.
 
-La [Comparación AEO, SEO y GEO] (/docs/aeo-vs-seo-vs-geo/) explica el marco más amplio. El [artículo AEO sobre múltiples agentes] (/docs/multi-agent-aeo/) cubre cómo los flujos de trabajo orquestados dependen de esta capa de gobernanza.
+La [Comparación AEO, SEO y GEO](/docs/aeo-vs-seo-vs-geo/) explica el marco más amplio. El [artículo AEO sobre múltiples agentes](/docs/multi-agent-aeo/) cubre cómo los flujos de trabajo orquestados dependen de esta capa de gobernanza.
 
 ---
 

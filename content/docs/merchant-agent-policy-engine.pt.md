@@ -2,7 +2,7 @@
 title: "Mecanismos de Política de Agente Comercial: Regras para Venda"
 metaTitle: "Mecanismos de Política de Agente Comercial: Regras e Controles"
 date: 2026-05-25
-weight: 154
+weight: 185
 category: "Guide"
 description: "Descubra por que os comerciantes precisam de mecanismos de política para agentes de IA, quais regras definir e como a política do agente se conecta."
 metaDescription: "Descubra por que os comerciantes precisam de mecanismos de política para agentes de IA, quais regras definir e como a política do agente se conecta."
@@ -33,7 +33,7 @@ Exemplos:
 
 A pesquisa de comerciantes do PayPal mostra que as empresas já estão se preparando para o comércio de agentes, concentrando-se em dados de produtos, protocolos, confiança e prontidão operacional.
 
-##Domínios de política
+## Domínios de política
 
 | Domínio | Regra de exemplo |
 |---|---|
@@ -48,7 +48,7 @@ A pesquisa de comerciantes do PayPal mostra que as empresas já estão se prepar
 
 É aqui que [AEO](/pt/docs/what-is-aeo/) passa do conteúdo para a governança.
 
-##Mecanismo de política versus mecanismo de fraude
+## Mecanismo de política versus mecanismo de fraude
 
 | Sistema | Questão principal |
 |---|---|
@@ -57,7 +57,7 @@ A pesquisa de comerciantes do PayPal mostra que as empresas já estão se prepar
 | Autorização de pagamento | O pagamento é válido e autorizado? |
 | Sistema de conformidade | Podemos entregar este pedido conforme prometido? |
 
-Os sistemas de fraude são necessários, mas não definem a postura do seu negócio em relação aos agentes de IA. Os [Cinco Níveis de Negociação de Agentes] (/docs/five-levels-agentic-commerce/) mostram por que essa postura deve mudar à medida que os agentes passam da pesquisa para a compra delegada.
+Os sistemas de fraude são necessários, mas não definem a postura do seu negócio em relação aos agentes de IA. Os [Cinco Níveis de Negociação de Agentes](/docs/five-levels-agentic-commerce/) mostram por que essa postura deve mudar à medida que os agentes passam da pesquisa para a compra delegada.
 
 ## Lista de verificação de implantação
 
@@ -69,7 +69,7 @@ Os sistemas de fraude são necessários, mas não definem a postura do seu negó
 6. Registre as decisões políticas com códigos de razão.7. Publique resumos de políticas públicas quando for útil.
 8. Revise as regras após cada nova integração de protocolo.
 
-O [Guia de Execução Comercial do Agente] (/docs/agentic-commerce-execution/) explica como a política se adapta aos fluxos de transação.
+O [Guia de Execução Comercial do Agente](/docs/agentic-commerce-execution/) explica como a política se adapta aos fluxos de transação.
 
 ## Implicações do AEO
 

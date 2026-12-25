@@ -2,7 +2,7 @@
 title: "KI-Suchoptimierung: das Framework für SEO, AEO, GEO und Agentenreife"
 metaTitle: "KI-Suchoptimierung: SEO, AEO und GEO"
 date: 2026-04-29
-weight: 123
+weight: 139
 category: "Framework"
 description: "AI Search Optimization verbindet SEO, Answer Engine Optimization, GEO und Agent Engine Optimization in einem praktischen Framework. Der KI-Optimierungsstack."
 metaDescription: "AI Search Optimization verbindet SEO, Answer Engine Optimization, GEO und Agent Engine Optimization in einem praktischen Framework. Der KI-Optimierungsstack."
@@ -17,7 +17,7 @@ Bei der KI-Suchoptimierung geht es darum, eine Website durch KI-gestützte Erken
 
 Der Ausdruck „KI-Suche“ wird lose verwendet. Manche verweisen auf die KI-Übersichten von Google. Andere beziehen sich auf ChatGPT, Perplexity, Gemini, Claude oder KI-Assistenten in Browsern und Anwendungen. Der gemeinsame Trend ist klar: Nutzer erwarten zunehmend Antworten, Zusammenfassungen, Vergleiche und Aktionen statt einfacher Ergebnislisten.
 
-##Der KI-Optimierungsstapel
+## Der KI-Optimierungsstapel
 
 Eine nützliche Möglichkeit, die KI-Suchoptimierung zu verstehen, ist der KI-Optimierungsstapel:
 

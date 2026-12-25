@@ -2,7 +2,7 @@
 title: "HubSpot y Webflow lanzan herramientas de AEO: qué significa para Agent Engine Optimization"
 metaTitle: "HubSpot, Webflow y herramientas de AEO"
 date: 2026-04-14
-weight: 103
+weight: 105
 category: "Analysis"
 description: "Revise las funciones de HubSpot y Webflow AEO, sus límites y lo que los equipos aún necesitan para la visibilidad de la IA, el acceso de los agentes."
 metaDescription: "Vea qué cambian las herramientas AEO de HubSpot y Webflow para la visibilidad de la IA, los flujos de trabajo de CMS, el contenido estructurado y el mercado."

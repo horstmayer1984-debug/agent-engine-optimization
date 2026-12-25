@@ -2,7 +2,7 @@
 title: "Visa Trusted Agent Protocol: Was es bedeutet"
 metaTitle: "Visa Trusted Agent Protocol: Was es bedeutet"
 date: 2026-05-17
-weight: 134
+weight: 163
 category: "Architecture"
 description: "Erfahren Sie, was das Visa Trusted Agent Protocol ist, warum die Identität vertrauenswürdiger Agenten im KI-Handel wichtig ist und was sie schulden."
 metaDescription: "Erfahren Sie, was das Visa Trusted Agent Protocol ist, warum die Identität vertrauenswürdiger Agenten im KI-Handel wichtig ist und was sie schulden."
@@ -48,7 +48,7 @@ Bei der Agent-Engine-Optimierung geht es nicht nur darum, entdeckt zu werden. Es
 - Überprüfbarkeit
 - Vertrauen der Händler
 
-Der [Leitfaden zur Ausführungsebene] (/docs/execution-layer/) erklärt, warum Vertrauen und Handeln gemeinsam gestaltet werden sollten. Der [Visa TAP vs. Mastercard Agent Pay-Vergleich] (/docs/visa-tap-mastercard-agent-pay/) deckt den breiteren Kontrast auf Netzwerkebene ab.
+Der [Leitfaden zur Ausführungsebene](/docs/execution-layer/) erklärt, warum Vertrauen und Handeln gemeinsam gestaltet werden sollten. Der [Visa TAP vs. Mastercard Agent Pay-Vergleich](/docs/visa-tap-mastercard-agent-pay/) deckt den breiteren Kontrast auf Netzwerkebene ab.
 
 ## Was Händler vorbereiten sollten
 

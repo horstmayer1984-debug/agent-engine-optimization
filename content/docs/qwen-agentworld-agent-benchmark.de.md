@@ -2,7 +2,7 @@
 title: "Qwen AgentWorld: Was Wahrzeichen bedeuten"
 metaTitle: "Qwen AgentWorld und AEO Benchmark"
 date: 2026-06-28
-weight: 183
+weight: 209
 category: "Analysis"
 description: "Qwen AgentWorld ist ein Hugging Face-Trendmodell für die Agentensimulation. Finden Sie heraus, was AgentWorldBench für Websites bedeutet."
 metaDescription: "Qwen AgentWorld ist ein Hugging Face-Trendmodell für die Agentensimulation. Finden Sie heraus, was AgentWorldBench für Websites bedeutet."
@@ -22,7 +22,7 @@ Qwen AgentWorld ist für AEO wichtig, weil es auf einen Wandel in der Agentenbew
 
 Das Hugging Face-Plugin erschien am 28. Juni 2026 [Qwen/Qwen-AgentWorld-35B-A3B](https://hf.co/Qwen/Qwen-AgentWorld-35B-A3B) als trendiges Textgenerierungsmodell. Auf der Modellseite ist es mit Agent, Umgebungssimulation, Weltmodell und AgentWorldBench gekennzeichnet.
 
-Der zugehörige Artikel [Qwen-AgentWorld: Sprachweltmodelle für Generalagenten] (https://hf.co/papers/2606.24597) wurde am 23. Juni 2026 veröffentlicht und beschreibt Sprachweltmodelle zur Simulation von Agentenumgebungen.
+Der zugehörige Artikel [Qwen-AgentWorld: Sprachweltmodelle für Generalagenten](https://hf.co/papers/2606.24597) wurde am 23. Juni 2026 veröffentlicht und beschreibt Sprachweltmodelle zur Simulation von Agentenumgebungen.
 
 Für Website-Teams ist das Signal einfach: Agenten werden in Umgebungen getestet. Ihre Website ist eine dieser Umgebungen.
 
@@ -60,7 +60,7 @@ Qwen AgentWorld weist nicht nach, dass alle Agenten alle Websites nutzen können
 | „Ein Modelletikett garantiert die Verfügbarkeit für die Produktion.“ | Behandeln Sie Modellmetadaten als Forschungs- und Bewertungskontext. |
 | „AEO ist einfach zufrieden.“ | Die Agentenbewertung umfasst Aktionen und Ergebnisse. |
 
-##Verwandeln Sie Agenten-Benchmarks in Website-Tests. Erstellen Sie eine kleine Reihe von Aufgaben aus echten Website-Komplettlösungen. Für jede Aufgabe sind eine Anfangs-URL oder -Funktion, zulässige Tools, Benutzereinschränkungen, ein erwarteter Endstatus und eine Regel zur Erfolgsbeurteilung erforderlich. Schließen Sie mindestens einen ungültigen Eintrag und einen unterbrochenen Workflow ein.
+## Verwandeln Sie Agenten-Benchmarks in Website-Tests. Erstellen Sie eine kleine Reihe von Aufgaben aus echten Website-Komplettlösungen. Für jede Aufgabe sind eine Anfangs-URL oder -Funktion, zulässige Tools, Benutzereinschränkungen, ein erwarteter Endstatus und eine Regel zur Erfolgsbeurteilung erforderlich. Schließen Sie mindestens einen ungültigen Eintrag und einen unterbrochenen Workflow ein.
 
 Bewerten Sie die Site separat für Entdeckung, Interpretation, Ausführung und Überprüfung. Ein Model findet möglicherweise die richtige Seite, liest aber eine Richtlinie falsch. Sie können die richtige Aktion auswählen, das Ergebnis jedoch nicht bestätigen. Eine einzige Bestanden/Nicht bestanden-Bewertung verschleiert diese Unterschiede.Nutzen Sie Benchmark-Ergebnisse, um Schnittstellen zu verbessern, und nicht, um nicht unterstützte Modellbewertungen zu veröffentlichen. Behalten Sie die Aufgabenversion und die Site-Version bei jedem Ergebnis bei, damit eine spätere Änderung des Inhalts, Schemas oder Endpunktverhaltens fair verglichen werden kann.
 

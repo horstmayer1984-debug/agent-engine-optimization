@@ -2,7 +2,7 @@
 title: "Cómo implementar AEO para sitios web de comercio electrónico"
 metaTitle: "AEO para comercio electrónico: Guía de implementación"
 date: 2026-03-22
-weight: 30
+weight: 35
 category: "Guide"
 description: "A guía práctica para principiantes para implementar la optimización del motor de respuesta para el comercio electrónico. Cubre auditorías de contenido."
 metaDescription: "Inicie AEO para comercio electrónico con auditorías de contenido, marcado de esquema, páginas de productos de respuesta primero, acceso de rastreador."

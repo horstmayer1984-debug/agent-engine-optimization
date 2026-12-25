@@ -2,7 +2,7 @@
 title: "Tráfico web de agentes de IA en 2026: lo que los propietarios"
 metaTitle: "Tráfico web de agentes de IA 2026: métricas y análisis de bots"
 date: 2026-06-28
-weight: 172
+weight: 198
 category: "Analysis"
 description: "El tráfico web de los agentes de IA aumentará rápidamente en 2026. Conozca qué significan los datos, qué pretenden tratar con cuidado y cómo realizar."
 metaDescription: "El tráfico web de los agentes de IA aumentará rápidamente en 2026. Conozca qué significan los datos, qué pretenden tratar con cuidado y cómo realizar."

@@ -2,7 +2,7 @@
 title: "AEO para aerolíneas: optimización de datos de vuelos"
 metaTitle: "AEO para aerolíneas: guía de preparación para reservas con IA"
 date: 2026-04-14
-weight: 102
+weight: 104
 category: "Industry"
 description: "Descubra cómo las aerolíneas pueden preparar flujos de reservas, reglas de tarifas, datos de equipaje y API para agentes de IA que comparan y reservan vuelos."
 metaDescription: "Descubra cómo las aerolíneas utilizan precios en tiempo real, datos auxiliares estructurados y puntos finales de emisión de boletos deterministas."

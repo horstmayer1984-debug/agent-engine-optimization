@@ -2,7 +2,7 @@
 title: "Aplicaciones MCP: interfaces interactivas para flujos de trabajo"
 metaTitle: "Aplicaciones MCP: interfaces interactivas para flujos de trabajo"
 date: 2026-05-17
-weight: 135
+weight: 164
 category: "Architecture"
 description: "Descubra qué son las aplicaciones MCP, cómo funcionan los componentes interactivos de la interfaz de usuario dentro de los hosts MCP y cuándo los sitios web."
 metaDescription: "Descubra qué son las aplicaciones MCP, cómo funcionan los componentes interactivos de la interfaz de usuario dentro de los hosts MCP y cuándo los sitios web."

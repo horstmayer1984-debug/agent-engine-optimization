@@ -2,7 +2,7 @@
 title: "MCP-Sampling erklärt: Wie Server Anfragen stellen"
 metaTitle: "MCP-Sampling erklärt: Wie Server Anfragen stellen"
 date: 2026-05-23
-weight: 133
+weight: 161
 category: "Architecture"
 description: "Mit MCP Sampling können Server Modellgenerationen über einen Client anfordern. Erfahren Sie, wie es funktioniert, wo es hilft und warum es wichtig ist."
 metaDescription: "Mit MCP Sampling können Server Modellgenerationen über einen Client anfordern. Erfahren Sie, wie es funktioniert, wo es hilft und warum es wichtig ist."
@@ -20,7 +20,7 @@ Mit MCP Sampling kann ein MCP-Server den Client auffordern, während eines Workf
 
 ## Was ist MCP-Probenahme?
 
-Die offizielle [Model Context Protocol Sampling Specification] (https://modelcontextprotocol.io/docs/concepts/sampling) beschreibt Sampling als eine Möglichkeit für Server, LLM-Generationen von Sprachmodellen über Clients anzufordern. In der Protokollrevision 2025-06-18 deklarieren Clients, die es unterstützen, eine „Sampling“-Fähigkeit und Server fordern eine Generierung über „sampling/createMessage“ an.
+Die offizielle [Model Context Protocol Sampling Specification](https://modelcontextprotocol.io/docs/concepts/sampling) beschreibt Sampling als eine Möglichkeit für Server, LLM-Generationen von Sprachmodellen über Clients anzufordern. In der Protokollrevision 2025-06-18 deklarieren Clients, die es unterstützen, eine „Sampling“-Fähigkeit und Server fordern eine Generierung über „sampling/createMessage“ an.
 
 Das klingt abstrakt, deshalb hier die einfache Version: Ein Tool-Server kann den KI-Client des Benutzers auffordern, im Rahmen eines Tool-Flows Text zu denken, zusammenzufassen, zu sortieren oder zu generieren.
 

@@ -3,7 +3,7 @@ title: "What Is Headless Software? Meaning, Examples, Benefits, and Risks"
 metaTitle: "What Is Headless Software? Definition, Examples & SEO Impact"
 date: 2026-05-13
 lastmod: 2026-12-13
-weight: 121
+weight: 136
 category: "Guide"
 description: "Headless software separates backend logic and data from a fixed UI so apps, websites, and AI agents interact via APIs. Clear examples, pros, cons, and SEO guide."
 metaDescription: "Headless software separates the backend from a fixed UI using APIs, CLIs, or MCP tools. See real examples (CMS, commerce, browsers, UI), benefits, and SEO risks."

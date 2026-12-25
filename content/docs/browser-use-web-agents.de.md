@@ -2,7 +2,7 @@
 title: "Verwendung des Browsers für Webagenten: AEO-Lektionen für Websites"
 metaTitle: "Verwendung des Browsers für Webagenten und AEO"
 date: 2026-06-28
-weight: 177
+weight: 203
 category: "Guide"
 description: "Der Einsatz des Browsers zeigt, wie Agenten reale Websites bedienen. Erfahren Sie mehr über die Auswirkungen von AEO auf Formulare, Etiketten, Zahlungen und Supportabläufe."
 metaDescription: "Der Einsatz des Browsers zeigt, wie Agenten reale Websites bedienen. Erfahren Sie mehr über die Auswirkungen von AEO auf Formulare, Etiketten, Zahlungen und"

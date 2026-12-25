@@ -53,7 +53,7 @@ Dadurch wird sichergestellt, dass Agenten nicht nur erfahren, was Ihre Website l
 
 Mit Nevermined Agent Card Payments (gestartet am 9. April 2026) können Agenten mit delegierter Vollmacht von Visa oder Mastercard bezahlen, während Händler die Abrechnung über Standard-Zahlungsabwickler wie Stripe oder Adyen erhalten. Dieser hybride Ansatz ermöglicht es Ihnen, Krypto-Mikrozahlungen (für Agenten mit Wallets) und herkömmliche Kartenzahlungen (für Agenten mit delegierter Kartenautorität) über denselben Endpunkt zu akzeptieren.
 
-##Vergleich: Traditionelle API-Monetarisierung vs. x402
+## Vergleich: Traditionelle API-Monetarisierung vs. x402
 
 | Methode | Rüstzeit | Agentenreibung | Erlösmodell | Mindestzahlung |
 |---|---|---|---|---|

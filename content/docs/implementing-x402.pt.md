@@ -53,7 +53,7 @@ Isso garante que os agentes descubram não apenas o que seu site pode fazer, mas
 
 Nevermined Agent Card Payments (lançado em 9 de abril de 2026) permite que os agentes paguem com autoridade delegada da Visa ou Mastercard enquanto os comerciantes recebem a liquidação por meio de processadores de pagamento padrão como Stripe ou Adyen. Essa abordagem híbrida permite aceitar micropagamentos criptográficos (para agentes com carteiras) e pagamentos com cartão tradicionais (para agentes com autoridade de cartão delegada) por meio do mesmo endpoint.
 
-##Comparação: monetização de API tradicional versus x402
+## Comparação: monetização de API tradicional versus x402
 
 | Método | Tempo de configuração | Fricção do Agente | Modelo de receita | Pagamento mínimo viável |
 |---|---|---|---|---|

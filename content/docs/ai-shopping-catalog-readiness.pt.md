@@ -2,7 +2,7 @@
 title: "Elaboração do catálogo de compras com IA: dados do produto"
 metaTitle: "Elaboração do catálogo de compras com IA: dados do produto"
 date: 2026-05-25
-weight: 155
+weight: 186
 category: "Guide"
 description: "Aprenda como preparar catálogos de produtos para agentes de compras de IA com dados estruturados, feeds, variantes, disponibilidade, políticas e sinais."
 metaDescription: "Aprenda como preparar catálogos de produtos para agentes de compras de IA com dados estruturados, feeds, variantes, disponibilidade, políticas e sinais."

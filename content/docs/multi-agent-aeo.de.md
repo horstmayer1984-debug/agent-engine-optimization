@@ -2,7 +2,7 @@
 title: "Multiagentensysteme und AEO: Optimierung für Arbeitsabläufe"
 metaTitle: "Multi-Agent-Systeme und AEO: Leitfaden zur Website-Vorbereitung"
 date: 2026-03-18
-weight: 13
+weight: 14
 category: "Architecture"
 description: "Entdecken Sie, wie Multi-Agent AEO Inhalte, Tools, Berechtigungen und Arbeitsabläufe für eine koordinierte Maschine-zu-Maschine-Interaktion strukturiert."
 metaDescription: "Entdecken Sie, wie Multi-Agent AEO Inhalte, Tools, Berechtigungen und Arbeitsabläufe für eine koordinierte Maschine-zu-Maschine-Interaktion strukturiert."

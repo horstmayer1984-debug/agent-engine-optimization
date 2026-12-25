@@ -2,7 +2,7 @@
 title: "AEO para empresas alemãs: preparação para IA na UE"
 metaTitle: "AEO para empresas alemãs: preparação para IA na UE"
 date: 2026-05-13
-weight: 106
+weight: 108
 category: "Guide"
 description: "Guia prático AEO para empresas alemãs que preparam websites, dados, APIs e sinais de confiança para agentes de IA de acordo com as expectativas da UE."
 metaDescription: "Guia prático AEO para empresas alemãs que preparam websites, dados, APIs e sinais de confiança para agentes de IA de acordo com as expectativas da UE."
@@ -36,7 +36,7 @@ A [visão geral do protocolo](/pt/docs/protocols/) explica o aspecto da infraest
 
 O [guia de implantação](/pt/docs/implement-aeo/) é o melhor ponto de partida para transformar essas prioridades em mudanças no site.
 
-##Leia a lista de verificação da camada
+## Leia a lista de verificação da camada
 
 Qualquer empresa alemã focada na descoberta de agentes deve revisar estas páginas:
 
@@ -50,7 +50,7 @@ Qualquer empresa alemã focada na descoberta de agentes deve revisar estas pági
 
 Use links internos de páginas comerciais para páginas de referência. Por exemplo, a página de um produto deve conter um link para documentação, informações de privacidade, detalhes de implementação e opções de suporte. A [Auditoria de Preparação AEO](/pt/docs/audit/) pode identificar lacunas nesta camada.
 
-##Lista de verificação da camada de execução
+## Lista de verificação da camada de execução
 
 As empresas alemãs devem evitar expor demasiado cedo as ações de agentes irrestritos. Comece com ações de baixo risco e adicione controles gradualmente.
 

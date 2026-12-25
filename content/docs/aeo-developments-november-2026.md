@@ -2,7 +2,7 @@
 title: "AEO Developments November 2026: Visual Agents, Crawler Governance, and the Zero-Click Shift"
 metaTitle: "AEO Developments November 2026: Visual Agents & Governance"
 date: 2026-11-19
-weight: 198
+weight: 222
 category: "Analysis"
 description: "Key AEO developments in November 2026: visual computer-using agents, EU AI Act crawler governance, and the shift from zero-click search to agent conversion."
 metaDescription: "Key AEO developments in November 2026: visual computer-using agents, EU AI Act crawler governance, and the shift from zero-click search to agent conversion."

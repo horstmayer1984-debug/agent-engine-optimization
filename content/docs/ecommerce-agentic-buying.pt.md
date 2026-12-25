@@ -2,7 +2,7 @@
 title: "O guia de comércio eletrônico para otimização e compras"
 metaTitle: "O guia de comércio eletrônico para otimização e compras"
 date: 2026-03-22
-weight: 21
+weight: 25
 category: "Industry"
 description: "Como as lojas online devem reestruturar dados de produtos, sistemas de estoque, fluxos de pagamento e políticas para vender diretamente."
 metaDescription: "Como as lojas online devem reestruturar dados de produtos, sistemas de estoque, fluxos de pagamento e políticas para vender diretamente."

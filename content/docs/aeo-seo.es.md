@@ -2,7 +2,7 @@
 title: "AEO SEO: cómo la optimización de Agent Engine extiende"
 metaTitle: "AEO SEO: cómo la optimización de Agent Engine extiende el SEO"
 date: 2026-06-16
-weight: 160
+weight: 191
 category: "Guide"
 description: "Aprenda qué significa AEO SEO, cómo la optimización de Agent Engine extiende el SEO tradicional y qué correcciones ayudan a que las páginas se clasifiquen."
 metaDescription: "Aprenda qué significa AEO SEO, cómo la optimización de Agent Engine extiende el SEO tradicional y qué correcciones ayudan a que las páginas se clasifiquen."

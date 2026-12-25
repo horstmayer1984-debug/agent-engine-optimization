@@ -2,7 +2,7 @@
 title: "AEO SEO for Ecommerce: From Product Rankings to Agent-Ready Sales"
 metaTitle: "AEO SEO for Ecommerce: Agent-Ready Product Pages"
 date: 2026-06-16
-weight: 162
+weight: 193
 category: "Guide"
 description: "Learn how ecommerce teams can combine SEO and AEO to improve product discovery, AI shopping visibility, cart readiness, and agentic commerce conversion."
 metaDescription: "Learn how ecommerce teams can combine SEO and AEO to improve product discovery, AI shopping visibility, cart readiness, and agentic commerce conversion."

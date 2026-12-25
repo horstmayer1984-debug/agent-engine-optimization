@@ -2,7 +2,7 @@
 title: "CMS sem cabeça vs CMS com cabeça: Significado, SEO"
 metaTitle: "CMS sem cabeça vs CMS com cabeça: Significado, SEO"
 date: 2026-05-23
-weight: 145
+weight: 176
 category: "Guide"
 description: "Entenda a arquitetura de CMS headless versus headful, como cada uma afeta a otimização de SEO e IA e quando um modelo de CMS híbrido é melhor."
 metaDescription: "Entenda a arquitetura de CMS headless versus headful, como cada uma afeta a otimização de SEO e IA e quando um modelo de CMS híbrido é melhor."

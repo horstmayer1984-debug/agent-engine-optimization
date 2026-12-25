@@ -2,7 +2,7 @@
 title: "Headless Commerce erklärt: Nutzen, Risiken, SEO und passende Einsatzfälle"
 metaTitle: "Headless Commerce: Nutzen, Risiken, SEO"
 date: 2026-05-13
-weight: 123
+weight: 140
 category: "Guide"
 description: "Erfahren Sie, was Headless Commerce ist, wie es funktioniert, wann es Online-Shops hilft und wann es unnötige Kosten und Komplexität verursacht."
 metaDescription: "Erfahren Sie, was Headless Commerce ist, wie es funktioniert, wann es Online-Shops hilft und wann es unnötige Kosten und Komplexität verursacht."
@@ -99,9 +99,8 @@ Für einen kleinen Shop mit normalen Produktseiten, einfachen Kategorien und Sta
 
 Beantworten Sie diese Fragen, bevor Sie den Verstand verlieren:
 
-| Frage | Wenn die Antwort nein ist ||
----|
----|
+| Frage | Wenn die Antwort nein ist |
+|---|---|
 | Brauchen wir ein Schaufenster, das ein Thema nicht bieten kann? | Verwenden Sie zunächst ein Standard-Business-Theme |
 | Haben wir Entwickler für die Wartung? | Vermeiden Sie Headless oder verwenden Sie einen verwalteten Bereitstellungspartner |
 | Werden SEO-Felder modelliert und gerendert? | Fangen Sie noch nicht an |

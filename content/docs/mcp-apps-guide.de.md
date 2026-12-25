@@ -2,7 +2,7 @@
 title: "MCP-Anwendungen: Interaktive Schnittstellen für Workflows"
 metaTitle: "MCP-Anwendungen: Interaktive Schnittstellen für Workflows"
 date: 2026-05-17
-weight: 135
+weight: 164
 category: "Architecture"
 description: "Entdecken Sie, was MCP-Anwendungen sind, wie interaktive Benutzeroberflächenkomponenten in MCP-Hosts funktionieren und wann Websites."
 metaDescription: "Entdecken Sie, was MCP-Anwendungen sind, wie interaktive Benutzeroberflächenkomponenten in MCP-Hosts funktionieren und wann Websites."

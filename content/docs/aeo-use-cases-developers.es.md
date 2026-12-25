@@ -2,7 +2,7 @@
 title: "Casos de uso de Agent Engine Optimization para desarrolladores y automatización de código en 2026"
 metaTitle: "Casos de uso de AEO para desarrolladores"
 date: 2026-03-19
-weight: 24
+weight: 32
 category: "Guide"
 description: "Cómo se benefician los desarrolladores de AEO: los agentes de IA navegan por la documentación, generan código, depuran problemas y organizan flujos."
 metaDescription: "Vea cómo AEO ayuda a los desarrolladores a mejorar la documentación, la generación de código, la depuración y los flujos de trabajo de varios pasos a través."

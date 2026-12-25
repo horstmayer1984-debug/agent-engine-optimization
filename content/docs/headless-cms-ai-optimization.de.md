@@ -2,7 +2,7 @@
 title: "Headless CMS zur KI-Optimierung: Traditionell vs"
 metaTitle: "Headless CMS zur KI-Optimierung: Traditionell vs"
 date: 2026-05-23
-weight: 143
+weight: 174
 category: "Analysis"
 description: "Finden Sie heraus, wie sich Headless CMS und herkömmliche CMS-Architekturen in Bezug auf KI-Optimierung, KI-Suche und strukturierte Inhalte unterscheiden."
 metaDescription: "Finden Sie heraus, wie sich Headless CMS und herkömmliche CMS-Architekturen in Bezug auf KI-Optimierung, KI-Suche und strukturierte Inhalte unterscheiden."
@@ -30,7 +30,7 @@ Traditionelles SEO fragt, ob eine Seite ranken kann. KI-Optimierung wirft zusät
 
 Hier kommt es auf die CMS-Architektur an. Lesen Sie die umfassenderen Leitfäden [AI Search Optimization](/de/docs/ai-search-optimization/) und [Agent Engine Optimization](/de/docs/what-is-aeo/), um den Kontext zu erfahren.
 
-##Architekturvergleich für KI-Systeme
+## Architekturvergleich für KI-Systeme
 
 | Anforderung | Traditionelles CMS | Headless CMS |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "Agentic Commerce Protocol (ACP): o que os lojistas precisam de saber"
 metaTitle: "Agentic Commerce Protocol (ACP) para lojistas"
 date: 2026-05-17
-weight: 133
+weight: 160
 category: "Architecture"
 description: "O que é o Agentic Commerce Protocol, onde o ACP entra no checkout com IA e como os lojistas o comparam com outros protocolos."
 metaDescription: "O que é o Agentic Commerce Protocol, onde o ACP entra no checkout com IA e como os lojistas o comparam com outros protocolos."
@@ -49,7 +49,7 @@ O ACP torna-se relevante quando:
 
 Este último ponto é fácil de subestimar. O pagamento não resgata dados incorretos do produto. [Lista de verificação de SEO para recomendações de produtos ChatGPT](/pt/docs/chatgpt-product-recommendations-seo/) explica o que precisa acontecer antes da seleção.
 
-##O que os traders devem preparar primeiro?
+## O que os traders devem preparar primeiro?
 
 | Área de preparação | Por que é importante |
 |---|---|

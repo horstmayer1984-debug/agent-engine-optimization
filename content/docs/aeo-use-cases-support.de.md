@@ -2,7 +2,7 @@
 title: "Anwendungsfälle zur Agent Engine-Optimierung für den Kundenservice"
 metaTitle: "AEO-Anwendungsfälle für Supportteams"
 date: 2026-03-19
-weight: 22
+weight: 26
 category: "Guide"
 description: "Wie AEO den KI-gestützten Kundenservice verbessert: autonome Ticketlösung, proaktive Problemprävention, kanalübergreifende Koordination."
 metaDescription: "Wie AEO den KI-gestützten Kundenservice verbessert: autonome Ticketlösung, proaktive Problemprävention, kanalübergreifende Koordination."
@@ -40,7 +40,7 @@ Benutzer interagieren über mehrere Kanäle: Chat, E-Mail, Telefon, soziale Medi
 
 AEO für kanalübergreifenden Support bedeutet die Aufrechterhaltung einer einzigen strukturierten Quelle der Wahrheit, auf die alle Agentenschnittstellen zugreifen. Inkonsistenzen zwischen den Kanälen (z. B. unterschiedliche Rückgaberichtlinien im Chat und im E-Mail-Modus) untergraben das Vertrauen sowohl in die menschliche als auch in die Agentenerfahrung.
 
-##Kontexterhaltende EskalationNicht alle Probleme können autonom gelöst werden. Wenn ein Agent zu einem Menschen eskaliert, bestimmt die Qualität dieser Übertragung das Kundenerlebnis. Ein Agent, der eine strukturierte Zusammenfassung (Problembeschreibung, versuchte Schritte, relevante Kontodetails, Zeitsensibilität) übermittelt, erspart dem menschlichen Agenten erheblichen Aufwand.
+## Kontexterhaltende EskalationNicht alle Probleme können autonom gelöst werden. Wenn ein Agent zu einem Menschen eskaliert, bestimmt die Qualität dieser Übertragung das Kundenerlebnis. Ein Agent, der eine strukturierte Zusammenfassung (Problembeschreibung, versuchte Schritte, relevante Kontodetails, Zeitsensibilität) übermittelt, erspart dem menschlichen Agenten erheblichen Aufwand.
 
 Der Artikel [Multi-Agent AEO](/de/docs/multi-agent-aeo/) behandelt die Übergabeoptimierung im Detail, da es sich bei der Eskalation im Wesentlichen um eine Übergabe von Agent zu Agent (oder Agent zu Mensch) handelt.
 

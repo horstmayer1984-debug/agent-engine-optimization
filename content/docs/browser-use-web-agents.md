@@ -2,7 +2,7 @@
 title: "browser-use for Web Agents: AEO Lessons for Real Websites"
 metaTitle: "browser-use for Web Agents and AEO"
 date: 2026-06-28
-weight: 177
+weight: 203
 category: "Guide"
 description: "browser-use shows how agents operate real websites. Learn the AEO implications for forms, labels, checkout, support flows, and analytics."
 metaDescription: "browser-use shows how agents operate real websites. Learn the AEO implications for forms, labels, checkout, support flows, and analytics."

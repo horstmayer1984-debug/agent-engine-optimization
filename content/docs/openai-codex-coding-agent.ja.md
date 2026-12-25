@@ -2,7 +2,7 @@
 title: "OpenAI Codex とエージェント対応リポジトリ"
 metaTitle: "OpenAI Codex とエージェント対応リポジトリ"
 date: 2026-05-23
-weight: 136
+weight: 167
 category: "Guide"
 description: "OpenAI Codex はクラウド コーディング エージェントとして機能します。リポジトリの構造、ドキュメント、テスト、手順を確認してください。"
 metaDescription: "OpenAI Codex はクラウド コーディング エージェントとして機能します。リポジトリの構造、ドキュメント、テスト、手順を確認してください。"

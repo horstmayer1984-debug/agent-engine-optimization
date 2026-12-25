@@ -2,7 +2,7 @@
 title: "NLWeb-Website-Endpunkte: Lesbare Schnittstellen"
 metaTitle: "NLWeb-Website-Endpunkte für Agenten"
 date: 2026-06-28
-weight: 173
+weight: 199
 category: "Architecture"
 description: "NLWeb stellt Websites mit Endpunkten in natürlicher Sprache für Menschen und KI-Agenten bereit. Finden Sie heraus, wie Schema.org-, RSS-, MCP- und Site-Daten verwendet werden."
 metaDescription: "NLWeb stellt Websites mit Endpunkten in natürlicher Sprache für Menschen und KI-Agenten bereit. Finden Sie heraus, wie Schema.org-, RSS-, MCP- und Site-Daten"

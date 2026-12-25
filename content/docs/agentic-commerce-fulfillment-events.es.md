@@ -2,7 +2,7 @@
 title: "Eventos de cumplimiento de Agentic Commerce: pedidos"
 metaTitle: "Eventos de cumplimiento de comercio agente"
 date: 2026-05-25
-weight: 156
+weight: 187
 category: "Architecture"
 description: "Descubra por qué los eventos de cumplimiento son importantes en el comercio de agentes, cómo los agentes necesitan el estado de los pedidos, la entrega."
 metaDescription: "Descubra por qué los eventos de cumplimiento son importantes en el comercio de agentes, cómo los agentes necesitan el estado de los pedidos, la entrega."

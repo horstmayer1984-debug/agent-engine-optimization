@@ -2,7 +2,7 @@
 title: "Agent Engine Optimization und Answer Engine Optimization im E-Commerce"
 metaTitle: "AEO und Answer Engine Optimization im E-Commerce"
 date: 2026-03-22
-weight: 34
+weight: 39
 category: "Framework"
 description: "Durch die Antwort-Engine-Optimierung wird Ihr Shop zitiert. Mit der Agent Engine-Optimierung können Sie Transaktionen in Ihrem Geschäft durchführen. Der Unterschied ist."
 metaDescription: "Durch die Antwort-Engine-Optimierung wird Ihr Shop zitiert. Mit der Agent Engine-Optimierung können Sie Transaktionen in Ihrem Geschäft durchführen. Der"
@@ -18,7 +18,7 @@ Das Akronym AEO hat im Jahr 2026 zwei verschiedene Bedeutungen. Der Großteil de
 
 Für den E-Commerce sind beide Bedeutungen wichtig. Aber sie lösen unterschiedliche Probleme, erfordern unterschiedliche technische Arbeit und arbeiten nach unterschiedlichen Zeitplänen.
 
-##Response Engine-Optimierung: Angebot einholen
+## Response Engine-Optimierung: Angebot einholen
 
 Die Antwort-Engine-Optimierung ist die Leseschicht. Der Schwerpunkt liegt darauf, Ihre Inhalte mithilfe künstlicher Intelligenzsysteme, die Antworten generieren, auffindbar, extrahierbar und zitierfähig zu machen.
 
@@ -26,7 +26,7 @@ Zu den Aufgaben gehören die Implementierung strukturierter Daten mit JSON-LD, d
 
 Hier sollten die meisten E-Commerce-Marken ansetzen. Die Techniken sind ausgereift, Ergebnisse können innerhalb weniger Wochen gemessen werden und bauen auf bestehender SEO-Arbeit auf. Wenn Käufer KI-Systeme um Produktberatung bitten, wird ein Shop empfohlen, der die Antwort-Engine-Optimierung gut beherrscht.
 
-##Agent-Engine-Optimierung: Transaktionen durchführen durch
+## Agent-Engine-Optimierung: Transaktionen durchführen durch
 
 Die Agent Engine-Optimierung ist die [Ausführungsschicht](/de/docs/execution-layer/). Dabei geht es darum, Ihr Geschäft nicht nur lesbar, sondern auch für autonome Agenten nutzbar zu machen, die im Namen der Benutzer Produkte vergleichen, den Lagerbestand prüfen, Richtlinien validieren und Käufe abschließen.
 

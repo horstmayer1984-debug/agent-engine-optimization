@@ -2,7 +2,7 @@
 title: "IndexNow for AI Search Visibility"
 metaTitle: "IndexNow for AI Search Visibility: AEO Guide"
 date: 2026-05-17
-weight: 112
+weight: 117
 category: "Guide"
 description: "IndexNow helps search engines discover updates faster. Learn why freshness matters for AI answers, GEO, and AEO content workflows."
 metaDescription: "IndexNow helps search engines discover updates faster. Learn why freshness matters for AI answers, GEO, and AEO content workflows."

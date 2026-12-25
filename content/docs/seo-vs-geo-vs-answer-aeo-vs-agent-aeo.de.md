@@ -34,7 +34,7 @@ Die Techniken konzentrieren sich auf E-E-A-T-Signale (Erfahrung, Wissen, Autorit
 
 GEO ist die Sichtbarkeitsleseschicht der KI. Es macht Ihre Inhalte auffindbar und zitierfähig. Dadurch wird Ihre Website nicht umsetzbar.
 
-##Antwort-Engine-Optimierung – Erfassen Sie ausgewählte Antworten ohne Klicken
+## Antwort-Engine-Optimierung – Erfassen Sie ausgewählte Antworten ohne Klicken
 
 Answer Engine Optimization, die erste und häufigste Bedeutung von AEO, befasst sich mit dem spezifischen Bereich, in dem ein System künstlicher Intelligenz eine direkte Antwort auf die Anfrage eines Benutzers bietet. Google AI-Übersichten, Antworten von Sprachassistenten und Chatbot-Zusammenfassungen basieren auf dieser Ebene.
 
@@ -67,7 +67,7 @@ Alle vier Disziplinen haben ein gemeinsames Fundament: gut strukturierte, genaue
 
 GEO und Answer AEO überschneiden sich stark. Beide erfordern abrufbare Inhalte und Autoritätssignale. Der Unterschied liegt im Umfang: GEO verweist auf ein beliebiges Zitat, Answer AEO verweist auf den Hauptantwortraum. Der AEO-Agent unterscheidet sich von den drei auf der Ausführungsebene. Während es sich bei SEO, GEO und Answer AEO um Optimierungen der Leseebene handelt (die Inhalte auffindbar, zitierbar und extrahierbar machen), fügt Agent AEO eine Schreibebene hinzu: Dadurch wird Ihre Infrastruktur über externe Systeme handelbar.
 
-Der [Artikel AEO vs. SEO vs. GEO] (/docs/aeo-vs-seo-vs-geo/) bietet zusätzliche Tiefe bei der Unterscheidung von Leseebenen. Der [Leitfaden zur Ausführungsschicht] (/docs/execution-layer/) erklärt, was die Schreibschicht erfordert.
+Der [Artikel AEO vs. SEO vs. GEO](/docs/aeo-vs-seo-vs-geo/) bietet zusätzliche Tiefe bei der Unterscheidung von Leseebenen. Der [Leitfaden zur Ausführungsschicht](/docs/execution-layer/) erklärt, was die Schreibschicht erfordert.
 
 ## Was im Jahr 2026 Priorität haben sollte
 
@@ -75,7 +75,7 @@ Beginnen Sie mit den Grundlagen von SEO. Sie sind Voraussetzung für alles ander
 
 Platzieren Sie die GEO-Ebene und antworten Sie unten mit AEO. Die Techniken überschneiden sich und die Investition ist moderat: strukturierter Inhalt, Schema-Markup, Response-First-Formatierung und Autoritätsentwicklung.
 
-Fügen Sie Agent AEO hinzu, wenn Ihre Infrastruktur es zulässt. Dies ist die Möglichkeit mit der höchsten Obergrenze, erfordert jedoch größere technische Investitionen. Der [AEO-Implementierungsleitfaden] (/docs/implement-aeo/) bietet eine schrittweise Anleitung.
+Fügen Sie Agent AEO hinzu, wenn Ihre Infrastruktur es zulässt. Dies ist die Möglichkeit mit der höchsten Obergrenze, erfordert jedoch größere technische Investitionen. Der [AEO-Implementierungsleitfaden](/docs/implement-aeo/) bietet eine schrittweise Anleitung.
 
 ---
 

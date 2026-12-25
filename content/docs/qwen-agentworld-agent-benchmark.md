@@ -2,7 +2,7 @@
 title: "Qwen AgentWorld: What Agent Benchmarks Mean for AEO"
 metaTitle: "Qwen AgentWorld and AEO Benchmark"
 date: 2026-06-28
-weight: 183
+weight: 209
 category: "Analysis"
 description: "Qwen AgentWorld is a Hugging Face trending model for agent simulation. Learn what AgentWorldBench means for websites, tools, and AEO."
 metaDescription: "Qwen AgentWorld is a Hugging Face trending model for agent simulation. Learn what AgentWorldBench means for websites, tools, and AEO."

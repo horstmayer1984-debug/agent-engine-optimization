@@ -2,7 +2,7 @@
 title: "ヘッドレスCMSと従来型CMS：SEOとAI対応で優れているのは？"
 metaTitle: "ヘッドレスCMSと従来型CMSの違い：SEO・コスト・AI対応"
 date: 2026-11-25
-weight: 122
+weight: 138
 category: "Guide"
 aliases:
   - /ja/docs/cms-vs-headless-cms/

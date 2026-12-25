@@ -2,7 +2,7 @@
 title: "GLM-5.2 para flujos de trabajo agentes: lo que los equipos AEO"
 metaTitle: "Flujos de trabajo agentes GLM-5.2: Guía de pruebas AEO"
 date: 2026-06-28
-weight: 184
+weight: 210
 category: "Analysis"
 description: "GLM-5.2 es tendencia en Hugging Face. Descubra lo que significan los grandes modelos de agencia para AEO, implementación local, uso de herramientas."
 metaDescription: "GLM-5.2 es tendencia en Hugging Face. Descubra lo que significan los grandes modelos de agencia para AEO, implementación local, uso de herramientas."

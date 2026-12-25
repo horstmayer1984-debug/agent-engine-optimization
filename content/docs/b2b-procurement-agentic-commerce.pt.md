@@ -2,7 +2,7 @@
 title: "Agentes de compras B2B: a próxima tendência no comércio"
 metaTitle: "Agentes de compras B2B: a próxima tendência no comércio"
 date: 2026-05-25
-weight: 158
+weight: 189
 category: "Industry"
 description: "Descubra como e como os agentes de compras B2B alteram o fornecimento, a seleção de fornecedores, as aprovações, os pagamentos e a conformidade."
 metaDescription: "Descubra como e como os agentes de compras B2B alteram o fornecimento, a seleção de fornecedores, as aprovações, os pagamentos e a conformidade."

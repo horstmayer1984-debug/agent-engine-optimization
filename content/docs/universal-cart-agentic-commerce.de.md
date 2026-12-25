@@ -2,7 +2,7 @@
 title: "Universal Cart und Agent Commerce: Vorbereitungshandbuch"
 metaTitle: "Universal Cart und Agent Commerce"
 date: 2026-05-25
-weight: 150
+weight: 181
 category: "Guide"
 description: "Entdecken Sie, wie Universal Cart den Agentenhandel verändert, worauf Händler vorbereitet sein sollten und warum sich die Portabilität des Warenkorbs auf den Checkout-Prozess auswirkt."
 metaDescription: "Entdecken Sie, wie Universal Cart den Agentenhandel verändert, worauf Händler vorbereitet sein sollten und warum sich die Portabilität des Warenkorbs auf den"
@@ -24,7 +24,7 @@ Google stellte [Universal Cart](https://blog.google/products-and-platforms/produ
 
 Das bedeutet, dass der Warenkorb weniger wie ein Knopf auf einer Schaufensterfront ist, sondern eher wie ein persistenter Intent-Container. Artikel können über die Suche, Gemini, Shopping, Anzeigen oder zukünftige Einzelhändler in Ihren Warenkorb gelegt werden.
 
-Dies stellt eine direkte Verbindung zu [Die 5 Ebenen des Agentenhandels] (/docs/five-levels-agentic-commerce/) und dem umfassenderen [Leitfaden zum Universal Trading Protocol] (/docs/universal-commerce-protocol/) her.
+Dies stellt eine direkte Verbindung zu [Die 5 Ebenen des Agentenhandels](/docs/five-levels-agentic-commerce/) und dem umfassenderen [Leitfaden zum Universal Trading Protocol](/docs/universal-commerce-protocol/) her.
 
 ## Warum das Auto jetzt eine AEO-Oberfläche ist
 
@@ -38,7 +38,7 @@ Im herkömmlichen E-Commerce kontrolliert der Händler die Produktseite, den War
 | Der Händler kontrolliert jeden Schritt | Agent oder Plattform können einen Teil der Reise übernehmen |
 | Die Zuordnung basiert auf der Seitensitzung | Die Zuordnung kann vom Kontext des Agenten/der Referenz abhängen |
 
-Für [Agent Engine Optimization] (/docs/what-is-aeo/) bedeutet dies, dass der Warenkorb Teil der Ausführungsschicht und nicht nur der UX ist.
+Für [Agent Engine Optimization](/docs/what-is-aeo/) bedeutet dies, dass der Warenkorb Teil der Ausführungsschicht und nicht nur der UX ist.
 
 ## Checkliste zur Händlervorbereitung
 
@@ -53,7 +53,7 @@ Händler müssen Folgendes vorbereiten:
 7. Zuverlässige Bestätigungs-, Stornierungs- und Rückerstattungsstatus.
 8. Analyse, die den Agenten-Quellverkehr von normalen Sitzungen trennt.
 
-Die Seite [Strukturierte Produktdaten für KI-Einkäufer] (/docs/product-structured-data-ai-shopping/) deckt die Produktschicht ab. Diese Seite deckt die Warenkorbebene ab.
+Die Seite [Strukturierte Produktdaten für KI-Einkäufer](/docs/product-structured-data-ai-shopping/) deckt die Produktschicht ab. Diese Seite deckt die Warenkorbebene ab.
 
 ## Zu berücksichtigende Risiken
 

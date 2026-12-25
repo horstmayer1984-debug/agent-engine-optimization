@@ -2,7 +2,7 @@
 title: "Otimização de pesquisa com IA: a estrutura completa para SEO"
 metaTitle: "Otimização de pesquisa com IA: framework SEO, GEO e AEO"
 date: 2026-04-29
-weight: 123
+weight: 139
 category: "Framework"
 description: "AI Search Optimization conecta SEO, Answer Engine Optimization, GEO e Agent Engine Optimization em uma estrutura prática. A pilha de otimização de IA."
 metaDescription: "AI Search Optimization conecta SEO, Answer Engine Optimization, GEO e Agent Engine Optimization em uma estrutura prática. A pilha de otimização de IA."
@@ -17,7 +17,7 @@ A otimização de pesquisa por IA é a prática de tornar um site detectável, c
 
 A frase “pesquisa de IA” é usada vagamente. Algumas pessoas referem-se às visões gerais de IA do Google. Outros referem-se a ChatGPT, Perplexity, Gemini, Claude ou assistentes de IA em navegadores e aplicativos. A mudança comum é clara: os utilizadores esperam cada vez mais respostas, resumos, comparações e ações, em vez de simples listas de resultados.
 
-##A pilha de otimização de IA
+## A pilha de otimização de IA
 
 Uma maneira útil de entender a otimização de pesquisa de IA é a pilha de otimização de IA:
 

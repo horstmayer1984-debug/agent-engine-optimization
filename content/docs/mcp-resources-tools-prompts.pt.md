@@ -2,7 +2,7 @@
 title: "Recursos MCP versus ferramentas versus prompts"
 metaTitle: "Recursos MCP versus ferramentas versus prompts"
 date: 2026-05-23
-weight: 135
+weight: 165
 category: "Guide"
 description: "Compare recursos, ferramentas e prompts do MCP. Descubra o que cada recurso faz, quando usá-lo e como projetar integrações de agentes mais claras."
 metaDescription: "Compare recursos, ferramentas e prompts do MCP. Descubra o que cada recurso faz, quando usá-lo e como projetar integrações de agentes mais claras."

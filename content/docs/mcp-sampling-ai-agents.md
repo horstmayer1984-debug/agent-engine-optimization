@@ -2,7 +2,7 @@
 title: "MCP Sampling Explained: How Servers Request AI Model Output"
 metaTitle: "MCP Sampling Explained: How Servers Request AI Model Output"
 date: 2026-05-23
-weight: 133
+weight: 161
 category: "Architecture"
 description: "MCP Sampling lets servers request model generations through a client. Learn how it works, where it helps, and why human review matters."
 metaDescription: "MCP Sampling lets servers request model generations through a client. Learn how it works, where it helps, and why human review matters."

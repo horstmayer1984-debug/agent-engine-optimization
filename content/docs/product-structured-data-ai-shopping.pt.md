@@ -2,7 +2,7 @@
 title: "Dados estruturados de produtos para agentes de compras de IA"
 metaTitle: "Dados estruturados de produtos para agentes de compras de IA"
 date: 2026-05-17
-weight: 137
+weight: 169
 category: "Guide"
 description: "Descubra quais dados estruturados de produtos são importantes para compras com IA e como as listas de comerciantes diferem dos snippets."
 metaDescription: "Descubra quais dados estruturados de produtos são importantes para compras com IA e como as listas de comerciantes diferem dos snippets."
@@ -46,7 +46,7 @@ Os agentes comparam restrições, não slogans. Um comprador pode perguntar:
 
 Se esses dados estiverem ausentes, ocultos ou desatualizados, será mais difícil selecionar o produto com confiança.
 
-A [Lista de verificação de recomendações de produtos ChatGPT] (/docs/chatgpt-product-recommendations-seo/) cobre a descoberta de conversação. Este guia se concentra no banco de dados estruturado abaixo.
+A [Lista de verificação de recomendações de produtos ChatGPT](/docs/chatgpt-product-recommendations-seo/) cobre a descoberta de conversação. Este guia se concentra no banco de dados estruturado abaixo.
 
 ## Principais campos para se sair bem
 
@@ -81,9 +81,9 @@ Use ambos quando possível. O Google observa explicitamente que dados estruturad
 4. Adicione detalhes de envio e devolução quando for elegível.
 5. Mantenha o conteúdo da página visível alinhado com os dados estruturados.
 6. Valide com o Search Console e ferramentas de pesquisa aprimorada.
-7. Teste novamente após alterações no modelo.O [guia AEO de comércio eletrônico] (/docs/aeo-ecommerce/) mostra como os dados do produto se encaixam na preparação mais ampla do agente. O [guia do rastreador de IA](/pt/docs/ai-crawlers-robots-txt/) explica por que a página também deve estar acessível.
+7. Teste novamente após alterações no modelo.O [guia AEO de comércio eletrônico](/docs/aeo-ecommerce/) mostra como os dados do produto se encaixam na preparação mais ampla do agente. O [guia do rastreador de IA](/pt/docs/ai-crawlers-robots-txt/) explica por que a página também deve estar acessível.
 
-##O que os dados estruturados não podem corrigir
+## O que os dados estruturados não podem corrigir
 
 Os dados estruturados não resolverão:
 

@@ -2,7 +2,7 @@
 title: "API do Google Genkit Agent: o que eles precisam aprender"
 metaTitle: "API do agente Google e AEO Genkit"
 date: 2026-07-02
-weight: 193
+weight: 217
 category: "Architecture"
 description: "A API Genkit Agents do Google mostra como os aplicativos de agente gerenciam ferramentas, status, streaming e aprovações. Conheça as implicações."
 metaDescription: "A API Genkit Agents do Google mostra como os aplicativos de agente gerenciam ferramentas, status, streaming e aprovações. Conheça as implicações."

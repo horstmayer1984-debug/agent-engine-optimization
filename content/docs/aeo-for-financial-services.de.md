@@ -3,7 +3,7 @@ title: "AEO für Finanzdienstleistungen: Vorbereitung von Agenten"
 metaTitle: "AEO für Finanzdienstleistungen: Vorbereitung von Agenten"
 date: 2026-05-13
 lastmod: 2026-11-28
-weight: 105
+weight: 107
 category: "Industry"
 description: "Wie Banken, Fintechs, Berater und Finanzplattformen Inhalte, Offenlegungen, APIs und Vertrauenssignale für KI-Agenten aufbereiten können."
 metaDescription: "Wie Banken und Fintechs APIs und Governance für KI-Agenten vorbereiten. Aktualisiert Nov. 2026 zu KI-Agent-Einschränkungen bei Chase und Wells Fargo."

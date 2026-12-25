@@ -2,7 +2,7 @@
 title: "AI Search Optimization: The Complete Framework for SEO, AEO, GEO and Agent Readiness"
 metaTitle: "AI Search Optimization: SEO, GEO, and AEO Framework"
 date: 2026-04-29
-weight: 123
+weight: 139
 category: "Framework"
 description: "AI Search Optimization connects SEO, Answer Engine Optimization, GEO and Agent Engine Optimization into one practical framework. The AI Optimization Stack."
 metaDescription: "Understand AI Search Optimization across SEO, GEO, Answer Engine Optimization, and Agent Engine Optimization in one framework."

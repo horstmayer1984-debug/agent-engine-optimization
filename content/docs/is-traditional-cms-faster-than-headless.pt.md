@@ -2,7 +2,7 @@
 title: "Um CMS tradicional é mais rápido do que um CMS headless?"
 metaTitle: "Um CMS tradicional é mais rápido do que um CMS headless?"
 date: 2026-05-23
-weight: 147
+weight: 178
 category: "Analysis"
 description: "Compare o desempenho do CMS tradicional e do CMS headless para SEO, incluindo cache, geração estática e renderização."
 metaDescription: "Compare o desempenho do CMS tradicional e do CMS headless para SEO, incluindo cache, geração estática e renderização."
@@ -116,4 +116,4 @@ Forneça HTML completo, otimize imagens, reduza JavaScript, use cache e teste mo
 
 ## Fontes
 
-Principais referências: [Next.js Static Site Generation] (https://nextjs.org/docs/pages/building-your-application/rendering/static-site-generation), [Google JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) e [Google Image SEO Best Practices] (https://developers.google.com/search/docs/appearance/google-images).
+Principais referências: [Next.js Static Site Generation](https://nextjs.org/docs/pages/building-your-application/rendering/static-site-generation), [Google JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) e [Google Image SEO Best Practices](https://developers.google.com/search/docs/appearance/google-images).

@@ -2,7 +2,7 @@
 title: "OWASP Agentic AI Top 10 e segurança AEO"
 metaTitle: "OWASP Agentic AI Top 10 e segurança AEO"
 date: 2026-05-17
-weight: 117
+weight: 127
 category: "Guide"
 description: "OWASP Agentic AI Top 10 explica os riscos dos agentes autônomos. Descubra como as equipes AEO devem lidar com agência, ferramentas e memória."
 metaDescription: "OWASP Agentic AI Top 10 explica os riscos dos agentes autônomos. Descubra como as equipes AEO devem lidar com agência, ferramentas e memória."
@@ -25,7 +25,7 @@ O projeto Gen AI Security da OWASP publicou o Top 10 Agent Applications 2026 com
 Fontes primárias:
 
 - [OWASP Top 10 para aplicativos de agente 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
-- [Estrutura de gerenciamento de risco de IA do NIST] (https://www.nist.gov/itl/ai-risk-management-framework)
+- [Estrutura de gerenciamento de risco de IA do NIST](https://www.nist.gov/itl/ai-risk-management-framework)
 - [Segurança da Microsoft: Os 10 principais riscos do OWASP na IA do agente](https://www.microsoft.com/en-us/security/blog/2026/03/30/addressing-the-owasp-top-10-risks-in-agentic-ai-with-microsoft-copilot-studio/)
 
 ## Por que isso pertence ao AEO
@@ -59,7 +59,7 @@ O objetivo não é impedir o acesso do agente. O objetivo é expor as ações co
 
 O [guia de observabilidade do agente](/pt/docs/agent-observability-guardrails/) aborda o monitoramento com mais detalhes.
 
-##Agência excessiva
+## Agência excessiva
 
 A agência excessiva ocorre quando um agente é capaz de fazer mais do que o usuário ou a empresa pretendia. Nos termos do AEO, esta é a diferença entre “verificar disponibilidade” e “reservar e pagar sem confirmação”.
 
@@ -71,7 +71,7 @@ Use permissões limitadas:
 - sandbox antes da produção
 - aprovação humana diante de ações irreversíveis
 
-O [guia de autorização MCP] (/docs/mcp-authorization-oauth-ai-agents/) explica como os escopos ajudam a manter as ferramentas limitadas.
+O [guia de autorização MCP](/docs/mcp-authorization-oauth-ai-agents/) explica como os escopos ajudam a manter as ferramentas limitadas.
 
 ## Ferramentas e fluxo de trabalho As ferramentas do RiskAgent devem ser projetadas como APIs de produção, não como atalhos de demonstração.
 

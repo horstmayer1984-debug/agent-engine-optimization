@@ -2,7 +2,7 @@
 title: "Answer Engine Optimization Checklist: 10 Steps to Better AI Answers"
 metaTitle: "Answer Engine Optimization Checklist"
 date: 2026-04-29
-weight: 130
+weight: 152
 category: "Guide"
 description: "Use this Answer Engine Optimization checklist to make your content clearer, more extractable and more useful for AI-powered answer systems."
 metaDescription: "Use this Answer Engine Optimization checklist to make your content clearer, more extractable and more useful for AI-powered answer systems."

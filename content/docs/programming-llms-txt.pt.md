@@ -77,7 +77,7 @@ Escreva llms.txt como texto de marketing. Os agentes não respondem à persuasã
 
 Lista de todas as páginas do site. llms.txt não é um mapa do site. Inclua apenas as páginas mais importantes para a interação do agente. Para um site de 500 páginas, o llms.txt deve fazer referência entre 10 e 30 páginas principais.
 
-Esquecendo de atualizá-lo. Um llms.txt que faz referência a endpoints desatualizados ou produtos descontinuados prejudica ativamente a confiança do agente. O [Guia de implantação do AEO] (/docs/implement-aeo/) aborda como o llms.txt se encaixa no caminho de otimização mais amplo.
+Esquecendo de atualizá-lo. Um llms.txt que faz referência a endpoints desatualizados ou produtos descontinuados prejudica ativamente a confiança do agente. O [Guia de implantação do AEO](/docs/implement-aeo/) aborda como o llms.txt se encaixa no caminho de otimização mais amplo.
 
 ---
 

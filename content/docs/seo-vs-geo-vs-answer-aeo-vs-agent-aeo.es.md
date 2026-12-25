@@ -44,7 +44,7 @@ Las técnicas se centran en un formato de respuesta ultraconciso. Escriba la res
 
 Agent Engine Optimization, el segundo y más nuevo significado de AEO, se dirige a agentes de IA autónomos que no solo leen el contenido sino que actúan en consecuencia. La audiencia es software que reserva, compra, compara, negocia y organiza en nombre de los usuarios.
 
-Las técnicas van más allá de la optimización del contenido y llegan a la infraestructura: puntos finales de acción estructurados, API deterministas, políticas legibles por máquina, fuentes de datos en tiempo real, bucles de retroalimentación y arquitectura [capa de ejecución] (/docs/execution-layer/).
+Las técnicas van más allá de la optimización del contenido y llegan a la infraestructura: puntos finales de acción estructurados, API deterministas, políticas legibles por máquina, fuentes de datos en tiempo real, bucles de retroalimentación y arquitectura [capa de ejecución](/docs/execution-layer/).
 
 La métrica de éxito no es la visibilidad ni las citas. Es la finalización de la tarea. ¿El agente verificó exitosamente la disponibilidad? ¿Se completó la reserva? ¿Se cerró la transacción sin errores? ¿Regresó el agente para la siguiente tarea?
 
@@ -69,7 +69,7 @@ Las cuatro disciplinas comparten una base común: contenido bien estructurado, p
 
 GEO y Answer AEO se superponen en gran medida. Ambos requieren contenido extraíble y señales de autoridad. La diferencia es el alcance: GEO apunta a cualquier cita, Answer AEO apunta al espacio de respuesta principal.El agente AEO difiere de los tres en la capa de ejecución. Mientras que SEO, GEO y Answer AEO son optimizaciones de la capa de lectura (haciendo que el contenido se pueda encontrar, citar y extraer), Agent AEO agrega una capa de escritura: hacer que su infraestructura sea transable mediante sistemas externos.
 
-El [artículo AEO vs SEO vs GEO] (/docs/aeo-vs-seo-vs-geo/) proporciona profundidad adicional sobre las distinciones de la capa de lectura. La [guía de capa de ejecución] (/docs/execution-layer/) explica lo que requiere la capa de escritura.
+El [artículo AEO vs SEO vs GEO](/docs/aeo-vs-seo-vs-geo/) proporciona profundidad adicional sobre las distinciones de la capa de lectura. La [guía de capa de ejecución](/docs/execution-layer/) explica lo que requiere la capa de escritura.
 
 ## Qué priorizar en 2026
 
@@ -77,7 +77,7 @@ Comience con los fundamentos de SEO. Son un requisito previo para todo lo demás
 
 Coloque la capa GEO y responda AEO a continuación. Las técnicas se superponen y la inversión es moderada: contenido estructurado, marcado de esquema, formato de respuesta primero y desarrollo de autoridad.
 
-Agregue Agent AEO según lo permita su infraestructura. Esta es la oportunidad con el techo más alto, pero requiere una mayor inversión técnica. La [guía de implementación de AEO] (/docs/implement-aeo/) proporciona la ruta paso a paso.
+Agregue Agent AEO según lo permita su infraestructura. Esta es la oportunidad con el techo más alto, pero requiere una mayor inversión técnica. La [guía de implementación de AEO](/docs/implement-aeo/) proporciona la ruta paso a paso.
 
 ---
 

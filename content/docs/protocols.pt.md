@@ -2,7 +2,7 @@
 title: "Protocolos de agente de IA para otimização de mecanismo"
 metaTitle: "Protocolos de agente AI para AEO: MCP, A2A, x402, UCP"
 date: 2026-05-08
-weight: 115
+weight: 123
 category: "Architecture"
 description: "Compare MCP, A2A, x402, UCP, OpenAPI e APIs prontas para agente para entender quais protocolos potencializam a infraestrutura do Agent Engine Optimization."
 metaDescription: "Compare MCP, A2A, x402, UCP, OpenAPI e APIs prontas para agente para entender quais protocolos potencializam a infraestrutura do Agent Engine Optimization."

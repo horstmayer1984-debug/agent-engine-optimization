@@ -2,7 +2,7 @@
 title: "AEO for SMBs: Small Business AI Agent Readiness"
 metaTitle: "AEO for SMBs: Small Business AI Agent Readiness"
 date: 2026-05-13
-weight: 107
+weight: 109
 category: "Guide"
 description: "A practical AEO checklist for small businesses that want AI agents and answer engines to understand services, prices, locations, and actions."
 metaDescription: "A practical AEO checklist for small businesses that want AI agents and answer engines to understand services, prices, locations, and actions."

@@ -2,7 +2,7 @@
 title: "AEO para hoteles: hacer que los asistentes de IA puedan reservar"
 metaTitle: "AEO para hoteles: hacer que los asistentes de IA puedan reservar"
 date: 2026-04-14
-weight: 101
+weight: 102
 category: "Industry"
 description: "Los hoteles necesitan API invisibles en lugar de calendarios interactivos. Cómo estructurar los datos de las habitaciones, exponer la disponibilidad."
 metaDescription: "Aprenda cómo los hoteles exponen los datos de las habitaciones, la disponibilidad en tiempo real, las comodidades, las políticas y los puntos finales."

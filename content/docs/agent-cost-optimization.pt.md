@@ -51,7 +51,7 @@ Essa estratégia de roteamento por si só normalmente reduz os custos do modelo 
 
 Para endpoints premium monetizados por meio de [x402](/pt/docs/x402-agent-payments/), o faturamento do agente é automático. Cada pagamento cobre uma aplicação. Para endpoints gratuitos ou freemium, as cotas evitam abusos e ainda permitem o uso justo.Defina cotas em níveis: um nível gratuito com 100 solicitações por dia, um nível padrão com 1.000 solicitações e um nível ilimitado para agentes verificados com perfis de confiança estabelecidos.
 
-##Benchmarking de custo por tarefa
+## Benchmarking de custo por tarefa
 
 Meça o custo total de cada tipo de interação do agente. Inclui custos de token, custos de computação, custos de API externa e largura de banda. Em seguida, compare-o com a receita gerada pela interação.
 
@@ -71,7 +71,7 @@ Implemente o carregamento progressivo para solicitações de agentes. Envie os d
 
 O [guia de engenharia de contexto](/pt/docs/context-engineering-aeo/) explica como a estrutura do conteúdo afeta os custos do token. O [guia AEO KPI](/pt/docs/aeo-kpis-measurement/) cobre a estrutura de medição mais ampla.
 
-##Comparação: custos de agentes não gerenciados versus custos otimizados
+## Comparação: custos de agentes não gerenciados versus custos otimizados
 
 | Aparência | Custos não gerenciados | Custos otimizados |
 |---|---|---|

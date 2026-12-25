@@ -2,7 +2,7 @@
 title: "Den Kundenservice durch Workflows verändern"
 metaTitle: "Den Kundenservice durch Workflows verändern"
 date: 2026-03-22
-weight: 24
+weight: 33
 category: "Industry"
 description: "So strukturieren Sie Wissensdatenbanken, Lösungsendpunkte, Eskalationspfade und kanalübergreifenden Support, damit KI-Agenten dies tun können."
 metaDescription: "So strukturieren Sie Wissensdatenbanken, Lösungsendpunkte, Eskalationspfade und kanalübergreifenden Support, damit KI-Agenten dies tun können."
@@ -62,7 +62,7 @@ Zu einer guten Kletternutzlast gehören:
 - relevante Kontodaten (Bestellhistorie, Abonnementstatus)
 - nächste vorgeschlagene Aktion für den menschlichen AgentenDadurch entfällt der schlimmste Teil der Eskalation des Supports: Der Kunde wiederholt sein Problem von Grund auf. Der menschliche Agent erhält ein komplettes Diagnosepaket und kann das Problem sofort beheben.
 
-Erstellen Sie es als automatisierten Ticketing-Endpunkt, den der KI-Agent aufruft, wenn seine Lösungsroute fehlschlägt. Der [Multi-Agent AEO-Artikel] (/docs/multi-agent-aeo/) erklärt, wie diese Übergaben in orchestrierten KI-Workflows funktionieren.
+Erstellen Sie es als automatisierten Ticketing-Endpunkt, den der KI-Agent aufruft, wenn seine Lösungsroute fehlschlägt. Der [Multi-Agent AEO-Artikel](/docs/multi-agent-aeo/) erklärt, wie diese Übergaben in orchestrierten KI-Workflows funktionieren.
 
 ## Kontinuität zwischen den Kanälen
 

@@ -2,7 +2,7 @@
 title: "AEO para el comercio electrónico: 10 estrategias para agentes"
 metaTitle: "AEO para ecommerce: 10 estrategias para agentes de IA"
 date: 2026-03-18
-weight: 11
+weight: 12
 category: "Industry"
 description: "Diez estrategias de AEO para el comercio electrónico, que cubren datos de productos, preparación para la comparación, rutas de pago, confianza."
 metaDescription: "Diez estrategias de AEO para ecommerce: datos de producto, comparación, rutas de pago, confianza en el inventario y verificación posterior a la compra."

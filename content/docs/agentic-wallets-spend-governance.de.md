@@ -2,7 +2,7 @@
 title: "Agentenportfolios und Ausgabensteuerung: Wie KI-Agenten"
 metaTitle: "Agentenportfolios und Ausgabensteuerung"
 date: 2026-05-25
-weight: 153
+weight: 184
 category: "Architecture"
 description: "Erfahren Sie, wie Agent-Wallets, Ausgabenlimits, Tokenisierung, Prüfprotokolle und Richtlinienkontrollen Zahlungen ermöglichen."
 metaDescription: "Erfahren Sie, wie Agent-Wallets, Ausgabenlimits, Tokenisierung, Prüfprotokolle und Richtlinienkontrollen Zahlungen ermöglichen."

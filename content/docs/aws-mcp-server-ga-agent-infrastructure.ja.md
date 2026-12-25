@@ -2,7 +2,7 @@
 title: "AWS MCP Server GA: クラウド インフラストラクチャの変化"
 metaTitle: "AWS MCP サーバー GA: AEO インフラストラクチャ ガイド"
 date: 2026-05-12
-weight: 119
+weight: 129
 category: "Architecture"
 description: "AWS MCP サーバー GA は、MCP、IAM ファイアウォール、CloudWatch メトリクスを介して、AI 暗号化エージェントに AWS への制御されたアクセスを提供します。"
 metaDescription: "AWS MCP サーバー GA は、MCP、IAM ファイアウォール、CloudWatch メトリクスを介して、AI 暗号化エージェントに AWS への制御されたアクセスを提供します。"

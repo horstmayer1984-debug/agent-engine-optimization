@@ -2,7 +2,7 @@
 title: "Estrategia de citas de IA: cómo convertirse en una fuente"
 metaTitle: "Estrategia de citas de IA: obtenga menciones en respuestas de IA"
 date: 2026-04-29
-weight: 131
+weight: 155
 category: "Guide"
 description: "Aprenda a crear una estrategia de citas de IA con contenido respaldado por fuentes, claridad de entidad, enlaces internos y páginas listas para responder."
 metaDescription: "Cree una estrategia de citas de IA con contenido claro, marcos originales, afirmaciones respaldadas por fuentes, señales de confianza y autoridad temática."

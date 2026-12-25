@@ -2,7 +2,7 @@
 title: "Headless vs Headful CMS: Meaning, SEO, and Hybrid Options"
 metaTitle: "Headless vs Headful CMS: Meaning, SEO, and Hybrid Options"
 date: 2026-05-23
-weight: 145
+weight: 176
 category: "Guide"
 description: "Understand headless vs headful CMS architecture, how each affects SEO and AI optimization, and when a hybrid CMS model is the better choice."
 metaDescription: "Understand headless vs headful CMS architecture, how each affects SEO and AI optimization, and when a hybrid CMS model is the better choice."

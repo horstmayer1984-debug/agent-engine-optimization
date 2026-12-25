@@ -2,7 +2,7 @@
 title: "Headless CMS vs Traditional CMS: Which Is Better for SEO and Content Teams?"
 metaTitle: "Headless CMS vs Traditional CMS: Differences, SEO & Costs"
 date: 2026-11-25
-weight: 122
+weight: 138
 category: "Guide"
 aliases:
   - /docs/cms-vs-headless-cms/

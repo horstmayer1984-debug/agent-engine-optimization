@@ -2,7 +2,7 @@
 title: "Perplexity SEO: cómo crear contenido que valga la pena citar"
 metaTitle: "Perplexity SEO: cómo crear contenido que valga la pena citar"
 date: 2026-04-29
-weight: 126
+weight: 145
 category: "Guide"
 description: "Perplexity SEO recompensa el contenido estructurado, claro y respaldado por fuentes. Cómo crear páginas a las que los sistemas de búsqueda de IA orientados."
 metaDescription: "Perplexity SEO recompensa el contenido estructurado, claro y respaldado por fuentes. Cómo crear páginas a las que los sistemas de búsqueda de IA orientados."
@@ -33,7 +33,7 @@ Los marcos originales hacen que su página sea más memorable y más útil. Para
 
 ## Conéctese a la optimización del motor de agente
 
-La visibilidad al estilo de la perplejidad crea atención, pero la atención no es completa. La estrategia de citas debe conectarse con la estrategia de acción. Una guía de compra citada debe vincular a datos estructurados del producto. Una guía de auditoría citada debe vincularse al [verificador de preparación] (/tools/aeo-readiness-checker.html).
+La visibilidad al estilo de la perplejidad crea atención, pero la atención no es completa. La estrategia de citas debe conectarse con la estrategia de acción. Una guía de compra citada debe vincular a datos estructurados del producto. Una guía de auditoría citada debe vincularse al [verificador de preparación](/tools/aeo-readiness-checker.html).
 
 ---
 

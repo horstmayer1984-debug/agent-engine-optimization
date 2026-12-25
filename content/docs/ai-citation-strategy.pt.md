@@ -2,7 +2,7 @@
 title: "Estratégia de namoro com IA: como se tornar uma fonte"
 metaTitle: "Estratégia de citação de IA – Obtenha menções em respostas de IA"
 date: 2026-04-29
-weight: 131
+weight: 155
 category: "Guide"
 description: "Aprenda como criar uma estratégia de citação de IA com conteúdo baseado em fontes, clareza de entidade, links internos e páginas prontas para resposta."
 metaDescription: "Aprenda como criar uma estratégia de citação de IA com conteúdo baseado em fontes, clareza de entidade, links internos e páginas prontas para resposta."

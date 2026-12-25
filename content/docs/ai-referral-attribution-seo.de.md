@@ -3,7 +3,7 @@ title: "KI-Referral-Attribution für AEO-SEO: Suche, Antworten und Agenten messe
 metaTitle: "KI-Referral-Attribution für AEO-SEO"
 date: 2026-06-16
 lastmod: 2026-11-28
-weight: 165
+weight: 196
 category: "Guide"
 description: "Erfahren Sie, wie Sie AEO SEO mit Search Console-Abfragen, KI-Verweise, Agent-Quellensitzungen, Attributionslücken und Ebenenergebnissen messen."
 metaDescription: "KI-Verweise und Attributionslücken messen. Similarweb (Nov. 2026): Nur 8,8 % der ChatGPT-beeinflussten Besuche kommen über KI; die meisten über die Suche."

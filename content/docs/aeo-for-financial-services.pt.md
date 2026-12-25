@@ -3,7 +3,7 @@ title: "AEO para serviços financeiros: preparação de agentes"
 metaTitle: "AEO para serviços financeiros: preparação de agentes"
 date: 2026-05-13
 lastmod: 2026-11-28
-weight: 105
+weight: 107
 category: "Industry"
 description: "Como bancos, fintechs, consultores e plataformas financeiras podem preparar conteúdos, divulgações, APIs e sinais de confiança para agentes de IA."
 metaDescription: "Como bancos e fintechs preparam APIs e governança para agentes de IA. Atualizado em nov. 2026 com restrições do Chase e Wells Fargo a agentes de terceiros."
@@ -88,9 +88,9 @@ O AEO financeiro depende mais da confiança do que do volume. Os agentes devem s
 
 Referências externas úteis:
 
-- [SEC: página de regulamentação do Regulamento SP] (https://www.sec.gov/rules-regulations/2024/06/s7-05-23)
+- [SEC: página de regulamentação do Regulamento SP](https://www.sec.gov/rules-regulations/2024/06/s7-05-23)
 - [SEC: Anúncio de alterações ao Regulamento S-P](https://www.sec.gov/newsroom/press-releases/2024-58)
-- [Estrutura de gerenciamento de risco de IA do NIST] (https://www.nist.gov/itl/ai-risk-management-framework)
+- [Estrutura de gerenciamento de risco de IA do NIST](https://www.nist.gov/itl/ai-risk-management-framework)
 
 Os materiais da Regra SP da SEC são relevantes para instituições financeiras cobertas pelas regras da SEC porque abordam as proteções das informações do cliente e os requisitos de privacidade. Não são uma regra universal para todas as empresas, pelo que cada organização ainda necessita da sua própria revisão jurídica.
 

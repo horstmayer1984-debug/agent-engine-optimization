@@ -2,7 +2,7 @@
 title: "Carteras agentes y gobernanza del gasto: cómo los agentes de IA"
 metaTitle: "Carteras agentes y gobernanza del gasto"
 date: 2026-05-25
-weight: 153
+weight: 184
 category: "Architecture"
 description: "Descubra cómo las carteras de agentes, los límites de gasto, la tokenización, los registros de auditoría y los controles de políticas hacen que los pagos."
 metaDescription: "Descubra cómo las carteras de agentes, los límites de gasto, la tokenización, los registros de auditoría y los controles de políticas hacen que los pagos."

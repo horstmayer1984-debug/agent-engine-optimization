@@ -2,7 +2,7 @@
 title: "Estratégia de conteúdo AEO: como as equipes de marketing criam"
 metaTitle: "Estratégia de conteúdo AEO para equipes de marketing"
 date: 2026-03-22
-weight: 23
+weight: 29
 category: "Guide"
 description: "O conteúdo AEO faz mais do que classificação. Reduz a incerteza dos agentes de IA antes de agir. Como criar páginas com cobertura de entidade."
 metaDescription: "Crie conteúdo AEO com cobertura de entidades, variáveis de decisão, próximos passos tipados, evidências com fontes e ganho real de informação."

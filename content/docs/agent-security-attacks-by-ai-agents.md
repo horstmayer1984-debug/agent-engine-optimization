@@ -12,7 +12,7 @@ keywords:
   - "credential stuffing"
   - "WorkOS incident"
 date: 2026-12-03
-weight: 203
+weight: 227
 category: "Security"
 ---
 

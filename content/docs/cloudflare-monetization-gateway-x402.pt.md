@@ -2,7 +2,7 @@
 title: "Cloudflare Monetization Gateway e x402: o que significa para pagamentos de agentes"
 metaTitle: "Cloudflare Monetization Gateway e x402"
 date: 2026-07-02
-weight: 191
+weight: 215
 category: "Analysis"
 description: "O Monetization Gateway da Cloudflare usa x402 para cobrar por páginas, APIs, conjuntos de dados e ferramentas MCP. Aprenda o impacto do AEO e do pagamento."
 metaDescription: "O Monetization Gateway da Cloudflare usa x402 para cobrar por páginas, APIs, conjuntos de dados e ferramentas MCP. Aprenda o impacto do AEO e do pagamento."

@@ -2,7 +2,7 @@
 title: "実務におけるAgentic SEOとAEO：NVIDIAの事例研究、運用フレームワーク、業界の議論"
 metaTitle: "Agentic SEOとAEOの実践：NVIDIA事例とフレームワーク"
 date: 2026-11-19
-weight: 199
+weight: 223
 category: "Analysis"
 description: "Agentic SEOの実践的運用：The Prompting CompanyによるNVIDIA事例、Addy OsmaniのAEOフレームワーク、売上帰属に関する業界の議論を分析。"
 metaDescription: "Agentic SEOの実践的運用：The Prompting CompanyによるNVIDIA事例、Addy OsmaniのAEOフレームワーク、売上帰属に関する業界の議論を分析。"

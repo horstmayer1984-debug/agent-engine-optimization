@@ -2,7 +2,7 @@
 title: "Agentic Commerce Protocol (ACP): What Merchants Need to Know"
 metaTitle: "Agentic Commerce Protocol (ACP): What Merchants Need to Know"
 date: 2026-05-17
-weight: 133
+weight: 160
 category: "Architecture"
 description: "Learn what the Agentic Commerce Protocol is, where ACP fits in AI checkout, and how merchants should compare it with broader commerce protocols."
 metaDescription: "Learn what the Agentic Commerce Protocol is, where ACP fits in AI checkout, and how merchants should compare it with broader commerce protocols."

@@ -2,7 +2,7 @@
 title: "加盟店ブランド向けの AI を活用した AEO アプローチ"
 metaTitle: "加盟店ブランド向けの AI を活用した AEO アプローチ"
 date: 2026-03-22
-weight: 32
+weight: 37
 category: "Analysis"
 description: "e コマース ブランドがナレッジ グラフ、エンティティの最適化、自動コンテンツ生成システムをどのように使用するか。"
 metaDescription: "e コマース ブランドがナレッジ グラフ、エンティティの最適化、自動コンテンツ生成システムをどのように使用するか。"

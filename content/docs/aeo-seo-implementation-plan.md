@@ -2,7 +2,7 @@
 title: "AEO SEO Implementation Plan: 30 Days From Search Visibility to Agent Readiness"
 metaTitle: "AEO SEO Implementation Plan: 30-Day Roadmap"
 date: 2026-06-16
-weight: 163
+weight: 194
 category: "Guide"
 description: "Follow a 30-day AEO SEO implementation plan that turns Search Console demand into better pages, AI-search visibility, and agent-ready infrastructure."
 metaDescription: "Follow a 30-day AEO SEO implementation plan that turns Search Console demand into better pages, AI-search visibility, and agent-ready infrastructure."

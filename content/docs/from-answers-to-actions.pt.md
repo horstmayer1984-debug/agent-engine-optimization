@@ -2,7 +2,7 @@
 title: "Das respostas às ações: a próxima mudança"
 metaTitle: "Das respostas às ações: a próxima mudança"
 date: 2026-04-29
-weight: 128
+weight: 147
 category: "Analysis"
 description: "A busca com IA evolui de responder perguntas para concluir tarefas. Entenda por que o Agent Engine Optimization é a próxima camada depois do SEO e do GEO."
 metaDescription: "Da resposta à ação: como assistentes de IA deixam de apenas explicar e passam a comparar, reservar e comprar — e o papel do AEO nessa transição."

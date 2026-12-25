@@ -2,7 +2,7 @@
 title: "Qwen AgentWorld: O que significam os pontos de referência"
 metaTitle: "Qwen AgentWorld e referência AEO"
 date: 2026-06-28
-weight: 183
+weight: 209
 category: "Analysis"
 description: "Qwen AgentWorld é um modelo de tendência Hugging Face para simulação de agentes. Descubra o que AgentWorldBench significa para sites."
 metaDescription: "Qwen AgentWorld é um modelo de tendência Hugging Face para simulação de agentes. Descubra o que AgentWorldBench significa para sites."
@@ -22,7 +22,7 @@ Qwen AgentWorld é importante para o AEO porque aponta para uma mudança na aval
 
 O plugin Hugging Face apareceu [Qwen/Qwen-AgentWorld-35B-A3B](https://hf.co/Qwen/Qwen-AgentWorld-35B-A3B) como um modelo de geração de texto de tendência em 28 de junho de 2026. A página do modelo o rotula com agente, simulação de ambiente, modelo mundial e AgentWorldBench.
 
-O artigo relacionado [Qwen-AgentWorld: Language World Models for General Agents] (https://hf.co/papers/2606.24597) foi publicado em 23 de junho de 2026 e descreve modelos de mundo de linguagem para simular ambientes de agentes.
+O artigo relacionado [Qwen-AgentWorld: Language World Models for General Agents](https://hf.co/papers/2606.24597) foi publicado em 23 de junho de 2026 e descreve modelos de mundo de linguagem para simular ambientes de agentes.
 
 Para as equipes do site, o sinal é simples: os agentes estão sendo testados nos ambientes. Seu site é um desses ambientes.
 
@@ -60,7 +60,7 @@ Qwen AgentWorld não demonstra que todos os agentes podem usar todos os sites. E
 | "Uma etiqueta de modelo garante disponibilidade para produção." | Trate os metadados do modelo como contexto de pesquisa e avaliação. |
 | "AEO é apenas conteúdo." | A avaliação do agente inclui ações e resultados. |
 
-##Transforme benchmarks de agentes em testes de sitesCrie um pequeno conjunto de tarefas a partir de orientações reais de sites. Cada tarefa precisa de uma URL ou capacidade inicial, ferramentas permitidas, restrições de usuário, estado final esperado e uma regra para julgar o sucesso. Inclua pelo menos uma entrada inválida e um fluxo de trabalho interrompido.
+## Transforme benchmarks de agentes em testes de sitesCrie um pequeno conjunto de tarefas a partir de orientações reais de sites. Cada tarefa precisa de uma URL ou capacidade inicial, ferramentas permitidas, restrições de usuário, estado final esperado e uma regra para julgar o sucesso. Inclua pelo menos uma entrada inválida e um fluxo de trabalho interrompido.
 
 Avalie o site separadamente quanto à descoberta, interpretação, execução e verificação. Um modelo pode encontrar a página certa, mas interpretar mal uma política. Você pode escolher a ação correta, mas não pode confirmar o resultado. Uma única pontuação de aprovação/reprovação mascara essas diferenças.Use resultados de benchmark para melhorar interfaces, não para publicar classificações de modelos não suportados. Mantenha a versão da tarefa e a versão do site com cada resultado para que uma alteração subsequente no conteúdo, esquema ou comportamento do terminal possa ser comparada de forma justa.
 

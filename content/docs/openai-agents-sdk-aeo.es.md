@@ -2,7 +2,7 @@
 title: "SDK y AEO de agentes de OpenAI: lo que los equipos de sitios web"
 metaTitle: "Guía AEO y SDK de agentes OpenAI"
 date: 2026-06-28
-weight: 176
+weight: 202
 category: "Architecture"
 description: "Conozca lo que el SDK de OpenAI Agents señala para AEO, sitios web listos para agentes, diseño de herramientas, barreras de seguridad, seguimiento y SEO."
 metaDescription: "Conozca lo que el SDK de OpenAI Agents señala para AEO, sitios web listos para agentes, diseño de herramientas, barreras de seguridad, seguimiento y SEO."
@@ -83,4 +83,4 @@ Sí, cuando su sitio depende de formularios de clientes potenciales, carritos, r
 
 ## Fuentes
 
-Fuentes principales: [repositorio de Python de OpenAI Agents] (https://github.com/openai/openai-agents-python), [documentación del SDK de OpenAI Agents] (https://openai.github.io/openai-agents-python/) y [documentación del protocolo de contexto del modelo] (https://modelcontextprotocol.io/docs/getting-started/intro).
+Fuentes principales: [repositorio de Python de OpenAI Agents](https://github.com/openai/openai-agents-python), [documentación del SDK de OpenAI Agents](https://openai.github.io/openai-agents-python/) y [documentación del protocolo de contexto del modelo](https://modelcontextprotocol.io/docs/getting-started/intro).

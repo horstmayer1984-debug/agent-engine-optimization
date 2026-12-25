@@ -2,7 +2,7 @@
 title: "CrewAI Multi-Agent Workflows: What Website Teams Should Prepare"
 metaTitle: "CrewAI Workflows: Website Readiness for Agent Teams"
 date: 2026-06-28
-weight: 180
+weight: 206
 category: "Architecture"
 description: "CrewAI is a popular multi-agent framework. Learn what role-based agent workflows mean for AEO, content structure, approvals, and measurement."
 metaDescription: "CrewAI is a popular multi-agent framework. Learn what role-based agent workflows mean for AEO, content structure, approvals, and measurement."

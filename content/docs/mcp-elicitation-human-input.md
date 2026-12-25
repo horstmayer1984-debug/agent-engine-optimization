@@ -3,7 +3,7 @@ title: "MCP Elicitation: Human Input for Safer Agent Workflows"
 metaTitle: "MCP Elicitation: Human Input for Safer Agent Workflows"
 date: 2026-05-23
 lastmod: 2026-11-28
-weight: 134
+weight: 162
 category: "Architecture"
 description: "MCP Elicitation lets servers request structured user input through the client. Learn when it helps, what it must not ask for, and how to design safe agent."
 metaDescription: "MCP Elicitation is now GA in Claude and Claude Code (Nov 2026). Learn how elicitation/create works, how it pairs with Tasks, and what to avoid."

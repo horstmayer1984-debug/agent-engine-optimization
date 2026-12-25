@@ -2,7 +2,7 @@
 title: "Headless SEO CMS: Vollständige technische Checkliste"
 metaTitle: "Headless SEO CMS: Vollständige technische Checkliste"
 date: 2026-05-23
-weight: 140
+weight: 172
 category: "Guide"
 description: "Verwenden Sie diese Headless-CMS-SEO-Checkliste, um Metadaten, Rendering, Canonicals, Sitemaps, interne Links und Schemata zu kontrollieren."
 metaDescription: "Verwenden Sie diese Headless-CMS-SEO-Checkliste, um Metadaten, Rendering, Canonicals, Sitemaps, interne Links und Schemata zu kontrollieren."
@@ -42,7 +42,7 @@ Jeder Typ indexierbarer Seite muss über Folgendes verfügen:
 
 Lassen Sie diese Felder für Vorlagen, die auf der organischen Suche basieren, nicht optional.
 
-##Rendering-Checkliste
+## Rendering-Checkliste
 
 | Anforderung | Warum ist es wichtig |
 |---|---|
@@ -55,7 +55,7 @@ Lassen Sie diese Felder für Vorlagen, die auf der organischen Suche basieren, n
 | HTTP-Statusgenauigkeit | Verhindert Soft-404- und Indizierungsfehler |
 | XML-Sitemap-Automatisierung | Hält Entdeckungen nach der Veröffentlichung auf dem neuesten Stand |
 
-Die [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) von Google sind auch dann noch relevant, wenn das CMS Headless ist. Google kann JavaScript rendern, aber blockierte Skripte, fehlende Inhalte oder falsche Statuscodes können dennoch zu Indexierungsproblemen führen.
+Die [JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) von Google sind auch dann noch relevant, wenn das CMS Headless ist. Google kann JavaScript rendern, aber blockierte Skripte, fehlende Inhalte oder falsche Statuscodes können dennoch zu Indexierungsproblemen führen.
 
 ## Checkliste für den redaktionellen Workflow
 

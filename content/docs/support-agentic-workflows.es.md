@@ -2,7 +2,7 @@
 title: "Transformando la atención al cliente con flujos de trabajo"
 metaTitle: "Transformando la atención al cliente con flujos de trabajo"
 date: 2026-03-22
-weight: 24
+weight: 33
 category: "Industry"
 description: "Cómo estructurar bases de conocimiento, puntos finales de resolución, rutas de escalamiento y soporte entre canales para que los agentes de IA puedan."
 metaDescription: "Cómo estructurar bases de conocimiento, puntos finales de resolución, rutas de escalamiento y soporte entre canales para que los agentes de IA puedan."
@@ -64,7 +64,7 @@ Una buena carga útil de escalada incluye:
 
 Esto elimina la peor parte de la escalada de soporte: el cliente repite su problema desde cero. El agente humano recibe un paquete de diagnóstico completo y puede resolver el problema de inmediato.
 
-Constrúyalo como un punto final de emisión de tickets automatizado al que el agente de IA llama cuando falla su ruta de resolución. El [artículo AEO sobre agentes múltiples] (/docs/multi-agent-aeo/) explica cómo funcionan estas transferencias en flujos de trabajo de IA orquestados.
+Constrúyalo como un punto final de emisión de tickets automatizado al que el agente de IA llama cuando falla su ruta de resolución. El [artículo AEO sobre agentes múltiples](/docs/multi-agent-aeo/) explica cómo funcionan estas transferencias en flujos de trabajo de IA orquestados.
 
 ## Continuidad entre canales
 

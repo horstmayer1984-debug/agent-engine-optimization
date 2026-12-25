@@ -2,7 +2,7 @@
 title: "AEO-Anwendungsfälle für Entwickler und Code-Automatisierung 2026"
 metaTitle: "AEO-Anwendungsfälle für Entwickler"
 date: 2026-03-19
-weight: 24
+weight: 32
 category: "Guide"
 description: "Wie Entwickler von AEO profitieren: KI-Agenten navigieren durch die Dokumentation, generieren Code, debuggen Probleme und organisieren Abläufe."
 metaDescription: "Wie Entwickler von AEO profitieren: KI-Agenten navigieren durch die Dokumentation, generieren Code, debuggen Probleme und organisieren Abläufe."

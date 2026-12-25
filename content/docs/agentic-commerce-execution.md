@@ -2,7 +2,7 @@
 title: "Agentic Commerce: Building an Execution Layer That AI Can Actually Buy Through"
 metaTitle: "Agentic Commerce Execution Layer Guide"
 date: 2026-03-22
-weight: 20
+weight: 21
 category: "Analysis"
 description: "Why structured product data alone does not make a store agent-ready. How to build deterministic checkout, inventory locks, and policy-aware transaction."
 metaDescription: "Build agentic commerce beyond product schema with deterministic checkout, inventory locks, and policy-aware transactions."

@@ -2,7 +2,7 @@
 title: "Estrategias de marketing para la Web Agentic"
 metaTitle: "Estrategias de marketing para la Web Agentic"
 date: 2026-03-22
-weight: 23
+weight: 31
 category: "Guide"
 description: "Cómo debe evolucionar el marketing desde la persuasión hasta la claridad operativa. Cubre estrategia de contenido, afirmaciones respaldadas por datos."
 metaDescription: "Vea cómo cambia el marketing para los agentes de IA a través de claridad operativa, formatos estructurados, evidencia y preparación para la verificación."

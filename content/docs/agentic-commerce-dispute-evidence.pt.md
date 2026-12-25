@@ -2,7 +2,7 @@
 title: "Evidências de disputas comerciais entre agentes: pistas"
 metaTitle: "Provas de agentes de disputas comerciais"
 date: 2026-05-25
-weight: 157
+weight: 188
 category: "Analysis"
 description: "Descubra por que o comércio de agentes precisa de melhores testes de disputa, como o AP2 e o Verifiable Intent criam trilhas de auditoria e o que devem registrar."
 metaDescription: "Descubra por que o comércio de agentes precisa de melhores testes de disputa, como o AP2 e o Verifiable Intent criam trilhas de auditoria e o que devem"
@@ -33,7 +33,7 @@ Isso cria novas questões de disputa:
 
 Tanto o AP2 quanto o Verifiable Intent se concentram em tornar a intenção e a autorização demonstráveis.
 
-##Camadas de evidências
+## Camadas de evidências
 
 | Camada | Provas necessárias |
 |---|---|

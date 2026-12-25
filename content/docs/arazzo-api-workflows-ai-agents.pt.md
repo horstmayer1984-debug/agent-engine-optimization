@@ -2,7 +2,7 @@
 title: "Fluxos de trabalho da API Arazzo para agentes de IA"
 metaTitle: "Fluxos de trabalho da API Arazzo para agentes de IA: guia"
 date: 2026-05-17
-weight: 115
+weight: 122
 category: "Architecture"
 description: "Arazzo define fluxos de trabalho de API legíveis por máquina com base no OpenAPI. Descubra por que isso é importante para os agentes de IA, MCP e SEO na camada."
 metaDescription: "Arazzo define fluxos de trabalho de API legíveis por máquina com base no OpenAPI. Descubra por que isso é importante para os agentes de IA, MCP e SEO na"
@@ -25,10 +25,10 @@ A Iniciativa OpenAPI descreve Arazzo como uma especificação para expressar seq
 Fontes primárias:
 
 - [Iniciativa OpenAPI: Especificação Arazzo](https://www.openapis.org/arazzo-specification)
-- [Especificação Arazzo] (https://spec.openapis.org/arazzo/latest.html)
+- [Especificação Arazzo](https://spec.openapis.org/arazzo/latest.html)
 - [Especificação OpenAPI](https://spec.openapis.org/oas/v3.1.0.html)
 
-##Por que o OpenAPI por si só não é suficiente
+## Por que o OpenAPI por si só não é suficiente
 
 OpenAPI é ótimo para descrever endpoints. Ele informa ao desenvolvedor ou à máquina quais operações existem, quais parâmetros elas aceitam e quais respostas retornam.
 

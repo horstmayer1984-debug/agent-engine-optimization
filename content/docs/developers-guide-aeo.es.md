@@ -2,7 +2,7 @@
 title: "Cómo los desarrolladores pueden crear sitios web"
 metaTitle: "Guía para desarrolladores de sitios listos para agentes y AEO"
 date: 2026-03-22
-weight: 20
+weight: 22
 category: "Guide"
 description: "Una guía técnica para desarrolladores que crean sitios web listos para agentes. Cubre datos estructurados, diseño de API, pruebas de espacio aislado."
 metaDescription: "Cree sitios web listos para agentes con datos estructurados, diseño de API, pruebas de espacio aislado, autenticación, optimización del servidor y rutas."

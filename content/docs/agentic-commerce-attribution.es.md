@@ -2,7 +2,7 @@
 title: "Atribución de comercio agente: medición de las referencias"
 metaTitle: "Guía de atribución de comercio agente"
 date: 2026-05-25
-weight: 151
+weight: 182
 category: "Guide"
 description: "Descubra cómo el comercio agente cambia la atribución, por qué las referencias de IA son más difíciles de medir y qué deben registrar los comerciantes."
 metaDescription: "Descubra cómo el comercio agente cambia la atribución, por qué las referencias de IA son más difíciles de medir y qué deben registrar los comerciantes."

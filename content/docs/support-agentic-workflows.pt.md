@@ -2,7 +2,7 @@
 title: "Transformando o atendimento ao cliente com fluxos de trabalho"
 metaTitle: "Transformando o atendimento ao cliente com fluxos de trabalho"
 date: 2026-03-22
-weight: 24
+weight: 33
 category: "Industry"
 description: "Como estruturar bases de conhecimento, pontos de extremidade de resolução, caminhos de escalonamento e suporte entre canais para que os agentes de IA possam fazer isso."
 metaDescription: "Como estruturar bases de conhecimento, pontos de extremidade de resolução, caminhos de escalonamento e suporte entre canais para que os agentes de IA possam"
@@ -62,7 +62,7 @@ Uma boa carga útil de escalada inclui:
 - dados relevantes da conta (histórico de pedidos, status da assinatura)
 - próxima ação sugerida para o agente humanoIsso elimina a pior parte do escalonamento do suporte: o cliente repete o problema do zero. O agente humano recebe um pacote completo de diagnóstico e pode resolver o problema imediatamente.
 
-Construa-o como um endpoint de emissão de tickets automatizado que o agente de IA chama quando sua rota de resolução falha. O [artigo AEO multiagente] (/docs/multi-agent-aeo/) explica como essas transferências funcionam em fluxos de trabalho de IA orquestrados.
+Construa-o como um endpoint de emissão de tickets automatizado que o agente de IA chama quando sua rota de resolução falha. O [artigo AEO multiagente](/docs/multi-agent-aeo/) explica como essas transferências funcionam em fluxos de trabalho de IA orquestrados.
 
 ## Continuidade entre canais
 

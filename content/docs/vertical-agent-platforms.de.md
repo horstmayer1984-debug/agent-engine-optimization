@@ -47,7 +47,7 @@ Die Plattformen automatisieren die Schadensbearbeitung, die Underwriting-Bewertu
 
 Marketingagentenplattformen organisieren Multiagententeams während des gesamten Kampagnenlebenszyklus. Ein typisches Team besteht aus einem Forscher, Strategen, Content-Autor, Designer, Medienkäufer, Optimierer und Analysten. Jeder Agent übernimmt eine Rolle und übergibt den strukturierten Kontext an den nächsten.Der Optimierungsagent passt Gebote, Targeting und Creatives in Echtzeit auf der Grundlage von Leistungsdaten an. Frühe Implementierungen berichten von einer Verbesserung der Rendite der Werbeausgaben um 20 bis 40 Prozent im Vergleich zur manuellen Kampagnenverwaltung.
 
-[Artikel zur AEO-Inhaltsstrategie] (/docs/aeo-content-strategy/) erklärt, wie sich Marketinginhalte an diese Agenturumgebung anpassen sollten.
+[Artikel zur AEO-Inhaltsstrategie](/docs/aeo-content-strategy/) erklärt, wie sich Marketinginhalte an diese Agenturumgebung anpassen sollten.
 
 ## Reisen: Absichtsbasierte Buchungsagenten
 
@@ -55,7 +55,7 @@ Reiseplattformen organisieren die mehrstufige Reiseplanung, dynamische Preisgest
 
 Aufgrund der Komplexität des Reisens (mehrere Anbieter, dynamische Preise, Echtzeitverfügbarkeit, mehrere Währungen, Stornierungsbedingungen) eignet es sich hervorragend für die Orchestrierung mit mehreren Agenten. Jede Interaktion mit dem Lieferanten kann von einem spezialisierten Agenten abgewickelt werden, während ein Koordinator die gesamte Reiseroute verwaltet.
 
-##Sport: Fan-Engagement und Operations-Agenten
+## Sport: Fan-Engagement und Operations-Agenten
 
 Sportorganisationen nutzen Agentenplattformen für dynamische Ticketpreise, Bestandsverwaltung, Marketingautomatisierung, Scouting-Analysen, Verletzungsvorhersagen und personalisiertes Fan-Engagement.
 
@@ -75,7 +75,7 @@ Plattformen wie Jump integrieren Agenten direkt in Ticketing-Workflows. Der Prei
 
 Erweitern Sie die Funktion erst dann auf benachbarte Workflows, wenn der erste zuverlässig ausgeführt wird. Eine vorzeitige Ausweitung auf mehrere Arbeitsabläufe, bevor sich einer von ihnen stabilisiert, ist das häufigste Fehlermuster.
 
-Der [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/) behandelt die technischen Grundlagen. Im [Multi-Agent AEO-Artikel] (/docs/multi-agent-aeo/) werden Orchestrierungsmuster ausführlich erläutert.
+Der [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/) behandelt die technischen Grundlagen. Im [Multi-Agent AEO-Artikel](/docs/multi-agent-aeo/) werden Orchestrierungsmuster ausführlich erläutert.
 
 ---
 

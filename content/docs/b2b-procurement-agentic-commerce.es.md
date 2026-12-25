@@ -2,7 +2,7 @@
 title: "Agentes de adquisiciones B2B: la próxima tendencia del comercio"
 metaTitle: "Agentes de adquisiciones B2B: la próxima tendencia del comercio"
 date: 2026-05-25
-weight: 158
+weight: 189
 category: "Industry"
 description: "Descubra cómo los agentes de adquisiciones B2B cambian el abastecimiento, la selección de proveedores, las aprobaciones, los pagos y el cumplimiento, y cómo."
 metaDescription: "Descubra cómo los agentes de adquisiciones B2B cambian el abastecimiento, la selección de proveedores, las aprobaciones, los pagos y el cumplimiento, y cómo."

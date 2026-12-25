@@ -2,7 +2,7 @@
 title: "Agentenhandel: Erstellen einer ausführungsübergreifenden Ebene"
 metaTitle: "Leitfaden zu Agent Trade Execution Layers"
 date: 2026-03-22
-weight: 20
+weight: 21
 category: "Analysis"
 description: "Warum strukturierte Produktdaten allein einen Filialmitarbeiter nicht vorbereiten. So erstellen Sie deterministische Zahlungen und Bestandssperren."
 metaDescription: "Warum strukturierte Produktdaten allein einen Filialmitarbeiter nicht vorbereiten. So erstellen Sie deterministische Zahlungen und Bestandssperren."
@@ -20,7 +20,7 @@ E-Commerce wird die nächste Entdeckungswelle nicht durch die Veröffentlichung 
 
 Das verändert die Arbeit der Website.
 
-##Warum die Leseschicht nicht ausreicht
+## Warum die Leseschicht nicht ausreicht
 
 Die meisten E-Commerce-Teams optimieren immer noch die Leseebene und verwechseln sie mit der Staging-Ebene. Strukturierte Produktdaten helfen. Rich Schema hilft. Klare Produktkopien helfen. Nichts davon allein schafft Transacility.
 
@@ -28,7 +28,7 @@ Die Leseschicht teilt dem Agenten mit, was vorhanden ist. Die [Ausführungsschic
 
 Beim Agentenhandel geht es nicht nur um die Entdeckung von Produkten mit besseren Metadaten. Es handelt sich um eine zustandsbehaftete Ausführung. Sobald ein Agent versucht, Lagerbestände zu reservieren, eine Versandart auszuwählen, Steuerregeln anzuwenden, eine Zahlungsautorisierung anzuhängen oder eine Bestellung aufzugeben, verlässt er das Inhaltsproblem und tritt in das Systemproblem ein. Wenn Ihre Architektur immer noch auf visuellen Checkout-Schritten, sitzungsbasiertem Browserverhalten oder lose strukturierten Warenkorbmutationen basiert, ist Ihr System nicht bereit für Agenten.
 
-##Was die Ausführungsschicht tatsächlich benötigt
+## Was die Ausführungsschicht tatsächlich benötigt
 
 Die Ausführungsschicht benötigt deterministische Verträge. Der Bestand muss in Echtzeit abrufbar sein. Reservierungsfristen müssen explizit angegeben werden. Der Preis muss über einen definierten Zeitraum stabil sein. Versandoptionen sollten auf der Grundlage der genauen Geografie und nicht auf der Grundlage vager Kopien festgelegt werden. Rückgabebedingungen sollten als durchsetzbare, maschinenlesbare Bedingungen dargestellt werden und nicht in Prosa vergraben sein.
 

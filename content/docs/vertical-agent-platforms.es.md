@@ -49,7 +49,7 @@ Las plataformas de agentes de marketing organizan equipos de múltiples agentes 
 
 El agente optimizador ajusta las ofertas, la orientación y la creatividad en tiempo real en función de los datos de rendimiento. Las primeras implementaciones reportan mejoras del 20 al 40 por ciento en el retorno de la inversión publicitaria en comparación con la gestión manual de campañas.
 
-El [artículo sobre estrategia de contenido de AEO] (/docs/aeo-content-strategy/) explica cómo el contenido de marketing debe adaptarse a este entorno de agencia.
+El [artículo sobre estrategia de contenido de AEO](/docs/aeo-content-strategy/) explica cómo el contenido de marketing debe adaptarse a este entorno de agencia.
 
 ## Viajes: agentes de reservas basados en la intención
 
@@ -77,7 +77,7 @@ Plataformas como Jump integran agentes directamente en los flujos de trabajo de 
 
 Amplíe a flujos de trabajo adyacentes solo después de que el primero se ejecute de manera confiable. La expansión prematura a través de múltiples flujos de trabajo antes de que alguno de ellos se estabilice es el patrón de falla más común.
 
-La [guía de implementación AEO](/es/docs/implement-aeo/) cubre los fundamentos técnicos. El [artículo AEO sobre agentes múltiples] (/docs/multi-agent-aeo/) explica los patrones de orquestación en detalle.
+La [guía de implementación AEO](/es/docs/implement-aeo/) cubre los fundamentos técnicos. El [artículo AEO sobre agentes múltiples](/docs/multi-agent-aeo/) explica los patrones de orquestación en detalle.
 
 ---
 

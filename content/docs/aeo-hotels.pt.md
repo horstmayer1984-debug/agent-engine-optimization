@@ -2,7 +2,7 @@
 title: "AEO para hotéis: torne os assistentes de IA reserváveis"
 metaTitle: "AEO para hotéis: torne os assistentes de IA reserváveis"
 date: 2026-04-14
-weight: 101
+weight: 102
 category: "Industry"
 description: "Os hotéis precisam de APIs invisíveis em vez de calendários interativos. Como estruturar os dados dos quartos, expor a disponibilidade."
 metaDescription: "Os hotéis precisam de APIs invisíveis em vez de calendários interativos. Como estruturar os dados dos quartos, expor a disponibilidade."

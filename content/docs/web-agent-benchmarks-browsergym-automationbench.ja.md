@@ -2,7 +2,7 @@
 title: "BrowserGym および AutomationBench: エージェントのベンチマーク"
 metaTitle: "AEO 用の BrowserGym と AutomationBench"
 date: 2026-06-28
-weight: 185
+weight: 211
 category: "Analysis"
 description: "BrowserGym と AutomationBench は、Web エージェントと API がどのように評価されるかを示します。それらの教訓を実践的な AEO テストに変える方法を学びましょう。"
 metaDescription: "BrowserGym と AutomationBench は、Web エージェントと API がどのように評価されるかを示します。それらの教訓を実践的な AEO テストに変える方法を学びましょう。"

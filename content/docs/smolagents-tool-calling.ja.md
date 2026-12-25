@@ -2,7 +2,7 @@
 title: "スモラジェント ツール呼び出し: AEO ガイド"
 metaTitle: "Smolagents ツールの呼び出し: エージェント向けの AEO ガイド"
 date: 2026-06-28
-weight: 179
+weight: 205
 category: "Guide"
 description: "Hugging Face スモラジェントは、コード エージェントとツール コール エージェントがどのように機能するかを示します。それが何を意味するのか調べてください。"
 metaDescription: "Hugging Face スモラジェントは、コード エージェントとツール コール エージェントがどのように機能するかを示します。それが何を意味するのか調べてください。"
@@ -22,7 +22,7 @@ keywords:
 
 Hugging Face のドキュメントでは、最小限の抽象化でエージェントを作成するためのオープン ソース Python ライブラリとして [smolagents](https://huggingface.co/docs/smolagents/index) について説明されています。彼らのドキュメントでは、アクションをコードとして記述する「CodeAgent」と、JSON のような構造化されたツール呼び出しを使用する「ToolCallingAgent」の 2 つの主要なエージェント タイプに焦点を当てています。
 
-GitHub プラグインは、[huggingface/agents-course](https://github.com/huggingface/agents-course) を含む Hugging Face エージェント エコシステムも明らかにしました。 Hugging Face プラグインには、スモラジェントとツールの周りにラベルが付けられた [First Agent Template Space] (https://hf.co/spaces/agents-course/First_agent_template) が表示されました。
+GitHub プラグインは、[huggingface/agents-course](https://github.com/huggingface/agents-course) を含む Hugging Face エージェント エコシステムも明らかにしました。 Hugging Face プラグインには、スモラジェントとツールの周りにラベルが付けられた [First Agent Template Space](https://hf.co/spaces/agents-course/First_agent_template) が表示されました。
 
 ## AEO の CodeAgent と ToolCallingAgent の比較
 

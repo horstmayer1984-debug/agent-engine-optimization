@@ -2,7 +2,7 @@
 title: "AI エージェント用の Arazzo API ワークフロー"
 metaTitle: "AI エージェント向けの Arazzo API ワークフロー: ガイド"
 date: 2026-05-17
-weight: 115
+weight: 122
 category: "Architecture"
 description: "Arazzo は、OpenAPI 上で機械可読な API ワークフローを定義します。これがレイヤーの AI、MCP、SEO エージェントにとって重要である理由を確認してください。"
 metaDescription: "Arazzo は、OpenAPI 上で機械可読な API ワークフローを定義します。これがレイヤーの AI、MCP、SEO エージェントにとって重要である理由を確認してください。"
@@ -28,7 +28,7 @@ OpenAPI Initiative では、Arazzo を、結果を達成するための API 呼�
 - 【アラッツォ仕様】(https://spec.openapis.org/arazzo/latest.html)
 - [OpenAPI仕様](https://spec.openapis.org/oas/v3.1.0.html)
 
-##OpenAPI だけでは不十分な理由
+## OpenAPI だけでは不十分な理由
 
 OpenAPI はエンドポイントを記述するのに最適です。これは、開発者またはマシンに、どのような操作が存在するか、どのようなパラメーターを受け入れ、どのような応答を返すかを伝えます。
 

@@ -2,7 +2,7 @@
 title: "OEA para prestadores de cuidados de saúde: preparação"
 metaTitle: "OEA para prestadores de cuidados de saúde: preparação"
 date: 2026-05-13
-weight: 104
+weight: 106
 category: "Industry"
 description: "Como os prestadores de cuidados de saúde podem tornar os serviços, a elegibilidade, os fluxos de consultas e o conteúdo orientados para o paciente."
 metaDescription: "Como os prestadores de cuidados de saúde podem tornar os serviços, a elegibilidade, os fluxos de consultas e o conteúdo orientados para o paciente."
@@ -26,7 +26,7 @@ Isso faz com que o AEO da área de saúde tenha menos a ver com automação agre
 
 O [guia sobre o que é AEO](/pt/docs/what-is-aeo/) explica a estrutura geral. Os prestadores de cuidados de saúde devem tratar essa estrutura como uma camada de governação, e não apenas como uma tática de SEO.
 
-##Tarefas do agente que os sites de saúde podem oferecer suporte
+## Tarefas do agente que os sites de saúde podem oferecer suporte
 
 | Tarefa do Agente | São necessários dados públicos | Ação da camada de execução |
 |---|---|---|
@@ -78,7 +78,7 @@ Referências externas úteis:
 
 - [HHS: Entidades Cobertas e Associados Comerciais](https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html)
 - [HHS: Regra de segurança HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
-- [Estrutura de gerenciamento de risco de IA do NIST] (https://www.nist.gov/itl/ai-risk-management-framework)
+- [Estrutura de gerenciamento de risco de IA do NIST](https://www.nist.gov/itl/ai-risk-management-framework)
 
 Para o AEO, os sinais práticos de confiança são:
 

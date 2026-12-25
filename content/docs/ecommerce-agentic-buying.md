@@ -2,7 +2,7 @@
 title: "The Ecommerce Guide to Agentic Buying and Optimization"
 metaTitle: "The Ecommerce Guide to Agentic Buying and Optimization"
 date: 2026-03-22
-weight: 21
+weight: 25
 category: "Industry"
 description: "How online stores must restructure product data, inventory systems, checkout flows, and policies to sell directly to autonomous AI agents."
 metaDescription: "How online stores must restructure product data, inventory systems, checkout flows, and policies to sell directly to autonomous AI agents."

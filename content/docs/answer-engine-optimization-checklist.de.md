@@ -2,7 +2,7 @@
 title: "Checkliste für Answer Engine Optimization: 10 Schritte zu besseren KI-Antworten"
 metaTitle: "Checkliste für Answer Engine Optimization"
 date: 2026-04-29
-weight: 130
+weight: 152
 category: "Guide"
 description: "Verwenden Sie diese Checkliste zur Optimierung der Response-Engine, um Ihre Inhalte klarer, besser extrahierbar und für Systeme nützlicher zu machen."
 metaDescription: "Verwenden Sie diese Checkliste zur Optimierung der Response-Engine, um Ihre Inhalte klarer, besser extrahierbar und für Systeme nützlicher zu machen."

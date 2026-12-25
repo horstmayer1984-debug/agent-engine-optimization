@@ -3,7 +3,7 @@ title: "AI Referral Attribution for AEO SEO: Measuring Search, Answers, and Agen
 metaTitle: "AI Referral Attribution for AEO SEO"
 date: 2026-06-16
 lastmod: 2026-11-28
-weight: 165
+weight: 196
 category: "Guide"
 description: "Learn how to measure AEO SEO with Search Console queries, AI referrals, agent-origin sessions, attribution gaps, and execution-layer outcomes."
 metaDescription: "Measure AI referrals and attribution gaps. Similarweb (Nov 2026) found only 8.8% of ChatGPT-influenced visits arrive via AI; most land in Search."

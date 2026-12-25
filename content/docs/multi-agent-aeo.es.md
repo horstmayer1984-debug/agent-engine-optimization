@@ -2,7 +2,7 @@
 title: "Sistemas multiagente y AEO: optimización para flujos de trabajo"
 metaTitle: "Sistemas multiagente y AEO: Guía de preparación del sitio web"
 date: 2026-03-18
-weight: 13
+weight: 14
 category: "Architecture"
 description: "Descubra cómo Multi-Agent AEO estructura contenido, herramientas, permisos y flujos de trabajo para una interacción coordinada de máquina a máquina."
 metaDescription: "Descubra cómo los sitios web deberían admitir la interacción coordinada de las máquinas cuando varios agentes de IA planifican, comparan, delegan y ejecutan."

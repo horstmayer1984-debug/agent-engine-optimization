@@ -2,7 +2,7 @@
 title: "Google Genkit Agent API: 学習する必要があるもの"
 metaTitle: "Google および AEO Genkit エージェント API"
 date: 2026-07-02
-weight: 193
+weight: 217
 category: "Architecture"
 description: "Google の Genkit Agents API は、エージェント アプリがツール、ステータス、ストリーミング、承認をどのように管理するかを示します。その影響を知ってください。"
 metaDescription: "Google の Genkit Agents API は、エージェント アプリがツール、ステータス、ストリーミング、承認をどのように管理するかを示します。その影響を知ってください。"

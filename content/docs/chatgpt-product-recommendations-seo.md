@@ -2,7 +2,7 @@
 title: "ChatGPT Product Recommendations SEO Checklist"
 metaTitle: "ChatGPT Product Recommendations SEO Checklist"
 date: 2026-05-17
-weight: 116
+weight: 125
 category: "Guide"
 description: "ChatGPT can surface product recommendations in search. Learn how ecommerce teams can prepare product data, crawling, schema, and feeds."
 metaDescription: "ChatGPT can surface product recommendations in search. Learn how ecommerce teams can prepare product data, crawling, schema, and feeds."

@@ -3,7 +3,7 @@ title: "Obtención de MCP: aportación humana para flujos de trabajo"
 metaTitle: "Obtención de MCP: aportación humana para flujos de trabajo"
 date: 2026-05-23
 lastmod: 2026-11-28
-weight: 134
+weight: 162
 category: "Architecture"
 description: "MCP Elicitation permite a los servidores solicitar entradas estructuradas del usuario a través del cliente. Aprenda cuándo ayuda, qué no debe pedir y cómo."
 metaDescription: "MCP Elicitation ya es GA en Claude y Claude Code (nov 2026). Aprende cómo funciona elicitation/create, cómo se combina con Tasks y qué evitar."

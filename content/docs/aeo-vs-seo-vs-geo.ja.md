@@ -11,7 +11,7 @@ keywords:
   - Answer Engine Optimization
   - Agent Engine Optimization
 date: 2026-11-25
-weight: 2
+weight: 3
 category: "Analysis"
 ---
 

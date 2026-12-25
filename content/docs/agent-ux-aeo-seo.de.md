@@ -2,7 +2,7 @@
 title: "Agent UX und AEO SEO: Seitendesign für Menschen, Motoren"
 metaTitle: "Agent UX und AEO SEO: Human- und Agent-Design"
 date: 2026-06-16
-weight: 164
+weight: 195
 category: "Guide"
 description: "Entdecken Sie, wie sich Agent UX auf AEO SEO auswirkt, einschließlich semantischem HTML, Genehmigungsabläufen, strukturierten Kommentaren und Schnittstellen."
 metaDescription: "Entdecken Sie, wie sich Agent UX auf AEO SEO auswirkt, einschließlich semantischem HTML, Genehmigungsabläufen, strukturierten Kommentaren und Schnittstellen."

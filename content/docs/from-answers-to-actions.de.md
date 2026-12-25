@@ -2,7 +2,7 @@
 title: "Von Reaktionen zu Aktionen: die nächste Veränderung"
 metaTitle: "Von Reaktionen zu Aktionen: die nächste Veränderung"
 date: 2026-04-29
-weight: 128
+weight: 147
 category: "Analysis"
 description: "Die KI-Suche verlagert sich von der Beantwortung von Fragen zur Erledigung von Aufgaben. Warum die Agent-Engine-Optimierung die nächste Ebene nach SEO ist, Antwort."
 metaDescription: "Die KI-Suche verlagert sich von der Beantwortung von Fragen zur Erledigung von Aufgaben. Warum die Agent-Engine-Optimierung die nächste Ebene nach SEO ist"

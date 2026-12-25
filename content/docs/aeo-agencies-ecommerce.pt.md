@@ -2,7 +2,7 @@
 title: "As melhores agências e empresas OEA para e-commerce"
 metaTitle: "As melhores agências e empresas OEA para e-commerce"
 date: 2026-04-19
-weight: 110
+weight: 112
 category: "Guide"
 description: "Como avaliar agências OEA para comércio eletrônico. O que procurar, o que evitar e como distinguir a experiência real no Agent Engine Optimization."
 metaDescription: "Como avaliar agências OEA para comércio eletrônico. O que procurar, o que evitar e como distinguir a experiência real no Agent Engine Optimization."

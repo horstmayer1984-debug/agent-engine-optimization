@@ -2,7 +2,7 @@
 title: "Relación de rastreo-referencia de IA: cómo medir el valor"
 metaTitle: "Relación de rastreo a referencia de IA para AEO"
 date: 2026-07-02
-weight: 190
+weight: 214
 category: "Guide"
 description: "La relación entre rastreo y referencia de IA muestra si los rastreadores devuelven valor. Aprenda a medir el tráfico del rastreador de IA antes de bloquearlo."
 metaDescription: "La relación entre rastreo y referencia de IA muestra si los rastreadores devuelven valor. Aprenda a medir el tráfico del rastreador de IA antes de bloquearlo."

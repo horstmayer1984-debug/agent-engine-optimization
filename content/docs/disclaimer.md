@@ -2,7 +2,7 @@
 title: "Legal Disclaimer"
 metaTitle: "Legal Disclaimer for AEO Research and Protocols"
 date: 2026-03-08
-weight: 101
+weight: 103
 category: "Guide"
 description: "Legal disclaimer covering cryptocurrency, financial information, and payment-related content on agent-engine-optimization.com."
 metaDescription: "Legal disclaimer covering cryptocurrency, financial information, and payment-related content on agent-engine-optimization.com."

@@ -2,7 +2,7 @@
 title: "Recursos de MCP frente a herramientas frente a indicaciones"
 metaTitle: "Recursos de MCP frente a herramientas frente a indicaciones"
 date: 2026-05-23
-weight: 135
+weight: 165
 category: "Guide"
 description: "Compare recursos, herramientas e indicaciones de MCP. Descubra qué hace cada función, cuándo usarla y cómo diseñar integraciones de agentes más claras."
 metaDescription: "Compare recursos, herramientas e indicaciones de MCP. Descubra qué hace cada función, cuándo usarla y cómo diseñar integraciones de agentes más claras."

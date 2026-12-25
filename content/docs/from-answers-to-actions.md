@@ -2,7 +2,7 @@
 title: "From Answers to Actions: The Next Shift in AI Search"
 metaTitle: "From Answers to Actions: The Next Shift in AI Search"
 date: 2026-04-29
-weight: 128
+weight: 147
 category: "Analysis"
 description: "AI search is moving from answering questions to completing tasks. Why Agent Engine Optimization is the next layer after SEO, Answer Engine Optimization and GEO."
 metaDescription: "AI search is moving from answering questions to completing tasks. Why Agent Engine Optimization is the next layer after SEO, Answer Engine Optimization and"

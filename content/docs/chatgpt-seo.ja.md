@@ -2,7 +2,7 @@
 title: "ChatGPT SEO: 参照しやすくする方法"
 metaTitle: "ChatGPT SEO: AI 紹介を取得する方法"
 date: 2026-04-29
-weight: 125
+weight: 143
 category: "Guide"
 description: "ChatGPT SEO を使用すると、AI 支援の会話でブランドとコンテンツが理解しやすくなり、参照しやすくなります。内容の明瞭さ。"
 metaDescription: "ChatGPT SEO を使用すると、AI 支援の会話でブランドとコンテンツが理解しやすくなり、参照しやすくなります。内容の明瞭さ。"

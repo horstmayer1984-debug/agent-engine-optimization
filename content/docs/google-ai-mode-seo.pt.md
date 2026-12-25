@@ -2,7 +2,7 @@
 title: "Google AI Mode SEO: o que os proprietários devem fazer"
 metaTitle: "Google AI Mode SEO: o que os proprietários devem fazer"
 date: 2026-05-17
-weight: 128
+weight: 148
 category: "Guide"
 description: "Descubra como funciona o Modo IA do Google, quais mudanças na distribuição de consultas e quais práticas de SEO ajudam a manter as páginas qualificadas."
 metaDescription: "Descubra como funciona o Modo IA do Google, quais mudanças na distribuição de consultas e quais práticas de SEO ajudam a manter as páginas qualificadas."
@@ -28,7 +28,7 @@ Fontes primárias:
 - [Central da Pesquisa Google: sucesso da pesquisa com IA](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search)
 - [Atualizações da documentação da Pesquisa Google](https://developers.google.com/search/updates)
 
-##Modo AI versus SEO clássico
+## Modo AI versus SEO clássico
 
 | Área | Pesquisa Clássica | Modo IA |
 |---|---|---|
@@ -54,7 +54,7 @@ Isso significa que seu site se beneficia de:
 
 A [estrutura de otimização de pesquisa de IA](/pt/docs/ai-search-optimization/) explica a pilha mais ampla. O [guia de estratégia de conteúdo AEO](/pt/docs/aeo-content-strategy/) mostra como estruturar grupos para que os agentes possam passar de uma camada de decisão para a próxima.
 
-##O que melhorar na página
+## O que melhorar na página
 
 | Elemento | Melhores práticas para o modo AI |
 |---|---|

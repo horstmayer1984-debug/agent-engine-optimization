@@ -2,7 +2,7 @@
 title: "Desarrollos de AEO en noviembre de 2026: agentes visuales, gobernanza de rastreadores y el cambio hacia zero-click"
 metaTitle: "Desarrollos de AEO en noviembre de 2026: agentes visuales"
 date: 2026-11-19
-weight: 198
+weight: 222
 category: "Analysis"
 description: "Principales avances de AEO en noviembre de 2026: agentes visuales (CUA), gobernanza de rastreadores bajo la Ley de IA de la UE y conversión de agentes."
 metaDescription: "Principales avances de AEO en noviembre de 2026: agentes visuales (CUA), gobernanza de rastreadores bajo la Ley de IA de la UE y conversión de agentes."

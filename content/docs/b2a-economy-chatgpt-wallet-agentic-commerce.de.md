@@ -2,7 +2,7 @@
 title: "Die B2A-Ökonomie und ChatGPT Wallet: Wie autonome Agenten den E-Commerce Ende 2026 umkrempeln"
 metaTitle: "B2A-Ökonomie & ChatGPT Wallet: Agentic Commerce 2026"
 date: 2026-11-19
-weight: 200
+weight: 224
 category: "Analysis"
 description: "Strategische Analyse der B2A-Ökonomie (Business-to-Agent): OpenAI ChatGPT Wallet, Googles UCP-Checkout und Zahlungsstandards von Visa und Mastercard."
 metaDescription: "Strategische Analyse der B2A-Ökonomie (Business-to-Agent): OpenAI ChatGPT Wallet, Googles UCP-Checkout und Zahlungsstandards von Visa und Mastercard."

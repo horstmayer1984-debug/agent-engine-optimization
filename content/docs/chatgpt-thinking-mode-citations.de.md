@@ -2,7 +2,7 @@
 title: "Zitate im ChatGPT-Denkmodus: Was SEO- und AEO-Teams beobachten sollten"
 metaTitle: "Zitate im ChatGPT-Denkmodus"
 date: 2026-07-02
-weight: 195
+weight: 219
 category: "Analysis"
 description: "Der ChatGPT-Denkmodus kann andere Quellen zitieren als einfachere Modi. Finden Sie heraus, wie SEO- und AEO-Teams testen sollten."
 metaDescription: "Der ChatGPT-Denkmodus kann andere Quellen zitieren als einfachere Modi. Finden Sie heraus, wie SEO- und AEO-Teams testen sollten."
@@ -55,7 +55,7 @@ Wenn eine Website bei schnellen Antworten gut abschneidet, bei tiefergehenden Ü
 
 Dies gilt für [AI Appointment Strategy](/de/docs/ai-citation-strategy/), [AEO KPIs & Measurement](/de/docs/aeo-kpis-measurement/) und [Generative Engine Optimization](/de/docs/generative-engine-optimization/).
 
-##Welcher Inhalt erhält tiefere Zitate?
+## Welcher Inhalt erhält tiefere Zitate?
 
 Gut begründete Antworten erfordern oft Beweise, Einschränkungen und Details. Thin Pages haben Schwierigkeiten, weil sie dem Modell nicht dabei helfen, Unsicherheiten zu beseitigen.
 

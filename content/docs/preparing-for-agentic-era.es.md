@@ -54,7 +54,7 @@ Marcos de estudio como LangGraph y CrewAI. Comprenda cómo cooperan varios agent
 
 Implemente un sistema de agentes en un flujo de trabajo real. Manejar la recuperación de errores, el monitoreo, la gestión de costos y la evaluación de la calidad. Especialícese en una vertical en la que tenga experiencia en el dominio.
 
-El [artículo AEO sobre agentes múltiples] (/docs/multi-agent-aeo/) explica los patrones de orquestación relevantes para los sistemas orientados a la web.
+El [artículo AEO sobre agentes múltiples](/docs/multi-agent-aeo/) explica los patrones de orquestación relevantes para los sistemas orientados a la web.
 
 ## Evolución del modelo de negocio
 
@@ -82,7 +82,7 @@ Dedique 30 minutos diarios a probar las capacidades de los nuevos agentes en su 
 
 ## Qué significa esto para los AEO
 
-Agent Engine Optimization es en sí misma una práctica que se beneficia de esta preparación. Los sitios web, las API y las estructuras de datos que optimice deben servir a estos sistemas de agentes cada vez más capaces. Comprender cómo trabajan los agentes internamente le permitirá diseñar mejor las interfaces que pueden utilizar.La [guía de capa de ejecución] (/docs/execution-layer/) explica los requisitos técnicos. La [Auditoría de preparación de AEO] (/docs/audit/) evalúa la situación actual de su infraestructura digital.
+Agent Engine Optimization es en sí misma una práctica que se beneficia de esta preparación. Los sitios web, las API y las estructuras de datos que optimice deben servir a estos sistemas de agentes cada vez más capaces. Comprender cómo trabajan los agentes internamente le permitirá diseñar mejor las interfaces que pueden utilizar.La [guía de capa de ejecución](/docs/execution-layer/) explica los requisitos técnicos. La [Auditoría de preparación de AEO](/docs/audit/) evalúa la situación actual de su infraestructura digital.
 
 ---
 

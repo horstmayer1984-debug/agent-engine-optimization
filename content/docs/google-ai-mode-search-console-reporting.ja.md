@@ -2,7 +2,7 @@
 title: "Search Console の Google AI モード: 測定できるもの"
 metaTitle: "Search Console の Google AI モード: 測定できるもの"
 date: 2026-12-03
-weight: 129
+weight: 151
 category: "Guide"
 description: "2026年12月のアップデート後、Google AI モードと AI による概要が Search Console でどう表示されるか（クリック数、CTR、クエリグループ、インプレッションシェア、プラットフォームプロパティ）を解説します。"
 metaDescription: "2026年12月のアップデート後、Google AI モードと AI による概要が Search Console でどう表示されるか（クリック数、CTR、クエリグループ、インプレッションシェア、プラットフォームプロパティ）を解説します。"

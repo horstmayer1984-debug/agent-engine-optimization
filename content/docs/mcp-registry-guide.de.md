@@ -2,7 +2,7 @@
 title: "MCP-Registrierung: So funktioniert die Servererkennung"
 metaTitle: "MCP-Registrierung: So funktioniert die Servererkennung"
 date: 2026-05-17
-weight: 136
+weight: 166
 category: "Architecture"
 description: "Erfahren Sie, was die offizielle MCP-Registrierung ist, wie Servermetadaten funktionieren und warum die Registrierungsvorbereitung für Tools wichtig ist."
 metaDescription: "Erfahren Sie, was die offizielle MCP-Registrierung ist, wie Servermetadaten funktionieren und warum die Registrierungsvorbereitung für Tools wichtig ist."

@@ -2,7 +2,7 @@
 title: "IndexNow für KI-Suchsichtbarkeit"
 metaTitle: "IndexNow für KI-Suchsichtbarkeit: AEO-Leitfaden"
 date: 2026-05-17
-weight: 112
+weight: 117
 category: "Guide"
 description: "IndexNow hilft Suchmaschinen, Updates schneller zu entdecken. Finden Sie heraus, warum Aktualität für KI-Antworten wichtig ist."
 metaDescription: "IndexNow hilft Suchmaschinen, Updates schneller zu entdecken. Finden Sie heraus, warum Aktualität für KI-Antworten wichtig ist."
@@ -69,7 +69,7 @@ Verwenden Sie für AEO alle. Eine Sitemap stellt die Karte bereit. IndexNow send
 
 IndexNow ist kein Ersatz für qualitativ hochwertige Inhalte. Es trägt nur dazu bei, dass teilnehmende Systeme geänderte URLs schneller erkennen.
 
-##Praktische Umsetzung
+## Praktische Umsetzung
 
 Die meisten Websites können IndexNow über ein Plugin, eine CMS-Integration oder ein kleines Bereitstellungsskript implementieren.
 

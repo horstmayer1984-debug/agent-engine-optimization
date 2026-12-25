@@ -2,7 +2,7 @@
 title: "Is a Traditional CMS Faster Than a Headless CMS?"
 metaTitle: "Is a Traditional CMS Faster Than a Headless CMS?"
 date: 2026-05-23
-weight: 147
+weight: 178
 category: "Analysis"
 description: "Compare traditional CMS and headless CMS performance for SEO, including caching, static generation, server rendering, JavaScript, images, and real-world."
 metaDescription: "Compare traditional CMS and headless CMS performance for SEO, including caching, static generation, server rendering, JavaScript, images, and real-world."

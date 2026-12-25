@@ -19,7 +19,7 @@ Sportorganisationen nutzen seit Jahren Datenanalysen. Dashboards, Berichte, Vorh
 
 Dieser Wandel ist bereits beim Ticketverkauf, beim Fan-Engagement, beim Scouting und im Spieltagsbetrieb sichtbar.
 
-##Agenten für dynamische Preisgestaltung
+## Agenten für dynamische Preisgestaltung
 
 In der Vergangenheit basierten die Preise für Sporttickets auf statischen Niveaus oder grundlegenden Nachfragekurven. Preissysteme für Agenten passen die Preise kontinuierlich an, basierend auf Nachfragesignalen, Wettervorhersagen, der Stärke der Gegner, historischen Besuchermustern, Sekundärmarktaktivitäten und der Zeit bis zur Veranstaltung.
 

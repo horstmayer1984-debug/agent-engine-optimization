@@ -2,7 +2,7 @@
 title: "Agentic Commerce Fulfillment Events: Orders, Returns, and Loyalty"
 metaTitle: "Agentic Commerce Fulfillment Events"
 date: 2026-05-25
-weight: 156
+weight: 187
 category: "Architecture"
 description: "Learn why fulfillment events matter in agentic commerce, how agents need order status, delivery, returns, refunds, and loyalty data after checkout."
 metaDescription: "Learn why fulfillment events matter in agentic commerce, how agents need order status, delivery, returns, refunds, and loyalty data after checkout."

@@ -2,7 +2,7 @@
 title: "B2A経済とChatGPT Wallet：自律型エージェントがいかに2026年後半の商取引を再定義するか"
 metaTitle: "B2A経済とChatGPT Wallet：2026年エージェント商取引解説"
 date: 2026-11-19
-weight: 200
+weight: 224
 category: "Analysis"
 description: "B2A（Business-to-Agent）経済の戦略的分析：OpenAIのChatGPT Wallet、GoogleのUCPチェックアウト、VisaおよびMastercardのエージェント決済基盤。"
 metaDescription: "B2A（Business-to-Agent）経済の戦略的分析：OpenAIのChatGPT Wallet、GoogleのUCPチェックアウト、VisaおよびMastercardのエージェント決済基盤。"

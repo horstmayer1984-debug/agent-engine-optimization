@@ -2,7 +2,7 @@
 title: "Google Generative AI 検索ガイド 2026: lo"
 metaTitle: "Google ジェネレーティブ AI 検索ガイド 2026"
 date: 2026-06-28
-weight: 175
+weight: 201
 category: "Guide"
 description: "Google の 2026 年の AI 検索ガイドでは、有益な SEO 作業と誇大広告を区別しています。何を修正し、何を無視し、どのように準備するかを学びます。"
 metaDescription: "Google の 2026 年の AI 検索ガイドでは、有益な SEO 作業と誇大広告を区別しています。何を修正し、何を無視し、どのように準備するかを学びます。"
@@ -26,7 +26,7 @@ Google の [Google 検索における生成 AI 機能の最適化ガイド](http
 
 そのため、このページは、GEO、AEO、「llms.txt」、マークダウン ミラー、および AI 固有のマークアップに関して矛盾するアドバイスを目にするチームにとって重要になります。
 
-##Google AI 検索の可視性にとって本当に重要なこと
+## Google AI 検索の可視性にとって本当に重要なこと
 
 |エリア |実際の行動 |
 |---|---|

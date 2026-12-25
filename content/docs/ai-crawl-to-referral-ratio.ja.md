@@ -2,7 +2,7 @@
 title: "AI トレースと参照の関係: 価値を測定する方法"
 metaTitle: "AEO の AI クロールと参照の比率"
 date: 2026-07-02
-weight: 190
+weight: 214
 category: "Guide"
 description: "AI のクロールと参照の関係は、クローラーが値を返すかどうかを示します。 AI トラッカーのトラフィックをブロックする前に測定する方法を学びましょう。"
 metaDescription: "AI のクロールと参照の関係は、クローラーが値を返すかどうかを示します。 AI トラッカーのトラフィックをブロックする前に測定する方法を学びましょう。"
@@ -28,7 +28,7 @@ AI crawl-to-referral ratio = AI crawler requests / AI referral visits
 
 ボットが 10,000 ページをクロールし、関連する AI サーフェスが 100 ヒットを送信した場合、比率は 100:1 になります。 10,000 ページをクロールして訪問を送信すると、比率は 10,000:1 になります。
 
-Cloudflare の [Attribution Business Insights の発表] (https://blog.cloudflare.com/attribution-business-insights/) によると、2025 年のコンテンツ独立記念日の分析の前後で、AI クローラーの比率が 118:1 から 50,000:1 近くまで変化したとのことです。サイト上の正確な数は、業界、ページの種類、クロール ポリシー、ブランドの需要によって異なります。
+Cloudflare の [Attribution Business Insights の発表](https://blog.cloudflare.com/attribution-business-insights/) によると、2025 年のコンテンツ独立記念日の分析の前後で、AI クローラーの比率が 118:1 から 50,000:1 近くまで変化したとのことです。サイト上の正確な数は、業界、ページの種類、クロール ポリシー、ブランドの需要によって異なります。
 
 ## AEO にとって重要な理由
 

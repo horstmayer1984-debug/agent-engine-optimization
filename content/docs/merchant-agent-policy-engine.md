@@ -2,7 +2,7 @@
 title: "Merchant Agent Policy Engines: Rules for Selling to AI Agents"
 metaTitle: "Merchant Agent Policy Engines: Rules and Controls"
 date: 2026-05-25
-weight: 154
+weight: 185
 category: "Guide"
 description: "Learn why merchants need policy engines for AI agents, what rules to define, and how agent policy connects to cart, payment, fulfillment, and AEO."
 metaDescription: "Learn why merchants need policy engines for AI agents, what rules to define, and how agent policy connects to cart, payment, fulfillment, and AEO."

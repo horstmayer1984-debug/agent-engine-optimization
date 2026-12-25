@@ -2,7 +2,7 @@
 title: "Datos estructurados de productos para agentes de compras con IA"
 metaTitle: "Datos estructurados de productos para agentes de compras con IA"
 date: 2026-05-17
-weight: 137
+weight: 169
 category: "Guide"
 description: "Descubra qué datos estructurados de productos son importantes para las compras con IA, en qué se diferencian las listas de comerciantes de los fragmentos."
 metaDescription: "Descubra qué datos estructurados de productos son importantes para las compras con IA, en qué se diferencian las listas de comerciantes de los fragmentos."
@@ -46,7 +46,7 @@ Los agentes comparan restricciones, no eslóganes. Un comprador puede preguntar:
 
 Si esos datos faltan, están ocultos o son obsoletos, es más difícil seleccionar el producto con confianza.
 
-La [lista de verificación de recomendaciones de productos ChatGPT] (/docs/chatgpt-product-recommendations-seo/) cubre el descubrimiento conversacional. Esta guía se centra en la base de datos estructurados que se encuentra debajo.
+La [lista de verificación de recomendaciones de productos ChatGPT](/docs/chatgpt-product-recommendations-seo/) cubre el descubrimiento conversacional. Esta guía se centra en la base de datos estructurados que se encuentra debajo.
 
 ## Campos principales para hacerlo bien
 
@@ -83,7 +83,7 @@ Utilice ambos cuando sea posible. Google señala explícitamente que los datos e
 6. Valide con Search Console y las herramientas de resultados enriquecidos.
 7. Vuelva a realizar la prueba después de los cambios de plantilla.
 
-La [guía AEO de comercio electrónico] (/docs/aeo-ecommerce/) muestra cómo los datos del producto encajan en una preparación más amplia de los agentes. La [guía del rastreador de IA](/es/docs/ai-crawlers-robots-txt/) explica por qué la página también debe ser accesible.
+La [guía AEO de comercio electrónico](/docs/aeo-ecommerce/) muestra cómo los datos del producto encajan en una preparación más amplia de los agentes. La [guía del rastreador de IA](/es/docs/ai-crawlers-robots-txt/) explica por qué la página también debe ser accesible.
 
 ## Lo que los datos estructurados no pueden arreglar
 

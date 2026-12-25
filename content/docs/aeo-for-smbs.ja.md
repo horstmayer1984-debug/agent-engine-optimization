@@ -2,7 +2,7 @@
 title: "中小企業向けAEO：中小企業向けAIエージェントの準備"
 metaTitle: "中小企業向けAEO：中小企業向けAIエージェントの準備"
 date: 2026-05-13
-weight: 107
+weight: 109
 category: "Guide"
 description: "AI エージェントと応答エンジンにサービスと価格を理解してもらいたい中小企業向けの実践的な AEO チェックリスト。"
 metaDescription: "AI エージェントと応答エンジンにサービスと価格を理解してもらいたい中小企業向けの実践的な AEO チェックリスト。"

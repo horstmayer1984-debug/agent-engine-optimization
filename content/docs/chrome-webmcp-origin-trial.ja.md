@@ -2,7 +2,7 @@
 title: "Chrome WebMCP オリジン テスト - チェックリスト"
 metaTitle: "Chrome WebMCP オリジン テスト チェックリスト"
 date: 2026-06-28
-weight: 174
+weight: 200
 category: "Guide"
 description: "Chrome WebMCP はファーストパーティのテスト領域に入りつつあります。フォーム、ツール、許可については、この準備チェックリストを使用してください。"
 metaDescription: "Chrome WebMCP はファーストパーティのテスト領域に入りつつあります。フォーム、ツール、許可については、この準備チェックリストを使用してください。"
@@ -20,9 +20,9 @@ Chrome の WebMCP ジョブは、Web サイトに構造化ツールをブラウ�
 
 ## WebMCP についての Chrome の意見
 
-Chrome [WebMCP ドキュメント] (https://developer.chrome.com/docs/ai/webmcp) では、WebMCP を AI エージェントに構造化ツールを公開するための Web 標準として提案されていると説明しています。 JavaScript API と HTML フォームの注釈を使用して、エージェントにページ機能の操作方法を知らせることができます。
+Chrome [WebMCP ドキュメント](https://developer.chrome.com/docs/ai/webmcp) では、WebMCP を AI エージェントに構造化ツールを公開するための Web 標準として提案されていると説明しています。 JavaScript API と HTML フォームの注釈を使用して、エージェントにページ機能の操作方法を知らせることができます。
 
-Chrome の [I/O 2026 開発者アップデート] (https://developer.chrome.com/blog/chrome-at-io26) では、Web サイトをエージェント ツールキットに変換する方法として WebMCP について説明しています。 WebMCP ページでは、ローカル開発フラグとソース テスト パスも参照します。
+Chrome の [I/O 2026 開発者アップデート](https://developer.chrome.com/blog/chrome-at-io26) では、Web サイトをエージェント ツールキットに変換する方法として WebMCP について説明しています。 WebMCP ページでは、ローカル開発フラグとソース テスト パスも参照します。
 
 より広範な概要については、既存のガイド [WebMCP for Agent-Ready Websites](/ja/docs/webmcp-agent-ready-websites/) を参照してください。このページでは、チームがソース テストまたはプロトタイプ ツールに参加する前の準備作業に焦点を当てます。
 

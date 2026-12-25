@@ -3,7 +3,7 @@ title: "WebMCP para sites prontos para agentes"
 metaTitle: "WebMCP para sites prontos para agentes: guia"
 date: 2026-05-17
 lastmod: 2026-11-28
-weight: 109
+weight: 111
 category: "Architecture"
 description: "O WebMCP permite que sites exponham ferramentas nativas do navegador a agentes de IA. Aprenda quando usar o WebMCP e como ele difere do MCP."
 metaDescription: "WebMCP permite expor ferramentas nativas do navegador. Cobre tooling experimental de nov 2026 (AI SDK, mcp-handler, agent-browser) e flags do Chrome."
@@ -26,8 +26,8 @@ Os materiais WebMCP do Chrome descrevem o WebMCP como uma forma do lado do naveg
 Fontes primárias:
 
 - [Chrome: quando usar WebMCP e MCP](https://developer.chrome.com/blog/webmcp-mcp-usage)
-- [Chrome Lighthouse: ferramentas WebMCP registradas] (https://developer.chrome.com/docs/lighthouse/agentic-browsing/registered-webmcp-tools)
-- [Guia do Titereiro WebMCP] (https://pptr.dev/guides/webmcp)
+- [Chrome Lighthouse: ferramentas WebMCP registradas](https://developer.chrome.com/docs/lighthouse/agentic-browsing/registered-webmcp-tools)
+- [Guia do Titereiro WebMCP](https://pptr.dev/guides/webmcp)
 
 ## WebMCP versus MCP
 
@@ -39,7 +39,7 @@ Fontes primárias:
 | Método de descoberta | Servidor MCP Anuncia Ferramentas | Página registra ferramentas de forma declarativa ou com JavaScript |
 | Função AEO | Camada de execução para APIs e serviços | Camada de execução para interfaces web |
 
-O [guia MCP vs API] (/docs/mcp-vs-api-for-agents/) explica o MCP no lado do servidor. WebMCP adiciona uma camada de nível de página para sites onde o navegador ainda faz parte da jornada do usuário.
+O [guia MCP vs API](/docs/mcp-vs-api-for-agents/) explica o MCP no lado do servidor. WebMCP adiciona uma camada de nível de página para sites onde o navegador ainda faz parte da jornada do usuário.
 
 ## Por que o WebMCP muda o AEO
 
@@ -99,7 +99,7 @@ toolname="request_audit"
 tooldescription="Request an AEO readiness audit for a website. Use when the user wants a human review of AI search, crawler, and execution-layer readiness."
 ```
 
-Os agentes precisam de intenção, informações necessárias e resultados esperados. O [Guia de resumo de ações e botões do agente] (/docs/agent-buttons-action-schema/) cobre o mesmo princípio para instruções de ação além do WebMCP.
+Os agentes precisam de intenção, informações necessárias e resultados esperados. O [Guia de resumo de ações e botões do agente](/docs/agent-buttons-action-schema/) cobre o mesmo princípio para instruções de ação além do WebMCP.
 
 ## Implicações de SEO e AEO
 

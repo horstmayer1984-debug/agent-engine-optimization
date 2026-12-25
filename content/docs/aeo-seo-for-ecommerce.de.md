@@ -2,7 +2,7 @@
 title: "AEO-SEO für E-Commerce: von Rankings zu agentenfähigen Verkäufen"
 metaTitle: "AEO-SEO für E-Commerce"
 date: 2026-06-16
-weight: 162
+weight: 193
 category: "Guide"
 description: "Erfahren Sie, wie E-Commerce-Teams SEO und AEO kombinieren können, um die Produkterkennung und Einkaufssichtbarkeit mit KI zu verbessern."
 metaDescription: "Erfahren Sie, wie E-Commerce-Teams SEO und AEO kombinieren können, um die Produkterkennung und Einkaufssichtbarkeit mit KI zu verbessern."
@@ -48,9 +48,9 @@ Lesen Sie die bestehende Seite [AEO eCommerce-Anwendungsfälle](/de/docs/aeo-use
 | Namensnennung | Kampagnenüberwachung | AI-Empfehlungsverfolgung und Agent-Ursprungs-Warenkörbe |
 | Bezahlen | Besucher konvertieren | Unterstützt stabile Transfer- oder Agenten-Warenkorbströme |
 
-Die [Structured Product Data Documentation] (https://developers.google.com/search/docs/appearance/structured-data/product) von Google ist eine nützliche Grundlage für die Produktschicht. Siehe [strukturierte Produktdaten für KI-Shopping-Agenten](/de/docs/product-structured-data-ai-shopping/).
+Die [Structured Product Data Documentation](https://developers.google.com/search/docs/appearance/structured-data/product) von Google ist eine nützliche Grundlage für die Produktschicht. Siehe [strukturierte Produktdaten für KI-Shopping-Agenten](/de/docs/product-structured-data-ai-shopping/).
 
-##Checkliste für die Produktseite
+## Checkliste für die Produktseite
 
 Jede hochwertige Produktseite sollte Folgendes enthalten:
 

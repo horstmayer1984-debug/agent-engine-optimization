@@ -12,7 +12,7 @@ keywords:
   - "jsonld.js"
   - "strukturierte Daten AEO"
 date: 2026-11-22
-weight: 211
+weight: 235
 category: "Open Source"
 ---
 

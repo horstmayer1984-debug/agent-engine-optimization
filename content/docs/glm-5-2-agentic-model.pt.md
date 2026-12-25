@@ -2,7 +2,7 @@
 title: "GLM-5.2 para fluxos de trabalho de agentes: o que as equipes AEO fazem"
 metaTitle: "Fluxos de trabalho do agente GLM-5.2: Guia de testes AEO"
 date: 2026-06-28
-weight: 184
+weight: 210
 category: "Analysis"
 description: "GLM-5.2 é tendência em Hugging Face. Descubra o que os modelos de grandes agências significam para AEO, implementação local e uso de ferramentas."
 metaDescription: "GLM-5.2 é tendência em Hugging Face. Descubra o que os modelos de grandes agências significam para AEO, implementação local e uso de ferramentas."

@@ -11,7 +11,7 @@ keywords:
   - "ボット保護"
   - "プロンプトインジェクション"
 date: 2026-11-22
-weight: 201
+weight: 225
 category: "セキュリティ"
 ---
 

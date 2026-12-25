@@ -2,7 +2,7 @@
 title: "Cloudflareの検索トラッカー、エージェント、トレーニング"
 metaTitle: "Cloudflareの検索、エージェント、トレーニングトラッカー"
 date: 2026-07-02
-weight: 188
+weight: 212
 category: "Analysis"
 description: "Cloudflareは現在、AIトラフィックを検索クローラー、エージェント、トレーニングに分離しています。これが AEO、robots.txt、アクセスにとって何を意味するかを調べてください。"
 metaDescription: "Cloudflareは現在、AIトラフィックを検索クローラー、エージェント、トレーニングに分離しています。これが AEO、robots.txt、アクセスにとって何を意味するかを調べてください。"

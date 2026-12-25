@@ -2,7 +2,7 @@
 title: "MCP Authorization: OAuth for AI Agents"
 metaTitle: "MCP Authorization for AI Agents: OAuth Guide"
 date: 2026-05-17
-weight: 114
+weight: 120
 category: "Architecture"
 description: "MCP authorization defines how AI agents access restricted tools over HTTP. Learn OAuth, protected resource metadata, and AEO implications."
 metaDescription: "MCP authorization defines how AI agents access restricted tools over HTTP. Learn OAuth, protected resource metadata, and AEO implications."

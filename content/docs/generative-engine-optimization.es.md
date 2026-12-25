@@ -2,7 +2,7 @@
 title: "¿Qué es Generative Engine Optimization (GEO)?"
 metaTitle: "¿Qué es Generative Engine Optimization (GEO)? Guía"
 date: 2026-11-25
-weight: 121
+weight: 134
 category: "Framework"
 description: "Generative Engine Optimization (GEO) mejora cómo las marcas y fuentes son recuperadas, sintetizadas y citadas en respuestas generadas por IA. Diferencias frente a SEO y AEO."
 metaDescription: "Generative Engine Optimization (GEO) explicado: cómo los sistemas de IA eligen y citan fuentes, diferencias con SEO y AEO y un checklist práctico."

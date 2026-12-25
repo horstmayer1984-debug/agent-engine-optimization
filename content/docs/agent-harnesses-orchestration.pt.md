@@ -55,7 +55,7 @@ Ambas as estruturas suportam o padrão supervisor, execução durável e portas 
 
 O [Guia de pilha de marketing nativo do agente](/pt/docs/agent-native-marketing-stack/) cobre a seleção da estrutura em detalhes. O [guia de gerenciamento multiagente](/pt/docs/managing-multiple-ai-agents/) abrange o gerenciamento operacional.
 
-##Comparação: Agente Único vs. Multiagente Aproveitado
+## Comparação: Agente Único vs. Multiagente Aproveitado
 
 | fator | Agente Único | Alavancado multiagente |
 |---|---|---|

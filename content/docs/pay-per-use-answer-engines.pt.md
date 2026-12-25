@@ -2,7 +2,7 @@
 title: "Mecanismos de atendimento pré-pagos: o próximo modelo"
 metaTitle: "Pague conforme o uso por mecanismos de resposta e AEO"
 date: 2026-07-02
-weight: 192
+weight: 216
 category: "Analysis"
 description: "O pagamento conforme o uso pode mudar a forma como os mecanismos de resposta compensam os editores. Saiba o que significam os experimentos da Cloudflare."
 metaDescription: "O pagamento conforme o uso pode mudar a forma como os mecanismos de resposta compensam os editores. Saiba o que significam os experimentos da Cloudflare."

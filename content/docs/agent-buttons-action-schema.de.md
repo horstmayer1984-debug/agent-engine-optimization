@@ -64,7 +64,7 @@ Zeichnen Sie jede Agenteninteraktion auf. Zeitstempel, Anforderungsnutzlasten, A
 
 Der [Artikel zur universellen Steuerungsebene](/de/docs/universal-control-plane/) deckt die vollständige Governance-Architektur für agentenseitige Endpunkte ab.
 
-##Agent-Transaktionen testen
+## Agent-Transaktionen testen
 
 Bevor Sie live gehen, testen Sie jeden Endpunkt mit diesen Prüfungen:
 

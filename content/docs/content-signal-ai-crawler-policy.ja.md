@@ -2,7 +2,7 @@
 title: "AI クローラーポリシーのコンテンツシグナル: ガイド"
 metaTitle: "AI および AEO クローラーのコンテンツ シグナル"
 date: 2026-07-02
-weight: 189
+weight: 213
 category: "Guide"
 description: "Content-Signal は、AI コンテンツの使用設定を表現する機械可読な方法を Web サイトに提供します。それがどのように適合するかを調べてください。"
 metaDescription: "Content-Signal は、AI コンテンツの使用設定を表現する機械可読な方法を Web サイトに提供します。それがどのように適合するかを調べてください。"

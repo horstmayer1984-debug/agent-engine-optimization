@@ -2,7 +2,7 @@
 title: "Amazon Bedrock AgentCore Payments: Warum verwaltetes x402 den Agentenhandel verändert"
 metaTitle: "Bedrock AgentCore Payments und x402"
 date: 2026-05-12
-weight: 120
+weight: 133
 category: "Architecture"
 description: "Die Amazon Bedrock AgentCore Payments-Vorschau bietet verwaltetes x402-Handling, Wallet-Verbindungen, Ausgabenlimits und Beobachtbarkeit."
 metaDescription: "Die Amazon Bedrock AgentCore Payments-Vorschau bietet verwaltetes x402-Handling, Wallet-Verbindungen, Ausgabenlimits und Beobachtbarkeit."

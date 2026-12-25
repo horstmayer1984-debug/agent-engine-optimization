@@ -2,7 +2,7 @@
 title: "So erstellen Sie ein AEO-Team: Rollen, Fähigkeiten und Struktur"
 metaTitle: "So erstellen Sie ein AEO-Team für KI-Agenten und -Suche"
 date: 2026-04-19
-weight: 113
+weight: 118
 category: "Guide"
 description: "Erfahren Sie, wie Sie ein AEO-Team aufbauen, das Content-, Engineering-, Analyse-, Produkt- und Governance-Funktionen abdeckt, ohne überbesetzt zu sein."
 metaDescription: "Erfahren Sie, wie Sie ein AEO-Team aufbauen, das Content-, Engineering-, Analyse-, Produkt- und Governance-Funktionen abdeckt, ohne überbesetzt zu sein."

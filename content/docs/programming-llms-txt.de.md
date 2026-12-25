@@ -77,7 +77,7 @@ Schreiben Sie llms.txt als Marketingtext. Agenten reagieren nicht auf Überzeugu
 
 Liste aller Seiten der Website. llms.txt ist keine Sitemap. Schließen Sie nur die Seiten ein, die für die Agenteninteraktion am wichtigsten sind. Für eine 500-seitige Site sollte die llms.txt zwischen 10 und 30 Schlüsselseiten referenzieren.
 
-Ich habe vergessen, es zu aktualisieren. Eine llms.txt, die auf veraltete Endpunkte oder abgekündigte Produkte verweist, schadet aktiv dem Vertrauen der Agenten. Der [AEO-Bereitstellungsleitfaden] (/docs/implement-aeo/) beschreibt, wie llms.txt in den umfassenderen Optimierungspfad passt.
+Ich habe vergessen, es zu aktualisieren. Eine llms.txt, die auf veraltete Endpunkte oder abgekündigte Produkte verweist, schadet aktiv dem Vertrauen der Agenten. Der [AEO-Bereitstellungsleitfaden](/docs/implement-aeo/) beschreibt, wie llms.txt in den umfassenderen Optimierungspfad passt.
 
 ---
 

@@ -2,7 +2,7 @@
 title: "El enfoque AEO impulsado por IA para marcas de comercio"
 metaTitle: "El enfoque AEO impulsado por IA para marcas de comercio"
 date: 2026-03-22
-weight: 32
+weight: 37
 category: "Analysis"
 description: "Cómo las marcas de comercio electrónico utilizan gráficos de conocimiento, optimización de entidades y sistemas de contenido automatizados para generar."
 metaDescription: "Descubra cómo las marcas de comercio electrónico utilizan gráficos de conocimiento, optimización de entidades y sistemas de contenido automatizados."

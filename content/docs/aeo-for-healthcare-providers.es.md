@@ -2,7 +2,7 @@
 title: "AEO para proveedores de atención médica: preparación"
 metaTitle: "AEO para proveedores de atención médica: preparación"
 date: 2026-05-13
-weight: 104
+weight: 106
 category: "Industry"
 description: "Cómo los proveedores de atención médica pueden hacer que los servicios, la elegibilidad, los flujos de citas y el contenido orientado al paciente sean."
 metaDescription: "Cómo los proveedores de atención médica pueden hacer que los servicios, la elegibilidad, los flujos de citas y el contenido orientado al paciente sean."

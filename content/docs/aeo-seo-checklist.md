@@ -2,7 +2,7 @@
 title: "AEO SEO Checklist: 25 Checks for Agent-Ready Search Visibility"
 metaTitle: "AEO SEO Checklist: 25 Agent-Ready Checks"
 date: 2026-06-16
-weight: 161
+weight: 192
 category: "Guide"
 description: "Use this AEO SEO checklist to improve crawlability, AI citations, structured content, internal links, agent readability, and execution-layer readiness."
 metaDescription: "Use this AEO SEO checklist to improve crawlability, AI citations, structured content, internal links, agent readability, and execution-layer readiness."

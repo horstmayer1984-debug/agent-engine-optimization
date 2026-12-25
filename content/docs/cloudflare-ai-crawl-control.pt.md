@@ -2,7 +2,7 @@
 title: "Controle de rastreamento AI da Cloudflare para AEO"
 metaTitle: "Cloudflare AI Crawl Control: guia para publishers"
 date: 2026-05-17
-weight: 113
+weight: 119
 category: "Guide"
 description: "O Cloudflare AI Crawl Control ajuda a gerenciar o acesso a rastreadores de IA, pagamento por rastreamento e sinais de conteúdo. Conheça as vantagens."
 metaDescription: "Cloudflare AI Crawl Control gerencia o acesso de rastreadores de IA, o pagamento por rastreamento e sinais de conteúdo. Prós e contras de AEO para publishers."

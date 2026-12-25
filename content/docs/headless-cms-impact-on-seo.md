@@ -2,7 +2,7 @@
 title: "Headless CMS Impact on SEO: Benefits, Risks, and Fixes"
 metaTitle: "Headless CMS Impact on SEO: Benefits, Risks, and Fixes"
 date: 2026-05-23
-weight: 139
+weight: 171
 category: "Guide"
 description: "Learn how a headless CMS affects SEO, where rankings can improve, which technical risks hurt visibility, and how to launch without losing traffic."
 metaDescription: "Learn how a headless CMS affects SEO, where rankings can improve, which technical risks hurt visibility, and how to launch without losing traffic."

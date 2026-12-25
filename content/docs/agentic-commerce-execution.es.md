@@ -2,7 +2,7 @@
 title: "Comercio agente: creación de una capa de ejecución a través"
 metaTitle: "Guía de capas de ejecución de comercio agente"
 date: 2026-03-22
-weight: 20
+weight: 21
 category: "Analysis"
 description: "Por qué los datos estructurados del producto por sí solos no preparan a un agente de tienda. Cómo crear pagos deterministas, bloqueos de inventario."
 metaDescription: "Cree un comercio agente más allá del esquema de producto con pago determinista, bloqueos de inventario y transacciones basadas en políticas."

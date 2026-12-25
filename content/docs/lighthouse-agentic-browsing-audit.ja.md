@@ -2,7 +2,7 @@
 title: "Lighthouse Agentic Browsing 監査ガイド"
 metaTitle: "Lighthouse Agentic Navigation Audit: AEO ガイド"
 date: 2026-05-17
-weight: 110
+weight: 113
 category: "Guide"
 description: "Chrome Lighthouse には、試験的なエージェント ナビゲーション チェックが含まれるようになりました。 llms.txt、WebMCP、および監査の意味を調べてください。"
 metaDescription: "Chrome Lighthouse には、試験的なエージェント ナビゲーション チェックが含まれるようになりました。 llms.txt、WebMCP、および監査の意味を調べてください。"

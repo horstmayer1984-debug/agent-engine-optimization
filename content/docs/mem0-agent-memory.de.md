@@ -2,7 +2,7 @@
 title: "mem0 Agentenspeicher: Warum persistenter Kontext ist"
 metaTitle: "mem0 Agentenspeicher: AEO, Einwilligung und Personalisierung"
 date: 2026-06-28
-weight: 181
+weight: 207
 category: "Architecture"
 description: "mem0 ist eine beliebte Speicherschicht für KI-Agenten. Erfahren Sie, wie persistentes Gedächtnis AEO, Personalisierung und Einwilligung verändert."
 metaDescription: "mem0 ist eine beliebte Speicherschicht für KI-Agenten. Erfahren Sie, wie persistentes Gedächtnis AEO, Personalisierung und Einwilligung verändert."
@@ -26,7 +26,7 @@ Für AEO ist die wichtige Frage nicht, welches Speichersystem gewinnt. Es ist da
 
 Lesen Sie dies in Verbindung mit [Context Engineering für AEO](/de/docs/context-engineering-aeo/) und [Agent Feedback Loops](/de/docs/agent-feedback-loops/).
 
-##Welcher Agent verändert das Gedächtnis?
+## Welcher Agent verändert das Gedächtnis?
 
 | Speichertyp | Website-Einbindung |
 |---|---|

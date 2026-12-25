@@ -2,7 +2,7 @@
 title: "FastMCP Agent Tools: Ein praktischer Leitfaden zu APIs"
 metaTitle: "FastMCP Tools – Erstellen Sie agentenbereite APIs mit MCP"
 date: 2026-06-28
-weight: 182
+weight: 208
 category: "Guide"
 description: "FastMCP unterstützt Entwickler bei der Erstellung von MCP-Servern und -Clients. Finden Sie heraus, was es für AEO, API-Vorbereitung und Werkzeugpläne bedeutet."
 metaDescription: "FastMCP unterstützt Entwickler bei der Erstellung von MCP-Servern und -Clients. Finden Sie heraus, was es für AEO, API-Vorbereitung und Werkzeugpläne"

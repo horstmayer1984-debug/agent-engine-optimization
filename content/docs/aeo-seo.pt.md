@@ -2,7 +2,7 @@
 title: "AEO SEO: Como a otimização do Agent Engine se estende"
 metaTitle: "AEO SEO: como o Agent Engine Optimization estende o SEO"
 date: 2026-06-16
-weight: 160
+weight: 191
 category: "Guide"
 description: "Aprenda o que significa AEO SEO, como a otimização do Agent Engine estende o SEO tradicional e quais correções ajudam na classificação das páginas."
 metaDescription: "Aprenda o que significa AEO SEO, como a otimização do Agent Engine estende o SEO tradicional e quais correções ajudam na classificação das páginas."
@@ -28,7 +28,7 @@ A consulta geralmente significa uma de três coisas:
 
 A resposta curta: AEO não substitui o SEO. Ele estende isso.
 
-O [Guia de primeiros passos de SEO] (https://developers.google.com/search/docs/fundamentals/seo-starter-guide) do Google ainda é importante porque rastreabilidade, conteúdo útil, links, títulos, snippets e estrutura do site são a camada base. A [documentação de recursos de IA] do Google (https://developers.google.com/search/docs/appearance/ai-features) também deixa claro que a elegibilidade de pesquisa normal ainda é importante para recursos de IA.
+O [Guia de primeiros passos de SEO](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) do Google ainda é importante porque rastreabilidade, conteúdo útil, links, títulos, snippets e estrutura do site são a camada base. A [documentação de recursos de IA] do Google (https://developers.google.com/search/docs/appearance/ai-features) também deixa claro que a elegibilidade de pesquisa normal ainda é importante para recursos de IA.
 
 Para uma comparação mais aprofundada, leia [AEO vs SEO vs GEO](/pt/docs/aeo-vs-seo-vs-geo/) e [SEO vs GEO vs Resposta AEO vs Agente AEO](/pt/docs/seo-vs-geo-vs-answer-aeo-vs-agent-aeo/).
 
@@ -102,4 +102,4 @@ Use o Search Console para demanda de consulta, rastreamento de referências de I
 
 ## Fontes
 
-Principais fontes: [Guia de primeiros passos do Google SEO] (https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [Recursos de IA do Google e seu site] (https://developers.google.com/search/docs/appearance/ai-features) e [Documentação do relatório de desempenho do Search Console] (https://support.google.com/webmasters/answer/7576553).
+Principais fontes: [Guia de primeiros passos do Google SEO](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [Recursos de IA do Google e seu site](https://developers.google.com/search/docs/appearance/ai-features) e [Documentação do relatório de desempenho do Search Console](https://support.google.com/webmasters/answer/7576553).

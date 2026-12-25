@@ -2,7 +2,7 @@
 title: "LangGraph Agent Workflows: What They Mean for AEO"
 metaTitle: "LangGraph Agent Workflows and AEO"
 date: 2026-06-28
-weight: 178
+weight: 204
 category: "Architecture"
 description: "LangGraph is popular for resilient agent workflows. Learn how graph-based agents change AEO, task routing, memory, approvals, and measurement."
 metaDescription: "LangGraph is popular for resilient agent workflows. Learn how graph-based agents change AEO, task routing, memory, approvals, and measurement."

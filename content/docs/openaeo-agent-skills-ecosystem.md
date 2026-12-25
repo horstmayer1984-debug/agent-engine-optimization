@@ -3,7 +3,7 @@ title: "OpenAEO and the December 2026 AEO Agent-Skill Wave"
 metaTitle: "OpenAEO & December 2026 AEO Agent-Skill Wave"
 date: 2026-12-02
 lastmod: 2026-12-02
-weight: 216
+weight: 240
 category: "Analysis"
 description: "Balanced analysis of OpenAEO by Jam, the independent Sulat Resend test, Marmalade, OpenSEO, Graphed, Suede Open GEO, and the eGEOagents scoring warning."
 metaDescription: "OpenAEO by Jam, Sulat's Resend test, Marmalade, OpenSEO, Graphed, and Suede Open GEO: what the Dec 2026 AEO agent-skill wave actually delivers."

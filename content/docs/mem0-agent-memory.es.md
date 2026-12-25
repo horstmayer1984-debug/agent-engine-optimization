@@ -2,7 +2,7 @@
 title: "mem0 Memoria del agente: por qué el contexto persistente es"
 metaTitle: "mem0 Memoria del agente: AEO, consentimiento y personalización"
 date: 2026-06-28
-weight: 181
+weight: 207
 category: "Architecture"
 description: "mem0 es una capa de memoria popular para agentes de IA. Descubra cómo la memoria persistente cambia el AEO, la personalización, el consentimiento."
 metaDescription: "mem0 es una capa de memoria popular para agentes de IA. Descubra cómo la memoria persistente cambia el AEO, la personalización, el consentimiento."

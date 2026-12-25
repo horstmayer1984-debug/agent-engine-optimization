@@ -2,7 +2,7 @@
 title: "Por qué las marcas de comercio electrónico necesitan AEO"
 metaTitle: "Por qué las marcas de comercio electrónico necesitan AEO"
 date: 2026-03-22
-weight: 33
+weight: 38
 category: "Analysis"
 description: "Las marcas de comercio electrónico que ignoran el AEO pierden visibilidad en las respuestas generadas por la IA. Una estrategia de implementación de cuatro."
 metaDescription: "Las marcas de comercio electrónico que ignoran el AEO pierden visibilidad en las respuestas generadas por la IA. Una estrategia de implementación de cuatro."

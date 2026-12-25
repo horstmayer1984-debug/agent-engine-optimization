@@ -2,7 +2,7 @@
 title: "AEO für Hotels: KI-Assistenten buchbar machen"
 metaTitle: "AEO für Hotels: KI-Assistenten buchbar machen"
 date: 2026-04-14
-weight: 101
+weight: 102
 category: "Industry"
 description: "Hotels brauchen unsichtbare APIs statt interaktiver Kalender. Wie Sie Raumdaten strukturieren und Verfügbarkeiten offenlegen."
 metaDescription: "Hotels brauchen unsichtbare APIs statt interaktiver Kalender. Wie Sie Raumdaten strukturieren und Verfügbarkeiten offenlegen."

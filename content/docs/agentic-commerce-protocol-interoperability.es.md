@@ -2,7 +2,7 @@
 title: "Guía de interoperabilidad del protocolo de comercio agente"
 metaTitle: "Guía de interoperabilidad del protocolo de comercio agente"
 date: 2026-05-25
-weight: 159
+weight: 190
 category: "Architecture"
 description: "Compare cómo UCP, AP2, MCP, A2A, x402 y las capas de confianza de red de tarjetas encajan entre sí en descubrimiento, carrito, pago y cumplimiento."
 metaDescription: "Compare cómo UCP, AP2, MCP, A2A, x402 y las capas de confianza de red de tarjetas encajan entre sí en descubrimiento, carrito, pago y cumplimiento."

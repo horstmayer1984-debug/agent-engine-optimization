@@ -2,7 +2,7 @@
 title: "Flujos de trabajo del agente LangGraph: qué significan para AEO"
 metaTitle: "Flujos de trabajo del agente LangGraph y AEO"
 date: 2026-06-28
-weight: 178
+weight: 204
 category: "Architecture"
 description: "LangGraph es popular para flujos de trabajo de agentes resistentes. Descubra cómo los agentes basados ​​en gráficos cambian el AEO, el enrutamiento."
 metaDescription: "LangGraph es popular para flujos de trabajo de agentes resistentes. Descubra cómo los agentes basados ​​en gráficos cambian el AEO, el enrutamiento."

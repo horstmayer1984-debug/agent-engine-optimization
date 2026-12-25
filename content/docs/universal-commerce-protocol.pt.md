@@ -2,7 +2,7 @@
 title: "Protocolo de Comércio Universal (UCP): um guia prático"
 metaTitle: "Protocolo de Comércio Universal (UCP): um guia prático"
 date: 2026-05-17
-weight: 132
+weight: 159
 category: "Architecture"
 description: "Aprenda o que é o Protocolo de Negociação Universal, como o UCP lida com os fluxos de trabalho de negociação dos agentes e o que os comerciantes devem se preparar antes do seu."
 metaDescription: "Aprenda o que é o Protocolo de Negociação Universal, como o UCP lida com os fluxos de trabalho de negociação dos agentes e o que os comerciantes devem se"
@@ -44,7 +44,7 @@ As integrações tradicionais de comércio eletrônico assumem que a vitrine é 
 
 O UCP é importante porque tenta padronizar a camada do comerciante em vez de forçar cada comerciante a criar conectores exclusivos para cada plataforma de agente.
 
-O [guia de negociação de agentes] (/docs/agentic-commerce/) explica a mudança estratégica. O [guia de execução do agente comercial] (/docs/agentic-commerce-execution/) cobre o trabalho de backend necessário após a descoberta.
+O [guia de negociação de agentes](/docs/agentic-commerce/) explica a mudança estratégica. O [guia de execução do agente comercial](/docs/agentic-commerce-execution/) cobre o trabalho de backend necessário após a descoberta.
 
 ## UCP versus APIs comuns
 
@@ -79,7 +79,7 @@ Essa preparação se sobrepõe fortemente ao [guia de comércio eletrônico AEO]
 | Camada de execução | Pagamento, Envio de Pedidos, Atualizações de Cumprimento |
 | Camada de pagamento | Gestores de pagamentos negociados ou protocolos complementares |
 
-O UCP não é o único protocolo na negociação de agentes. A [Comparação UCP, ACP e MCP] (/docs/ucp-vs-acp-vs-mcp/) mostra onde ele se encaixa junto com os protocolos nativos de pagamento e acesso a ferramentas do ChatGPT.
+O UCP não é o único protocolo na negociação de agentes. A [Comparação UCP, ACP e MCP](/docs/ucp-vs-acp-vs-mcp/) mostra onde ele se encaixa junto com os protocolos nativos de pagamento e acesso a ferramentas do ChatGPT.
 
 ## Perguntas frequentes
 

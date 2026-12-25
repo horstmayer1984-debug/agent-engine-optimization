@@ -2,7 +2,7 @@
 title: "AEO für Gesundheitsdienstleister: Vorbereitung"
 metaTitle: "AEO für Gesundheitsdienstleister: Vorbereitung"
 date: 2026-05-13
-weight: 104
+weight: 106
 category: "Industry"
 description: "Wie Gesundheitsdienstleister Dienstleistungen, Berechtigung, Terminabläufe und Inhalte patientenorientiert gestalten können."
 metaDescription: "Wie Gesundheitsdienstleister Dienstleistungen, Berechtigung, Terminabläufe und Inhalte patientenorientiert gestalten können."
@@ -26,7 +26,7 @@ Dadurch geht es beim AEO im Gesundheitswesen weniger um aggressive Automatisieru
 
 Der [Leitfaden Was ist AEO](/de/docs/what-is-aeo/) erläutert den allgemeinen Rahmen. Gesundheitsdienstleister sollten dieses Framework als Governance-Ebene und nicht nur als SEO-Taktik betrachten.
 
-##Agentenaufgaben, die Gesundheitsstandorte unterstützen können
+## Agentenaufgaben, die Gesundheitsstandorte unterstützen können
 
 | Agentenaufgabe | Öffentliche Daten benötigt | Aktion auf Ausführungsebene |
 |---|---|---|

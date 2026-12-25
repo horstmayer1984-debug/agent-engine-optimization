@@ -3,7 +3,7 @@ title: "Paid vs. Cited in ChatGPT: anuncios, citas orgánicas y atribución"
 metaTitle: "Paid vs. Cited in ChatGPT: anuncios, citas orgánicas y atribución"
 date: 2026-11-28
 lastmod: 2026-11-28
-weight: 215
+weight: 239
 category: "Analysis"
 description: "Anuncios de pago frente a citas orgánicas en ChatGPT: datos de Similarweb muestran que 1 de cada 3 usuarios Free/Go ve anuncios, pero solo el 8,8 % aparece como tráfico de IA."
 metaDescription: "Anuncios de pago frente a citas orgánicas en ChatGPT: datos de Similarweb muestran que 1 de cada 3 usuarios Free/Go ve anuncios, pero solo el 8,8 % aparece como tráfico de IA."

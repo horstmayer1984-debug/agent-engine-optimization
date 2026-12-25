@@ -2,7 +2,7 @@
 title: "Chrome WebMCP-Ursprungstest – Checkliste"
 metaTitle: "Checkliste für Chrome WebMCP-Ursprungstests"
 date: 2026-06-28
-weight: 174
+weight: 200
 category: "Guide"
 description: "Chrome WebMCP betritt das Gebiet der Erstanbietertests. Nutzen Sie diese Vorbereitungscheckliste für Formulare, Werkzeuge und Genehmigungen."
 metaDescription: "Chrome WebMCP betritt das Gebiet der Erstanbietertests. Nutzen Sie diese Vorbereitungscheckliste für Formulare, Werkzeuge und Genehmigungen."
@@ -20,9 +20,9 @@ Der WebMCP-Job von Chrome bietet Websites die Möglichkeit, strukturierte Tools 
 
 ## Was Chrome über WebMCP sagt
 
-Die Chrome [WebMCP-Dokumentation] (https://developer.chrome.com/docs/ai/webmcp) beschreibt WebMCP als einen vorgeschlagenen Webstandard für die Bereitstellung strukturierter Tools für KI-Agenten. Sie können JavaScript-APIs und HTML-Formularanmerkungen verwenden, um Agenten darüber zu informieren, wie sie mit Seitenfunktionen interagieren.
+Die Chrome [WebMCP-Dokumentation](https://developer.chrome.com/docs/ai/webmcp) beschreibt WebMCP als einen vorgeschlagenen Webstandard für die Bereitstellung strukturierter Tools für KI-Agenten. Sie können JavaScript-APIs und HTML-Formularanmerkungen verwenden, um Agenten darüber zu informieren, wie sie mit Seitenfunktionen interagieren.
 
-Das [I/O 2026-Entwicklerupdate] (https://developer.chrome.com/blog/chrome-at-io26) von Chrome beschreibt WebMCP als eine Möglichkeit, Websites in Agent-Toolkits umzuwandeln. Die WebMCP-Seite verweist auch auf lokale Entwicklungsflags und einen Quelltestpfad.
+Das [I/O 2026-Entwicklerupdate](https://developer.chrome.com/blog/chrome-at-io26) von Chrome beschreibt WebMCP als eine Möglichkeit, Websites in Agent-Toolkits umzuwandeln. Die WebMCP-Seite verweist auch auf lokale Entwicklungsflags und einen Quelltestpfad.
 
 Eine umfassendere Übersicht finden Sie im vorhandenen Leitfaden [WebMCP for Agent-Ready Websites](/de/docs/webmcp-agent-ready-websites/). Diese Seite konzentriert sich auf die Vorbereitungsarbeit, bevor Teams an einem Quelltest oder Prototyp-Tools teilnehmen.
 

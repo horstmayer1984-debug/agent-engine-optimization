@@ -2,7 +2,7 @@
 title: "Attribution des Agentenhandels: Messung von Empfehlungen"
 metaTitle: "Leitfaden zur Namensnennung des Agentenhandels"
 date: 2026-05-25
-weight: 151
+weight: 182
 category: "Guide"
 description: "Erfahren Sie, wie Agent Trading die Attribution verändert, warum KI-Benchmarks schwieriger zu messen sind und was Händler aufzeichnen sollten."
 metaDescription: "Erfahren Sie, wie Agent Trading die Attribution verändert, warum KI-Benchmarks schwieriger zu messen sind und was Händler aufzeichnen sollten."

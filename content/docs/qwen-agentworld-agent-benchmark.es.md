@@ -2,7 +2,7 @@
 title: "Qwen AgentWorld: Qué significan los puntos de referencia"
 metaTitle: "Qwen AgentWorld y AEO Benchmark"
 date: 2026-06-28
-weight: 183
+weight: 209
 category: "Analysis"
 description: "Qwen AgentWorld es un modelo de tendencias de Hugging Face para simulación de agentes. Descubra lo que significa AgentWorldBench para sitios web."
 metaDescription: "Qwen AgentWorld es un modelo de tendencias de Hugging Face para simulación de agentes. Descubra lo que significa AgentWorldBench para sitios web."
@@ -22,7 +22,7 @@ Qwen AgentWorld es importante para AEO porque apunta a un cambio en la evaluaci�
 
 El complemento Hugging Face apareció [Qwen/Qwen-AgentWorld-35B-A3B](https://hf.co/Qwen/Qwen-AgentWorld-35B-A3B) como modelo de generación de texto de tendencia el 28 de junio de 2026. La página del modelo lo etiqueta con agente, simulación de entorno, modelo mundial y AgentWorldBench.
 
-El artículo relacionado [Qwen-AgentWorld: Language World Models for General Agents] (https://hf.co/papers/2606.24597) se publicó el 23 de junio de 2026 y describe modelos del mundo lingüístico para la simulación de entornos agentes.
+El artículo relacionado [Qwen-AgentWorld: Language World Models for General Agents](https://hf.co/papers/2606.24597) se publicó el 23 de junio de 2026 y describe modelos del mundo lingüístico para la simulación de entornos agentes.
 
 Para los equipos de sitios web, la señal es simple: los agentes están siendo evaluados en los entornos. Su sitio es uno de esos entornos.
 

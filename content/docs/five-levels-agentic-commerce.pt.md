@@ -2,7 +2,7 @@
 title: "Os 5 níveis de comércio de agentes: um modelo de ciclo de vida"
 metaTitle: "Os 5 níveis de comércio de agentes: um modelo de ciclo de vida"
 date: 2026-05-23
-weight: 149
+weight: 180
 category: "Framework"
 description: "Entenda os cinco níveis de comércio do agente: descoberta, intenção, delegação, carrinho, checkout, política, atendimento e fidelidade."
 metaDescription: "Entenda os cinco níveis de comércio do agente: descoberta, intenção, delegação, carrinho, checkout, política, atendimento e fidelidade."
@@ -149,7 +149,7 @@ Este continua a ser o nível mais especulativo. Você precisa de:
 
 Sem esses controlos, o Nível 5 não é uma infra-estrutura comercial. É risco.
 
-##O que os traders devem construir agora
+## O que os traders devem construir agora
 
 | Prioridade | Por que é importante |
 |---|---|

@@ -2,7 +2,7 @@
 title: "Agent Engine Optimization vs Answer Engine Optimization for Ecommerce"
 metaTitle: "Agent vs Answer Engine Optimization for Ecommerce"
 date: 2026-03-22
-weight: 34
+weight: 39
 category: "Framework"
 description: "Answer Engine Optimization gets your store cited. Agent Engine Optimization gets your store transacted through. The distinction matters for ecommerce brands."
 metaDescription: "Compare Answer Engine Optimization and Agent Engine Optimization for ecommerce, from citation visibility to completed transactions."

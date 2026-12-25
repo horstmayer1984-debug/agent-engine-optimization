@@ -2,7 +2,7 @@
 title: "Visa TAP と Mastercard Agent Pay: カード ネットワーク支払い"
 metaTitle: "Visa TAP と Mastercard Agent Pay: プロトコル ガイド"
 date: 2026-05-08
-weight: 121
+weight: 135
 category: "Architecture"
 description: "AI エージェントの取引、トークン化、資格情報、信頼について、Visa Trusted Agent Protocol と Mastercard Agent Pay を比較します。"
 metaDescription: "AI エージェントの取引、トークン化、資格情報、信頼について、Visa Trusted Agent Protocol と Mastercard Agent Pay を比較します。"
@@ -102,7 +102,7 @@ Mastercard Agent Pay は、Mastercard のネットワーク機能とトークン
 
 ## ソース
 
-主な参考資料: [Visa Trusted Agent Protocol 開発者の概要] (https://developer.visa.com/capabilities/trusted-agent-protocol/overview)、[Visa TAP の発表] (https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-unveils-trusted-agent-protocol-for-ai-commerce.html)、[Mastercard Agent Pay の発表] (https://www.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai/)、および [x402 ドキュメント] (https://docs.x402.org/faq)。
+主な参考資料: [Visa Trusted Agent Protocol 開発者の概要](https://developer.visa.com/capabilities/trusted-agent-protocol/overview)、[Visa TAP の発表](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-unveils-trusted-agent-protocol-for-ai-commerce.html)、[Mastercard Agent Pay の発表](https://www.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai/)、および [x402 ドキュメント](https://docs.x402.org/faq)。
 
 ## 関連ガイド
 

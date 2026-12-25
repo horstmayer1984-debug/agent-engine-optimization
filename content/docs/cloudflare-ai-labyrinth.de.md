@@ -2,7 +2,7 @@
 title: "Cloudflare AI Labyrinth: Was es für KI-Crawler und AEO bedeutet"
 metaTitle: "Cloudflare AI Labyrinth und AEO"
 date: 2026-05-23
-weight: 130
+weight: 153
 category: "Analysis"
 description: "Cloudflare AI Labyrinth nutzt KI-generierte Lockrouten gegen unerwünschte Tracker. Erfahren Sie, wann es hilft, wo es AEO schaden kann und wie man es nutzt."
 metaDescription: "Cloudflare AI Labyrinth nutzt KI-generierte Lockrouten gegen unerwünschte Tracker. Erfahren Sie, wann es hilft, wo es AEO schaden kann und wie man es nutzt."
@@ -82,7 +82,7 @@ Für viele kleine Unternehmen reicht eine weniger strenge Bot-Richtlinie aus. De
 | Interne Dokumente | Sperren und authentifizieren |
 | Großvolumige geschabte Dateien | Erwägen Sie strengere Bot-Regeln für AI Labyrinth |
 
-##Checkliste für die praktische Umsetzung
+## Checkliste für die praktische Umsetzung
 
 1. Überprüfen Sie die Tracker-Protokolle, bevor Sie neue Kontrollen aktivieren.
 2. Identifizieren Sie Crawler, die nützliche Entdeckungen generieren.

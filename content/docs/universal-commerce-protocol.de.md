@@ -2,7 +2,7 @@
 title: "Universal Trade Protocol (UCP): ein praktischer Leitfaden"
 metaTitle: "Universal Trade Protocol (UCP): ein praktischer Leitfaden"
 date: 2026-05-17
-weight: 132
+weight: 159
 category: "Architecture"
 description: "Erfahren Sie, was das Universal Trading Protocol ist, wie UCP die Arbeitsabläufe des Agentenhandels abwickelt und was Händler vorab vorbereiten sollten."
 metaDescription: "Erfahren Sie, was das Universal Trading Protocol ist, wie UCP die Arbeitsabläufe des Agentenhandels abwickelt und was Händler vorab vorbereiten sollten."
@@ -44,7 +44,7 @@ Bei herkömmlichen E-Commerce-Integrationen wird davon ausgegangen, dass die Sto
 
 UCP ist wichtig, weil es versucht, die Händlerschicht zu standardisieren, anstatt jeden Händler zu zwingen, einzigartige Konnektoren für jede Agentenplattform zu erstellen.
 
-Der [Agent Trading Guide] (/docs/agentic-commerce/) erklärt den strategischen Wandel. Der [Handelsagenten-Ausführungsleitfaden] (/docs/agentic-commerce-execution/) deckt die nach der Entdeckung erforderlichen Backend-Arbeiten ab.
+Der [Agent Trading Guide](/docs/agentic-commerce/) erklärt den strategischen Wandel. Der [Handelsagenten-Ausführungsleitfaden](/docs/agentic-commerce-execution/) deckt die nach der Entdeckung erforderlichen Backend-Arbeiten ab.
 
 ## UCP vs. gewöhnliche APIs
 
@@ -79,7 +79,7 @@ Diese Vorbereitung überschneidet sich stark mit dem [AEO-E-Commerce-Leitfaden](
 | Ausführungsschicht | Zahlung, Bestellversand, Erfüllungsaktualisierungen |
 | Zahlungsschicht | Ausgehandelte Zahlungsmanager oder ergänzende Protokolle |
 
-UCP ist nicht das einzige Protokoll im Agentenhandel. Der [UCP-, ACP- und MCP-Vergleich] (/docs/ucp-vs-acp-vs-mcp/) zeigt, wo es neben den nativen Zahlungs- und Tool-Zugriffsprotokollen von ChatGPT passt.
+UCP ist nicht das einzige Protokoll im Agentenhandel. Der [UCP-, ACP- und MCP-Vergleich](/docs/ucp-vs-acp-vs-mcp/) zeigt, wo es neben den nativen Zahlungs- und Tool-Zugriffsprotokollen von ChatGPT passt.
 
 ## Häufig gestellte Fragen
 

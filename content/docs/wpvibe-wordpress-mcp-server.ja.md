@@ -2,7 +2,7 @@
 title: "WPVibe WordPress MCP サーバー – その意味"
 metaTitle: "WordPress WPVibe および AEO MCP サーバー"
 date: 2026-07-02
-weight: 197
+weight: 221
 category: "Tool"
 description: "WPVibe は、WordPress を MCP 互換の AI クライアントに接続します。エージェント対応の CMS 運用、承認、AEO にとってそれが何を意味するのかを学びましょう。"
 metaDescription: "WPVibe は、WordPress を MCP 互換の AI クライアントに接続します。エージェント対応の CMS 運用、承認、AEO にとってそれが何を意味するのかを学びましょう。"
@@ -20,7 +20,7 @@ WPVibe は、自己ホスト型 WordPress サイトを、Claude、ChatGPT、Curs
 
 ## WPVibe が提供するもの
 
-[WPVibe サイト](https://wpvibe.ai/) では、WordPress 用のホスト型 MCP ツールキットについて説明しています。関連する [WordPress.org の Vibe AI プラグイン] (https://wordpress.org/plugins/vibe-ai/) は、自己ホスト型 WordPress サイトと MCP を話す AI アシスタントを接続すると述べています。
+[WPVibe サイト](https://wpvibe.ai/) では、WordPress 用のホスト型 MCP ツールキットについて説明しています。関連する [WordPress.org の Vibe AI プラグイン](https://wordpress.org/plugins/vibe-ai/) は、自己ホスト型 WordPress サイトと MCP を話す AI アシスタントを接続すると述べています。
 
 WPVibe には次のような機能がリストされています。
 
@@ -50,7 +50,7 @@ AEO に関するほとんどの議論は、AI システムが Web サイトを�
 
 ## 承認パターンは真のシグナルです
 
-[目に見える承認] (https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/) に関する WPVibe の 2026 年 7 月 1 日の投稿は、エージェント対応 Web サイトの中核的な問題を浮き彫りにしています。書き込みアクセスを持つ AI には盲目的な信頼ではなく、承認ゲートが必要です。
+[目に見える承認](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/) に関する WPVibe の 2026 年 7 月 1 日の投稿は、エージェント対応 Web サイトの中核的な問題を浮き彫りにしています。書き込みアクセスを持つ AI には盲目的な信頼ではなく、承認ゲートが必要です。
 
 優れたエージェント CMS ワークフローでは、次のことが必要です。
 
@@ -104,4 +104,4 @@ AEO に関するほとんどの議論は、AI システムが Web サイトを�
 
 ## ソース
 
-主なソース: [WPVibe](https://wpvibe.ai/)、[WordPress.org の Vibe AI プラグイン](https://wordpress.org/plugins/vibe-ai/)、および [WPVibe 表示される承認の更新](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/)。プロトコル コンテキスト: [モデル コンテキスト プロトコルのドキュメント] (https://modelcontextprotocol.io/docs/getting-started/intro)。
+主なソース: [WPVibe](https://wpvibe.ai/)、[WordPress.org の Vibe AI プラグイン](https://wordpress.org/plugins/vibe-ai/)、および [WPVibe 表示される承認の更新](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/)。プロトコル コンテキスト: [モデル コンテキスト プロトコルのドキュメント](https://modelcontextprotocol.io/docs/getting-started/intro)。

@@ -2,7 +2,7 @@
 title: "B2B Procurement Agents: The Next Agentic Commerce Trend"
 metaTitle: "B2B Procurement Agents: The Next Agentic Commerce Trend"
 date: 2026-05-25
-weight: 158
+weight: 189
 category: "Industry"
 description: "Learn how B2B procurement agents change sourcing, vendor selection, approvals, payments, and compliance, and how suppliers should prepare."
 metaDescription: "Learn how B2B procurement agents change sourcing, vendor selection, approvals, payments, and compliance, and how suppliers should prepare."

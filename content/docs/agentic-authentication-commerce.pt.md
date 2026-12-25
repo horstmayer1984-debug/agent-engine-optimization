@@ -3,7 +3,7 @@ title: "Autenticação de agentes para comércio: FIDO, AP2 e intenção"
 metaTitle: "Autenticação Agentic para Comércio"
 date: 2026-05-25
 lastmod: 2026-11-28
-weight: 152
+weight: 183
 category: "Architecture"
 description: "Entenda como FIDO, AP2 e Verifiable Intent estruturam a autenticação de agentes no comércio digital e protegem compras delegadas."
 metaDescription: "Por que compartilhar senhas falha com agentes de IA e como FIDO, AP2 e Verifiable Intent viabilizam compras delegadas seguras no varejo digital."

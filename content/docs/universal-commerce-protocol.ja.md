@@ -2,7 +2,7 @@
 title: "Universal Trade Protocol (UCP): 実践的なガイド"
 metaTitle: "Universal Trade Protocol (UCP): 実践的なガイド"
 date: 2026-05-17
-weight: 132
+weight: 159
 category: "Architecture"
 description: "Universal Trading Protocolとは何か、UCPがエージェント取引ワークフローをどのように処理するか、販売者が事前に何を準備する必要があるかを学びます。"
 metaDescription: "Universal Trading Protocolとは何か、UCPがエージェント取引ワークフローをどのように処理するか、販売者が事前に何を準備する必要があるかを学びます。"
@@ -44,7 +44,7 @@ Shopify は、UCP をエージェントとコマースを統合するための�
 
 UCP が重要なのは、各マーチャントにエージェント プラットフォームごとに固有のコネクタの作成を強制するのではなく、マーチャント層の標準化を試みるためです。
 
-[エージェント取引ガイド] (/docs/agentic-commerce/) では戦略的転換について説明しています。 [貿易エージェント実行ガイド] (/docs/agentic-commerce-execution/) では、発見後に必要なバックエンド作業について説明します。
+[エージェント取引ガイド](/docs/agentic-commerce/) では戦略的転換について説明しています。 [貿易エージェント実行ガイド](/docs/agentic-commerce-execution/) では、発見後に必要なバックエンド作業について説明します。
 
 ## UCP と通常の API
 
@@ -79,7 +79,7 @@ UCP によって、優れた API が不要になるわけではありません�
 |実行層 |支払い、注文の発送、フルフィルメントの最新情報 |
 |支払いレイヤー |交渉済みの支払いマネージャーまたは補完的なプロトコル |
 
-UCP はエージェント取引の唯一のプロトコルではありません。 [UCP、ACP、および MCP の比較] (/docs/ucp-vs-acp-vs-mcp/) は、ChatGPT のネイティブ支払いおよびツール アクセス プロトコルと並んでどこに適合するかを示しています。
+UCP はエージェント取引の唯一のプロトコルではありません。 [UCP、ACP、および MCP の比較](/docs/ucp-vs-acp-vs-mcp/) は、ChatGPT のネイティブ支払いおよびツール アクセス プロトコルと並んでどこに適合するかを示しています。
 
 ## よくある質問
 

@@ -2,7 +2,7 @@
 title: "Headless CMS vs. Headed CMS: Bedeutung, SEO"
 metaTitle: "Headless CMS vs. Headed CMS: Bedeutung, SEO"
 date: 2026-05-23
-weight: 145
+weight: 176
 category: "Guide"
 description: "Verstehen Sie die Headless- und die Headful-CMS-Architektur, wie sich beide auf SEO und KI-Optimierung auswirken und wann ein hybrides CMS-Modell am besten ist."
 metaDescription: "Verstehen Sie die Headless- und die Headful-CMS-Architektur, wie sich beide auf SEO und KI-Optimierung auswirken und wann ein hybrides CMS-Modell am besten"
@@ -40,7 +40,7 @@ Dies ist nützlich, wenn Inhalte an mehreren Orten angezeigt werden müssen: Web
 
 Lesen Sie [Was ist Headless-Software?](/de/docs/what-is-headless-software/), um das umfassendere Konzept kennenzulernen.
 
-##Headless vs. Headed Vergleich
+## Headless vs. Headed Vergleich
 
 | Bereich | CMS mit Kopf | Headless CMS |
 |---|---|---|

@@ -2,7 +2,7 @@
 title: "AI Search Demand Redistribution: Why Traffic Is Moving, Not Simply Disappearing"
 metaTitle: "AI Search Demand Redistribution and AEO"
 date: 2026-07-02
-weight: 196
+weight: 220
 category: "Analysis"
 description: "AI search is redistributing demand across query types and industries. Learn what SEO and AEO teams should measure beyond rankings."
 metaDescription: "AI search is redistributing demand across query types and industries. Learn what SEO and AEO teams should measure beyond rankings."

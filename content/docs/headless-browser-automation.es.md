@@ -2,7 +2,7 @@
 title: "Automatización del navegador sin cabeza: cómo funciona"
 metaTitle: "Automatización de navegador sin cabeza para agentes de IA"
 date: 2026-05-13
-weight: 124
+weight: 141
 category: "Architecture"
 description: "Descubra cómo funciona la automatización del navegador sin cabeza, por qué la utilizan los agentes de IA y cómo Playwright y Puppeteer respaldan."
 metaDescription: "Descubra cómo funciona la automatización del navegador sin cabeza, por qué la utilizan los agentes de IA y cómo Playwright y Puppeteer respaldan."

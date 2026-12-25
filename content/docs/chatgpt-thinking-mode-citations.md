@@ -2,7 +2,7 @@
 title: "ChatGPT Thinking Mode Citations: What SEO and AEO Teams Should Track"
 metaTitle: "ChatGPT Thinking Mode Citations and AEO"
 date: 2026-07-02
-weight: 195
+weight: 219
 category: "Analysis"
 description: "ChatGPT Thinking mode may cite different sources than lighter modes. Learn how SEO and AEO teams should test reasoning-mode visibility."
 metaDescription: "ChatGPT Thinking mode may cite different sources than lighter modes. Learn how SEO and AEO teams should test reasoning-mode visibility."

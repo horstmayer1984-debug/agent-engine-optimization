@@ -12,7 +12,7 @@ keywords:
   - "Web Bot Auth"
   - "AEO benchmarks"
 date: 2026-11-22
-weight: 208
+weight: 232
 category: "Open Source"
 ---
 

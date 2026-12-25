@@ -2,7 +2,7 @@
 title: "Universelle Kontrollebene: Governance für die Ausführungsebene"
 metaTitle: "Universelle Kontrollebene: Governance für die Ausführungsebene"
 date: 2026-03-22
-weight: 24
+weight: 34
 category: "Architecture"
 description: "Ohne Governance wird die Ausführungsschicht gefährlich. So erstellen Sie eine Steuerungsebene, die das Lesen von der Ausführung trennt, Richtlinien durchsetzt und Handles durchführt."
 metaDescription: "Ohne Governance wird die Ausführungsschicht gefährlich. So erstellen Sie eine Steuerungsebene, die das Lesen von der Ausführung trennt, Richtlinien"
@@ -64,7 +64,7 @@ Aus SEO-Sicht ist dieses Thema wichtig, da immer mehr technische Einkäufer nach
 
 Inhalte zu Kontrollebenen, Ausführungs-Governance, Richtliniendurchsetzung und Fehlersemantik gehen direkt auf diesen Bedarf ein. Dies zeigt auch, dass das Unternehmen den Unterschied zwischen der Veröffentlichung von KI-basierten Inhalten und agentenfähigen Betriebssystemen versteht.
 
-Der [AEO-, SEO- und GEO-Vergleich] (/docs/aeo-vs-seo-vs-geo/) erläutert den breiteren Rahmen. Der [Multi-Agent AEO-Artikel] (/docs/multi-agent-aeo/) behandelt, wie orchestrierte Arbeitsabläufe von dieser Governance-Ebene abhängen.
+Der [AEO-, SEO- und GEO-Vergleich](/docs/aeo-vs-seo-vs-geo/) erläutert den breiteren Rahmen. Der [Multi-Agent AEO-Artikel](/docs/multi-agent-aeo/) behandelt, wie orchestrierte Arbeitsabläufe von dieser Governance-Ebene abhängen.
 
 ---
 

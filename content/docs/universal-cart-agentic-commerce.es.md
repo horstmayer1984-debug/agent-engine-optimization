@@ -2,7 +2,7 @@
 title: "Universal Cart y Agentic Commerce: Guía de preparación"
 metaTitle: "Carro Universal y Comercio Agentico"
 date: 2026-05-25
-weight: 150
+weight: 181
 category: "Guide"
 description: "Descubra cómo Universal Cart cambia el comercio agente, qué deben preparar los comerciantes y por qué la portabilidad del carrito afecta el proceso de pago."
 metaDescription: "Descubra cómo Universal Cart cambia el comercio agente, qué deben preparar los comerciantes y por qué la portabilidad del carrito afecta el proceso de pago."
@@ -24,7 +24,7 @@ Google presentó [Universal Cart](https://blog.google/products-and-platforms/pro
 
 Eso significa que el carrito se parece menos a un botón en un escaparate y más a un contenedor de intenciones persistente. Los artículos pueden ingresar al carrito desde Búsqueda, Gemini, Compras, anuncios o futuras superficies comerciales.
 
-Esto se conecta directamente con [Los 5 niveles de comercio agente] (/docs/five-levels-agentic-commerce/) y la [guía del Protocolo de comercio universal] más amplia (/docs/universal-commerce-protocol/).
+Esto se conecta directamente con [Los 5 niveles de comercio agente](/docs/five-levels-agentic-commerce/) y la [guía del Protocolo de comercio universal] más amplia (/docs/universal-commerce-protocol/).
 
 ## Por qué el carro es ahora una superficie AEO
 
@@ -38,7 +38,7 @@ En el comercio electrónico tradicional, el comerciante controla la página del 
 | El comerciante controla cada paso | Agente o plataforma podrá prestar parte del viaje |
 | La atribución se basa en la sesión de página | La atribución puede depender del contexto del agente/referencia |
 
-Para [Optimización de Agent Engine] (/docs/what-is-aeo/), esto significa que el carrito es parte de la capa de ejecución, no solo UX.
+Para [Optimización de Agent Engine](/docs/what-is-aeo/), esto significa que el carrito es parte de la capa de ejecución, no solo UX.
 
 ## Lista de verificación de preparación del comerciante
 
@@ -53,7 +53,7 @@ Los comerciantes deben preparar:
 7. Estados confiables de confirmación, cancelación y reembolso.
 8. Análisis que separan el tráfico de origen del agente de las sesiones normales.
 
-La página [datos estructurados de producto para agentes de compras con IA] (/docs/product-structured-data-ai-shopping/) cubre la capa de producto. Esta página cubre la capa del carrito.
+La página [datos estructurados de producto para agentes de compras con IA](/docs/product-structured-data-ai-shopping/) cubre la capa de producto. Esta página cubre la capa del carrito.
 
 ## Riesgos a tener en cuenta
 

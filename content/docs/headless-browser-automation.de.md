@@ -2,7 +2,7 @@
 title: "Headless Browser-Automatisierung – So funktioniert es"
 metaTitle: "Headless-Browser-Automatisierung für KI-Agenten"
 date: 2026-05-13
-weight: 124
+weight: 141
 category: "Architecture"
 description: "Erfahren Sie, wie die Headless-Browser-Automatisierung funktioniert, warum KI-Agenten sie verwenden und wie Playwright und Puppeteer sie unterstützen."
 metaDescription: "Erfahren Sie, wie die Headless-Browser-Automatisierung funktioniert, warum KI-Agenten sie verwenden und wie Playwright und Puppeteer sie unterstützen."
@@ -19,7 +19,7 @@ keywords:
 
 Headless-Browser-Automatisierung bedeutet, einen echten Browser zu steuern, ohne ein sichtbares Fenster zu öffnen. Der Browser kann Seiten laden, JavaScript ausführen, auf Schaltflächen klicken, Formulare ausfüllen, gerendertes HTML überprüfen und im Hintergrund Screenshots machen. Dies macht es nützlich für SEO-Audits, QS-Tests, E-Commerce-Überwachung und KI-Agenten, die mit Websites interagieren müssen.
 
-##Wie funktioniert ein Headless-Browser?
+## Wie funktioniert ein Headless-Browser?
 
 Ein Skript startet eine Browser-Engine, öffnet eine Seite, wartet auf den richtigen Status, führt Aktionen aus und gibt Daten oder Beweise zurück. Der Browser ist zwar unsichtbar, verhält sich aber dennoch viel mehr wie ein echter Benutzer als wie eine einfache HTTP-Anfrage.
 
@@ -47,9 +47,9 @@ Beispiele:
 | Füllen Sie ein internes Panel-Formular aus | Der Browser kann mit Feldern und Schaltflächen interagieren |
 | Screenshots machen | Der Agent kann visuelle Beweise zur Überprüfung aufbewahren |
 
-Headless-Browser sind Teil der praktischen [Ausführungsschicht] (/docs/execution-layer/). Sie sind kein Ersatz für APIs, MCP-Tools oder strukturierte Endpunkte. Sie füllen die Lücke, wenn eine Aufgabe nur innerhalb einer Weboberfläche existiert.
+Headless-Browser sind Teil der praktischen [Ausführungsschicht](/docs/execution-layer/). Sie sind kein Ersatz für APIs, MCP-Tools oder strukturierte Endpunkte. Sie füllen die Lücke, wenn eine Aufgabe nur innerhalb einer Weboberfläche existiert.
 
-##Headless Browser-Automatisierung für SEO
+## Headless Browser-Automatisierung für SEO
 
 SEO-Teams verwenden Headless-Browser, wenn einfaches HTML nicht ausreicht. Moderne Seiten laden normalerweise Inhalte, Links, Preise, Filter oder Metadaten, nachdem sie JavaScript ausgeführt haben.
 

@@ -2,7 +2,7 @@
 title: "GEO vs AEO: de la visibilidad de la IA a la usabilidad"
 metaTitle: "GEO vs AEO: de la visibilidad de la IA a la usabilidad"
 date: 2026-04-29
-weight: 122
+weight: 137
 category: "Framework"
 description: "GEO ayuda a que su marca aparezca en las respuestas generadas por IA. Agent Engine Optimization ayuda a los agentes de IA a utilizar su sitio web."
 metaDescription: "Compare GEO y AEO: visibilidad de respuestas de IA frente a sitios web que los agentes de IA pueden comprender, confiar, comparar y utilizar para acciones."

@@ -2,7 +2,7 @@
 title: "Universal Cart and Agentic Commerce: Merchant Readiness Guide"
 metaTitle: "Universal Cart and Agentic Commerce"
 date: 2026-05-25
-weight: 150
+weight: 181
 category: "Guide"
 description: "Learn how Universal Cart changes agentic commerce, what merchants should prepare, and why cart portability affects checkout, attribution, and AEO."
 metaDescription: "Learn how Universal Cart changes agentic commerce, what merchants should prepare, and why cart portability affects checkout, attribution, and AEO."

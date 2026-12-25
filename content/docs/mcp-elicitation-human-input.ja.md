@@ -3,7 +3,7 @@ title: "MCP の取得: ワークフローに対する人間の入力"
 metaTitle: "MCP の取得: ワークフローに対する人間の入力"
 date: 2026-05-23
 lastmod: 2026-11-28
-weight: 134
+weight: 162
 category: "Architecture"
 description: "MCP エリシテーションを使用すると、サーバーはクライアントを通じてユーザーから構造化された入力を要求できます。それがいつ役立つのか、何を求めてはいけないのか、そしてどのように役立つのかを学びましょう。"
 metaDescription: "MCP ElicitationがClaudeとClaude CodeでGAに（2026年11月）。elicitation/createの仕組み、Tasksとの連携、避けるべき点を解説します。"
@@ -21,7 +21,7 @@ MCP エリシテーションを使用すると、MCP サーバーは、ワーク
 
 ## MCP の収益は何ですか?
 
-公式の [MCP フェッチ仕様] (https://modelcontextprotocol.io/docs/concepts/elicitation) では、サーバーがクライアントを通じてユーザーに追加情報を要求する標準的な方法が説明されています。サーバーは、メッセージと予期される応答に対する制約された JSON スキーマを含む「誘発/作成」リクエストを送信します。
+公式の [MCP フェッチ仕様](https://modelcontextprotocol.io/docs/concepts/elicitation) では、サーバーがクライアントを通じてユーザーに追加情報を要求する標準的な方法が説明されています。サーバーは、メッセージと予期される応答に対する制約された JSON スキーマを含む「誘発/作成」リクエストを送信します。
 
 ユーザーは次の 3 つの方法で応答できます。
 

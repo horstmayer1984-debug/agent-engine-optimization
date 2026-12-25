@@ -2,7 +2,7 @@
 title: "AEO für Airlines: Flugdaten für autonome Buchungsagenten optimieren"
 metaTitle: "AEO für Airlines: Flugdaten für Agenten"
 date: 2026-04-14
-weight: 102
+weight: 104
 category: "Industry"
 description: "Erfahren Sie, wie Fluggesellschaften Buchungsabläufe, Tarifregeln, Gepäckdaten und APIs für KI-Agenten vorbereiten können, die Flüge vergleichen und buchen."
 metaDescription: "Erfahren Sie, wie Fluggesellschaften Buchungsabläufe, Tarifregeln, Gepäckdaten und APIs für KI-Agenten vorbereiten können, die Flüge vergleichen und buchen."
@@ -47,7 +47,7 @@ Jede Tarifklasse muss strukturierte Änderungs- und Stornierungsbedingungen ver�
 
 Agenten, die Flüge für Geschäftsreisende bewerten, legen großen Wert auf Stornierungsflexibilität. Fluggesellschaften, die diese Bedingungen als strukturierte Daten veröffentlichen, haben Vorrang vor Fluggesellschaften, bei denen der Agent rechtliche Dokumente analysieren muss.
 
-##Der Vorteil der dynamischen PreisgestaltungFluggesellschaften betreiben bereits ausgefeilte Revenue-Management-Systeme. Die AEO-Chance besteht darin, diese Systeme Agenten auf eine Weise zugänglich zu machen, die beiden Parteien zugute kommt.
+## Der Vorteil der dynamischen PreisgestaltungFluggesellschaften betreiben bereits ausgefeilte Revenue-Management-Systeme. Die AEO-Chance besteht darin, diese Systeme Agenten auf eine Weise zugänglich zu machen, die beiden Parteien zugute kommt.
 
 Ein Agent, der die Tarife in Echtzeit überprüfen, zwischen Fluggesellschaften vergleichen und sofort buchen kann, erhöht die Erfüllungsquote der Fluggesellschaft. Die Fluggesellschaft erzielt einen Verkauf, der über herkömmliche Kanäle vielleicht nicht zustande gekommen wäre. Der Agent erhält den besten Tarif für seinen Benutzer.
 

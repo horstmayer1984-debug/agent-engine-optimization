@@ -2,7 +2,7 @@
 title: "Teste de origem do Chrome WebMCP - lista de verificação"
 metaTitle: "Lista de verificação de teste de origem do Chrome WebMCP"
 date: 2026-06-28
-weight: 174
+weight: 200
 category: "Guide"
 description: "O Chrome WebMCP está entrando no território de testes primários. Use esta lista de verificação de preparação para formulários, ferramentas e licenças."
 metaDescription: "O Chrome WebMCP está entrando no território de testes primários. Use esta lista de verificação de preparação para formulários, ferramentas e licenças."

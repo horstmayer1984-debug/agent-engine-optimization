@@ -3,7 +3,7 @@ title: "Autenticação Webbot para rastreadores de IA: um guia"
 metaTitle: "Autenticação Webbot para rastreadores de IA: um guia"
 date: 2026-05-23
 lastmod: 2026-12-03
-weight: 131
+weight: 157
 category: "Architecture"
 description: "O Web Bot Auth usa assinaturas HTTP criptográficas para verificar bots e agentes automatizados. Descubra como isso se adapta à confiança dos rastreadores."
 metaDescription: "O Web Bot Auth usa assinaturas HTTP criptográficas para verificar bots e agentes automatizados. Descubra como isso se adapta à confiança dos rastreadores."

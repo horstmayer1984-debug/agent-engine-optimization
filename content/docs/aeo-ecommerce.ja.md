@@ -2,7 +2,7 @@
 title: "電子商取引のための AEO: エージェントのための 10 の戦略"
 metaTitle: "ECサイトのAEO：AIショッピングエージェント向け10の戦略"
 date: 2026-03-18
-weight: 11
+weight: 12
 category: "Industry"
 description: "電子商取引のための 10 の AEO 戦略。商品データ、比較の準備、支払いルート、信頼をカバーします。"
 metaDescription: "EC向けAEOの10戦略：商品データ、比較への対応、チェックアウト導線、在庫の信頼性、購入後の検証を解説します。"

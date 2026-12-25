@@ -2,7 +2,7 @@
 title: "MCP-Autorisierung: OAuth für KI-Agenten"
 metaTitle: "MCP-Autorisierung für KI-Agenten: OAuth-Leitfaden"
 date: 2026-05-17
-weight: 114
+weight: 120
 category: "Architecture"
 description: "Die MCP-Autorisierung definiert, wie KI-Agenten über HTTP auf eingeschränkte Tools zugreifen. Erfahren Sie mehr über OAuth, geschützte Ressourcenmetadaten."
 metaDescription: "Die MCP-Autorisierung definiert, wie KI-Agenten über HTTP auf eingeschränkte Tools zugreifen. Erfahren Sie mehr über OAuth, geschützte Ressourcenmetadaten."

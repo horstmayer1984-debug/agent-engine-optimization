@@ -56,7 +56,7 @@ Lojas que expõem o status do pedido, informações de rastreamento e elegibilid
 
 O artigo [Estratégias de comércio eletrônico AEO](/pt/docs/aeo-ecommerce/) cobre dez abordagens de otimização em detalhes.
 
-##Recomendação baseada em políticas
+## Recomendação baseada em políticas
 
 Os agentes usam políticas de devolução, termos de garantia e condições de envio como elementos de decisão. Um produto com uma política de devolução clara de 30 dias pode ser selecionado em vez de uma alternativa mais barata com termos pouco claros.
 

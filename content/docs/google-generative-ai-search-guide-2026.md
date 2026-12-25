@@ -2,7 +2,7 @@
 title: "Google Generative AI Search Guide 2026: What Actually Matters"
 metaTitle: "Google Generative AI Search Guide 2026"
 date: 2026-06-28
-weight: 175
+weight: 201
 category: "Guide"
 description: "Google's 2026 AI search guidance separates useful SEO work from hype. Learn what to fix, what to ignore, and how to prepare content."
 metaDescription: "Google's 2026 AI search guidance separates useful SEO work from hype. Learn what to fix, what to ignore, and how to prepare content."

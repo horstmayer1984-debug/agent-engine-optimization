@@ -3,7 +3,7 @@ title: "Einholen von MCP: menschlicher Input für Arbeitsabläufe"
 metaTitle: "Einholen von MCP: menschlicher Input für Arbeitsabläufe"
 date: 2026-05-23
 lastmod: 2026-11-28
-weight: 134
+weight: 162
 category: "Architecture"
 description: "Mit MCP Elicitation können Server über den Client strukturierte Eingaben vom Benutzer anfordern. Erfahren Sie, wann es hilft, worum Sie nicht bitten sollten und wie."
 metaDescription: "MCP Elicitation ist GA in Claude und Claude Code (Nov. 2026). Wie elicitation/create funktioniert, mit Tasks zusammenspielt und was Sie vermeiden sollten."
@@ -21,7 +21,7 @@ Mit MCP Elicitation kann ein MCP-Server während der Ausführung eines Workflows
 
 ## Was verdient MCP?
 
-Die offizielle [MCP-Abrufspezifikation] (https://modelcontextprotocol.io/docs/concepts/elicitation) beschreibt eine Standardmethode für Server, um über den Client zusätzliche Informationen vom Benutzer anzufordern. Die Server senden eine „elicitation/create“-Anfrage mit einer Nachricht und einem eingeschränkten JSON-Schema für die erwartete Antwort.
+Die offizielle [MCP-Abrufspezifikation](https://modelcontextprotocol.io/docs/concepts/elicitation) beschreibt eine Standardmethode für Server, um über den Client zusätzliche Informationen vom Benutzer anzufordern. Die Server senden eine „elicitation/create“-Anfrage mit einer Nachricht und einem eingeschränkten JSON-Schema für die erwartete Antwort.
 
 Der Benutzer kann auf drei Arten reagieren:
 

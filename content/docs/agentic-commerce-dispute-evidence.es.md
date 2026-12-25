@@ -2,7 +2,7 @@
 title: "Evidencia de disputas comerciales de agentes: pistas"
 metaTitle: "Evidencia de disputas comerciales agentes"
 date: 2026-05-25
-weight: 157
+weight: 188
 category: "Analysis"
 description: "Descubra por qué el comercio de agentes necesita mejores pruebas de disputas, cómo AP2 y Verifiable Intent crean pistas de auditoría y qué deben registrar."
 metaDescription: "Descubra por qué el comercio de agentes necesita mejores pruebas de disputas, cómo AP2 y Verifiable Intent crean pistas de auditoría y qué deben registrar."

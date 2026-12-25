@@ -11,7 +11,7 @@ keywords:
   - "proteção contra bots"
   - "prompt injection"
 date: 2026-11-22
-weight: 201
+weight: 225
 category: "Segurança"
 ---
 

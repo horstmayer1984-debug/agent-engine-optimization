@@ -1,7 +1,7 @@
 ---
 title: "As melhores ferramentas AEO para seguradoras"
 date: 2026-05-08
-weight: 117
+weight: 126
 category: "Industry"
 metaTitle: "As melhores ferramentas AEO para seguradoras"
 description: "Compare ferramentas AEO para companhias de seguros, corretores e equipes de insurtech que preparam dados de apólices, fluxos de cotações e fluxos."

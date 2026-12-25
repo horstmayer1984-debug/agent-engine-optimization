@@ -3,7 +3,7 @@ title: "エージェント対応 Web サイト用の WebMCP"
 metaTitle: "エージェント対応 Web サイトの WebMCP: ガイド"
 date: 2026-05-17
 lastmod: 2026-11-28
-weight: 109
+weight: 111
 category: "Architecture"
 description: "WebMCP により、Web サイトはネイティブ ブラウザ ツールを AI エージェントに公開できます。 WebMCP をいつ使用するか、WebMCP と MCP の違いについて説明します。"
 metaDescription: "WebMCPによりサイトはブラウザネイティブのツールを公開できます。2026年11月の実験的ツール（AI SDK、mcp-handler、agent-browser）とChromeテストフラグを解説。"
@@ -39,7 +39,7 @@ Chrome の WebMCP 資料では、WebMCP について、Web サイトがアプリ
 |発見方法 | MCP サーバーがツールを発表 |ページは宣言的に、または JavaScript を使用してツールを登録します。
 | AEO機能 | API とサービスの実行層 | Web インターフェイスの実行層 |
 
-[MCP vs API ガイド] (/docs/mcp-vs-api-for-agents/) では、サーバー側の MCP について説明しています。 WebMCP は、ブラウザーが依然としてユーザー ジャーニーの一部であるサイトにページ レベルのレイヤーを追加します。
+[MCP vs API ガイド](/docs/mcp-vs-api-for-agents/) では、サーバー側の MCP について説明しています。 WebMCP は、ブラウザーが依然としてユーザー ジャーニーの一部であるサイトにページ レベルのレイヤーを追加します。
 
 ## WebMCP が AEO を変更する理由
 
@@ -99,7 +99,7 @@ toolname="request_audit"
 tooldescription="Request an AEO readiness audit for a website. Use when the user wants a human review of AI search, crawler, and execution-layer readiness."
 ```
 
-エージェントには、意図、必要な入力、および期待される結果が必要です。 [エージェント ボタンとアクションのアウトライン ガイド] (/docs/agent-buttons-action-schema/) では、WebMCP を超えたアクション ステートメントについても同じ原則が説明されています。
+エージェントには、意図、必要な入力、および期待される結果が必要です。 [エージェント ボタンとアクションのアウトライン ガイド](/docs/agent-buttons-action-schema/) では、WebMCP を超えたアクション ステートメントについても同じ原則が説明されています。
 
 ## SEO と AEO への影響
 

@@ -2,7 +2,7 @@
 title: "エージェント支払いプロトコルの比較: x402、ACP、MPP、AP2"
 metaTitle: "AI取引におけるエージェント支払いプロトコルの比較"
 date: 2026-05-08
-weight: 118
+weight: 128
 category: "Architecture"
 description: "AI エージェント支払いにおける x402、ACP、MPP、AP2、Visa TAP、Mastercard Agent Pay、UCP、Nevermined の実際的な比較。"
 metaDescription: "AI エージェント支払いにおける x402、ACP、MPP、AP2、Visa TAP、Mastercard Agent Pay、UCP、Nevermined の実際的な比較。"

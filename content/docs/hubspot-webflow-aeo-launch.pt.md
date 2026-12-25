@@ -2,7 +2,7 @@
 title: "HubSpot e Webflow lançam ferramentas AEO: o que elas significam"
 metaTitle: "Explicação das ferramentas HubSpot e Webflow AEO"
 date: 2026-04-14
-weight: 103
+weight: 105
 category: "Analysis"
 description: "Revise os recursos do HubSpot e Webflow AEO, seus limites e o que as equipes ainda precisam para visibilidade de IA e acesso de agente."
 metaDescription: "Revise os recursos do HubSpot e Webflow AEO, seus limites e o que as equipes ainda precisam para visibilidade de IA e acesso de agente."

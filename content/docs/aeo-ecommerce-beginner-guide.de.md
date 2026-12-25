@@ -2,7 +2,7 @@
 title: "AEO für E-Commerce-Websites umsetzen: Einsteigerleitfaden 2026"
 metaTitle: "AEO für E-Commerce: Einsteigerleitfaden"
 date: 2026-03-22
-weight: 30
+weight: 35
 category: "Guide"
 description: "Ein praktischer Leitfaden für Einsteiger zur Implementierung einer responsiven Suchmaschinenoptimierung für den E-Commerce. Deckt Inhaltsprüfungen ab."
 metaDescription: "Ein praktischer Leitfaden für Einsteiger zur Implementierung einer responsiven Suchmaschinenoptimierung für den E-Commerce. Deckt Inhaltsprüfungen ab."

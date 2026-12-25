@@ -12,7 +12,7 @@ keywords:
   - Agent Engine Optimization
 date: 2026-11-25
 lastmod: 2026-12-13
-weight: 2
+weight: 3
 category: "Analysis"
 ---
 

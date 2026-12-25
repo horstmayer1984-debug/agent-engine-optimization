@@ -2,7 +2,7 @@
 title: "KI-Crawler und robots.txt: Was zulassen, blockieren"
 metaTitle: "KI-Crawler und robots.txt: zulassen, blockieren, überwachen"
 date: 2026-05-17
-weight: 129
+weight: 149
 category: "Guide"
 description: "Erfahren Sie, wie sich die robots.txt-Datei auf KI-Crawler auswirkt, warum OAI-SearchBot für die ChatGPT-Suche wichtig ist und wie Publisher dies tun können."
 metaDescription: "So wirkt sich robots.txt auf KI-Crawler aus, warum OAI-SearchBot für ChatGPT Search wichtig ist und wie Publisher eine praktikable Crawl-Richtlinie wählen."
@@ -28,7 +28,7 @@ Primärquellen:
 - [OpenAI: Helfen Sie ChatGPT, Ihre Produkte zu entdecken](https://openai.com/chatgpt/search-product-discovery/)
 - [OpenAI-Hilfe: ChatGPT-Suche](https://help.openai.com/en/articles/9237897-chatgpt-search)
 
-##KI-Tracker sind keine einzelne Sache
+## KI-Tracker sind keine einzelne Sache
 
 Verschiedene Bots erledigen unterschiedliche Aufgaben. Laut OpenAI wird „OAI-SearchBot“ zum Anzeigen von Websites in der ChatGPT-Suche verwendet und ist nicht der Crawler, der zum Trainieren grundlegender Modelle verwendet wird. Diese Unterscheidung ist wichtig, da Websitebesitzer möglicherweise Sichtbarkeit in der Suche wünschen und gleichzeitig andere Regeln für andere automatisierte Nutzungen anwenden möchten.
 

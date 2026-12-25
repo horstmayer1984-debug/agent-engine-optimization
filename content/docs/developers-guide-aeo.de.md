@@ -2,7 +2,7 @@
 title: "Wie Entwickler Websites für Agent Engine Optimization bauen"
 metaTitle: "Websites für AEO bauen"
 date: 2026-03-22
-weight: 20
+weight: 22
 category: "Guide"
 description: "Ein technischer Leitfaden für Entwickler, die agentenbereite Websites erstellen. Umfasst strukturierte Daten, API-Design und Sandbox-Tests."
 metaDescription: "Ein technischer Leitfaden für Entwickler, die agentenbereite Websites erstellen. Umfasst strukturierte Daten, API-Design und Sandbox-Tests."

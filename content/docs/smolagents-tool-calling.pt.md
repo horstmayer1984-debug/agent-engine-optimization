@@ -2,7 +2,7 @@
 title: "chamada de ferramenta de smolagents: guia AEO"
 metaTitle: "Smolagents Tool Calling: Guia AEO para agentes"
 date: 2026-06-28
-weight: 179
+weight: 205
 category: "Guide"
 description: "Os smolagents Hugging Face mostram como funcionam os agentes de código e os agentes de chamada de ferramenta. Descubra o que isso significa."
 metaDescription: "Os smolagents Hugging Face mostram como funcionam os agentes de código e os agentes de chamada de ferramenta. Descubra o que isso significa."
@@ -22,7 +22,7 @@ Os smolagentes são importantes para o AEO porque tornam mais fácil ver a difer
 
 A documentação do Hugging Face descreve [smolagents](https://huggingface.co/docs/smolagents/index) como uma biblioteca Python de código aberto para criar agentes com abstrações mínimas. Seus documentos destacam dois tipos principais de agentes: `CodeAgent`, que escreve ações como código, e `ToolCallingAgent`, que usa chamadas de ferramentas estruturadas semelhantes a JSON.
 
-O plug-in GitHub também trouxe à tona o ecossistema de agentes Hugging Face, incluindo [huggingface/agents-course](https://github.com/huggingface/agents-course). O plugin Hugging Face mostrou o [First Agent Template Space] (https://hf.co/spaces/agents-course/First_agent_template), que é rotulado em torno de smolagents e ferramentas.
+O plug-in GitHub também trouxe à tona o ecossistema de agentes Hugging Face, incluindo [huggingface/agents-course](https://github.com/huggingface/agents-course). O plugin Hugging Face mostrou o [First Agent Template Space](https://hf.co/spaces/agents-course/First_agent_template), que é rotulado em torno de smolagents e ferramentas.
 
 ## CodeAgent vs ToolCallingAgent para AEO
 

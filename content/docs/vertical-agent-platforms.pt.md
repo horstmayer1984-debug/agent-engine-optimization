@@ -47,7 +47,7 @@ As plataformas automatizam o processamento de sinistros, avaliação de subscri�
 
 As plataformas de agentes de marketing organizam equipes multiagentes durante todo o ciclo de vida da campanha. Uma equipe típica inclui um pesquisador, um estrategista, um redator de conteúdo, um designer, um comprador de mídia, um otimizador e um analista. Cada agente lida com uma função e passa o contexto estruturado para o próximo.O agente otimizador ajusta lances, segmentação e criativos em tempo real com base nos dados de desempenho. As primeiras implementações relatam melhorias de 20 a 40 por cento no retorno sobre gastos com publicidade em comparação com o gerenciamento manual de campanhas.
 
-[Artigo de estratégia de conteúdo AEO] (/docs/aeo-content-strategy/) explica como o conteúdo de marketing deve se adaptar a este ambiente de agência.
+[Artigo de estratégia de conteúdo AEO](/docs/aeo-content-strategy/) explica como o conteúdo de marketing deve se adaptar a este ambiente de agência.
 
 ## Viagens: Agentes de reservas com base na intenção
 
@@ -75,7 +75,7 @@ Plataformas como o Jump integram agentes diretamente nos fluxos de trabalho de e
 
 Expanda para fluxos de trabalho adjacentes somente depois que o primeiro for executado de forma confiável. A expansão prematura em vários fluxos de trabalho antes que qualquer um deles se estabilize é o padrão de falha mais comum.
 
-O [guia de implementação AEO](/pt/docs/implement-aeo/) cobre os fundamentos técnicos. O [artigo AEO multiagente] (/docs/multi-agent-aeo/) explica os padrões de orquestração em detalhes.
+O [guia de implementação AEO](/pt/docs/implement-aeo/) cobre os fundamentos técnicos. O [artigo AEO multiagente](/docs/multi-agent-aeo/) explica os padrões de orquestração em detalhes.
 
 ---
 

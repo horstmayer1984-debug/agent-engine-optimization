@@ -2,7 +2,7 @@
 title: "Puntos finales del sitio web NLWeb: interfaces legibles"
 metaTitle: "Puntos finales del sitio web NLWeb para agentes"
 date: 2026-06-28
-weight: 173
+weight: 199
 category: "Architecture"
 description: "NLWeb ofrece a los sitios web puntos finales en lenguaje natural para humanos y agentes de IA. Descubra cómo utiliza Schema.org, RSS, MCP y datos del sitio."
 metaDescription: "NLWeb ofrece a los sitios web puntos finales en lenguaje natural para humanos y agentes de IA. Descubra cómo utiliza Schema.org, RSS, MCP y datos del sitio."

@@ -2,7 +2,7 @@
 title: "Google AI モード SEO: オーナーが行うべきこと"
 metaTitle: "Google AI モード SEO: オーナーが行うべきこと"
 date: 2026-05-17
-weight: 128
+weight: 148
 category: "Guide"
 description: "Google AI モードの仕組み、クエリ分布の変更点、ページの適格性を維持するための SEO の実践方法をご確認ください。"
 metaDescription: "Google AI モードの仕組み、クエリ分布の変更点、ページの適格性を維持するための SEO の実践方法をご確認ください。"
@@ -28,7 +28,7 @@ Google の公式 AI 機能ドキュメントには、AI の概要と AI モー�
 - [Google 検索セントラル: AI 検索の成功](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search)
 - [Google 検索ドキュメントの更新](https://developers.google.com/search/updates)
 
-##AI モードと従来の SEO
+## AI モードと従来の SEO
 
 |エリア |クラシック検索 | AIモード |
 |---|---|---|
@@ -54,7 +54,7 @@ Google の公式 AI 機能ドキュメントには、AI の概要と AI モー�
 
 [AI 検索最適化フレームワーク](/ja/docs/ai-search-optimization/) では、より広範なスタックについて説明しています。 [AEO コンテンツ戦略ガイド](/ja/docs/aeo-content-strategy/) では、エージェントが 1 つの意思決定レイヤーから次の意思決定レイヤーに移動できるようにグループを構成する方法を示しています。
 
-##ページの改善点
+## ページの改善点
 
 |要素 | AI モードのベスト プラクティス |
 |---|---|

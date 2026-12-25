@@ -2,7 +2,7 @@
 title: "Protocolos de pago del agente comparados: x402, ACP, MPP, AP2"
 metaTitle: "Protocolos de pago de agentes comparados para el comercio con IA"
 date: 2026-05-08
-weight: 118
+weight: 128
 category: "Architecture"
 description: "Una comparación práctica de x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP y Nevermined para pagos de agentes de IA."
 metaDescription: "Una comparación práctica de x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP y Nevermined para pagos de agentes de IA."

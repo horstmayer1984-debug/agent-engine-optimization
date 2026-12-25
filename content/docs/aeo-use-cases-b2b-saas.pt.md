@@ -2,7 +2,7 @@
 title: "Casos de uso de otimização do Agent Engine para SaaS B2B"
 metaTitle: "Casos de uso de otimização do Agent Engine para SaaS B2B"
 date: 2026-03-19
-weight: 21
+weight: 23
 category: "Guide"
 description: "Como as empresas de SaaS B2B se beneficiam do AEO: agentes de IA pesquisam fornecedores, comparam recursos, validam a conformidade e lançam."
 metaDescription: "Como as empresas de SaaS B2B se beneficiam do AEO: agentes de IA pesquisam fornecedores, comparam recursos, validam a conformidade e lançam."

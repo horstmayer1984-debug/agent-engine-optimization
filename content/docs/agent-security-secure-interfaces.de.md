@@ -12,7 +12,7 @@ keywords:
   - "CVE-2026-77359"
   - "I-HITL"
 date: 2026-11-22
-weight: 205
+weight: 229
 category: "Sicherheit"
 ---
 

@@ -2,7 +2,7 @@
 title: "GEO の Bing AI パフォーマンス レポート"
 metaTitle: "Bing AI パフォーマンス レポート: GEO および AEO ガイド"
 date: 2026-05-17
-weight: 111
+weight: 115
 category: "Guide"
 description: "Bing ウェブマスター ツール AI パフォーマンスには、AI 引用、サポートされているクエリ、および引用されたページが表示されます。 GEO および AEO での使用方法を学びます。"
 metaDescription: "Bing ウェブマスター ツール AI パフォーマンスには、AI 引用、サポートされているクエリ、および引用されたページが表示されます。 GEO および AEO での使用方法を学びます。"

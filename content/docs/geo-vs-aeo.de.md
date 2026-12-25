@@ -2,7 +2,7 @@
 title: "GEO vs. AEO: von der KI-Sichtbarkeit zur Benutzerfreundlichkeit"
 metaTitle: "GEO vs. AEO: von der KI-Sichtbarkeit zur Benutzerfreundlichkeit"
 date: 2026-04-29
-weight: 122
+weight: 137
 category: "Framework"
 description: "GEO hilft Ihrer Marke, in KI-generierten Antworten zu erscheinen. Die Agent Engine-Optimierung unterstützt KI-Agenten bei der Nutzung Ihrer Website."
 metaDescription: "GEO hilft Ihrer Marke, in KI-generierten Antworten zu erscheinen. Die Agent Engine-Optimierung unterstützt KI-Agenten bei der Nutzung Ihrer Website."

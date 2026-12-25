@@ -2,7 +2,7 @@
 title: "LLM SEO: Como tornar o conteúdo mais fácil de entender"
 metaTitle: "LLM SEO: Torne o conteúdo mais fácil de entender"
 date: 2026-04-29
-weight: 124
+weight: 142
 category: "Guide"
 description: "LLM SEO ajuda os modelos de linguagem a compreender seu conteúdo por meio de definições precisas, entidades consistentes, títulos descritivos e exemplos."
 metaDescription: "LLM SEO ajuda os modelos de linguagem a compreender seu conteúdo por meio de definições precisas, entidades consistentes, títulos descritivos e exemplos."

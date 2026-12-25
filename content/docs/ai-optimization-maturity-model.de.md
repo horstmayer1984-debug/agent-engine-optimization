@@ -2,7 +2,7 @@
 title: "Das Reifegradmodell der KI-Optimierung: von SEO zur Agentenreife"
 metaTitle: "Reifegradmodell der KI-Optimierung"
 date: 2026-04-29
-weight: 129
+weight: 150
 category: "Framework"
 description: "Sieben Stufen, von nachvollziehbar bis nachweisbar. Verwenden Sie dieses Reifegradmodell, um zu beurteilen, wie weit Ihre Website fortgeschritten ist."
 metaDescription: "Sieben Stufen, von nachvollziehbar bis nachweisbar. Verwenden Sie dieses Reifegradmodell, um zu beurteilen, wie weit Ihre Website fortgeschritten ist."

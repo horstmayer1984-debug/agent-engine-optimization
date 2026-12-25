@@ -2,7 +2,7 @@
 title: "Quando usar um CMS headless: SEO e lista de verificação"
 metaTitle: "Quando usar um CMS headless: SEO e lista de verificação"
 date: 2026-05-23
-weight: 148
+weight: 179
 category: "Guide"
 description: "Aprenda quando usar um CMS headless, quando evitá-lo e como custa SEO, otimização de IA, editores, desenvolvedores."
 metaDescription: "Aprenda quando usar um CMS headless, quando evitá-lo e como custa SEO, otimização de IA, editores, desenvolvedores."
@@ -35,7 +35,7 @@ Para uma definição mais ampla, leia [O que é software headless?](/pt/docs/wha
 | A otimização de IA é importante | Conteúdo estruturado pode suportar pesquisa AI e AEO |
 | Os desenvolvedores estão disponíveis | Integração, visualização, implantação e controle de qualidade exigem propriedade |
 
-##Evite CMSs headless quando isso for verdade
+## Evite CMSs headless quando isso for verdade
 
 | Sinal | Melhor opção |
 |---|---|

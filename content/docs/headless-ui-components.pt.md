@@ -2,7 +2,7 @@
 title: "Componentes de UI headless: significado, benefícios, riscos e usos"
 metaTitle: "Componentes de UI headless"
 date: 2026-05-13
-weight: 125
+weight: 144
 category: "Guide"
 description: "Entenda os componentes da UI headless, como eles diferem das bibliotecas estilizadas e quando ajudam os aplicativos React."
 metaDescription: "Headless UI explicado: componentes que cuidam de estado, teclado, foco e ARIA, enquanto você controla o estilo. Quando usar e quando é exagero."
@@ -39,7 +39,7 @@ Esta é a versão UI do [software headless](/pt/docs/what-is-headless-software/)
 
 Uma biblioteca estilizada é mais rápida quando o layout padrão é ajustado. Uma biblioteca headless é melhor quando a interface deve seguir uma marca personalizada, um sistema de UI de produto ou uma linguagem de design empresarial.
 
-##Por que os desenvolvedores usam UI sem cabeça
+## Por que os desenvolvedores usam UI sem cabeça
 
 Componentes interativos são mais difíceis do que parecem. Um menu suspenso não é apenas uma caixa que se abre. Você precisa de comportamento do teclado, ordem de foco, tags de leitor de tela, comportamento de escape, manipulação de dispositivos móveis, estados desabilitados e mudanças de estado previsíveis.
 
@@ -76,7 +76,7 @@ Bons casos de uso:
 | Ferramentas para desenvolvedores | Padrões de UI densos precisam de suporte de teclado confiável |
 | Configuradores de produtos | Interações complexas precisam de uma apresentação personalizada |
 
-##Quando UI headless é um exagero
+## Quando UI headless é um exagero
 
 A UI sem cabeça pode tornar projetos simples mais lentos. Se o layout padrão de uma biblioteca estilizada for bom o suficiente, enviar um componente estilizado pode ser mais prático.
 

@@ -2,7 +2,7 @@
 title: "Cloudflare-Crawler für Suche, Agenten und Training: Was AEO-Teams tun sollten"
 metaTitle: "Cloudflare-Crawler für AEO-Teams"
 date: 2026-07-02
-weight: 188
+weight: 212
 category: "Analysis"
 description: "Cloudflare unterteilt den KI-Verkehr jetzt in Suchcrawler, Agenten und Schulungen. Finden Sie heraus, was das für AEO, robots.txt und Access bedeutet."
 metaDescription: "Cloudflare unterteilt den KI-Verkehr jetzt in Suchcrawler, Agenten und Schulungen. Finden Sie heraus, was das für AEO, robots.txt und Access bedeutet."

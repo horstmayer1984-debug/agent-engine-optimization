@@ -3,7 +3,7 @@ title: "AEO SEO のための AI リファラルアトリビューションの測
 metaTitle: "AEO SEOのためのAI紹介アトリビューション"
 date: 2026-06-16
 lastmod: 2026-11-28
-weight: 165
+weight: 196
 category: "Guide"
 description: "Search Console のクエリ、AI 紹介、エージェント ソース セッション、アトリビューション ギャップ、レイヤー結果を使用して AEO SEO を測定する方法を学びます。"
 metaDescription: "AIリファラルとアトリビューションのギャップを測定。Similarweb（2026年11月）によると、ChatGPTの影響を受けた訪問のうちAI経由は8.8%のみで、大半は検索経由。"

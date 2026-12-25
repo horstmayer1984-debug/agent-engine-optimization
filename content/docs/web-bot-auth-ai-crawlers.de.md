@@ -3,7 +3,7 @@ title: "Webbot-Authentifizierung für KI-Crawler: Ein Leitfaden"
 metaTitle: "Webbot-Authentifizierung für KI-Crawler: Ein Leitfaden"
 date: 2026-05-23
 lastmod: 2026-12-03
-weight: 131
+weight: 157
 category: "Architecture"
 description: "Web Bot Auth verwendet kryptografische HTTP-Signaturen, um Bots und automatisierte Agenten zu überprüfen. Finden Sie heraus, wie es mit dem Vertrauen der Tracker zusammenpasst."
 metaDescription: "Web Bot Auth verwendet kryptografische HTTP-Signaturen, um Bots und automatisierte Agenten zu überprüfen. Finden Sie heraus, wie es mit dem Vertrauen der"

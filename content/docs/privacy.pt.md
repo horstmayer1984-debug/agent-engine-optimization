@@ -10,7 +10,7 @@ keywords:
   - "privacidade do site"
   - "proteção de dados"
 date: 2026-03-08
-weight: 100
+weight: 101
 category: "Guide"
 ---
 **Última atualização:** março de 2026

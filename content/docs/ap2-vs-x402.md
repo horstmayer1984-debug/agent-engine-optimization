@@ -3,7 +3,7 @@ title: "AP2 vs x402: Authorization Layer vs Payment Settlement Layer"
 metaTitle: "AP2 vs x402: Authorization Layer vs Payment Settlement Layer"
 date: 2026-05-08
 lastmod: 2026-11-28
-weight: 120
+weight: 132
 category: "Architecture"
 description: "AP2 and x402 compared for AI agent payments: mandates, trust, authorization, HTTP 402 settlement, stablecoins, and hybrid stacks."
 metaDescription: "Compare AP2 authorization and x402 payment settlement. Updated Nov 2026 with AWS Marketplace x402 billing in USD via AgentCore without crypto wallets."

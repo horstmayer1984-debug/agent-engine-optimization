@@ -2,7 +2,7 @@
 title: "Headless CMS SEO: Complete Technical Checklist"
 metaTitle: "Headless CMS SEO: Complete Technical Checklist"
 date: 2026-05-23
-weight: 140
+weight: 172
 category: "Guide"
 description: "Use this headless CMS SEO checklist to control metadata, rendering, canonicals, sitemaps, internal links, schema, images, and editorial previews."
 metaDescription: "Use this headless CMS SEO checklist to control metadata, rendering, canonicals, sitemaps, internal links, schema, images, and editorial previews."

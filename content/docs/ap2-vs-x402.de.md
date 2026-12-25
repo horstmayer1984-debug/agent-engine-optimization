@@ -3,7 +3,7 @@ title: "AP2 vs. x402: Autorisierungsschicht versus Abrechnungsschicht"
 metaTitle: "AP2 vs. x402: Autorisierungsschicht versus Abrechnungsschicht"
 date: 2026-05-08
 lastmod: 2026-11-28
-weight: 120
+weight: 132
 category: "Architecture"
 description: "Vergleich von AP2 und x402 für AI-Agent-Zahlungen: Mandate, Vertrauen, Autorisierung, HTTP 402-Abwicklung, Stablecoins und Hybrid-Stacks."
 metaDescription: "Vergleichen Sie AP2-Autorisierung und x402-Zahlungsabwicklung. Aktualisiert Nov. 2026 mit AWS Marketplace x402-USD-Abrechnung über AgentCore ohne Krypto-Wallet."

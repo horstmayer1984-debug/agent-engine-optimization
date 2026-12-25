@@ -2,7 +2,7 @@
 title: "AEO SEO: Wie sich die Agent-Engine-Optimierung auswirkt"
 metaTitle: "AEO SEO: Wie Agent Engine Optimization SEO erweitert"
 date: 2026-06-16
-weight: 160
+weight: 191
 category: "Guide"
 description: "Erfahren Sie, was AEO SEO bedeutet, wie die Agent Engine-Optimierung das traditionelle SEO erweitert und welche Korrekturen das Seitenranking verbessern."
 metaDescription: "Erfahren Sie, was AEO SEO bedeutet, wie die Agent Engine-Optimierung das traditionelle SEO erweitert und welche Korrekturen das Seitenranking verbessern."
@@ -28,7 +28,7 @@ Die Konsultation bedeutet normalerweise eines von drei Dingen:
 
 Die kurze Antwort: AEO ist kein Ersatz für SEO. Er erweitert es.
 
-Der [SEO Getting Started Guide] (https://developers.google.com/search/docs/fundamentals/seo-starter-guide) von Google ist immer noch wichtig, da Crawlbarkeit, nützliche Inhalte, Links, Titel, Snippets und Site-Struktur die Basisebene bilden. Auch die [AI Features Documentation] (https://developers.google.com/search/docs/appearance/ai-features) von Google macht deutlich, dass die normale Suchberechtigung für AI Features weiterhin wichtig ist.
+Der [SEO Getting Started Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) von Google ist immer noch wichtig, da Crawlbarkeit, nützliche Inhalte, Links, Titel, Snippets und Site-Struktur die Basisebene bilden. Auch die [AI Features Documentation](https://developers.google.com/search/docs/appearance/ai-features) von Google macht deutlich, dass die normale Suchberechtigung für AI Features weiterhin wichtig ist.
 
 Für einen ausführlicheren Vergleich lesen Sie [AEO vs SEO vs GEO](/de/docs/aeo-vs-seo-vs-geo/) und [SEO vs GEO vs Answer AEO vs AEO Agent](/de/docs/seo-vs-geo-vs-answer-aeo-vs-agent-aeo/).
 

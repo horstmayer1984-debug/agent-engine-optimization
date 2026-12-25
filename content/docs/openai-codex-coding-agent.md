@@ -2,7 +2,7 @@
 title: "OpenAI Codex and Agent-Ready Repositories"
 metaTitle: "OpenAI Codex and Agent-Ready Repositories"
 date: 2026-05-23
-weight: 136
+weight: 167
 category: "Guide"
 description: "OpenAI Codex works as a cloud coding agent. Learn how repo structure, docs, tests, and task instructions affect agent performance and AEO."
 metaDescription: "OpenAI Codex works as a cloud coding agent. Learn how repo structure, docs, tests, and task instructions affect agent performance and AEO."

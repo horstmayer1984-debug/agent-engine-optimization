@@ -2,7 +2,7 @@
 title: "AEO-Entwicklungen November 2026: Visuelle Agenten, Crawler-Governance und der Zero-Click-Umbruch"
 metaTitle: "AEO-Entwicklungen November 2026: Visuelle Agenten & Governance"
 date: 2026-11-19
-weight: 198
+weight: 222
 category: "Analysis"
 description: "Zentrale AEO-Entwicklungen im November 2026: visuelle Computer-Using-Agents, EU AI Act Crawler-Regeln und der Wandel von Zero-Click-Suche zu Agent Conversion."
 metaDescription: "Zentrale AEO-Entwicklungen im November 2026: visuelle Computer-Using-Agents, EU AI Act Crawler-Regeln und der Wandel von Zero-Click-Suche zu Agent Conversion."

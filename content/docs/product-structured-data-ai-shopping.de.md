@@ -2,7 +2,7 @@
 title: "Strukturierte Produktdaten für KI-Einkäufer"
 metaTitle: "Strukturierte Produktdaten für KI-Einkäufer"
 date: 2026-05-17
-weight: 137
+weight: 169
 category: "Guide"
 description: "Erfahren Sie, welche strukturierten Produktdaten für KI-Shopping wichtig sind und wie sich Händlerlisten von Snippets unterscheiden."
 metaDescription: "Erfahren Sie, welche strukturierten Produktdaten für KI-Shopping wichtig sind und wie sich Händlerlisten von Snippets unterscheiden."
@@ -46,7 +46,7 @@ Agenten vergleichen Einschränkungen, nicht Slogans. Ein Käufer könnte fragen:
 
 Wenn diese Daten fehlen, verborgen oder veraltet sind, ist es schwieriger, das Produkt sicher auszuwählen.
 
-Die [Checkliste für ChatGPT-Produktempfehlungen] (/docs/chatgpt-product-recommendations-seo/) befasst sich mit der Konversationserkennung. Dieser Leitfaden konzentriert sich auf die unten stehende strukturierte Datenbank.
+Die [Checkliste für ChatGPT-Produktempfehlungen](/docs/chatgpt-product-recommendations-seo/) befasst sich mit der Konversationserkennung. Dieser Leitfaden konzentriert sich auf die unten stehende strukturierte Datenbank.
 
 ## Hauptbereiche, in denen man gut abschneiden kann
 
@@ -81,9 +81,9 @@ Verwenden Sie nach Möglichkeit beides. Google weist ausdrücklich darauf hin, d
 4. Fügen Sie ggf. Versand- und Rücksendedetails hinzu.
 5. Sorgen Sie dafür, dass der sichtbare Seiteninhalt an strukturierten Daten ausgerichtet ist.
 6. Validieren Sie mit der Search Console und den Rich-Results-Tools.
-7. Nach Vorlagenänderungen erneut testen.Der [E-Commerce-AEO-Leitfaden] (/docs/aeo-ecommerce/) zeigt, wie Produktdaten in die umfassendere Agentenvorbereitung passen. Der [AI-Crawler-Leitfaden](/de/docs/ai-crawlers-robots-txt/) erklärt, warum die Seite auch zugänglich sein sollte.
+7. Nach Vorlagenänderungen erneut testen.Der [E-Commerce-AEO-Leitfaden](/docs/aeo-ecommerce/) zeigt, wie Produktdaten in die umfassendere Agentenvorbereitung passen. Der [AI-Crawler-Leitfaden](/de/docs/ai-crawlers-robots-txt/) erklärt, warum die Seite auch zugänglich sein sollte.
 
-##Was strukturierte Daten nicht beheben können
+## Was strukturierte Daten nicht beheben können
 
 Strukturierte Daten können Folgendes nicht beheben:
 

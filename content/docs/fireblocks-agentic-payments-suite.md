@@ -2,7 +2,7 @@
 title: "Fireblocks Agentic Payments Suite: What It Means for Agent Commerce"
 metaTitle: "Fireblocks Agentic Payments Suite: AEO Guide"
 date: 2026-05-23
-weight: 132
+weight: 158
 category: "Analysis"
 description: "Fireblocks launched an Agentic Payments Suite for stablecoin-based agent payments. Learn how it fits x402, MPP, wallets, governance, and AEO."
 metaDescription: "Fireblocks launched an Agentic Payments Suite for stablecoin-based agent payments. Learn how it fits x402, MPP, wallets, governance, and AEO."

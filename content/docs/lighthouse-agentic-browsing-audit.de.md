@@ -2,7 +2,7 @@
 title: "Lighthouse Agent Navigation Audit Guide"
 metaTitle: "Lighthouse Agentic Navigation Audit: AEO-Leitfaden"
 date: 2026-05-17
-weight: 110
+weight: 113
 category: "Guide"
 description: "Chrome Lighthouse umfasst jetzt experimentelle Agent-Navigationsprüfungen. Finden Sie heraus, was llms.txt, WebMCP und Audits bedeuten."
 metaDescription: "Chrome Lighthouse umfasst jetzt experimentelle Agent-Navigationsprüfungen. Finden Sie heraus, was llms.txt, WebMCP und Audits bedeuten."

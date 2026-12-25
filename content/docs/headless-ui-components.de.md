@@ -2,7 +2,7 @@
 title: "Headless-UI-Komponenten: Bedeutung, Nutzen, Risiken und Einsatz"
 metaTitle: "Headless-UI-Komponenten"
 date: 2026-05-13
-weight: 125
+weight: 144
 category: "Guide"
 description: "Verstehen Sie Headless-UI-Komponenten, wie sie sich von gestalteten Bibliotheken unterscheiden und wann sie React-Anwendungen unterstützen."
 metaDescription: "Headless UI erklärt: Komponenten liefern Zustand, Tastaturbedienung, Fokus und ARIA, das Styling bleibt bei Ihnen. Wann sie sich lohnen und wann nicht."
@@ -39,7 +39,7 @@ Dies ist die UI-Version von [Headless-Software](/de/docs/what-is-headless-softwa
 
 Eine gestaltete Bibliothek ist schneller, wenn das Standardlayout angepasst wird. Eine Headless-Bibliothek eignet sich am besten, wenn die Benutzeroberfläche einem benutzerdefinierten Branding, einem Produkt-UI-System oder einer Unternehmensdesignsprache folgen muss.
 
-##Warum Entwickler Headless UI verwenden
+## Warum Entwickler Headless UI verwenden
 
 Interaktive Komponenten sind schwieriger als sie scheinen. Ein Dropdown-Menü ist nicht nur ein Feld, das sich öffnet. Sie benötigen Tastaturverhalten, Fokusreihenfolge, Screenreader-Tags, Escape-Verhalten, Handhabung mobiler Geräte, deaktivierte Zustände und vorhersehbare Zustandsänderungen.
 
@@ -76,7 +76,7 @@ Gute Anwendungsfälle:
 | Entwicklertools | Dichte UI-Muster erfordern zuverlässige Tastaturunterstützung |
 | Produktkonfiguratoren | Komplexe Interaktionen erfordern eine individuelle Präsentation |
 
-##Wenn die Headless-Benutzeroberfläche übertrieben ist
+## Wenn die Headless-Benutzeroberfläche übertrieben ist
 
 Headless UI kann einfache Projekte verlangsamen. Wenn das Standardlayout einer gestalteten Bibliothek gut genug ist, kann der Versand einer gestalteten Komponente praktischer sein.
 

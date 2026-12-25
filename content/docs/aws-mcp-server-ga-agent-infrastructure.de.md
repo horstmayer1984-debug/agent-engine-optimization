@@ -2,7 +2,7 @@
 title: "AWS MCP Server GA: Was sich für die Cloud-Infrastruktur ändert"
 metaTitle: "AWS MCP Server GA: AEO-Infrastrukturhandbuch"
 date: 2026-05-12
-weight: 119
+weight: 129
 category: "Architecture"
 description: "AWS MCP Server GA bietet KI-Verschlüsselungsagenten kontrollierten Zugriff auf AWS über MCP, IAM-Firewalls und CloudWatch-Metriken."
 metaDescription: "AWS MCP Server GA bietet KI-Verschlüsselungsagenten kontrollierten Zugriff auf AWS über MCP, IAM-Firewalls und CloudWatch-Metriken."

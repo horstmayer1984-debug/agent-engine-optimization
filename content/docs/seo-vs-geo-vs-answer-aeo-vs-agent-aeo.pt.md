@@ -34,7 +34,7 @@ As técnicas se concentram em sinais EAT (experiência, conhecimento, autoridade
 
 GEO é a camada de leitura de visibilidade da IA. Isso torna seu conteúdo encontrável e citável. Isso não torna seu site acionável.
 
-##Otimização do Mecanismo de Resposta – Capture respostas em destaque sem clicar
+## Otimização do Mecanismo de Resposta – Capture respostas em destaque sem clicar
 
 Answer Engine Optimization, o primeiro e mais comum significado de AEO, aborda o espaço específico onde um sistema de inteligência artificial oferece uma resposta direta à consulta de um usuário. As visões gerais da IA ​​do Google, as respostas do assistente de voz e os resumos do chatbot são baseados nesta camada.
 
@@ -42,7 +42,7 @@ As técnicas se concentram em um formato de resposta ultraconciso. Escreva a res
 
 ## Agent Engine Optimization: Habilite a conclusão autônoma de tarefas
 
-Agent Engine Optimization, o segundo e mais recente significado de AEO, tem como alvo agentes autônomos de IA que não apenas leem o conteúdo, mas também agem de acordo com ele. O público é o software que reserva, compra, compara, negocia e organiza em nome dos usuários.As técnicas vão além da otimização de conteúdo e chegam à infraestrutura: endpoints de ação estruturados, APIs determinísticas, políticas legíveis por máquina, fontes de dados em tempo real, ciclos de feedback e arquitetura [camada de execução] (/docs/execution-layer/).
+Agent Engine Optimization, o segundo e mais recente significado de AEO, tem como alvo agentes autônomos de IA que não apenas leem o conteúdo, mas também agem de acordo com ele. O público é o software que reserva, compra, compara, negocia e organiza em nome dos usuários.As técnicas vão além da otimização de conteúdo e chegam à infraestrutura: endpoints de ação estruturados, APIs determinísticas, políticas legíveis por máquina, fontes de dados em tempo real, ciclos de feedback e arquitetura [camada de execução](/docs/execution-layer/).
 
 A métrica do sucesso não é a visibilidade ou as citações. É a conclusão da tarefa. O agente verificou a disponibilidade com sucesso? A reserva está concluída? A transação foi fechada sem erros? O agente retornou para a próxima tarefa?
 
@@ -67,7 +67,7 @@ Todas as quatro disciplinas compartilham uma base comum: conteúdo bem estrutura
 
 GEO e Answer AEO se sobrepõem bastante. Ambos exigem conteúdo extraível e sinais de autoridade. A diferença é o escopo: GEO aponta para qualquer cotação, Answer AEO aponta para o espaço de resposta principal. O agente AEO difere dos três na camada de execução. Embora SEO, GEO e Answer AEO sejam otimizações de camada de leitura (tornando o conteúdo localizável, citado e extraível), o Agent AEO adiciona uma camada de gravação: tornando sua infraestrutura negociável por meio de sistemas externos.
 
-O [artigo AEO vs SEO vs GEO] (/docs/aeo-vs-seo-vs-geo/) fornece profundidade adicional na leitura das distinções de camadas. O [guia da camada de execução] (/docs/execution-layer/) explica o que a camada de gravação requer.
+O [artigo AEO vs SEO vs GEO](/docs/aeo-vs-seo-vs-geo/) fornece profundidade adicional na leitura das distinções de camadas. O [guia da camada de execução](/docs/execution-layer/) explica o que a camada de gravação requer.
 
 ## O que priorizar em 2026
 
@@ -75,7 +75,7 @@ Comece com o básico de SEO. Eles são um pré-requisito para todo o resto.
 
 Coloque a camada GEO e responda AEO abaixo. As técnicas se sobrepõem e o investimento é moderado: conteúdo estruturado, marcação de esquema, formatação que prioriza a resposta e desenvolvimento de autoridade.
 
-Adicione o Agente AEO conforme sua infraestrutura permitir. Esta é a oportunidade com teto mais alto, mas que exige maior investimento técnico. O [guia de implementação AEO] (/docs/implement-aeo/) fornece o caminho passo a passo.
+Adicione o Agente AEO conforme sua infraestrutura permitir. Esta é a oportunidade com teto mais alto, mas que exige maior investimento técnico. O [guia de implementação AEO](/docs/implement-aeo/) fornece o caminho passo a passo.
 
 ---
 

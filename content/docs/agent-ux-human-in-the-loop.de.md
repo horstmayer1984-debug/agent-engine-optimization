@@ -34,7 +34,7 @@ Fügen Sie Aria-Label-Attribute hinzu, wenn der Zweck des Elements nicht aus sei
 
 Verarbeiten Sie alle kritischen Inhalte auf dem Server. Wenn Ihr Produktname, Ihr Preis und Ihre Verfügbarkeit die Anzeige von JavaScript erfordern, können Agenten diese nicht sehen. Der [Agent Website Programming Guide](/de/docs/programming-websites-for-ai-agents/) deckt die technischen Anforderungen ab.
 
-##Human-in-the-Loop-Genehmigungsabläufe
+## Human-in-the-Loop-Genehmigungsabläufe
 
 Nicht alle Agentenaktionen sollten autonom abgeschlossen werden. Entwerfen Sie Genehmigungsflüsse, die bei risikoreichen Entscheidungen auf die menschliche Bestätigung warten.
 

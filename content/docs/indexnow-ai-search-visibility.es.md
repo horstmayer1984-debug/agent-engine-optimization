@@ -2,7 +2,7 @@
 title: "IndexNow para visibilidad de búsqueda de IA"
 metaTitle: "IndexNow para visibilidad de búsqueda de IA: Guía AEO"
 date: 2026-05-17
-weight: 112
+weight: 117
 category: "Guide"
 description: "IndexNow ayuda a los motores de búsqueda a descubrir actualizaciones más rápido. Descubra por qué la frescura es importante para las respuestas de IA."
 metaDescription: "IndexNow ayuda a los motores de búsqueda a descubrir actualizaciones más rápido. Descubra por qué la frescura es importante para las respuestas de IA."

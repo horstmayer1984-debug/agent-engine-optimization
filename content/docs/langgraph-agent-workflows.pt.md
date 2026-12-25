@@ -2,7 +2,7 @@
 title: "Fluxos de trabalho do agente LangGraph: o que eles significam para o AEO"
 metaTitle: "Fluxos de trabalho dos agentes LangGraph e AEO"
 date: 2026-06-28
-weight: 178
+weight: 204
 category: "Architecture"
 description: "LangGraph é popular para fluxos de trabalho robustos de agentes. Descubra como os agentes baseados em gráficos alteram o AEO e o roteamento."
 metaDescription: "LangGraph é popular para fluxos de trabalho robustos de agentes. Descubra como os agentes baseados em gráficos alteram o AEO e o roteamento."
@@ -51,7 +51,7 @@ Comece com mapas de tarefas, não com mapas de páginas.
 
 Para negociação, isso se conecta a [Atribuição de Agente Comercial](/pt/docs/agentic-commerce-attribution/) e [Mecanismos de Política de Agente Comercial](/pt/docs/merchant-agent-policy-engine/).
 
-##Lista de verificação de SEO para fluxo de trabalho
+## Lista de verificação de SEO para fluxo de trabalho
 
 | Elemento SEO | Adicionando fluxo de trabalho do agente |
 |---|---|

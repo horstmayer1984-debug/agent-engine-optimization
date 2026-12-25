@@ -2,7 +2,7 @@
 title: "B2B-Beschaffungsagenten: Der nächste Trend im Handel"
 metaTitle: "B2B-Beschaffungsagenten: Der nächste Trend im Handel"
 date: 2026-05-25
-weight: 158
+weight: 189
 category: "Industry"
 description: "Entdecken Sie, wie und wie B2B-Beschaffungsagenten Beschaffung, Lieferantenauswahl, Genehmigungen, Zahlungen und Compliance verändern."
 metaDescription: "Entdecken Sie, wie und wie B2B-Beschaffungsagenten Beschaffung, Lieferantenauswahl, Genehmigungen, Zahlungen und Compliance verändern."

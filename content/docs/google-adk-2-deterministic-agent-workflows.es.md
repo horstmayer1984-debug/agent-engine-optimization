@@ -2,7 +2,7 @@
 title: "Google ADK 2.0 y flujos de trabajo de agentes deterministas"
 metaTitle: "Flujos de trabajo del agente determinista de Google ADK 2.0"
 date: 2026-07-02
-weight: 194
+weight: 218
 category: "Architecture"
 description: "Google ADK 2.0 enfatiza los flujos de trabajo deterministas para agentes confiables. Conozca lo que significa para AEO, rutas de ejecución y aprobaciones."
 metaDescription: "Google ADK 2.0 enfatiza los flujos de trabajo deterministas para agentes confiables. Conozca lo que significa para AEO, rutas de ejecución y aprobaciones."

@@ -59,7 +59,7 @@ Use a marcação Schema.org para formalizar declarações de entidade. Esquema d
 
 O [guia de implementação do AEO](/pt/docs/implement-aeo/) abrange a implementação do regime. O [artigo AEO baseado em IA](/pt/docs/ai-powered-aeo-ecommerce/) cobre abordagens de gráfico de conhecimento.
 
-##Comparação: otimização de palavras-chave versus mapeamento de entidades
+## Comparação: otimização de palavras-chave versus mapeamento de entidades
 
 | Foco | Otimização de palavras-chave | Mapeamento de entidades |
 |---|---|---|

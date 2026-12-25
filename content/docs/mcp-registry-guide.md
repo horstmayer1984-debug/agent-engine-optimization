@@ -2,7 +2,7 @@
 title: "MCP Registry: How Server Discovery Works"
 metaTitle: "MCP Registry: How Server Discovery Works"
 date: 2026-05-17
-weight: 136
+weight: 166
 category: "Architecture"
 description: "Learn what the official MCP Registry is, how server metadata works, and why registry readiness matters for discoverable agent tools."
 metaDescription: "Learn what the official MCP Registry is, how server metadata works, and why registry readiness matters for discoverable agent tools."

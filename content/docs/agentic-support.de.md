@@ -2,7 +2,7 @@
 title: "Agentischer Kundenservice: von der Wissenssuche zur ausführbaren Lösung"
 metaTitle: "Agentischer Kundenservice"
 date: 2026-03-22
-weight: 22
+weight: 27
 category: "Analysis"
 description: "Eine bessere Wiederherstellung hilft KI-Agenten, Supportprobleme zu verstehen. Es löst sie nicht. So erstellen Sie ausführbare Support-Workflows."
 metaDescription: "Eine bessere Wiederherstellung hilft KI-Agenten, Supportprobleme zu verstehen. Es löst sie nicht. So erstellen Sie ausführbare Support-Workflows."
@@ -19,7 +19,7 @@ Die meisten Kundendienstteams glauben, dass sie sich auf KI vorbereiten, weil si
 
 Die Agentenunterstützung beginnt, wenn das System von der Diagnose zur Aktion übergehen kann, ohne dass Zuverlässigkeit, Richtlinienkontrolle oder Kontosicherheit verloren gehen.
 
-##Die Aufteilung zwischen Lese- und Ausführungsschicht
+## Die Aufteilung zwischen Lese- und Ausführungsschicht
 
 Die Trennung zwischen der Leseschicht und der [Ausführungsschicht](/de/docs/execution-layer/) wird für den Support operativ wichtig.
 

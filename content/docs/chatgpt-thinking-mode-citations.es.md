@@ -2,7 +2,7 @@
 title: "Citas del modo de pensamiento ChatGPT: lo que los equipos de SEO"
 metaTitle: "Citas en modo de pensamiento ChatGPT y AEO"
 date: 2026-07-02
-weight: 195
+weight: 219
 category: "Analysis"
 description: "El modo de pensamiento ChatGPT puede citar fuentes diferentes a las de los modos más ligeros. Descubra cómo los equipos de SEO y AEO deberían probar."
 metaDescription: "El modo de pensamiento ChatGPT puede citar fuentes diferentes a las de los modos más ligeros. Descubra cómo los equipos de SEO y AEO deberían probar."

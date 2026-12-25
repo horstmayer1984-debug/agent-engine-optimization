@@ -34,7 +34,7 @@ Adicione atributos aria-label quando a finalidade do elemento não for óbvia em
 
 Processe todo o conteúdo crítico no servidor. Se o nome, o preço e a disponibilidade do seu produto exigirem a exibição de JavaScript, os agentes não poderão vê-los. O [Guia de programação do site do agente](/pt/docs/programming-websites-for-ai-agents/) cobre os requisitos técnicos.
 
-##Fluxos de aprovação humanos no circuito
+## Fluxos de aprovação humanos no circuito
 
 Nem todas as ações do agente devem ser concluídas de forma autônoma. Fluxos de aprovação de projetos que param para confirmação humana em decisões de alto risco.
 

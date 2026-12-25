@@ -2,7 +2,7 @@
 title: "Google AI Overviews Optimization: What Website Owners Should Actually Do"
 metaTitle: "Google AI Overviews Optimization Guide"
 date: 2026-04-29
-weight: 127
+weight: 146
 category: "Guide"
 description: "Google AI Overviews optimization starts with strong SEO, useful content, clear structure and trustworthy information. No special tricks required."
 metaDescription: "Google AI Overviews optimization starts with strong SEO, useful content, clear structure and trustworthy information. No special tricks required."

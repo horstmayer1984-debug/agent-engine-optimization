@@ -59,7 +59,7 @@ Verwenden Sie Schema.org-Markup, um Entitätsdeklarationen zu formalisieren. Org
 
 Der [AEO-Implementierungsleitfaden](/de/docs/implement-aeo/) behandelt die Implementierung des Schemas. Der [KI-basierte AEO-Artikel](/de/docs/ai-powered-aeo-ecommerce/) behandelt Knowledge-Graph-Ansätze.
 
-##Vergleich: Keyword-Optimierung vs. Entity-Mapping
+## Vergleich: Keyword-Optimierung vs. Entity-Mapping
 
 | Fokus | Keyword-Optimierung | Entitätszuordnung |
 |---|---|---|

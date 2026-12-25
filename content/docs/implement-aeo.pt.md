@@ -2,7 +2,7 @@
 title: "Como implementar a otimização do Agent Engine em seu site"
 metaTitle: "Como implementar a otimização do mecanismo do agente"
 date: 2026-03-18
-weight: 10
+weight: 11
 category: "Guide"
 description: "Um guia prático passo a passo para tornar seu site legível e acionável para agentes autônomos de IA. Abrange a estrutura do conteúdo."
 metaDescription: "Um guia prático passo a passo para tornar seu site legível e acionável para agentes autônomos de IA. Abrange a estrutura do conteúdo."
@@ -38,7 +38,7 @@ Antes de abordar a marcação ou os endpoints, defina as tarefas que um agente t
 
 É aqui que muitas equipes complicam demais o problema. AEO não começa com protocolos. Comece com o design da tarefa.
 
-##Etapa 1: Torne seu conteúdo principal fácil de extrair
+## Etapa 1: Torne seu conteúdo principal fácil de extrair
 
 Os agentes preferem informações claras, leves e estruturadas. Menos ruído de apresentação, mais clareza semântica.
 
@@ -84,7 +84,7 @@ Cada ação deve definir entradas necessárias, entradas opcionais, resultados e
 
 Este é o núcleo da [camada de execução](/pt/docs/execution-layer/), a parte que separa o AEO da otimização de conteúdo comum.
 
-##Etapa 4: Adicione dados estruturados que reflitam ações reais
+## Etapa 4: Adicione dados estruturados que reflitam ações reais
 
 Os dados estruturados ajudam os agentes a interpretar a intenção. Use um esboço que represente com precisão a página e a ação por trás dela.
 
@@ -136,7 +136,7 @@ Marcadores confiáveis úteis:
 
 Esses sinais ajudam um agente a julgar se uma fonte é confiável o suficiente para citar, recomendar ou negociar. A comparação [AEO, SEO e GEO](/pt/docs/aeo-vs-seo-vs-geo/) explica como a confiança difere entre essas camadas. Veja [Generative Engine Optimization (GEO)](/pt/docs/generative-engine-optimization/).
 
-##Etapa 8: teste como um agente, não como um profissional de marketing
+## Etapa 8: teste como um agente, não como um profissional de marketing
 
 A maioria das equipes verifica seu site visualmente e presume que ele está pronto. Isso não é suficiente.
 
@@ -156,7 +156,7 @@ A análise tradicional não mostra o quadro completo. Você precisa monitorar si
 
 A medida importante é se o seu site foi selecionado e concluído dentro do fluxo de trabalho de um agente, e não se atraiu um clique.
 
-##Etapa 10: Construa a pilha em camadas
+## Etapa 10: Construa a pilha em camadas
 
 Uma configuração AEO madura normalmente possui três camadas:
 

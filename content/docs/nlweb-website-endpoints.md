@@ -2,7 +2,7 @@
 title: "NLWeb Website Endpoints: Machine-Readable Interfaces for Agents"
 metaTitle: "NLWeb Website Endpoints for Agents"
 date: 2026-06-28
-weight: 173
+weight: 199
 category: "Architecture"
 description: "NLWeb gives websites natural-language endpoints for humans and AI agents. Learn how it uses Schema.org, RSS, MCP, and site data."
 metaDescription: "NLWeb gives websites natural-language endpoints for humans and AI agents. Learn how it uses Schema.org, RSS, MCP, and site data."

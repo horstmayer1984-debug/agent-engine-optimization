@@ -2,7 +2,7 @@
 title: "Cloudflare AI Labyrinth: qué significa para los rastreadores de IA y la AEO"
 metaTitle: "Cloudflare AI Labyrinth y AEO"
 date: 2026-05-23
-weight: 130
+weight: 153
 category: "Analysis"
 description: "Cloudflare AI Labyrinth utiliza rutas señuelo generadas por IA contra rastreadores no deseados. Aprenda cuándo ayuda, dónde puede dañar al AEO y cómo usarlo."
 metaDescription: "Cloudflare AI Labyrinth utiliza rutas señuelo generadas por IA contra rastreadores no deseados. Aprenda cuándo ayuda, dónde puede dañar al AEO y cómo usarlo."

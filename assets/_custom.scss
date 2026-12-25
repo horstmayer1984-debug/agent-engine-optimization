@@ -1877,3 +1877,36 @@ html[lang="zh-CN"] {
   --font-display: "Plus Jakarta Sans", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
   --font-body: "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
 }
+
+/* Visible breadcrumbs matching BreadcrumbList JSON-LD */
+.doc-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8125rem;
+  color: var(--text-dim);
+  margin: 0 0 1rem;
+}
+.doc-breadcrumb a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.doc-breadcrumb a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+.doc-breadcrumb span[aria-current="page"] {
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* Related guides section spacing */
+.related-guides {
+  margin: 3rem 0 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.related-guides h2 {
+  margin-top: 0;
+}

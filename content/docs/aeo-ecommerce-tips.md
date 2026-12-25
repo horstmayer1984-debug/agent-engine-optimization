@@ -2,7 +2,7 @@
 title: "12 Practical AEO Tips for Ecommerce Stores in 2026"
 metaTitle: "12 Practical AEO Tips for Ecommerce Stores in 2026"
 date: 2026-03-22
-weight: 31
+weight: 36
 category: "Guide"
 description: "Twelve actionable AEO tips for ecommerce stores. From atomic data structures and answer-first formatting to AI-specific KPIs and agentic readiness."
 metaDescription: "Twelve actionable AEO tips for ecommerce stores. From atomic data structures and answer-first formatting to AI-specific KPIs and agentic readiness."

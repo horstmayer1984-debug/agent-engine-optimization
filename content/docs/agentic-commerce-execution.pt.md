@@ -2,7 +2,7 @@
 title: "Comércio de agentes: criando uma camada de execução cruzada"
 metaTitle: "Guia de camadas de execução comercial do agente"
 date: 2026-03-22
-weight: 20
+weight: 21
 category: "Analysis"
 description: "Por que os dados estruturados do produto por si só não preparam um agente de loja. Como criar pagamentos determinísticos, bloqueios de estoque."
 metaDescription: "Por que os dados estruturados do produto por si só não preparam um agente de loja. Como criar pagamentos determinísticos, bloqueios de estoque."
@@ -20,7 +20,7 @@ O comércio eletrônico não vencerá a próxima onda de descobertas publicando 
 
 Isso muda o funcionamento do site.
 
-##Por que a camada de leitura não é suficiente
+## Por que a camada de leitura não é suficiente
 
 A maioria das equipes de comércio eletrônico ainda otimiza a camada de leitura e a confunde com preparação. Dados estruturados de produtos ajudam. Esquema rico ajuda. Uma cópia clara do produto ajuda. Nada disso cria transacionalidade por si só.
 
@@ -28,7 +28,7 @@ A camada de leitura informa ao agente o que existe. A [camada de execução](/pt
 
 O comércio de agentes não é apenas a descoberta de produtos com melhores metadados. É uma execução com estado. No momento em que um agente tenta reservar estoque, selecionar uma forma de envio, aplicar regras fiscais, anexar autorização de pagamento ou enviar um pedido, ele sai do problema de conteúdo e entra no problema de sistemas. Se sua arquitetura ainda depende de etapas de checkout visual, comportamento do navegador baseado em sessão ou mutações de carrinho pouco estruturadas, seu sistema não está pronto para o agente.
 
-##O que a camada de execução realmente exige
+## O que a camada de execução realmente exige
 
 A camada de execução precisa de contratos determinísticos. O inventário deve poder ser consultado em tempo real. Os prazos de reserva devem ser explícitos. O preço deve ser estável durante um período definido. As opções de envio devem ser resolvidas com base na geografia exata, não em uma cópia vaga. Os termos de devolução devem ser representados como condições executáveis ​​e legíveis por máquina, e não enterrados em prosa.
 

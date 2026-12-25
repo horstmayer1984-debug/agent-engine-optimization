@@ -2,7 +2,7 @@
 title: "Cómo crear un equipo AEO: funciones, habilidades y estructura"
 metaTitle: "Cómo crear un equipo AEO para agentes y búsqueda de IA"
 date: 2026-04-19
-weight: 113
+weight: 118
 category: "Guide"
 description: "Aprenda cómo crear un equipo AEO que abarque funciones de contenido, ingeniería, análisis, productos y gobernanza sin exceso de personal."
 metaDescription: "Descubra qué roles necesita un equipo AEO, qué habilidades contratar, cómo dividir la propiedad y cómo pasar de un operador individual a un equipo."

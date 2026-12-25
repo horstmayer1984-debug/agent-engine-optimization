@@ -2,7 +2,7 @@
 title: "Bild-SEO in einem Headless-CMS: Alternativtext, URL"
 metaTitle: "Bild-SEO in einem Headless-CMS: Alternativtext, URL"
 date: 2026-05-23
-weight: 146
+weight: 177
 category: "Guide"
 description: "Erfahren Sie, wie Sie mit Bild-SEO in einem Headless-CMS umgehen, einschließlich Alternativtext, Dateinamen, Bildunterschriften, responsiven Bildern und Daten."
 metaDescription: "Erfahren Sie, wie Sie mit Bild-SEO in einem Headless-CMS umgehen, einschließlich Alternativtext, Dateinamen, Bildunterschriften, responsiven Bildern und"
@@ -39,7 +39,7 @@ Weitere technische Anforderungen finden Sie unter [Headless CMS SEO](/de/docs/he
 | Dateityp | Browserleistung und -unterstützung |
 | Kontextspezifische Überschreibung | Ermöglicht seitenspezifischen Alternativtext |
 
-Googles [Best Practices für Bild-SEO] (https://developers.google.com/search/docs/appearance/google-images) empfiehlt beschreibenden Seiteninhalt, nützlichen Alternativtext, hochwertige Bilder und einen guten Seitenkontext.
+Googles [Best Practices für Bild-SEO](https://developers.google.com/search/docs/appearance/google-images) empfiehlt beschreibenden Seiteninhalt, nützlichen Alternativtext, hochwertige Bilder und einen guten Seitenkontext.
 
 ## Alt-Text im Headless-CMS
 
@@ -55,7 +55,7 @@ Gute Muster:
 
 Schlechtes Muster: Allgemeiner Alt-Text wird überall wiederverwendet, unabhängig vom Kontext.
 
-##Rendering-Checkliste
+## Rendering-Checkliste
 
 Die Schnittstelle sollte Folgendes darstellen:
 

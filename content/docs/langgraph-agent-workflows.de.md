@@ -2,7 +2,7 @@
 title: "LangGraph-Agent-Workflows: Was sie für AEO bedeuten"
 metaTitle: "LangGraph- und AEO-Agenten-Workflows"
 date: 2026-06-28
-weight: 178
+weight: 204
 category: "Architecture"
 description: "LangGraph ist beliebt für robuste Agenten-Workflows. Entdecken Sie, wie diagrammbasierte Agenten AEO und Routing verändern."
 metaDescription: "LangGraph ist beliebt für robuste Agenten-Workflows. Entdecken Sie, wie diagrammbasierte Agenten AEO und Routing verändern."
@@ -51,7 +51,7 @@ Beginnen Sie mit Aufgabenkarten, nicht mit Seitenkarten.
 
 Für den Handel stellt dies eine Verbindung zu [Trade Agent Attribution](/de/docs/agentic-commerce-attribution/) und [Trade Agent Policy Engines](/de/docs/merchant-agent-policy-engine/) her.
 
-##Workflow-SEO-Checkliste
+## Workflow-SEO-Checkliste
 
 | SEO-Element | Agenten-Workflow hinzufügen |
 |---|---|

@@ -2,7 +2,7 @@
 title: "Automação de browser headless: como funciona para agentes de IA, SEO e testes"
 metaTitle: "Automação de browser headless"
 date: 2026-05-13
-weight: 124
+weight: 141
 category: "Architecture"
 description: "Descubra como funciona a automação do navegador headless, por que os agentes de IA a usam e como o Playwright e o Puppeteer a apoiam."
 metaDescription: "Descubra como funciona a automação do navegador headless, por que os agentes de IA a usam e como o Playwright e o Puppeteer a apoiam."
@@ -19,7 +19,7 @@ keywords:
 
 A automação do navegador sem cabeça significa controlar um navegador real sem abrir uma janela visível. O navegador pode carregar páginas, executar JavaScript, clicar em botões, preencher formulários, inspecionar HTML renderizado e fazer capturas de tela em segundo plano. Isso o torna útil para auditorias de SEO, testes de controle de qualidade, monitoramento de comércio eletrônico e agentes de IA que precisam interagir com sites.
 
-##Como funciona um navegador sem cabeça?
+## Como funciona um navegador sem cabeça?
 
 Um script inicia um mecanismo de navegador, abre uma página, aguarda o estado correto, executa ações e retorna dados ou evidências. O navegador pode ser invisível, mas ainda se comporta muito mais como um usuário real do que como uma simples solicitação HTTP.
 
@@ -49,7 +49,7 @@ Exemplos:
 
 Os navegadores sem cabeça fazem parte da [camada de execução] prática (/docs/execution-layer/). Eles não substituem APIs, ferramentas MCP ou endpoints estruturados. Eles preenchem a lacuna quando uma tarefa existe apenas em uma interface web.
 
-##Automação de navegador sem cabeça para SEO
+## Automação de navegador sem cabeça para SEO
 
 As equipes de SEO usam navegadores headless quando o HTML simples não é suficiente. As páginas modernas normalmente carregam conteúdo, links, preços, filtros ou metadados após a execução do JavaScript.
 

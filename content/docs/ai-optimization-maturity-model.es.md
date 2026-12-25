@@ -2,7 +2,7 @@
 title: "El modelo de madurez de optimización de la IA: del SEO"
 metaTitle: "Modelo de madurez de optimización de IA"
 date: 2026-04-29
-weight: 129
+weight: 150
 category: "Framework"
 description: "Siete niveles, desde rastreable hasta verificable. Utilice este modelo de madurez para evaluar hasta qué punto ha progresado su sitio web hacia."
 metaDescription: "Siete niveles, desde rastreable hasta verificable. Utilice este modelo de madurez para evaluar hasta qué punto ha progresado su sitio web hacia."

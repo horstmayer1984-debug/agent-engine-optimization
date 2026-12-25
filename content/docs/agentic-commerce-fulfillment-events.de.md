@@ -2,7 +2,7 @@
 title: "Agentic Commerce Fulfillment-Events: Bestellungen"
 metaTitle: "Handels-Compliance-Veranstaltungen für Agenten"
 date: 2026-05-25
-weight: 156
+weight: 187
 category: "Architecture"
 description: "Finden Sie heraus, warum Erfüllungsereignisse im Agentenhandel wichtig sind und wie Agenten den Bestellstatus und die Lieferung benötigen."
 metaDescription: "Finden Sie heraus, warum Erfüllungsereignisse im Agentenhandel wichtig sind und wie Agenten den Bestellstatus und die Lieferung benötigen."

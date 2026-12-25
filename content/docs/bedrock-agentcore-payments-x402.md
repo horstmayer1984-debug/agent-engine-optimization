@@ -2,7 +2,7 @@
 title: "Amazon Bedrock AgentCore Payments: Why Managed x402 Changes Agent Commerce"
 metaTitle: "Bedrock AgentCore Payments and x402"
 date: 2026-05-12
-weight: 120
+weight: 133
 category: "Architecture"
 description: "Amazon Bedrock AgentCore Payments preview adds managed x402 handling, wallet connections, spending limits, and observability for autonomous agent transactions."
 metaDescription: "Amazon Bedrock AgentCore Payments preview adds managed x402 handling, wallet connections, spending limits, and observability for autonomous agent"

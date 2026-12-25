@@ -2,7 +2,7 @@
 title: "AI Citation Strategy: How to Become a Source Worth Referencing"
 metaTitle: "AI Citation Strategy: Earn Mentions in AI Answers"
 date: 2026-04-29
-weight: 131
+weight: 155
 category: "Guide"
 description: "Learn how to build an AI citation strategy with source-backed content, entity clarity, internal links, and answer-ready pages."
 metaDescription: "Build an AI citation strategy with clear content, original frameworks, source-backed claims, trust signals, and topical authority."

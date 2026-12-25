@@ -2,7 +2,7 @@
 title: "WPVibe WordPress MCP Server: Was er für agentenfähige CMS-Abläufe bedeutet"
 metaTitle: "WPVibe WordPress MCP Server"
 date: 2026-07-02
-weight: 197
+weight: 221
 category: "Tool"
 description: "WPVibe verbindet WordPress mit MCP-kompatiblen KI-Clients. Erfahren Sie, was es für agentenbereite CMS-Vorgänge, Genehmigungen und AEO bedeutet."
 metaDescription: "WPVibe verbindet WordPress mit MCP-kompatiblen KI-Clients. Erfahren Sie, was es für agentenbereite CMS-Vorgänge, Genehmigungen und AEO bedeutet."
@@ -20,7 +20,7 @@ WPVibe ist ein WordPress MCP-Server, der selbst gehostete WordPress-Sites mit MC
 
 ## Was WPVibe bietet
 
-Die [WPVibe-Site](https://wpvibe.ai/) beschreibt ein gehostetes MCP-Toolkit für WordPress. Das zugehörige [Vibe AI-Plugin auf WordPress.org] (https://wordpress.org/plugins/vibe-ai/) besagt, dass es selbst gehostete WordPress-Sites mit MCP-sprechenden KI-Assistenten verbindet.
+Die [WPVibe-Site](https://wpvibe.ai/) beschreibt ein gehostetes MCP-Toolkit für WordPress. Das zugehörige [Vibe AI-Plugin auf WordPress.org](https://wordpress.org/plugins/vibe-ai/) besagt, dass es selbst gehostete WordPress-Sites mit MCP-sprechenden KI-Assistenten verbindet.
 
 WPVibe listet Funktionen auf wie:
 
@@ -50,7 +50,7 @@ Dies stellt eine Verbindung zu [MCP vs. Agent API](/de/docs/mcp-vs-api-for-agent
 
 ## Das Zustimmungsmuster ist das wahre Signal
 
-Der Beitrag von WPVibe vom 1. Juli 2026 zu [sichtbaren Genehmigungen] (https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/) hebt ein Kernproblem für agentenbereite Websites hervor: KI mit Schreibzugriff benötigt Genehmigungstore, kein blindes Vertrauen.
+Der Beitrag von WPVibe vom 1. Juli 2026 zu [sichtbaren Genehmigungen](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/) hebt ein Kernproblem für agentenbereite Websites hervor: KI mit Schreibzugriff benötigt Genehmigungstore, kein blindes Vertrauen.
 
 Gute Agent-CMS-Workflows sollten:
 
@@ -104,4 +104,4 @@ Nicht direkt. Es kann die Workflow-Qualität und die Inhaltspflege verbessern, a
 
 ## Quellen
 
-Top-Quellen: [WPVibe](https://wpvibe.ai/), [Vibe AI-Plugin auf WordPress.org](https://wordpress.org/plugins/vibe-ai/) und [Update für sichtbare Genehmigungen von WPVibe](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/). Protokollkontext: [Modellkontextprotokolldokumentation] (https://modelcontextprotocol.io/docs/getting-started/intro).
+Top-Quellen: [WPVibe](https://wpvibe.ai/), [Vibe AI-Plugin auf WordPress.org](https://wordpress.org/plugins/vibe-ai/) und [Update für sichtbare Genehmigungen von WPVibe](https://wpvibe.ai/approvals-you-can-see-wpvibe-puts-the-panel-in-the-chat/). Protokollkontext: [Modellkontextprotokolldokumentation](https://modelcontextprotocol.io/docs/getting-started/intro).

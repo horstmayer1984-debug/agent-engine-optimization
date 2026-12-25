@@ -2,7 +2,7 @@
 title: "Visibilidad de marca de Adobe: qué significa para la optimización de búsqueda con IA"
 metaTitle: "Visibilidad de marca de Adobe y búsqueda con IA"
 date: 2026-06-28
-weight: 171
+weight: 197
 category: "Analysis"
 description: "Adobe Brand Visibility es una señal empresarial de junio de 2026 para la optimización de la búsqueda con IA. Aprenda qué rastrea, quién lo necesita y cómo."
 metaDescription: "Adobe Brand Visibility (anunciado el 17 de junio de 2026): qué mide, cómo une datos de Semrush con herramientas de contenido de Adobe y cómo prepararte."

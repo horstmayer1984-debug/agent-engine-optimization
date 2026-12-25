@@ -2,7 +2,7 @@
 title: "How to Build an AEO Team: Roles, Skills, and Organizational Structure"
 metaTitle: "How to Build an AEO Team for AI Search and Agents"
 date: 2026-04-19
-weight: 113
+weight: 118
 category: "Guide"
 description: "Learn how to build an AEO team across content, engineering, analytics, product, and governance roles without overstaffing."
 metaDescription: "Learn which roles an AEO team needs, what skills to hire, how to divide ownership, and how to scale from solo operator to enterprise team."

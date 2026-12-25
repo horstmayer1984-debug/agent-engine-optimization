@@ -2,7 +2,7 @@
 title: "LLM SEO: コンテンツを理解しやすくする方法"
 metaTitle: "LLM SEO: コンテンツを理解しやすくします"
 date: 2026-04-29
-weight: 124
+weight: 142
 category: "Guide"
 description: "LLM SEO は、言語モデルが正確な定義、一貫したエンティティ、説明的なタイトル、例を通じてコン​​テンツを理解するのに役立ちます。"
 metaDescription: "LLM SEO は、言語モデルが正確な定義、一貫したエンティティ、説明的なタイトル、例を通じてコン​​テンツを理解するのに役立ちます。"

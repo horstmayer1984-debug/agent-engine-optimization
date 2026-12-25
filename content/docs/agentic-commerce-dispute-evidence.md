@@ -2,7 +2,7 @@
 title: "Agentic Commerce Dispute Evidence: Audit Trails for AI Purchases"
 metaTitle: "Agentic Commerce Dispute Evidence"
 date: 2026-05-25
-weight: 157
+weight: 188
 category: "Analysis"
 description: "Learn why agentic commerce needs better dispute evidence, how AP2 and Verifiable Intent create audit trails, and what merchants should log."
 metaDescription: "Learn why agentic commerce needs better dispute evidence, how AP2 and Verifiable Intent create audit trails, and what merchants should log."

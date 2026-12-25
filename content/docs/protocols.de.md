@@ -2,7 +2,7 @@
 title: "KI-Agent-Protokolle zur Engine-Optimierung"
 metaTitle: "KI-Agent-Protokolle für AEO: MCP, A2A, x402, UCP"
 date: 2026-05-08
-weight: 115
+weight: 123
 category: "Architecture"
 description: "Vergleichen Sie MCP, A2A, x402, UCP, OpenAPI und agentenbereite APIs, um zu verstehen, welche Protokolle die Agent Engine Optimization-Infrastruktur unterstützen."
 metaDescription: "Vergleichen Sie MCP, A2A, x402, UCP, OpenAPI und agentenbereite APIs, um zu verstehen, welche Protokolle die Agent Engine Optimization-Infrastruktur"

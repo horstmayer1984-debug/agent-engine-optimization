@@ -2,7 +2,7 @@
 title: "Agentic Commerce Attribution: Measuring AI Referrals and Intent"
 metaTitle: "Agentic Commerce Attribution Guide"
 date: 2026-05-25
-weight: 151
+weight: 182
 category: "Guide"
 description: "Learn how agentic commerce changes attribution, why AI referrals are harder to measure, and what merchants should log across discovery, cart, and checkout."
 metaDescription: "Learn how agentic commerce changes attribution, why AI referrals are harder to measure, and what merchants should log across discovery, cart, and checkout."

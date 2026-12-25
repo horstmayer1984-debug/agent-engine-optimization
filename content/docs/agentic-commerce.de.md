@@ -2,7 +2,7 @@
 title: "Der Aufstieg des Agentenhandels: Warum AEO unerlässlich ist"
 metaTitle: "Agentic Commerce AEO: Wie KI-Agenten den Einkauf verändern"
 date: 2026-03-18
-weight: 12
+weight: 13
 category: "Analysis"
 description: "Entdecken Sie, wie Agent Commerce die Erkennung, den Warenkorbaufbau, den Checkout, die Auftragsabwicklung und die Handelsbereitschaft für Agenten verändert."
 metaDescription: "Entdecken Sie, wie Agent Commerce die Erkennung, den Warenkorbaufbau, den Checkout, die Auftragsabwicklung und die Handelsbereitschaft für Agenten verändert."

@@ -2,7 +2,7 @@
 title: "MCP レジストリ: サーバー検出の仕組み"
 metaTitle: "MCP レジストリ: サーバー検出の仕組み"
 date: 2026-05-17
-weight: 136
+weight: 166
 category: "Architecture"
 description: "公式 MCP レジストリとは何か、サーバー メタデータがどのように機能するか、ツールにとってレジストリの準備が重要である理由を学びます。"
 metaDescription: "公式 MCP レジストリとは何か、サーバー メタデータがどのように機能するか、ツールにとってレジストリの準備が重要である理由を学びます。"

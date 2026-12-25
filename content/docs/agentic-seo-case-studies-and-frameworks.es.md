@@ -2,7 +2,7 @@
 title: "Agentic SEO y AEO en la práctica: el caso de estudio de NVIDIA, marcos operativos y debates del sector"
 metaTitle: "Agentic SEO y AEO: caso de estudio de NVIDIA y marcos"
 date: 2026-11-19
-weight: 199
+weight: 223
 category: "Analysis"
 description: "Cómo funciona Agentic SEO en la práctica: análisis del caso de NVIDIA por The Prompting Company, el marco AEO de Addy Osmani y debates sobre atribución."
 metaDescription: "Cómo funciona Agentic SEO en la práctica: análisis del caso de NVIDIA por The Prompting Company, el marco AEO de Addy Osmani y debates sobre atribución."

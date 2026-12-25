@@ -2,7 +2,7 @@
 title: "Headless SEO CMS: lista de verificação técnica completa"
 metaTitle: "Headless SEO CMS: lista de verificação técnica completa"
 date: 2026-05-23
-weight: 140
+weight: 172
 category: "Guide"
 description: "Use esta lista de verificação de SEO do Headless CMS para controlar metadados, renderização, canônicos, mapas de sites, links internos, esquemas."
 metaDescription: "Use esta lista de verificação de SEO do Headless CMS para controlar metadados, renderização, canônicos, mapas de sites, links internos, esquemas."
@@ -42,7 +42,7 @@ Cada tipo de página indexável deve ter:
 
 Não deixe esses campos opcionais para modelos que dependem de pesquisa orgânica.
 
-##Lista de verificação de renderização
+## Lista de verificação de renderização
 
 | Requisito | Por que é importante |
 |---|---|
@@ -130,4 +130,4 @@ Lançamento sem metadados completos, canônicos, links internos e plano de mapa 
 
 ## Fontes
 
-Principais referências: [Google JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [Content SEO Technical Guide] (https://www.contentful.com/seo-guide/technical-seo/) e [Sanity SEO Guide] (https://www.sanity.io/seo-with-sanity).
+Principais referências: [Google JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), [Content SEO Technical Guide](https://www.contentful.com/seo-guide/technical-seo/) e [Sanity SEO Guide](https://www.sanity.io/seo-with-sanity).

@@ -2,7 +2,7 @@
 title: "Google Generative AI Search Guide 2026: Was wirklich zählt"
 metaTitle: "Google Generative AI Search Guide 2026"
 date: 2026-06-28
-weight: 175
+weight: 201
 category: "Guide"
 description: "Der KI-Suchleitfaden von Google für 2026 trennt nützliche SEO-Arbeit vom Hype. Erfahren Sie, was Sie beheben, was Sie ignorieren und wie Sie sich vorbereiten müssen."
 metaDescription: "Der KI-Suchleitfaden von Google für 2026 trennt nützliche SEO-Arbeit vom Hype. Erfahren Sie, was Sie beheben, was Sie ignorieren und wie Sie sich vorbereiten"
@@ -20,13 +20,13 @@ In den Leitlinien von Google für generative KI-Funktionen aus dem Jahr 2026 hei
 
 ## Was Google veröffentlicht hat
 
-Googles [Leitfaden zur Optimierung generativer KI-Funktionen in der Google-Suche] (https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) erklärt, wie Websitebesitzer über die Sichtbarkeit von KI-Funktionen wie KI-Übersichten und KI-Modus nachdenken sollten.
+Googles [Leitfaden zur Optimierung generativer KI-Funktionen in der Google-Suche](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) erklärt, wie Websitebesitzer über die Sichtbarkeit von KI-Funktionen wie KI-Übersichten und KI-Modus nachdenken sollten.
 
 Die zentrale Botschaft ist konservativ. Die Google-Suche verwendet crawlbare und öffentlich zugängliche Inhalte. Arbeiten, die die Eignung für die reguläre Suche erleichtern, tragen auch zur Eignung für generative KI-Suchfunktionen bei.
 
 Daher ist diese Seite für Teams wichtig, die widersprüchliche Ratschläge zu GEO, AEO, „llms.txt“, Markdown-Spiegeln und KI-spezifischem Markup sehen.
 
-##Was für die Sichtbarkeit der Google AI-Suche wirklich wichtig ist
+## Was für die Sichtbarkeit der Google AI-Suche wirklich wichtig ist
 
 | Bereich | Praktisches Handeln |
 |---|---|

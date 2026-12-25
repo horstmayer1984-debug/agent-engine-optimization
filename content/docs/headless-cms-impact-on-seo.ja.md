@@ -2,7 +2,7 @@
 title: "ヘッドレス CMS の SEO への影響: メリット、リスク"
 metaTitle: "ヘッドレスCMSのSEOへの影響：メリット・リスク・対策"
 date: 2026-05-23
-weight: 139
+weight: 171
 category: "Guide"
 description: "ヘッドレス CMS が SEO にどのような影響を与えるか、どこでランキングを向上させることができるか、可視性を損なう技術的リスクとは何か、ヘッドレス CMS を使用せずに起動する方法について説明します。"
 metaDescription: "ヘッドレスCMSがSEOに与える影響を解説。順位が改善する場面、可視性を損なう技術的リスク、トラフィックを失わずに公開する方法。"
@@ -51,7 +51,7 @@ Next.js のドキュメントでは、静的生成によりビルド時に HTML 
 - プレビュー URL はインデックスに登録されます
 - ファセット化された URL またはローカライズされた URL では重複が作成されます
 
-Google の [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) では、レンダリングされたコンテンツ、ブロックされた JavaScript、ステータス コード、インデックス作成シグナルが依然として重要である理由が説明されています。 headless はこれらのルールを排除しません。
+Google の [JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) では、レンダリングされたコンテンツ、ブロックされた JavaScript、ステータス コード、インデックス作成シグナルが依然として重要である理由が説明されています。 headless はこれらのルールを排除しません。
 
 ## ヘッドレス CMS SEO が失敗する場合が多い
 

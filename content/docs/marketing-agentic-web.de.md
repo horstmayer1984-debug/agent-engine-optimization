@@ -2,7 +2,7 @@
 title: "Marketingstrategien für das Agent Web"
 metaTitle: "Marketingstrategien für das Agent Web"
 date: 2026-03-22
-weight: 23
+weight: 31
 category: "Guide"
 description: "Wie sich Marketing von Überzeugung zu operativer Klarheit entwickeln muss. Deckt Content-Strategie und datengestützte Ansprüche ab."
 metaDescription: "Wie sich Marketing von Überzeugung zu operativer Klarheit entwickeln muss. Deckt Content-Strategie und datengestützte Ansprüche ab."

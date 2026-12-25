@@ -2,7 +2,7 @@
 title: "Agente de codificación GitHub Copilot: Cómo preparar"
 metaTitle: "Repositorios del agente de codificación GitHub Copilot"
 date: 2026-05-23
-weight: 137
+weight: 168
 category: "Guide"
 description: "El agente de codificación GitHub Copilot incorpora el trabajo del agente asíncrono a los flujos de trabajo de GitHub. Aprenda a estructurar repositorios."
 metaDescription: "El agente de codificación GitHub Copilot incorpora el trabajo del agente asíncrono a los flujos de trabajo de GitHub. Aprenda a estructurar repositorios."

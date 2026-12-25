@@ -2,7 +2,7 @@
 title: "Chrome WebMCP Origin Trial: Website Readiness Checklist"
 metaTitle: "Chrome WebMCP Origin Trial Checklist"
 date: 2026-06-28
-weight: 174
+weight: 200
 category: "Guide"
 description: "Chrome WebMCP is entering origin-trial territory. Use this readiness checklist for forms, tools, permissions, analytics, and agent-safe UX."
 metaDescription: "Chrome WebMCP is entering origin-trial territory. Use this readiness checklist for forms, tools, permissions, analytics, and agent-safe UX."

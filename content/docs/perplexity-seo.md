@@ -2,7 +2,7 @@
 title: "Perplexity SEO: How to Create Content Worth Citing"
 metaTitle: "Perplexity SEO: How to Create Content Worth Citing"
 date: 2026-04-29
-weight: 126
+weight: 145
 category: "Guide"
 description: "Perplexity SEO rewards clear, source-backed, structured content. How to create pages that citation-oriented AI search systems want to reference."
 metaDescription: "Perplexity SEO rewards clear, source-backed, structured content. How to create pages that citation-oriented AI search systems want to reference."

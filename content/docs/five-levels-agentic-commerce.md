@@ -2,7 +2,7 @@
 title: "The 5 Levels of Agentic Commerce: A Lifecycle Model"
 metaTitle: "The 5 Levels of Agentic Commerce: A Lifecycle Model"
 date: 2026-05-23
-weight: 149
+weight: 180
 category: "Framework"
 description: "Understand the five levels of agentic commerce across discovery, intent, delegation, cart, payment, policy, fulfillment, and loyalty."
 metaDescription: "Understand the five levels of agentic commerce across discovery, intent, delegation, cart, payment, policy, fulfillment, and loyalty."

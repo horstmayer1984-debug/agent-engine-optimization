@@ -2,7 +2,7 @@
 title: "Pagamentos Amazon Bedrock AgentCore: Por que negociar"
 metaTitle: "Pagamentos Bedrock AgentCore e x402"
 date: 2026-05-12
-weight: 120
+weight: 133
 category: "Architecture"
 description: "A visualização do Amazon Bedrock AgentCore Payments adiciona manipulação gerenciada de x402, conexões de carteira, limites de gastos e observabilidade."
 metaDescription: "A visualização do Amazon Bedrock AgentCore Payments adiciona manipulação gerenciada de x402, conexões de carteira, limites de gastos e observabilidade."

@@ -2,7 +2,7 @@
 title: "SEO de imagens em um CMS sem cabeça: texto alternativo, URL"
 metaTitle: "SEO de imagens em um CMS sem cabeça: texto alternativo, URL"
 date: 2026-05-23
-weight: 146
+weight: 177
 category: "Guide"
 description: "Aprenda como lidar com SEO de imagens em um CMS headless, incluindo texto alternativo, nomes de arquivos, legendas, imagens responsivas e dados."
 metaDescription: "Aprenda como lidar com SEO de imagens em um CMS headless, incluindo texto alternativo, nomes de arquivos, legendas, imagens responsivas e dados."
@@ -55,7 +55,7 @@ Bons padrões:
 
 Padrão incorreto: texto alternativo genérico reutilizado em qualquer lugar, independentemente do contexto.
 
-##Lista de verificação de renderização
+## Lista de verificação de renderização
 
 A interface deve representar:
 
@@ -106,4 +106,4 @@ Imagens decorativas podem usar texto alternativo vazio. Imagens informativas pre
 
 ## Fontes
 
-Principais referências: [Práticas recomendadas de SEO para imagens do Google] (https://developers.google.com/search/docs/appearance/google-images), [Metadados suportados por imagens do Google] (https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata) e [Documentos de otimização de imagens Next.js] (https://nextjs.org/docs/pages/api-reference/components/image).
+Principais referências: [Práticas recomendadas de SEO para imagens do Google](https://developers.google.com/search/docs/appearance/google-images), [Metadados suportados por imagens do Google](https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata) e [Documentos de otimização de imagens Next.js](https://nextjs.org/docs/pages/api-reference/components/image).

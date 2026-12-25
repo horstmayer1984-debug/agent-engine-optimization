@@ -2,7 +2,7 @@
 title: "Atribuição de negociação do agente: Medindo referências"
 metaTitle: "Guia de atribuição de negociação de agentes"
 date: 2026-05-25
-weight: 151
+weight: 182
 category: "Guide"
 description: "Descubra como a negociação de agentes muda a atribuição, por que os benchmarks de IA são mais difíceis de medir e o que os traders devem registrar."
 metaDescription: "Descubra como a negociação de agentes muda a atribuição, por que os benchmarks de IA são mais difíceis de medir e o que os traders devem registrar."

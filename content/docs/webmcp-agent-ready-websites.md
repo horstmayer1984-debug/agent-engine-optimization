@@ -3,7 +3,7 @@ title: "WebMCP for Agent-Ready Websites"
 metaTitle: "WebMCP for Agent-Ready Websites: Implementation Guide"
 date: 2026-05-17
 lastmod: 2026-11-28
-weight: 109
+weight: 111
 category: "Architecture"
 description: "WebMCP lets websites expose browser-native tools for AI agents. Learn when to use WebMCP, how it differs from MCP, and how to prepare."
 metaDescription: "WebMCP lets sites expose browser-native tools. Covers Nov 2026 experimental tooling (AI SDK, mcp-handler, agent-browser) and Chrome testing flags."

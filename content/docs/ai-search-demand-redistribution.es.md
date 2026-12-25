@@ -2,7 +2,7 @@
 title: "Redistribución de la demanda de búsqueda con IA: por qué"
 metaTitle: "Redistribución de la demanda de búsqueda de IA y AEO"
 date: 2026-07-02
-weight: 196
+weight: 220
 category: "Analysis"
 description: "La búsqueda con IA está redistribuyendo la demanda entre tipos de consultas e industrias. Descubra qué deberían medir los equipos de SEO y AEO más allá."
 metaDescription: "La búsqueda con IA está redistribuyendo la demanda entre tipos de consultas e industrias. Descubra qué deberían medir los equipos de SEO y AEO más allá."

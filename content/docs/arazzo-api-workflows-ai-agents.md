@@ -2,7 +2,7 @@
 title: "Arazzo API Workflows for AI Agents"
 metaTitle: "Arazzo API Workflows for AI Agents: AEO Guide"
 date: 2026-05-17
-weight: 115
+weight: 122
 category: "Architecture"
 description: "Arazzo defines machine-readable API workflows on top of OpenAPI. Learn why it matters for AI agents, MCP, and execution-layer SEO."
 metaDescription: "Arazzo defines machine-readable API workflows on top of OpenAPI. Learn why it matters for AI agents, MCP, and execution-layer SEO."

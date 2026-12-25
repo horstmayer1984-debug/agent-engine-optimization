@@ -2,7 +2,7 @@
 title: "Relação de referência de rastreamento de IA: como medir valor"
 metaTitle: "Taxa de rastreamento de IA para referência para AEO"
 date: 2026-07-02
-weight: 190
+weight: 214
 category: "Guide"
 description: "O relacionamento de rastreamento para referência da IA ​​mostra se os rastreadores retornam valor. Aprenda como medir o tráfego do rastreador de IA antes de bloqueá-lo."
 metaDescription: "O relacionamento de rastreamento para referência da IA ​​mostra se os rastreadores retornam valor. Aprenda como medir o tráfego do rastreador de IA antes de"
@@ -28,7 +28,7 @@ AI crawl-to-referral ratio = AI crawler requests / AI referral visits
 
 Se um bot rastrear 10.000 páginas e a superfície de IA relacionada enviar 100 acessos, a proporção será de 100:1. Se você rastrear 10.000 páginas e enviar uma visita, a proporção será de 10.000:1.
 
-O [anúncio do Attribution Business Insights] (https://blog.cloudflare.com/attribution-business-insights/) da Cloudflare afirma que viu proporções de rastreadores de IA variando de 118:1 a quase 50.000:1 em torno de sua análise do Dia da Independência de Conteúdo de 2025. O número exato em seu site varia dependendo do setor, tipo de página, política de rastreamento e demanda da marca.
+O [anúncio do Attribution Business Insights](https://blog.cloudflare.com/attribution-business-insights/) da Cloudflare afirma que viu proporções de rastreadores de IA variando de 118:1 a quase 50.000:1 em torno de sua análise do Dia da Independência de Conteúdo de 2025. O número exato em seu site varia dependendo do setor, tipo de página, política de rastreamento e demanda da marca.
 
 ## Por que é importante para os AEOs
 

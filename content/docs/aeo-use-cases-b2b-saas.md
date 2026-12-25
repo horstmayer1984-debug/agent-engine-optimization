@@ -2,7 +2,7 @@
 title: "Agent Engine Optimization Use Cases for B2B SaaS in 2026"
 metaTitle: "Agent Engine Optimization Use Cases for B2B SaaS in 2026"
 date: 2026-03-19
-weight: 21
+weight: 23
 category: "Guide"
 description: "How B2B SaaS companies benefit from AEO: AI agents research vendors, compare features, validate compliance, and initiate demos autonomously."
 metaDescription: "How B2B SaaS companies benefit from AEO: AI agents research vendors, compare features, validate compliance, and initiate demos autonomously."

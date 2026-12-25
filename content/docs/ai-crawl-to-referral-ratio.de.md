@@ -2,7 +2,7 @@
 title: "KI-Trace-Referenz-Beziehung: So messen Sie den Wert"
 metaTitle: "KI-Crawling-Referenz-Verhältnis für AEO"
 date: 2026-07-02
-weight: 190
+weight: 214
 category: "Guide"
 description: "Die KI-Crawling-zu-Referenz-Beziehung zeigt, ob Crawler einen Wert zurückgeben. Erfahren Sie, wie Sie den AI-Tracker-Verkehr messen, bevor Sie ihn blockieren."
 metaDescription: "Die KI-Crawling-zu-Referenz-Beziehung zeigt, ob Crawler einen Wert zurückgeben. Erfahren Sie, wie Sie den AI-Tracker-Verkehr messen, bevor Sie ihn blockieren."
@@ -28,7 +28,7 @@ AI crawl-to-referral ratio = AI crawler requests / AI referral visits
 
 Wenn ein Bot 10.000 Seiten crawlt und die zugehörige KI-Oberfläche 100 Treffer sendet, beträgt das Verhältnis 100:1. Wenn Sie 10.000 Seiten crawlen und einen Besuch senden, beträgt das Verhältnis 10.000:1.
 
-In der [Ankündigung von Attribution Business Insights] (https://blog.cloudflare.com/attribution-business-insights/) von Cloudflare heißt es, dass im Rahmen der Analyse zum Content Independence Day 2025 KI-Crawler-Verhältnisse zwischen 118:1 und fast 50.000:1 festgestellt wurden. Die genaue Anzahl auf Ihrer Website variiert je nach Branche, Seitentyp, Crawling-Richtlinie und Markennachfrage.
+In der [Ankündigung von Attribution Business Insights](https://blog.cloudflare.com/attribution-business-insights/) von Cloudflare heißt es, dass im Rahmen der Analyse zum Content Independence Day 2025 KI-Crawler-Verhältnisse zwischen 118:1 und fast 50.000:1 festgestellt wurden. Die genaue Anzahl auf Ihrer Website variiert je nach Branche, Seitentyp, Crawling-Richtlinie und Markennachfrage.
 
 ## Warum es für AEOs wichtig ist
 

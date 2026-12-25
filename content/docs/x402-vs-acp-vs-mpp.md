@@ -2,7 +2,7 @@
 title: "x402 vs ACP vs MPP: Payment Layer, Checkout Layer, Machine Payment Layer"
 metaTitle: "x402 vs ACP vs MPP: Protocol Comparison"
 date: 2026-05-08
-weight: 119
+weight: 130
 category: "Architecture"
 description: "Compare x402, ACP, and MPP for AI agent payments, including HTTP micropayments, agent checkout, sessions, streaming, fiat, and stablecoins."
 metaDescription: "Compare x402, ACP, and MPP for AI agent payments, including HTTP micropayments, agent checkout, sessions, streaming, fiat, and stablecoins."

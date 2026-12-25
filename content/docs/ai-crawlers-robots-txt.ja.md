@@ -2,7 +2,7 @@
 title: "AI クローラーと robots.txt: 何を許可し、何をブロックするか"
 metaTitle: "AIクローラーとrobots.txt：許可・ブロックの判断ガイド"
 date: 2026-05-17
-weight: 129
+weight: 149
 category: "Guide"
 description: "robots.txt ファイルが AI クローラーにどのような影響を与えるか、OAI-SearchBot が ChatGPT 検索にとって重要である理由、およびパブリッシャーがどのように影響するかを調べてください。"
 metaDescription: "robots.txtがAIクローラーに与える影響、ChatGPT検索でOAI-SearchBotが重要な理由、パブリッシャー向けの現実的なクロール方針の選び方を解説します。"
@@ -28,7 +28,7 @@ Google は、「robots.txt」を、自動クローラーにサイトのどの部
 - [OpenAI: ChatGPT による製品の発見を支援](https://openai.com/chatgpt/search-product-discovery/)
 - [OpenAI ヘルプ: ChatGPT 検索](https://help.openai.com/en/articles/9237897-chatgpt-search)
 
-##AI トラッカーは単一のものではありません
+## AI トラッカーは単一のものではありません
 
 ボットが異なれば、実行する仕事も異なります。 OpenAIによると、「OAI-SearchBot」はChatGPT SearchでWebサイトを表示するために使用されており、基本モデルのトレーニングに使用されるクローラーではないという。サイト所有者は、他の自動化された使用に異なるルールを適用しながら、検索の可視性を求める場合があるため、この区別は重要です。
 

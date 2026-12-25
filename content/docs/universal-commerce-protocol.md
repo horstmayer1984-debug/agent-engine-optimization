@@ -2,7 +2,7 @@
 title: "Universal Commerce Protocol (UCP): A Practical Guide"
 metaTitle: "Universal Commerce Protocol (UCP): A Practical Guide"
 date: 2026-05-17
-weight: 132
+weight: 159
 category: "Architecture"
 description: "Learn what the Universal Commerce Protocol is, how UCP handles agentic commerce workflows, and what merchants should prepare before adoption."
 metaDescription: "Learn what the Universal Commerce Protocol is, how UCP handles agentic commerce workflows, and what merchants should prepare before adoption."

@@ -54,7 +54,7 @@ Lernrahmen wie LangGraph und CrewAI. Verstehen Sie, wie mehrere spezialisierte A
 
 Stellen Sie ein Agentensystem in einem echten Workflow bereit. Kümmern Sie sich um Fehlerbehebung, Überwachung, Kostenmanagement und Qualitätsbewertung. Spezialisieren Sie sich auf eine Branche, in der Sie über Fachkenntnisse verfügen.
 
-Der [Multi-Agent AEO-Artikel] (/docs/multi-agent-aeo/) erläutert Orchestrierungsmuster, die für webbasierte Systeme relevant sind.
+Der [Multi-Agent AEO-Artikel](/docs/multi-agent-aeo/) erläutert Orchestrierungsmuster, die für webbasierte Systeme relevant sind.
 
 ## Entwicklung des Geschäftsmodells
 
@@ -80,7 +80,7 @@ Verbringen Sie 30 Minuten am Tag damit, die Fähigkeiten neuer Agenten in Ihrer 
 
 ## Was das für AEOs bedeutet
 
-Die Agent-Engine-Optimierung selbst ist eine Praxis, die von dieser Vorbereitung profitiert. Die von Ihnen optimierten Websites, APIs und Datenstrukturen müssen diese immer leistungsfähigeren Agentensysteme bedienen. Wenn Sie verstehen, wie Agenten intern arbeiten, können Sie die Schnittstellen, die sie verwenden können, besser gestalten. Der [Leitfaden zur Ausführungsebene] (/docs/execution-layer/) erläutert die technischen Anforderungen. Das [AEO Readiness Audit] (/docs/audit/) bewertet den aktuellen Status Ihrer digitalen Infrastruktur.
+Die Agent-Engine-Optimierung selbst ist eine Praxis, die von dieser Vorbereitung profitiert. Die von Ihnen optimierten Websites, APIs und Datenstrukturen müssen diese immer leistungsfähigeren Agentensysteme bedienen. Wenn Sie verstehen, wie Agenten intern arbeiten, können Sie die Schnittstellen, die sie verwenden können, besser gestalten. Der [Leitfaden zur Ausführungsebene](/docs/execution-layer/) erläutert die technischen Anforderungen. Das [AEO Readiness Audit](/docs/audit/) bewertet den aktuellen Status Ihrer digitalen Infrastruktur.
 
 ---
 

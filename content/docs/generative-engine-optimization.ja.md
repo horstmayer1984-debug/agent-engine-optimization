@@ -2,7 +2,7 @@
 title: "Generative Engine Optimization（GEO）とは？"
 metaTitle: "Generative Engine Optimization（GEO）とは？仕組みと対策"
 date: 2026-11-25
-weight: 121
+weight: 134
 category: "Framework"
 description: "Generative Engine Optimization（GEO）は、AI生成回答においてブランドや情報源が検索・統合・引用される確率を高める手法です。SEOやAEOとの違いも解説します。"
 metaDescription: "GEOの定義、AIが情報源を選び引用する仕組み、SEO・AEOとの違い、実践チェックリストを解説します。"

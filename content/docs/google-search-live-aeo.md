@@ -2,7 +2,7 @@
 title: "Google Search Live and AEO: How Real-Time AI Search Changes Content"
 metaTitle: "Google Search Live AEO: Real-Time AI Search Guide"
 date: 2026-05-23
-weight: 138
+weight: 170
 category: "Analysis"
 description: "Google Search Live brings voice-led AI Mode interactions into Search. Learn what it means for AEO, content structure, local intent, and answer-friendly pages."
 metaDescription: "Google Search Live brings voice-led AI Mode interactions into Search. Learn what it means for AEO, content structure, local intent, and answer-friendly pages."

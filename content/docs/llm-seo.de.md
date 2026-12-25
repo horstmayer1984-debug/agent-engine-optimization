@@ -2,7 +2,7 @@
 title: "LLM-SEO: Inhalte für Sprachmodelle verständlicher machen"
 metaTitle: "LLM-SEO: Inhalte für Sprachmodelle"
 date: 2026-04-29
-weight: 124
+weight: 142
 category: "Guide"
 description: "LLM SEO hilft Sprachmodellen, Ihre Inhalte durch präzise Definitionen, konsistente Entitäten, beschreibende Titel und Beispiele zu verstehen."
 metaDescription: "LLM SEO hilft Sprachmodellen, Ihre Inhalte durch präzise Definitionen, konsistente Entitäten, beschreibende Titel und Beispiele zu verstehen."

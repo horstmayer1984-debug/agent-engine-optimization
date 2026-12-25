@@ -2,7 +2,7 @@
 title: "Perplexity SEO: 引用価値のあるコンテンツを作成する方法"
 metaTitle: "Perplexity SEO: 引用価値のあるコンテンツを作成する方法"
 date: 2026-04-29
-weight: 126
+weight: 145
 category: "Guide"
 description: "Perplexity SEO では、構造化され、明確で、ソースに裏付けられたコンテンツが評価されます。 AI検索システムがターゲットとするページの作り方。"
 metaDescription: "Perplexity SEO では、構造化され、明確で、ソースに裏付けられたコンテンツが評価されます。 AI検索システムがターゲットとするページの作り方。"

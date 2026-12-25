@@ -11,7 +11,7 @@ keywords:
   - "DNS rebinding"
   - "CVE-2026-77359"
 date: 2026-11-22
-weight: 205
+weight: 229
 category: "Seguridad"
 ---
 

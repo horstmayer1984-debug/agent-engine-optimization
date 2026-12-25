@@ -2,7 +2,7 @@
 title: "Agentic Commerce Protocol (ACP): Was Händler wissen müssen"
 metaTitle: "Agentic Commerce Protocol (ACP) für Händler"
 date: 2026-05-17
-weight: 133
+weight: 160
 category: "Architecture"
 description: "Was das Agentic Commerce Protocol ist, wo ACP im KI-Checkout steht und wie Händler es mit anderen Commerce-Protokollen vergleichen."
 metaDescription: "Was das Agentic Commerce Protocol ist, wo ACP im KI-Checkout steht und wie Händler es mit anderen Commerce-Protokollen vergleichen."
@@ -49,7 +49,7 @@ Das ACP wird relevant, wenn:
 
 Dieser letzte Punkt wird leicht unterschätzt. Die Zahlung ersetzt keine fehlerhaften Produktdaten. [ChatGPT Product Recommendations SEO Checklist](/de/docs/chatgpt-product-recommendations-seo/) erklärt, was vor der Auswahl passieren muss.
 
-##Was sollten Händler zuerst vorbereiten?
+## Was sollten Händler zuerst vorbereiten?
 
 | Vorbereitungsbereich | Warum ist es wichtig |
 |---|---|

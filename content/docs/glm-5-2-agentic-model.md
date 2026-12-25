@@ -2,7 +2,7 @@
 title: "GLM-5.2 for Agentic Workflows: What AEO Teams Should Know"
 metaTitle: "GLM-5.2 Agentic Workflows: AEO Testing Guide"
 date: 2026-06-28
-weight: 184
+weight: 210
 category: "Analysis"
 description: "GLM-5.2 is trending on Hugging Face. Learn what large agentic models mean for AEO, local deployment, tool use, and website readiness."
 metaDescription: "GLM-5.2 is trending on Hugging Face. Learn what large agentic models mean for AEO, local deployment, tool use, and website readiness."

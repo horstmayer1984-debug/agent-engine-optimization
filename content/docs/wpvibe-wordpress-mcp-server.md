@@ -2,7 +2,7 @@
 title: "WPVibe WordPress MCP Server: What It Means for Agent-Ready CMS Workflows"
 metaTitle: "WPVibe WordPress MCP Server and AEO"
 date: 2026-07-02
-weight: 197
+weight: 221
 category: "Tool"
 description: "WPVibe connects WordPress to MCP-compatible AI clients. Learn what it means for agent-ready CMS operations, approvals, and AEO."
 metaDescription: "WPVibe connects WordPress to MCP-compatible AI clients. Learn what it means for agent-ready CMS operations, approvals, and AEO."

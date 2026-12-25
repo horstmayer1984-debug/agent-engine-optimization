@@ -10,7 +10,7 @@ keywords:
   - privacidad del sitio web
   - protección de datos
 date: 2026-03-08
-weight: 100
+weight: 101
 category: "Guide"
 ---
 **Última actualización:** marzo de 2026

@@ -2,7 +2,7 @@
 title: "Explicación del muestreo de MCP: cómo los servidores solicitan"
 metaTitle: "Explicación del muestreo de MCP: cómo los servidores solicitan"
 date: 2026-05-23
-weight: 133
+weight: 161
 category: "Architecture"
 description: "MCP Sampling permite a los servidores solicitar generaciones de modelos a través de un cliente. Descubra cómo funciona, dónde ayuda y por qué es importante."
 metaDescription: "MCP Sampling permite a los servidores solicitar generaciones de modelos a través de un cliente. Descubra cómo funciona, dónde ayuda y por qué es importante."

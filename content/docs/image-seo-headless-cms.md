@@ -2,7 +2,7 @@
 title: "Image SEO in a Headless CMS: Alt Text, URLs, and Performance"
 metaTitle: "Image SEO in a Headless CMS: Alt Text, URLs, and Performance"
 date: 2026-05-23
-weight: 146
+weight: 177
 category: "Guide"
 description: "Learn how to handle image SEO in a headless CMS, including alt text, filenames, captions, responsive images, structured data, caching, and CDN delivery."
 metaDescription: "Learn how to handle image SEO in a headless CMS, including alt text, filenames, captions, responsive images, structured data, caching, and CDN delivery."

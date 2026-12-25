@@ -2,7 +2,7 @@
 title: "Cloudflare Monetization Gateway and x402: What It Means for Agent Payments"
 metaTitle: "Cloudflare Monetization Gateway and x402"
 date: 2026-07-02
-weight: 191
+weight: 215
 category: "Analysis"
 description: "Cloudflare's Monetization Gateway uses x402 to charge for pages, APIs, datasets, and MCP tools. Learn the AEO and agent-payment impact."
 metaDescription: "Cloudflare's Monetization Gateway uses x402 to charge for pages, APIs, datasets, and MCP tools. Learn the AEO and agent-payment impact."

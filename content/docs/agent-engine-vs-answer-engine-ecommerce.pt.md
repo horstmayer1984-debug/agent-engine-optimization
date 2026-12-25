@@ -2,7 +2,7 @@
 title: "Otimização do mecanismo do agente versus otimização do mecanismo"
 metaTitle: "Otimização de agente versus mecanismo de resposta para comércio"
 date: 2026-03-22
-weight: 34
+weight: 39
 category: "Framework"
 description: "O Answer Engine Optimization faz com que sua loja seja citada. Agent Engine Optimization permite que você faça transações em sua loja. A distinção é."
 metaDescription: "O Answer Engine Optimization faz com que sua loja seja citada. Agent Engine Optimization permite que você faça transações em sua loja. A distinção é."
@@ -18,7 +18,7 @@ A sigla AEO tem dois significados diferentes em 2026. A maior parte do mercado a
 
 Para o comércio eletrônico, ambos os significados são importantes. Mas eles resolvem problemas diferentes, exigem trabalho técnico diferente e operam em prazos diferentes.
 
-##Otimização do mecanismo de resposta: receba uma cotação
+## Otimização do mecanismo de resposta: receba uma cotação
 
 Answer Engine Optimization é a camada de leitura. Seu foco é tornar seu conteúdo detectável, extraível e citável usando sistemas de inteligência artificial que geram respostas.
 
@@ -26,7 +26,7 @@ O trabalho inclui a implementação de dados estruturados com JSON-LD, a escrita
 
 É aqui que a maioria das marcas de comércio eletrônico deveria começar. As técnicas estão maduras, os resultados podem ser medidos em questão de semanas e baseiam-se no trabalho de SEO existente. Uma loja que faz bem a otimização do mecanismo de resposta é recomendada quando os compradores pedem conselhos sobre produtos aos sistemas de IA.
 
-##Otimização do Agent Engine: execute transações por meio
+## Otimização do Agent Engine: execute transações por meio
 
 Agent Engine Optimization é a [camada de execução](/pt/docs/execution-layer/). Seu foco é tornar sua loja não apenas legível, mas também acionável por agentes autônomos que comparam produtos, verificam estoque, validam políticas e concluem compras em nome dos usuários.
 

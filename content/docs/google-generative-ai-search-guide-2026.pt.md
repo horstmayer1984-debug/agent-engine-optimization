@@ -2,7 +2,7 @@
 title: "Guia de pesquisa de IA generativa do Google 2026: eis"
 metaTitle: "Guia de pesquisa de IA generativa do Google 2026"
 date: 2026-06-28
-weight: 175
+weight: 201
 category: "Guide"
 description: "O guia de pesquisa de IA do Google para 2026 separa o trabalho útil de SEO do hype. Aprenda o que consertar, o que ignorar e como se preparar."
 metaDescription: "O guia de pesquisa de IA do Google para 2026 separa o trabalho útil de SEO do hype. Aprenda o que consertar, o que ignorar e como se preparar."
@@ -20,13 +20,13 @@ A orientação de 2026 do Google sobre recursos generativos de IA diz que os fun
 
 ## O que o Google publicou
 
-O [Guia para otimizar recursos de IA generativos na Pesquisa Google] (https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) do Google explica como os proprietários de sites devem pensar sobre a visibilidade dos recursos de IA, como visões gerais de IA e modo de IA.
+O [Guia para otimizar recursos de IA generativos na Pesquisa Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) do Google explica como os proprietários de sites devem pensar sobre a visibilidade dos recursos de IA, como visões gerais de IA e modo de IA.
 
 A mensagem central é conservadora. A Pesquisa Google usa conteúdo rastreável e acessível publicamente. O trabalho que ajuda na elegibilidade para pesquisa regular também ajuda na elegibilidade para recursos de pesquisa generativos de IA.
 
 Isso torna esta página importante para as equipes que veem conselhos conflitantes sobre GEO, AEO, `llms.txt`, espelhos Markdown e marcação específica de IA.
 
-##O que realmente importa para a visibilidade da pesquisa de IA do Google
+## O que realmente importa para a visibilidade da pesquisa de IA do Google
 
 | Área | Ação prática |
 |---|---|

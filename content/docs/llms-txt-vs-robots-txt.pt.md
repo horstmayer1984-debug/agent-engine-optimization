@@ -2,7 +2,7 @@
 title: "llms.txt vs robots.txt: a diferença prática para AEO"
 metaTitle: "llms.txt vs robots.txt: a diferença prática para AEO"
 date: 2026-05-17
-weight: 130
+weight: 154
 category: "Guide"
 description: "Compare llms.txt e robots.txt, o que cada arquivo faz, como eles são diferentes e como os proprietários de sites devem usar ambos sem confundi-los."
 metaDescription: "Compare llms.txt e robots.txt, o que cada arquivo faz, como eles são diferentes e como os proprietários de sites devem usar ambos sem confundi-los."

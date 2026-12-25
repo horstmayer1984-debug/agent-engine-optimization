@@ -2,7 +2,7 @@
 title: "The Rise of Agentic Commerce: Why AEO Is Essential for Brands in 2026"
 metaTitle: "Agentic Commerce AEO: How AI Agents Change Buying"
 date: 2026-03-18
-weight: 12
+weight: 13
 category: "Analysis"
 description: "Learn how agentic commerce changes discovery, cart building, payment, fulfillment, and merchant readiness for AI buying agents."
 metaDescription: "Learn how agentic commerce changes brand competition when AI agents compare, select, transact, and optimize purchases for users."

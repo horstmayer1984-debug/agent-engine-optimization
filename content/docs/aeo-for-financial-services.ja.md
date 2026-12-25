@@ -3,7 +3,7 @@ title: "金融サービス向け AEO: 代理店の準備"
 metaTitle: "金融サービス向け AEO: 代理店の準備"
 date: 2026-05-13
 lastmod: 2026-11-28
-weight: 105
+weight: 107
 category: "Industry"
 description: "銀行、フィンテック、アドバイザー、金融プラットフォームが AI エージェント向けにコンテンツ、開示、API、信頼シグナルをどのように準備できるか。"
 metaDescription: "銀行・フィンテックがAIエージェント向けにAPIとガバナンスを整備する方法。2026年11月更新：ChaseとWells FargoのサードパーティAIエージェント制限を追加。"

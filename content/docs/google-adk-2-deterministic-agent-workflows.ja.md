@@ -2,7 +2,7 @@
 title: "Google ADK 2.0 と決定論的なエージェント ワークフロー"
 metaTitle: "Google ADK 2.0 決定論的エージェント ワークフロー"
 date: 2026-07-02
-weight: 194
+weight: 218
 category: "Architecture"
 description: "Google ADK 2.0 は、信頼できるエージェントのための決定論的なワークフローを重視しています。 AEO、実行パス、承認にとっての意味を学びましょう。"
 metaDescription: "Google ADK 2.0 は、信頼できるエージェントのための決定論的なワークフローを重視しています。 AEO、実行パス、承認にとっての意味を学びましょう。"

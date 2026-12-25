@@ -10,7 +10,7 @@ keywords:
   - "envenenamiento de herramientas"
   - "OWASP LLM01"
 date: 2026-11-22
-weight: 204
+weight: 228
 category: "Seguridad"
 ---
 

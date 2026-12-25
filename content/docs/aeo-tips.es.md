@@ -2,7 +2,7 @@
 title: "12 consejos prácticos de AEO para sitios web preparados"
 metaTitle: "12 consejos prácticos de AEO para sitios web preparados"
 date: 2026-05-08
-weight: 116
+weight: 124
 category: "Guide"
 description: "Utilice 12 consejos prácticos de AEO para facilitar que los agentes de IA descubran, comprendan, verifiquen, confíen y actúen en los sitios web mediante."
 metaDescription: "Utilice 12 consejos prácticos de AEO para facilitar que los agentes de IA descubran, comprendan, verifiquen, confíen y actúen en los sitios web mediante."

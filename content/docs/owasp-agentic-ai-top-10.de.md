@@ -2,7 +2,7 @@
 title: "OWASP Agentic AI Top 10 und AEO-Sicherheit"
 metaTitle: "OWASP Agentic AI Top 10 und AEO-Sicherheit"
 date: 2026-05-17
-weight: 117
+weight: 127
 category: "Guide"
 description: "OWASP Agentic AI Top 10 erklärt die Risiken autonomer Agenten. Finden Sie heraus, wie AEO-Teams mit Agentur, Tools und Speicher umgehen sollten."
 metaDescription: "OWASP Agentic AI Top 10 erklärt die Risiken autonomer Agenten. Finden Sie heraus, wie AEO-Teams mit Agentur, Tools und Speicher umgehen sollten."
@@ -59,7 +59,7 @@ Das Ziel besteht nicht darin, den Agentenzugriff zu verhindern. Das Ziel besteht
 
 Der [Agent Observability Guide](/de/docs/agent-observability-guardrails/) behandelt die Überwachung ausführlicher.
 
-##Übermäßige Entscheidungsfreiheit
+## Übermäßige Entscheidungsfreiheit
 
 Übermäßige Handlungsfähigkeit liegt vor, wenn ein Agent mehr tun kann, als der Benutzer oder das Unternehmen beabsichtigt hat. In AEO-Begriffen ist dies der Unterschied zwischen „Verfügbarkeit prüfen“ und „Buchen und Bezahlen ohne Bestätigung“.
 
@@ -71,7 +71,7 @@ Begrenzte Berechtigungen verwenden:
 - Sandkasten vor der Produktion
 - menschliche Zustimmung angesichts irreversibler Handlungen
 
-Im [MCP-Autorisierungsleitfaden] (/docs/mcp-authorization-oauth-ai-agents/) wird erläutert, wie Bereiche dazu beitragen, die Tools einzuschränken.
+Im [MCP-Autorisierungsleitfaden](/docs/mcp-authorization-oauth-ai-agents/) wird erläutert, wie Bereiche dazu beitragen, die Tools einzuschränken.
 
 ## Tool- und Workflow-RisikenAgent-Tools sollten als Produktions-APIs und nicht als Demo-Verknüpfungen konzipiert werden.
 

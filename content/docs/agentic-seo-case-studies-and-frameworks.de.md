@@ -2,7 +2,7 @@
 title: "Agentic SEO und AEO in der Praxis: Die NVIDIA-Fallstudie, Frameworks und Branchendebatten"
 metaTitle: "Agentic SEO & AEO: NVIDIA-Fallstudie & Frameworks"
 date: 2026-11-19
-weight: 199
+weight: 223
 category: "Analysis"
 description: "Wie Agentic SEO in der Praxis funktioniert: Analyse der NVIDIA-Fallstudie von The Prompting Company, Addy Osmanis AEO-Framework und die Attributionsdebatte."
 metaDescription: "Wie Agentic SEO in der Praxis funktioniert: Analyse der NVIDIA-Fallstudie von The Prompting Company, Addy Osmanis AEO-Framework und die Attributionsdebatte."

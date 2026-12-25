@@ -3,7 +3,7 @@ title: "What Is Generative Engine Optimization (GEO)?"
 metaTitle: "Generative Engine Optimization (GEO): Guide, Mechanics & Checklist"
 date: 2026-11-25
 lastmod: 2026-12-13
-weight: 121
+weight: 134
 category: "Framework"
 description: "What is Generative Engine Optimization (GEO)? Learn how ChatGPT, Perplexity, Claude, and Google AI Overviews retrieve, synthesize, and cite sources, plus a practical checklist."
 metaDescription: "What is Generative Engine Optimization (GEO)? Learn how AI search engines retrieve, rank, and cite sources across ChatGPT, Perplexity, and Google AI Overviews."

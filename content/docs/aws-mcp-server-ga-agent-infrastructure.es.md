@@ -2,7 +2,7 @@
 title: "AWS MCP Server GA: qué cambia para la infraestructura de nube"
 metaTitle: "AWS MCP Server GA: Guía de infraestructura AEO"
 date: 2026-05-12
-weight: 119
+weight: 129
 category: "Architecture"
 description: "AWS MCP Server GA brinda a los agentes de codificación de IA acceso controlado a AWS a través de MCP, barreras de seguridad de IAM, métricas de CloudWatch."
 metaDescription: "AWS MCP Server GA brinda a los agentes de codificación de IA acceso controlado a AWS a través de MCP, barreras de seguridad de IAM, métricas de CloudWatch."

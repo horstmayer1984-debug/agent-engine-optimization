@@ -2,7 +2,7 @@
 title: "AI 最適化成熟度モデル: SEO から AEO への段階的移行"
 metaTitle: "AI 最適化成熟度モデル"
 date: 2026-04-29
-weight: 129
+weight: 150
 category: "Framework"
 description: "追跡可能から検証可能までの 7 つのレベル。この成熟度モデルを使用して、Web サイトがどこまで進んでいるかを評価します。"
 metaDescription: "追跡可能から検証可能までの 7 つのレベル。この成熟度モデルを使用して、Web サイトがどこまで進んでいるかを評価します。"

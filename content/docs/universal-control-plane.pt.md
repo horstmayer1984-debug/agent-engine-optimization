@@ -2,7 +2,7 @@
 title: "Plano de controle universal: governança para a camada de execução"
 metaTitle: "Plano de controle universal: governança para a camada de execução"
 date: 2026-03-22
-weight: 24
+weight: 34
 category: "Architecture"
 description: "A camada de execução torna-se perigosa sem governança. Como construir um plano de controle que separe a leitura da execução, aplique políticas e controle."
 metaDescription: "A camada de execução torna-se perigosa sem governança. Como construir um plano de controle que separe a leitura da execução, aplique políticas e controle."
@@ -64,7 +64,7 @@ Do ponto de vista de SEO, este tópico é importante porque mais compradores té
 
 O conteúdo sobre planos de controle, governança de execução, aplicação de políticas e semântica de falhas atende diretamente a essa demanda. Também indica que a empresa entende a diferença entre publicar conteúdo com sabor de IA e sistemas operacionais prontos para agentes.
 
-A [Comparação de AEO, SEO e GEO] (/docs/aeo-vs-seo-vs-geo/) explica a estrutura mais ampla. O [artigo AEO multiagente] (/docs/multi-agent-aeo/) aborda como os fluxos de trabalho orquestrados dependem dessa camada de governança.
+A [Comparação de AEO, SEO e GEO](/docs/aeo-vs-seo-vs-geo/) explica a estrutura mais ampla. O [artigo AEO multiagente](/docs/multi-agent-aeo/) aborda como os fluxos de trabalho orquestrados dependem dessa camada de governança.
 
 ---
 

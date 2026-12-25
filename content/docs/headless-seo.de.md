@@ -2,7 +2,7 @@
 title: "Headless SEO: So optimieren Sie entkoppelte Websites"
 metaTitle: "Headless SEO: So optimieren Sie entkoppelte Websites"
 date: 2026-05-23
-weight: 141
+weight: 173
 category: "Guide"
 description: "Headless SEO erklärt, wie man CMS-, Commerce- und entkoppelte Webanwendungsarchitekturen im Hinblick auf Rückverfolgbarkeit, Metadaten und Leistung optimiert."
 metaDescription: "Headless SEO erklärt, wie man CMS-, Commerce- und entkoppelte Webanwendungsarchitekturen im Hinblick auf Rückverfolgbarkeit, Metadaten und Leistung optimiert."
@@ -18,7 +18,7 @@ keywords:
 
 Headless SEO ist die Praxis, entkoppelte Websites crawlbar, indexierbar, schnell und verständlich zu machen. Gilt, wenn das Content- oder Commerce-Backend vom Frontend getrennt ist. Die Hauptregel ist einfach: Die Schnittstelle sollte ein vollständiges, durchsuchbares Dokument liefern und nicht nur eine Anwendung, die nach dem Laden nach Inhalten sucht.
 
-##Was Headless SEO abdeckt
+## Was Headless SEO abdeckt
 
 Headless SEO ist umfassender als Headless CMS SEO. Kann Folgendes umfassen:
 
@@ -32,7 +32,7 @@ Headless SEO ist umfassender als Headless CMS SEO. Kann Folgendes umfassen:
 
 Ausführlichere Anleitungen zu CMS finden Sie unter [Headless CMS SEO](/de/docs/headless-cms-seo/). Siehe [Auswirkungen von Headless CMS auf SEO](/de/docs/headless-cms-impact-on-seo/). Für den Handel lesen Sie bitte [Headless Trading erklärt](/de/docs/headless-commerce-explained/).
 
-##Headless SEO-Prioritäten
+## Headless SEO-Prioritäten
 
 | Priorität | Was ist zu überprüfen |
 |---|---|
@@ -58,9 +58,9 @@ Die Rendering-Strategie ist das Herzstück von Headless SEO.
 
 Die Next.js-Dokumentation beschreibt statische Generierung und serverseitiges Rendering als offizielle Rendering-Optionen. Die richtige Wahl hängt von Frische, Umfang und Tracking-Anforderungen ab.
 
-##Das Anwendungs-Shell-Problem
+## Das Anwendungs-Shell-Problem
 
-Viele Headless-Sites senden versehentlich die Shell einer Anwendung: einen Header, einen Ladestatus und JavaScript, das dann den Inhalt füllt. Dies funktioniert möglicherweise für Benutzer mit modernen Browsern, ist jedoch für SEO und KI-Extraktion fraglich. Googles [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) erklärt, dass die Suche zwar JavaScript verarbeitet, Seiten aber dennoch abstürzen können, wenn Ressourcen gesperrt sind, Statuscodes falsch sind oder Inhalte nach dem Rendern nicht verfügbar sind.
+Viele Headless-Sites senden versehentlich die Shell einer Anwendung: einen Header, einen Ladestatus und JavaScript, das dann den Inhalt füllt. Dies funktioniert möglicherweise für Benutzer mit modernen Browsern, ist jedoch für SEO und KI-Extraktion fraglich. Googles [JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) erklärt, dass die Suche zwar JavaScript verarbeitet, Seiten aber dennoch abstürzen können, wenn Ressourcen gesperrt sind, Statuscodes falsch sind oder Inhalte nach dem Rendern nicht verfügbar sind.
 
 Machen Sie bei wichtigen Suchseiten den HTML-Code nützlich, bevor Sie ihn mit Feuchtigkeit versorgen.
 

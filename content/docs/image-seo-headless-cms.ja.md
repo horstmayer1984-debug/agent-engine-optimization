@@ -2,7 +2,7 @@
 title: "ヘッドレス CMS の画像 SEO: alt テキスト、URL"
 metaTitle: "ヘッドレス CMS の画像 SEO: alt テキスト、URL"
 date: 2026-05-23
-weight: 146
+weight: 177
 category: "Guide"
 description: "ヘッドレス CMS で代替テキスト、ファイル名、キャプション、レスポンシブ画像、データなどの画像 SEO を処理する方法を学びます。"
 metaDescription: "ヘッドレス CMS で代替テキスト、ファイル名、キャプション、レスポンシブ画像、データなどの画像 SEO を処理する方法を学びます。"
@@ -39,7 +39,7 @@ keywords:
 |ファイルの種類 |ブラウザのパフォーマンスとサポート |
 |コンテキスト固有のオーバーライド |ページ固有の代替テキストを許可します |
 
-Google の [画像 SEO ベスト プラクティス] (https://developers.google.com/search/docs/appearance/google-images) では、説明的なページ コンテンツ、有用な代替テキスト、高品質の画像、適切なページ コンテキストを推奨しています。
+Google の [画像 SEO ベスト プラクティス](https://developers.google.com/search/docs/appearance/google-images) では、説明的なページ コンテンツ、有用な代替テキスト、高品質の画像、適切なページ コンテキストを推奨しています。
 
 ## ヘッドレス CMS の代替テキスト
 
@@ -55,7 +55,7 @@ Google の [画像 SEO ベスト プラクティス] (https://developers.google.
 
 悪いパターン: コンテキストに関係なく、どこでも汎用の代替テキストが再利用されます。
 
-##レンダリングのチェックリスト
+## レンダリングのチェックリスト
 
 インターフェイスは以下を表す必要があります。
 

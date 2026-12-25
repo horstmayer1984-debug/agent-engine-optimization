@@ -56,7 +56,7 @@ Geschäfte, die Bestellstatus, Tracking-Informationen und Rückgabeberechtigung 
 
 Der Artikel [AEO E-Commerce-Strategien](/de/docs/aeo-ecommerce/) behandelt zehn Optimierungsansätze im Detail.
 
-##Richtliniengesteuerte Empfehlung
+## Richtliniengesteuerte Empfehlung
 
 Agenten verwenden Rückgaberichtlinien, Garantiebedingungen und Versandbedingungen als Entscheidungselemente. Anstelle einer günstigeren Alternative mit unklaren Konditionen kann ein Produkt mit einem klaren 30-Tage-Rückgaberecht ausgewählt werden.
 

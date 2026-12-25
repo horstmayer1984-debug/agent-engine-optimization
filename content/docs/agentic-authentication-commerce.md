@@ -3,7 +3,7 @@ title: "Agentic Authentication for Commerce: FIDO, AP2, and Verifiable Intent"
 metaTitle: "Agentic Authentication for Commerce"
 date: 2026-05-25
 lastmod: 2026-11-28
-weight: 152
+weight: 183
 category: "Architecture"
 description: "Learn how agentic authentication is emerging for commerce, how FIDO, AP2, and Verifiable Intent support delegated buying, and what merchants should prepare."
 metaDescription: "Why credential sharing fails for AI agents and how FIDO, AP2, and Verifiable Intent enable delegated buying—with Nov 2026 US bank liability rules."

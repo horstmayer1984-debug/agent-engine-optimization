@@ -2,7 +2,7 @@
 title: "NLWeb Web サイトのエンドポイント: 読み取り可能なインターフェイス"
 metaTitle: "エージェント用の NLWeb Web サイトのエンドポイント"
 date: 2026-06-28
-weight: 173
+weight: 199
 category: "Architecture"
 description: "NLWeb は、人間と AI エージェントに自然言語エンドポイントを備えた Web サイトを提供します。 Schema.org、RSS、MCP、およびサイト データがどのように使用されているかを確認してください。"
 metaDescription: "NLWeb は、人間と AI エージェントに自然言語エンドポイントを備えた Web サイトを提供します。 Schema.org、RSS、MCP、およびサイト データがどのように使用されているかを確認してください。"

@@ -63,7 +63,7 @@ Una tarjeta de agente básica incluye el nombre y la descripción de su servicio
 
 La publicación de una tarjeta de agente duplica su capacidad de descubrimiento en flujos de trabajo de múltiples agentes porque los agentes que descubren su sitio pueden recomendarlo a otros agentes en el mismo flujo de trabajo.
 
-La [Tarjetas de agente y guía A2A] (/docs/agent-cards-a2a-protocol/) cubre la especificación completa.
+La [Tarjetas de agente y guía A2A](/docs/agent-cards-a2a-protocol/) cubre la especificación completa.
 
 ## Patrón emergente: zona de pruebas de agentesLos sistemas de agentes de producción necesitan aislamiento. Cuando un agente externo ejecuta código o procesa datos en su infraestructura, necesita contención.
 
@@ -89,7 +89,7 @@ Esto evita el comportamiento inusual que se produce cuando los agentes realizan 
 | Entrega de datos | HTML para renderizado | JSON estructurado más HTML semántico |
 | Métrica de éxito | Vistas de página y clics | Finalización y retención de tareas de agentes |
 
-La [guía de capa de ejecución] (/docs/execution-layer/) explica los principios arquitectónicos. La [guía de implementación de AEO] (/docs/implement-aeo/) cubre la ruta de optimización completa.
+La [guía de capa de ejecución](/docs/execution-layer/) explica los principios arquitectónicos. La [guía de implementación de AEO](/docs/implement-aeo/) cubre la ruta de optimización completa.
 
 ---
 

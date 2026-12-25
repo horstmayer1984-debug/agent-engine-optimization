@@ -2,7 +2,7 @@
 title: "Agent Engine Optimization Use Cases for Marketing and Content Discovery in 2026"
 metaTitle: "AEO Use Cases for Marketing Teams and AI Search"
 date: 2026-03-19
-weight: 23
+weight: 30
 category: "Guide"
 description: "How AEO shapes marketing: AI agents curate content, qualify leads, compare solutions, and drive discovery through optimized, machine readable marketing."
 metaDescription: "See how AEO supports marketing through content curation, lead qualification, comparisons, and machine-readable discovery."

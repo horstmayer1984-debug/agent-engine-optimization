@@ -2,7 +2,7 @@
 title: "x402 vs ACP vs MPP: 支払い層、支払い層、支払い層"
 metaTitle: "x402 vs ACP vs MPP: プロトコルの比較"
 date: 2026-05-08
-weight: 119
+weight: 130
 category: "Architecture"
 description: "HTTP マイクロペイメント、エージェント支払い、セッション、ストリーミング、法定通貨、ステーブルコインなどの AI エージェント支払いの x402、ACP、MPP を比較します。"
 metaDescription: "HTTP マイクロペイメント、エージェント支払い、セッション、ストリーミング、法定通貨、ステーブルコインなどの AI エージェント支払いの x402、ACP、MPP を比較します。"

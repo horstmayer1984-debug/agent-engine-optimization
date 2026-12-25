@@ -2,7 +2,7 @@
 title: "Cloudflare AI Labyrinth: o que significa para rastreadores de IA e AEO"
 metaTitle: "Cloudflare AI Labyrinth e AEO"
 date: 2026-05-23
-weight: 130
+weight: 153
 category: "Analysis"
 description: "Cloudflare AI Labyrinth usa rotas iscas geradas por IA contra rastreadores indesejados. Saiba quando ajuda, onde pode prejudicar o AEO e como usá-lo."
 metaDescription: "Cloudflare AI Labyrinth usa rotas iscas geradas por IA contra rastreadores indesejados. Saiba quando ajuda, onde pode prejudicar o AEO e como usá-lo."
@@ -82,7 +82,7 @@ Para muitas pequenas empresas, uma política de bots mais leve é suficiente. O 
 | Documentos internos | Bloquear e autenticar |
 | Arquivos raspados de grande volume | Considere regras de bot mais rígidas do AI Labyrinth |
 
-##Lista de verificação de implementação prática
+## Lista de verificação de implementação prática
 
 1. Audite os logs do rastreador antes de ativar novos controles.
 2. Identifique rastreadores que geram descobertas úteis.

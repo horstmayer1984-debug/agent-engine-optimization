@@ -2,7 +2,7 @@
 title: "Agent Payment Protocols Compared: x402, ACP, MPP, AP2, TAP, Agent Pay"
 metaTitle: "Agent Payment Protocols Compared for AI Commerce"
 date: 2026-05-08
-weight: 118
+weight: 128
 category: "Architecture"
 description: "A practical comparison of x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP, and Nevermined for AI agent payments."
 metaDescription: "A practical comparison of x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP, and Nevermined for AI agent payments."

@@ -2,7 +2,7 @@
 title: "Flujos de trabajo de múltiples agentes de CrewAI: qué deben"
 metaTitle: "Flujos de trabajo de CrewAI: preparación del sitio web"
 date: 2026-06-28
-weight: 180
+weight: 206
 category: "Architecture"
 description: "CrewAI es un marco popular de múltiples agentes. Descubra qué significan los flujos de trabajo de agentes basados ​​en roles para AEO, estructura."
 metaDescription: "CrewAI es un marco popular de múltiples agentes. Descubra qué significan los flujos de trabajo de agentes basados ​​en roles para AEO, estructura."

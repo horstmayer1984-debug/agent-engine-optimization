@@ -2,7 +2,7 @@
 title: "mem0 Agent Memory: Why Persistent Context Matters for AEO"
 metaTitle: "mem0 Agent Memory: AEO, Consent, and Personalization"
 date: 2026-06-28
-weight: 181
+weight: 207
 category: "Architecture"
 description: "mem0 is a popular memory layer for AI agents. Learn how persistent memory changes AEO, personalization, consent, governance, and measurement."
 metaDescription: "mem0 is a popular memory layer for AI agents. Learn how persistent memory changes AEO, personalization, consent, governance, and measurement."

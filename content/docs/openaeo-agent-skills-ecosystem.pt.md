@@ -3,7 +3,7 @@ title: "OpenAEO e a onda de skills de agentes AEO de dezembro de 2026"
 metaTitle: "OpenAEO e a onda de skills AEO de dezembro de 2026"
 date: 2026-12-02
 lastmod: 2026-12-02
-weight: 216
+weight: 240
 category: "Analysis"
 description: "Análise equilibrada do OpenAEO da Jam, do teste independente Sulat no Resend, Marmalade, OpenSEO, Graphed, Suede Open GEO e do alerta de pontuação do eGEOagents."
 metaDescription: "OpenAEO da Jam, teste Sulat no Resend, Marmalade, OpenSEO, Graphed e Suede Open GEO: o que a onda de skills AEO de dezembro de 2026 realmente entrega."

@@ -3,7 +3,7 @@ title: "コマース用のエージェント認証: FIDO、AP2、およびイン
 metaTitle: "コマース用のエージェント認証"
 date: 2026-05-25
 lastmod: 2026-11-28
-weight: 152
+weight: 183
 category: "Architecture"
 description: "エージェント認証がコマースにどのように登場しつつあるのか、FIDO、AP2、および検証可能なインテントが代理購入をどのようにサポートしているのか、そしてそれらが何をすべきなのかをご確認ください。"
 metaDescription: "AIエージェントでの認証情報共有が機能しない理由と、FIDO・AP2・Verifiable Intentが委任購入を実現する仕組み（2026年11月の米国銀行責任ルール対応）。"

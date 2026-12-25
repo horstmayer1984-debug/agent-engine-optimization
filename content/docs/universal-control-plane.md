@@ -2,7 +2,7 @@
 title: "Universal Control Plane: Governance for the Execution Layer"
 metaTitle: "Universal Control Plane: Governance for the Execution Layer"
 date: 2026-03-22
-weight: 24
+weight: 34
 category: "Architecture"
 description: "The execution layer becomes dangerous without governance. How to build a control plane that separates read from execute, enforces policy, handles retries."
 metaDescription: "Build a control plane for AI agents: separate read from execute, enforce policy, handle retries, and keep autonomous workflows recoverable."

@@ -3,7 +3,7 @@ title: "Atribución de referencias de IA para AEO SEO: medición"
 metaTitle: "Atribución de referencias de IA para AEO SEO"
 date: 2026-06-16
 lastmod: 2026-11-28
-weight: 165
+weight: 196
 category: "Guide"
 description: "Aprenda a medir el SEO AEO con consultas de Search Console, referencias de IA, sesiones de origen del agente, brechas de atribución y resultados de la capa."
 metaDescription: "Mida referencias de IA y brechas de atribución. Similarweb (nov. 2026): solo el 8,8 % de visitas influidas por ChatGPT llegan vía IA; la mayoría por búsqueda."

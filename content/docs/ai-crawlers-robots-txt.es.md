@@ -2,7 +2,7 @@
 title: "Rastreadores de IA y robots.txt: qué permitir, bloquear"
 metaTitle: "Rastreadores de IA y robots.txt: qué permitir y bloquear"
 date: 2026-05-17
-weight: 129
+weight: 149
 category: "Guide"
 description: "Descubra cómo el archivo robots.txt afecta a los rastreadores de IA, por qué OAI-SearchBot es importante para ChatGPT Search y cómo los editores pueden."
 metaDescription: "Cómo afecta robots.txt a los rastreadores de IA, por qué OAI-SearchBot importa para ChatGPT Search y cómo elegir una política de rastreo práctica."

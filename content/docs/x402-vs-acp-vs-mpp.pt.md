@@ -2,7 +2,7 @@
 title: "x402 vs ACP vs MPP: camada de pagamento, camada de pagamento, camada de pagamento"
 metaTitle: "x402 vs ACP vs MPP: Comparação de protocolos"
 date: 2026-05-08
-weight: 119
+weight: 130
 category: "Architecture"
 description: "Compare x402, ACP e MPP para pagamentos de agentes de IA, incluindo micropagamentos HTTP, pagamentos de agentes, sessões, streaming, moedas fiduciárias e stablecoins."
 metaDescription: "Compare x402, ACP e MPP para pagamentos de agentes de IA, incluindo micropagamentos HTTP, pagamentos de agentes, sessões, streaming, moedas fiduciárias e"

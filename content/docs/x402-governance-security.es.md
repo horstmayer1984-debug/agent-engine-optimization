@@ -64,7 +64,7 @@ El lanzamiento de Nevermined el 9 de abril ya une los pagos con tarjeta x402 y t
 | Riesgo del vendedor | Bloqueo | Neutral e interoperable |
 | Resolución de disputas | Política de empresa | Custodia de contrato inteligente más proceso comunitario |
 
-El [artículo sobre el plano de control universal] (/docs/universal-control-plane/) explica cómo la gobernanza x402 se integra con la gobernanza de la capa de ejecución más amplia.
+El [artículo sobre el plano de control universal](/docs/universal-control-plane/) explica cómo la gobernanza x402 se integra con la gobernanza de la capa de ejecución más amplia.
 
 ---
 

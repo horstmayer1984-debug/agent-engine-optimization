@@ -2,7 +2,7 @@
 title: "Protocolo de Comercio Universal (UCP): una guía práctica"
 metaTitle: "Protocolo de Comercio Universal (UCP): una guía práctica"
 date: 2026-05-17
-weight: 132
+weight: 159
 category: "Architecture"
 description: "Conozca qué es el Protocolo de Comercio Universal, cómo UCP maneja los flujos de trabajo de comercio agente y qué deben preparar los comerciantes antes de su."
 metaDescription: "Conozca qué es el Protocolo de Comercio Universal, cómo UCP maneja los flujos de trabajo de comercio agente y qué deben preparar los comerciantes antes de su."
@@ -44,7 +44,7 @@ Las integraciones de comercio electrónico tradicionales asumen que el escaparat
 
 UCP es importante porque intenta estandarizar la capa comercial en lugar de obligar a cada comerciante a crear conectores únicos para cada plataforma de agente.
 
-La [guía de comercio agente] (/docs/agentic-commerce/) explica el cambio estratégico. La [guía de ejecución de comercio agente] (/docs/agentic-commerce-execution/) cubre el trabajo de backend requerido después del descubrimiento.
+La [guía de comercio agente](/docs/agentic-commerce/) explica el cambio estratégico. La [guía de ejecución de comercio agente](/docs/agentic-commerce-execution/) cubre el trabajo de backend requerido después del descubrimiento.
 
 ## UCP frente a API ordinarias
 
@@ -79,7 +79,7 @@ Esa preparación se superpone fuertemente con la [guía AEO de comercio electró
 | Capa de ejecución | Pago, envío de pedidos, actualizaciones de cumplimiento |
 | Capa de pago | Gestores de pagos negociados o protocolos complementarios |
 
-UCP no es el único protocolo en el comercio de agentes. La [Comparación UCP, ACP y MCP] (/docs/ucp-vs-acp-vs-mcp/) muestra dónde encaja junto a los protocolos de pago y acceso a herramientas nativos de ChatGPT.
+UCP no es el único protocolo en el comercio de agentes. La [Comparación UCP, ACP y MCP](/docs/ucp-vs-acp-vs-mcp/) muestra dónde encaja junto a los protocolos de pago y acceso a herramientas nativos de ChatGPT.
 
 ## Preguntas frecuentes
 

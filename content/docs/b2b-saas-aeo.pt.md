@@ -2,7 +2,7 @@
 title: "Otimizando plataformas SaaS B2B para descoberta"
 metaTitle: "B2B SaaS AEO para descoberta de agentes de IA"
 date: 2026-03-22
-weight: 22
+weight: 28
 category: "Industry"
 description: "Como as empresas de SaaS B2B podem estruturar preços, recursos, dados de atendimento e fluxos de reserva para avaliação pelos agentes de IA."
 metaDescription: "Como as empresas de SaaS B2B podem estruturar preços, recursos, dados de atendimento e fluxos de reserva para avaliação pelos agentes de IA."

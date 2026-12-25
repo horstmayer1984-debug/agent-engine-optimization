@@ -2,7 +2,7 @@
 title: "Casos de uso de optimización de Agent Engine para marketing"
 metaTitle: "Casos de uso de AEO para equipos de marketing y búsqueda de IA"
 date: 2026-03-19
-weight: 23
+weight: 30
 category: "Guide"
 description: "Cómo AEO da forma al marketing: los agentes de IA seleccionan contenido, califican clientes potenciales, comparan soluciones e impulsan el descubrimiento."
 metaDescription: "Vea cómo AEO respalda el marketing mediante la selección de contenido, la calificación de clientes potenciales, comparaciones y descubrimientos legibles."

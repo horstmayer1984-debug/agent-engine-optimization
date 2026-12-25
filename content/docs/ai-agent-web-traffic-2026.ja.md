@@ -2,7 +2,7 @@
 title: "2026 年の AI エージェント Web トラフィック: 所有者は何か"
 metaTitle: "AI エージェント Web トラフィック 2026: ボットのメトリクスと分析"
 date: 2026-06-28
-weight: 172
+weight: 198
 category: "Analysis"
 description: "AI エージェントからの Web トラフィックは 2026 年に急速に増加すると予想されます。データが何を意味するのか、何を慎重に扱うのか、そしてその方法を学びましょう。"
 metaDescription: "AI エージェントからの Web トラフィックは 2026 年に急速に増加すると予想されます。データが何を意味するのか、何を慎重に扱うのか、そしてその方法を学びましょう。"
@@ -26,7 +26,7 @@ BrightEdge は 2026 年 4 月に、[AI エージェントのリクエストが�
 
 Thales と Imperva の [2026 Bad Robots Report](https://www.imperva.com/resources/resource-library/reports/2026-bad-bot-report/) は、問題を別の角度から捉えています。現在、ロボットが世界の Web トラフィックの大部分を占めており、エージェント AI により自動化された意図の検出が困難になっています。
 
-HUMAN の [2026 年の AI トラフィックおよびサイバー脅威ベンチマーク レポートの現状] (https://www.humansecurity.com/learn/resources/2026-state-of-ai-traffic-cyberthreat-benchmarks/) も、AI トラフィックを単なるマーケティングの問題ではなく、セキュリティと信頼管理の問題として扱っています。
+HUMAN の [2026 年の AI トラフィックおよびサイバー脅威ベンチマーク レポートの現状](https://www.humansecurity.com/learn/resources/2026-state-of-ai-traffic-cyberthreat-benchmarks/) も、AI トラフィックを単なるマーケティングの問題ではなく、セキュリティと信頼管理の問題として扱っています。
 
 有用な結論は単純です。AI エージェントとシステムは実際のアクセス パターンになりつつあります。あなたの分析スタックはおそらくそれらを過小評価しています。
 
@@ -66,7 +66,7 @@ SEO側の計測には【AI Referral Attribution for AEO SEO】(/es/docs/ai-refer
 
 すべての自動トラフィックをブロックすることは、中立的なデフォルトのオプションではなくなりました。リソースを保護することはできますが、エージェントによるツアーからサイトを削除することもできます。
 
-##実践的なエージェント トラフィック チェックリスト
+## 実践的なエージェント トラフィック チェックリスト
 
 1. どの AI エージェントとトラッカーが許可されるかを文書化します。
 2. クローラーに対して「robots.txt」を明示的に保ちます。

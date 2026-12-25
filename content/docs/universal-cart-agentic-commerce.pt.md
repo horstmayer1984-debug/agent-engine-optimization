@@ -2,7 +2,7 @@
 title: "Carrinho Universal e Comércio Agente: Guia de Preparação"
 metaTitle: "Carrinho Universal e Comércio Agente"
 date: 2026-05-25
-weight: 150
+weight: 181
 category: "Guide"
 description: "Descubra como o Universal Cart muda o comércio dos agentes, o que os comerciantes devem preparar e por que a portabilidade do carrinho afeta o processo de checkout."
 metaDescription: "Descubra como o Universal Cart muda o comércio dos agentes, o que os comerciantes devem preparar e por que a portabilidade do carrinho afeta o processo de"
@@ -24,7 +24,7 @@ O Google apresentou o [Carrinho Universal](https://blog.google/products-and-plat
 
 Isso significa que o carrinho se parece menos com um botão na vitrine e mais com um contêiner de intenção persistente. Os itens podem entrar em seu carrinho em Search, Gemini, Shopping, Ads ou Future Retailers.
 
-Isso se conecta diretamente a [Os 5 níveis de negociação de agentes] (/docs/five-levels-agentic-commerce/) e ao [Guia do protocolo de negociação universal] mais amplo (/docs/universal-commerce-protocol/).
+Isso se conecta diretamente a [Os 5 níveis de negociação de agentes](/docs/five-levels-agentic-commerce/) e ao [Guia do protocolo de negociação universal] mais amplo (/docs/universal-commerce-protocol/).
 
 ## Por que o carro agora é uma superfície AEO
 
@@ -38,7 +38,7 @@ No comércio eletrônico tradicional, o comerciante controla a página do produt
 | O comerciante controla cada etapa | Agente ou plataforma poderá fornecer parte da viagem |
 | A atribuição é baseada na sessão da página | A atribuição pode depender do contexto do agente/referência |
 
-Para [Agent Engine Optimization] (/docs/what-is-aeo/), isso significa que o carrinho faz parte da camada de execução, não apenas do UX.
+Para [Agent Engine Optimization](/docs/what-is-aeo/), isso significa que o carrinho faz parte da camada de execução, não apenas do UX.
 
 ## Lista de verificação de preparação do trader
 
@@ -53,7 +53,7 @@ Os comerciantes devem preparar:
 7. Status confiáveis ​​de confirmação, cancelamento e reembolso.
 8. Análise que separa o tráfego de origem do agente das sessões normais.
 
-A página [dados estruturados de produtos para agentes de compras de IA] (/docs/product-structured-data-ai-shopping/) cobre a camada do produto. Esta página cobre a camada do carrinho.
+A página [dados estruturados de produtos para agentes de compras de IA](/docs/product-structured-data-ai-shopping/) cobre a camada do produto. Esta página cobre a camada do carrinho.
 
 ## Riscos a ter em conta
 

@@ -2,7 +2,7 @@
 title: "The AI Optimization Maturity Model: From SEO to Agent Readiness"
 metaTitle: "AI Optimization Maturity Model"
 date: 2026-04-29
-weight: 129
+weight: 150
 category: "Framework"
 description: "Seven levels from crawlable to verifiable. Use this maturity model to assess how far your website has progressed toward full agent readiness."
 metaDescription: "Seven levels from crawlable to verifiable. Use this maturity model to assess how far your website has progressed toward full agent readiness."

@@ -2,7 +2,7 @@
 title: "Auswirkungen von Headless CMS auf SEO: Vorteile, Risiken"
 metaTitle: "Headless CMS und SEO: Auswirkungen, Risiken, Lösungen"
 date: 2026-05-23
-weight: 139
+weight: 171
 category: "Guide"
 description: "Erfahren Sie, wie sich ein Headless-CMS auf die Suchmaschinenoptimierung auswirkt, wo es das Ranking verbessern kann, welche technischen Risiken die Sichtbarkeit beeinträchtigen und wie man ohne ein CMS startet."
 metaDescription: "Wie ein Headless CMS SEO beeinflusst: wo Rankings profitieren, welche technischen Risiken Sichtbarkeit kosten und wie der Launch ohne Traffic-Verlust gelingt."
@@ -51,7 +51,7 @@ Häufige SEO-Fehler sind praktisch:
 - Vorschau-URLs werden indiziert
 - Facettierte oder lokalisierte URLs erzeugen Duplikate
 
-Googles [JavaScript SEO Basics] (https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) erklärt, warum gerenderte Inhalte, blockiertes JavaScript, Statuscodes und Indexierungssignale immer noch wichtig sind. Headless beseitigt diese Regeln nicht.
+Googles [JavaScript SEO Basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) erklärt, warum gerenderte Inhalte, blockiertes JavaScript, Statuscodes und Indexierungssignale immer noch wichtig sind. Headless beseitigt diese Regeln nicht.
 
 ## Wo Headless CMS SEO normalerweise scheitert
 

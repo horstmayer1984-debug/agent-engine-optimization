@@ -11,7 +11,7 @@ keywords:
   - "herramientas AEO"
   - "código abierto"
 date: 2026-11-22
-weight: 209
+weight: 233
 category: "Código Abierto"
 ---
 

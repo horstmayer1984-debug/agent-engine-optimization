@@ -2,7 +2,7 @@
 title: "What Is Answer Engine Optimization (AEO)?"
 metaTitle: "Answer Engine Optimization (AEO): What It Means & How It Works"
 date: 2026-11-25
-weight: 120
+weight: 131
 category: "Framework"
 description: "What AEO (Answer Engine Optimization) means, how it gets your pages chosen as direct AI answers, and how it differs from GEO, SEO, and Agent Engine Optimization."
 metaDescription: "Searching for AEO? Understand Answer Engine Optimization (AEO), how it optimizes direct AI answers, and how it differs from GEO, SEO, and Agent Engine Optimization."

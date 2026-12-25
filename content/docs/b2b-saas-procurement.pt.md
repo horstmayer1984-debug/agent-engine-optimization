@@ -2,7 +2,7 @@
 title: "Compras de SaaS B2B: como tornar o software selecionável por agentes de compra"
 metaTitle: "Compras de SaaS B2B por agentes"
 date: 2026-03-22
-weight: 21
+weight: 24
 category: "Industry"
 description: "Sites SaaS criados para comitês de compras humanos reprovam os agentes de compras de IA. Como expor recursos legíveis por máquina."
 metaDescription: "Sites SaaS criados para comitês de compras humanos reprovam os agentes de compras de IA. Como expor recursos legíveis por máquina."
@@ -25,7 +25,7 @@ A pilha clássica de sites SaaS não é mais suficiente. Projetei páginas de po
 
 Em um fluxo de compras agente, o sistema do lado do comprador começa construindo um gráfico de decisão. Compare a cobertura de recursos, a lógica de preços, a adequação da integração, a postura de conformidade, o modelo de implantação e as restrições operacionais. Se essas variáveis ​​não estiverem claramente definidas, o fornecedor é eliminado antes que as vendas entrem na conversa.
 
-##O que a camada de leitura precisa expor
+## O que a camada de leitura precisa expor
 
 Um provedor de SaaS precisa de representações estruturadas e duráveis do que o produto faz, a que ele se conecta, quais limites se aplicam, quais controles de segurança estão em vigor e como os preços se comportam.
 

@@ -61,7 +61,7 @@ Um cartão de agente básico inclui o nome e a descrição do seu serviço, prot
 
 A publicação de um cartão de agente duplica sua capacidade de descoberta em fluxos de trabalho multiagentes porque os agentes que descobrem seu site podem recomendá-lo a outros agentes no mesmo fluxo de trabalho.
 
-Os [Cartões de Agente e Guia A2A] (/docs/agent-cards-a2a-protocol/) cobrem a especificação completa.
+Os [Cartões de Agente e Guia A2A](/docs/agent-cards-a2a-protocol/) cobrem a especificação completa.
 
 ## Padrão emergente: Agent SandboxOs sistemas de agentes de produção precisam de isolamento. Quando um agente externo executa código ou processa dados na sua infraestrutura, ele precisa de contenção.
 
@@ -85,7 +85,7 @@ Isso evita comportamentos incomuns que ocorrem quando os agentes fazem diversas 
 | Entrega de dados | HTML para renderização | JSON estruturado mais HTML semântico |
 | Métrica de sucesso | Visualizações de páginas e cliques | Conclusão e retenção de tarefas do agente |
 
-O [guia da camada de execução] (/docs/execution-layer/) explica os princípios arquitetônicos. O [guia de implementação AEO] (/docs/implement-aeo/) cobre todo o caminho de otimização.
+O [guia da camada de execução](/docs/execution-layer/) explica os princípios arquitetônicos. O [guia de implementação AEO](/docs/implement-aeo/) cobre todo o caminho de otimização.
 
 ---
 

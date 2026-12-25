@@ -2,7 +2,7 @@
 title: "smolagents Tool Calling: AEO Lessons from Hugging Face Agents"
 metaTitle: "smolagents Tool Calling and AEO"
 date: 2026-06-28
-weight: 179
+weight: 205
 category: "Guide"
 description: "Hugging Face smolagents shows how code agents and tool-calling agents work. Learn what that means for agent-readable websites."
 metaDescription: "Hugging Face smolagents shows how code agents and tool-calling agents work. Learn what that means for agent-readable websites."

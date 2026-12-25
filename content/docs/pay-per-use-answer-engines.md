@@ -2,7 +2,7 @@
 title: "Pay Per Use for Answer Engines: The Next AI Search Monetization Model"
 metaTitle: "Pay Per Use for Answer Engines and AEO"
 date: 2026-07-02
-weight: 192
+weight: 216
 category: "Analysis"
 description: "Pay per use could change how answer engines compensate publishers. Learn what Cloudflare's July 2026 experiments mean for AEO."
 metaDescription: "Pay per use could change how answer engines compensate publishers. Learn what Cloudflare's July 2026 experiments mean for AEO."

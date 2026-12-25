@@ -74,7 +74,7 @@ Dies erweitert Stacks rund um [AP2 vs. x402](/de/docs/ap2-vs-x402/) und [Agenten
 
 Wenn Sie noch dabei sind, die Leseebene aufzubauen, konzentrieren Sie sich zunächst darauf. x402 monetarisiert die Ausführungsschicht. Ohne auffindbare und umsetzbare Inhalte gibt es nichts, was man monetarisieren könnte.
 
-Der [Artikel „Agent Native Business Models“] (/docs/agent-native-business-models/) erklärt, wie x402 in den umfassenderen Wandel von der Aufmerksamkeitsökonomie zur Pay-per-Task-Ökonomie passt.
+Der [Artikel „Agent Native Business Models“](/docs/agent-native-business-models/) erklärt, wie x402 in den umfassenderen Wandel von der Aufmerksamkeitsökonomie zur Pay-per-Task-Ökonomie passt.
 
 ---
 

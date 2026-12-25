@@ -2,7 +2,7 @@
 title: "Agent UX e AEO SEO: design de páginas para humanos, motores"
 metaTitle: "Agent UX e AEO SEO: design humano e de agente"
 date: 2026-06-16
-weight: 164
+weight: 195
 category: "Guide"
 description: "Descubra como a UX do agente impacta o AEO SEO, incluindo HTML semântico, fluxos de aprovação, comentários estruturados e interfaces."
 metaDescription: "Descubra como a UX do agente impacta o AEO SEO, incluindo HTML semântico, fluxos de aprovação, comentários estruturados e interfaces."
@@ -101,4 +101,4 @@ Substitua tags de ação vagas, campos ocultos e conteúdo somente de script por
 
 ## Fontes
 
-Principais fontes: [Guia de primeiros passos do Google SEO] (https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [Documentação de recursos de IA do Google] (https://developers.google.com/search/docs/appearance/ai-features) e [Documentação das ferramentas de protocolo de contexto do modelo] (https://modelcontextprotocol.io/docs/concepts/tools).
+Principais fontes: [Guia de primeiros passos do Google SEO](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [Documentação de recursos de IA do Google](https://developers.google.com/search/docs/appearance/ai-features) e [Documentação das ferramentas de protocolo de contexto do modelo](https://modelcontextprotocol.io/docs/concepts/tools).

@@ -2,7 +2,7 @@
 title: "AEO SEO para e-commerce: dos rankings às vendas prontas para agentes"
 metaTitle: "AEO SEO para e-commerce"
 date: 2026-06-16
-weight: 162
+weight: 193
 category: "Guide"
 description: "Saiba como as equipes de comércio eletrônico podem combinar SEO e AEO para melhorar a descoberta de produtos e a visibilidade das compras com IA."
 metaDescription: "Saiba como as equipes de comércio eletrônico podem combinar SEO e AEO para melhorar a descoberta de produtos e a visibilidade das compras com IA."
@@ -48,9 +48,9 @@ Leia a página existente [Casos de uso de comércio eletrônico AEO](/pt/docs/ae
 | Atribuição | Monitoramento de campanha | Rastreamento de referência de IA e carrinhos de origem do agente |
 | Pagar | Converter visitantes | Suporta transferência estável ou fluxos de carrinho de agente |
 
-A [Documentação de dados estruturados do produto] (https://developers.google.com/search/docs/appearance/structured-data/product) do Google é uma base útil para a camada do produto. Veja [dados estruturados de produto para agentes de compras com IA](/pt/docs/product-structured-data-ai-shopping/).
+A [Documentação de dados estruturados do produto](https://developers.google.com/search/docs/appearance/structured-data/product) do Google é uma base útil para a camada do produto. Veja [dados estruturados de produto para agentes de compras com IA](/pt/docs/product-structured-data-ai-shopping/).
 
-##Lista de verificação da página do produto
+## Lista de verificação da página do produto
 
 Cada página de produto de alto valor deve expor:
 

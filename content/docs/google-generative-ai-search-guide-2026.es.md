@@ -2,7 +2,7 @@
 title: "Guía de búsqueda de IA generativa de Google 2026: lo"
 metaTitle: "Guía de búsqueda de IA generativa de Google 2026"
 date: 2026-06-28
-weight: 175
+weight: 201
 category: "Guide"
 description: "La guía de búsqueda de IA de Google para 2026 separa el trabajo útil de SEO de las exageraciones. Aprenda qué corregir, qué ignorar y cómo preparar."
 metaDescription: "La guía de búsqueda de IA de Google para 2026 separa el trabajo útil de SEO de las exageraciones. Aprenda qué corregir, qué ignorar y cómo preparar."

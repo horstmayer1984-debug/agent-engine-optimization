@@ -2,7 +2,7 @@
 title: "AEO-SEO-Implementierungsplan: 30 Tage von der Sichtbarkeit zur Agentenreife"
 metaTitle: "AEO-SEO-Plan: 30 Tage"
 date: 2026-06-16
-weight: 163
+weight: 194
 category: "Guide"
 description: "Befolgen Sie einen 30-tägigen AEO-SEO-Implementierungsplan, der die Nachfrage der Search Console in bessere Seiten, KI-Suchsichtbarkeit und mehr umwandelt."
 metaDescription: "Befolgen Sie einen 30-tägigen AEO-SEO-Implementierungsplan, der die Nachfrage der Search Console in bessere Seiten, KI-Suchsichtbarkeit und mehr umwandelt."

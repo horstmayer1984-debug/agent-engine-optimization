@@ -2,7 +2,7 @@
 title: "FastMCP Agent Tools: A Practical Guide for Agent-Ready APIs"
 metaTitle: "FastMCP Tools: Build Agent-Ready APIs with MCP"
 date: 2026-06-28
-weight: 182
+weight: 208
 category: "Guide"
 description: "FastMCP helps developers build MCP servers and clients. Learn what it means for AEO, API readiness, tool schemas, and agent workflows."
 metaDescription: "FastMCP helps developers build MCP servers and clients. Learn what it means for AEO, API readiness, tool schemas, and agent workflows."

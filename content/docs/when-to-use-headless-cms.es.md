@@ -2,7 +2,7 @@
 title: "Cuándo utilizar un CMS sin cabeza: SEO y lista de verificación"
 metaTitle: "Cuándo utilizar un CMS sin cabeza: SEO y lista de verificación"
 date: 2026-05-23
-weight: 148
+weight: 179
 category: "Guide"
 description: "Aprenda cuándo utilizar un CMS headless, cuándo evitarlo y cómo el SEO, la optimización de la IA, los editores, los desarrolladores, los costos."
 metaDescription: "Aprenda cuándo utilizar un CMS headless, cuándo evitarlo y cómo el SEO, la optimización de la IA, los editores, los desarrolladores, los costos."

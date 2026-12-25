@@ -2,7 +2,7 @@
 title: "Ferramentas do agente FastMCP: um guia prático para APIs"
 metaTitle: "Ferramentas FastMCP – Crie APIs prontas para agente com MCP"
 date: 2026-06-28
-weight: 182
+weight: 208
 category: "Guide"
 description: "FastMCP ajuda os desenvolvedores a criar servidores e clientes MCP. Descubra o que isso significa para AEO, preparação de API e esquemas de ferramentas."
 metaDescription: "FastMCP ajuda os desenvolvedores a criar servidores e clientes MCP. Descubra o que isso significa para AEO, preparação de API e esquemas de ferramentas."

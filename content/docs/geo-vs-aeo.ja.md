@@ -2,7 +2,7 @@
 title: "GEO 対 AEO: AI の可視性から使いやすさまで"
 metaTitle: "GEO 対 AEO: AI の可視性から使いやすさまで"
 date: 2026-04-29
-weight: 122
+weight: 137
 category: "Framework"
 description: "GEO は、AI が生成した応答にブランドが表示されるように支援します。エージェント エンジンの最適化は、AI エージェントによる Web サイトの使用を支援します。"
 metaDescription: "GEO は、AI が生成した応答にブランドが表示されるように支援します。エージェント エンジンの最適化は、AI エージェントによる Web サイトの使用を支援します。"

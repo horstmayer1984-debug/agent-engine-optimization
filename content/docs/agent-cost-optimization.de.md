@@ -51,7 +51,7 @@ Allein diese Routing-Strategie reduziert die Modellkosten typischerweise um 40 b
 
 Für Premium-Endpunkte, die über [x402](/de/docs/x402-agent-payments/) monetarisiert werden, erfolgt die Agentenabrechnung automatisch. Jede Zahlung deckt einen Antrag ab. Für kostenlose oder Freemium-Endpunkte verhindern Kontingente Missbrauch und ermöglichen dennoch eine faire Nutzung.Legen Sie abgestufte Kontingente fest: ein kostenloses Kontingent mit 100 Anfragen pro Tag, ein Standardkontingent mit 1.000 Anfragen und ein unbegrenztes Kontingent für verifizierte Agenten mit etablierten Vertrauensprofilen.
 
-##Kosten-pro-Aufgaben-Benchmarking
+## Kosten-pro-Aufgaben-Benchmarking
 
 Messen Sie die Gesamtkosten jeder Art von Agenteninteraktion. Berücksichtigen Sie Token-Kosten, Rechenkosten, externe API-Kosten und Bandbreite. Vergleichen Sie es dann mit dem durch die Interaktion generierten Umsatz.
 
@@ -71,7 +71,7 @@ Implementieren Sie progressives Laden für Agentenanfragen. Senden Sie zunächst
 
 Der [Context-Engineering-Leitfaden](/de/docs/context-engineering-aeo/) erklärt, wie sich die Inhaltsstruktur auf die Token-Kosten auswirkt. Der [AEO-KPI-Leitfaden](/de/docs/aeo-kpis-measurement/) deckt den breiteren Messrahmen ab.
 
-##Vergleich: Unverwaltete vs. optimierte Agentenkosten
+## Vergleich: Unverwaltete vs. optimierte Agentenkosten
 
 | Aussehen | Nicht verwaltete Kosten | Optimierte Kosten |
 |---|---|---|

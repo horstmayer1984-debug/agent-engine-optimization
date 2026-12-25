@@ -2,7 +2,7 @@
 title: "Verglichene Agenten-Zahlungsprotokolle: x402, ACP, MPP, AP2"
 metaTitle: "Vergleich der Agenten-Zahlungsprotokolle für den KI-Handel"
 date: 2026-05-08
-weight: 118
+weight: 128
 category: "Architecture"
 description: "Ein praktischer Vergleich von x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP und Nevermined für KI-Agentenzahlungen."
 metaDescription: "Ein praktischer Vergleich von x402, ACP, MPP, AP2, Visa TAP, Mastercard Agent Pay, UCP und Nevermined für KI-Agentenzahlungen."

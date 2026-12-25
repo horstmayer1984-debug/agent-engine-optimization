@@ -2,7 +2,7 @@
 title: "Google Search Live と AEO: AI を使ってリアルタイムで検索する方法"
 metaTitle: "Google Search Live AEO: リアルタイム AI 検索ガイド"
 date: 2026-05-23
-weight: 138
+weight: 170
 category: "Analysis"
 description: "Google Search Live は、音声による AI インタラクションを検索にもたらします。 AEO の意味、コンテンツの構造、意図を確認してください。"
 metaDescription: "Google Search Live は、音声による AI インタラクションを検索にもたらします。 AEO の意味、コンテンツの構造、意図を確認してください。"
@@ -22,7 +22,7 @@ Google Search Live は、検索を双方向の音声探索へと推し進めま�
 
 Google は、ユーザーが検索と相互に音声会話を行い、ウェブ全体からリンクを探索できる方法として、[AI モードでの音声入力によるライブ検索](https://blog.google/products/search/search-live-ai-mode/) を導入しました。 Googleによると、Search LiveはAIモードとクエリ分散を利用して、より広範な有用なWebコンテンツを表示しているという。
 
-Google のより広範な [AI 機能ドキュメント] (https://developers.google.com/search/docs/appearance/ai-features) では、AI モードが複雑な比較や探索的な質問を処理できることも説明されています。
+Google のより広範な [AI 機能ドキュメント](https://developers.google.com/search/docs/appearance/ai-features) では、AI モードが複雑な比較や探索的な質問を処理できることも説明されています。
 
 コンテキストについては、[Google AI SEO](/ja/docs/google-ai-mode-seo/)、[AI 検索最適化](/ja/docs/ai-search-optimization/)、および [アクション レスポンス](/ja/docs/from-answers-to-actions/) を参照してください。
 

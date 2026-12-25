@@ -3,7 +3,7 @@ title: "ChatGPTにおける有料広告（Paid）対オーガニック引用（C
 metaTitle: "ChatGPTにおけるPaid対Cited：広告、オーガニック引用、アトリビューション"
 date: 2026-11-28
 lastmod: 2026-11-28
-weight: 215
+weight: 239
 category: "Analysis"
 description: "ChatGPTの有料広告とオーガニック引用を比較。SimilarwebデータによるとFree/Goユーザーの約3分の1が広告を閲覧する一方、AI経由トラフィックとして計測されるのはわずか8.8%にとどまります。"
 metaDescription: "ChatGPTの有料広告とオーガニック引用を比較。SimilarwebデータによるとFree/Goユーザーの約3分の1が広告を閲覧する一方、AI経由トラフィックとして計測されるのはわずか8.8%にとどまります。"

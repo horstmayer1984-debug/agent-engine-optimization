@@ -2,7 +2,7 @@
 title: "A abordagem AEO baseada em IA para marcas comerciais"
 metaTitle: "A abordagem AEO baseada em IA para marcas comerciais"
 date: 2026-03-22
-weight: 32
+weight: 37
 category: "Analysis"
 description: "Como as marcas de comércio eletrônico usam gráficos de conhecimento, otimização de entidades e sistemas automatizados de geração de conteúdo."
 metaDescription: "Como as marcas de comércio eletrônico usam gráficos de conhecimento, otimização de entidades e sistemas automatizados de geração de conteúdo."

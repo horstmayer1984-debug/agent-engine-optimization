@@ -2,7 +2,7 @@
 title: "Umverteilung der KI-Suchnachfrage: Der Traffic verschiebt sich, er verschwindet nicht"
 metaTitle: "KI-Suchnachfrage: Traffic verschiebt sich"
 date: 2026-07-02
-weight: 196
+weight: 220
 category: "Analysis"
 description: "Die KI-Suche verteilt die Nachfrage auf verschiedene Abfragetypen und Branchen neu. Finden Sie heraus, was SEO- und AEO-Teams weiter messen sollten."
 metaDescription: "Die KI-Suche verteilt die Nachfrage auf verschiedene Abfragetypen und Branchen neu. Finden Sie heraus, was SEO- und AEO-Teams weiter messen sollten."
@@ -26,7 +26,7 @@ Die Analyse ergab, dass ein großer Teil der Keywords mit hohem Volumen zurückg
 
 Betrachten Sie dies als Branchenanalyse und nicht als Ersatz für Ihre eigenen Search Console-Daten.
 
-##Warum Rankings gut aussehen können, während der Traffic nachlässt
+## Warum Rankings gut aussehen können, während der Traffic nachlässt
 
 In klassischen SEO-Berichten wird oft gefragt: „Sind wir noch im Ranking?“ Im Jahr 2026 wird das nicht reichen.
 

@@ -2,7 +2,7 @@
 title: "OEA para PME: Preparação de agentes de IA para pequenas empresas"
 metaTitle: "OEA para PME: Preparação de agentes de IA para pequenas empresas"
 date: 2026-05-13
-weight: 107
+weight: 109
 category: "Guide"
 description: "Uma lista de verificação prática de AEO para pequenas empresas que desejam que agentes de IA e mecanismos de resposta entendam serviços e preços."
 metaDescription: "Uma lista de verificação prática de AEO para pequenas empresas que desejam que agentes de IA e mecanismos de resposta entendam serviços e preços."
@@ -61,7 +61,7 @@ Referências externas úteis:
 
 - [Central da Pesquisa Google: diretrizes de dados estruturados](https://developers.google.com/search/docs/appearance/structured-data/sd-policies)
 - [Centro de Pesquisa Google: introdução ao robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro)
-- [Estrutura de gerenciamento de risco de IA do NIST] (https://www.nist.gov/itl/ai-risk-management-framework)
+- [Estrutura de gerenciamento de risco de IA do NIST](https://www.nist.gov/itl/ai-risk-management-framework)
 
 As pequenas empresas devem usar o esquema apropriado, como empresa local, organização, produto, serviço, página de perguntas frequentes ou marcação de avaliação. A marcação deve descrever o conteúdo visível da página. Não adicione avaliações falsas, disponibilidades falsas ou marcas desconectadas da página.## O llms.txt mais simples para uma PME
 

@@ -2,7 +2,7 @@
 title: "Usando o navegador para agentes da Web: lições AEO para sites"
 metaTitle: "Usando o navegador para agentes web e AEO"
 date: 2026-06-28
-weight: 177
+weight: 203
 category: "Guide"
 description: "O uso do navegador mostra como os agentes operam sites reais. Aprenda as implicações do AEO para formulários, rótulos, pagamentos e fluxos de suporte."
 metaDescription: "O uso do navegador mostra como os agentes operam sites reais. Aprenda as implicações do AEO para formulários, rótulos, pagamentos e fluxos de suporte."

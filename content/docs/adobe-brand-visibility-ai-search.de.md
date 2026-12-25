@@ -2,7 +2,7 @@
 title: "Sichtbarkeit der Marke Adobe: Was sie für die KI-Suchoptimierung bedeutet"
 metaTitle: "Adobe Brand Visibility und KI-Suche"
 date: 2026-06-28
-weight: 171
+weight: 197
 category: "Analysis"
 description: "Adobe Brand Visibility ist ein Unternehmenssignal für die KI-Suchoptimierung vom Juni 2026. Erfahren Sie, was verfolgt wird, wer es benötigt und wie."
 metaDescription: "Adobe Brand Visibility (angekündigt am 17. Juni 2026): was es misst, wie es Semrush-Daten und Adobe-Content-Tools verbindet und wie Sie sich vorbereiten."

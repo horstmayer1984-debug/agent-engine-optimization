@@ -2,7 +2,7 @@
 title: "Headless Browser Automation: How It Works for AI Agents, SEO, and Testing"
 metaTitle: "Headless Browser Automation for AI Agents"
 date: 2026-05-13
-weight: 124
+weight: 141
 category: "Architecture"
 description: "Learn how headless browser automation works, why AI agents use it, and how Playwright and Puppeteer support SEO audits, testing, screenshots, and workflows."
 metaDescription: "Learn how headless browser automation works, why AI agents use it, and how Playwright and Puppeteer support SEO audits, testing, screenshots, and workflows."

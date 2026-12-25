@@ -2,7 +2,7 @@
 title: "Cloudflare AI Crawl Control für AEO"
 metaTitle: "Cloudflare AI Crawl Control: Leitfaden für Publisher"
 date: 2026-05-17
-weight: 113
+weight: 119
 category: "Guide"
 description: "Cloudflare AI Crawl Control hilft bei der Verwaltung des Zugriffs auf KI-Crawler, Pay-per-Crawl und Inhaltssignale. Erfahren Sie die Vorteile."
 metaDescription: "Cloudflare AI Crawl Control steuert den Zugriff von KI-Crawlern, Pay-per-Crawl und Content-Signale. Die AEO-Abwägungen für Publisher im Überblick."

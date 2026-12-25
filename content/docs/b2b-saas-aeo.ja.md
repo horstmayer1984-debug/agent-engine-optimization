@@ -2,7 +2,7 @@
 title: "B2B SaaS 向け AEO: AI エージェントからの発見性を高める"
 metaTitle: "AI エージェント検出のための B2B SaaS AEO"
 date: 2026-03-22
-weight: 22
+weight: 28
 category: "Industry"
 description: "B2B SaaS 企業が AI エージェントが評価できる価格設定、機能、フルフィルメント データ、予約フローをどのように構築できるか。"
 metaDescription: "B2B SaaS 企業が AI エージェントが評価できる価格設定、機能、フルフィルメント データ、予約フローをどのように構築できるか。"

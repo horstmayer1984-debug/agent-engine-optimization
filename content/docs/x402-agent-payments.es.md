@@ -76,7 +76,7 @@ Si ya tiene una [capa de ejecución](/es/docs/execution-layer/) con puntos final
 
 Si todavía estás construyendo la capa de lectura, concéntrate en eso primero. x402 monetiza la capa de ejecución. Sin contenido detectable y procesable, no hay nada que monetizar.
 
-El [artículo sobre modelos de negocio nativos del agente] (/docs/agent-native-business-models/) explica cómo x402 encaja en el cambio más amplio de la economía de la atención a la economía del pago por tarea.
+El [artículo sobre modelos de negocio nativos del agente](/docs/agent-native-business-models/) explica cómo x402 encaja en el cambio más amplio de la economía de la atención a la economía del pago por tarea.
 
 ---
 

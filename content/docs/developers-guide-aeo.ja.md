@@ -2,7 +2,7 @@
 title: "開発者が Web サイトを作成する方法"
 metaTitle: "エージェントおよび AEO 対応サイトの開発者ガイド"
 date: 2026-03-22
-weight: 20
+weight: 22
 category: "Guide"
 description: "エージェント対応の Web サイトを作成する開発者向けの技術ガイド。構造化データ、API 設計、サンドボックス テストをカバーします。"
 metaDescription: "エージェント対応の Web サイトを作成する開発者向けの技術ガイド。構造化データ、API 設計、サンドボックス テストをカバーします。"

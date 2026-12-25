@@ -2,7 +2,7 @@
 title: "Google Genkit Agents API: What Agent-Ready Website Teams Should Learn"
 metaTitle: "Google Genkit Agents API and AEO"
 date: 2026-07-02
-weight: 193
+weight: 217
 category: "Architecture"
 description: "Google's Genkit Agents API shows how agentic apps manage tools, state, streaming, and approvals. Learn the AEO implications."
 metaDescription: "Google's Genkit Agents API shows how agentic apps manage tools, state, streaming, and approvals. Learn the AEO implications."

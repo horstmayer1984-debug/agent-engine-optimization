@@ -2,7 +2,7 @@
 title: "Fireblocks Agentic Payments Suite: Was es bedeutet"
 metaTitle: "Fireblocks Agentic Payments Suite: AEO-Leitfaden"
 date: 2026-05-23
-weight: 132
+weight: 158
 category: "Analysis"
 description: "Fireblocks hat eine Agentenzahlungssuite für Stablecoin-basierte Agentenzahlungen auf den Markt gebracht. Finden Sie heraus, wie es in x402, MPP, Wallets und Governance passt."
 metaDescription: "Fireblocks hat eine Agentenzahlungssuite für Stablecoin-basierte Agentenzahlungen auf den Markt gebracht. Finden Sie heraus, wie es in x402, MPP, Wallets und"
@@ -26,7 +26,7 @@ Laut Fireblocks unterstützt die Suite außerdem neue Agentenzahlungsstandards, 
 
 Den Kontext finden Sie in den vorhandenen Leitfäden für [Agentenzahlungsprotokolle](/de/docs/agent-payment-protocols-compared/), [x402-Agentenzahlungen](/de/docs/x402-agent-payments/) und [Circle Agent Stack](/de/docs/circle-agent-stack-agent-payments/).
 
-##Warum unterscheidet sich das von einer normalen Geldbörse?
+## Warum unterscheidet sich das von einer normalen Geldbörse?
 
 Ein normales Wallet geht davon aus, dass ein Mensch die Transaktion direkt genehmigt. Zahlungen an Agenten führen zu einem Delegationsproblem: Ein KI-Agent darf möglicherweise nur nach bestimmten Regeln Ausgaben tätigen.
 

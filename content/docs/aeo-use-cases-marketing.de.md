@@ -2,7 +2,7 @@
 title: "Anwendungsfälle zur Agent Engine-Optimierung für das Marketing"
 metaTitle: "AEO-Anwendungsfälle für KI-Marketing- und Suchteams"
 date: 2026-03-19
-weight: 23
+weight: 30
 category: "Guide"
 description: "Wie AEO das Marketing gestaltet: KI-Agenten kuratieren Inhalte, qualifizieren Leads, vergleichen Lösungen und fördern die Entdeckung."
 metaDescription: "Wie AEO das Marketing gestaltet: KI-Agenten kuratieren Inhalte, qualifizieren Leads, vergleichen Lösungen und fördern die Entdeckung."
@@ -18,7 +18,7 @@ Die meisten Marketinginhalte werden immer noch so geschrieben, als würde ein Me
 
 AEO für das Marketing bedeutet, dass Ihre Inhalte in von Agenten vermittelten Arbeitsabläufen anklickbar und nutzbar sind und nicht nur in Suchergebnissen sichtbar oder in KI-Antworten zitiert werden.
 
-##Agentengestützte Inhaltskuration
+## Agentengestützte Inhaltskuration
 
 Wenn ein Benutzer einen KI-Assistenten fragt: „Was sind die effektivsten Strategien zur B2B-Lead-Generierung im Jahr 2026“, scannt der Agent mehrere Quellen, extrahiert relevante Behauptungen, bewertet die Glaubwürdigkeit und erstellt eine Antwort.
 

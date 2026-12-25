@@ -2,7 +2,7 @@
 title: "Visa TAP vs. Mastercard Agent Pay: Zahlungen über Kartennetzwerke"
 metaTitle: "Visa TAP vs. Mastercard Agent Pay: Protokollleitfaden"
 date: 2026-05-08
-weight: 121
+weight: 135
 category: "Architecture"
 description: "Vergleichen Sie Visa Trusted Agent Protocol und Mastercard Agent Pay für KI-Agentenhandel, Tokenisierung, Anmeldeinformationen und Vertrauen."
 metaDescription: "Vergleichen Sie Visa Trusted Agent Protocol und Mastercard Agent Pay für KI-Agentenhandel, Tokenisierung, Anmeldeinformationen und Vertrauen."
@@ -102,7 +102,7 @@ Einige werden es tun. Bei Einzelhandelszahlungen können Kartennetzwerksysteme v
 
 ## Quellen
 
-Wichtige Referenzen: [Visa Trusted Agent Protocol-Entwicklerübersicht] (https://developer.visa.com/capabilities/trusted-agent-protocol/overview), [Visa TAP-Ankündigung] (https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-unveils-trusted-agent-protocol-for-ai-commerce.html), [Mastercard Agent Pay-Ankündigung] (https://www.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai/) und [x402-Dokumentation] (https://docs.x402.org/faq).
+Wichtige Referenzen: [Visa Trusted Agent Protocol-Entwicklerübersicht](https://developer.visa.com/capabilities/trusted-agent-protocol/overview), [Visa TAP-Ankündigung](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-unveils-trusted-agent-protocol-for-ai-commerce.html), [Mastercard Agent Pay-Ankündigung](https://www.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai/) und [x402-Dokumentation](https://docs.x402.org/faq).
 
 ## Verwandte Anleitungen
 

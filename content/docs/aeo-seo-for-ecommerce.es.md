@@ -2,7 +2,7 @@
 title: "AEO SEO para comercio electrónico: desde clasificaciones"
 metaTitle: "AEO SEO para comercio electrónico: páginas de productos listas"
 date: 2026-06-16
-weight: 162
+weight: 193
 category: "Guide"
 description: "Aprenda cómo los equipos de comercio electrónico pueden combinar SEO y AEO para mejorar el descubrimiento de productos, la visibilidad de compras con IA."
 metaDescription: "Aprenda cómo los equipos de comercio electrónico pueden combinar SEO y AEO para mejorar el descubrimiento de productos, la visibilidad de compras con IA."

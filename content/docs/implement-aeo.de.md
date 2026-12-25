@@ -2,7 +2,7 @@
 title: "So implementieren Sie die Agent Engine-Optimierung auf Ihrer Website"
 metaTitle: "So implementieren Sie die Agent-Engine-Optimierung"
 date: 2026-03-18
-weight: 10
+weight: 11
 category: "Guide"
 description: "Eine praktische Schritt-für-Schritt-Anleitung, um Ihre Website für autonome KI-Agenten lesbar und umsetzbar zu machen. Deckt die Struktur des Inhalts ab."
 metaDescription: "Eine praktische Schritt-für-Schritt-Anleitung, um Ihre Website für autonome KI-Agenten lesbar und umsetzbar zu machen. Deckt die Struktur des Inhalts ab."
@@ -38,7 +38,7 @@ Bevor Sie sich mit Markup oder Endpunkten befassen, definieren Sie die Aufgaben,
 
 Hier verkomplizieren viele Teams das Problem zu sehr. AEO beginnt nicht mit Protokollen. Beginnen Sie mit der Aufgabengestaltung.
 
-##Schritt 1: Sorgen Sie dafür, dass Ihre Hauptinhalte leicht zu extrahieren sind
+## Schritt 1: Sorgen Sie dafür, dass Ihre Hauptinhalte leicht zu extrahieren sind
 
 Agenten bevorzugen klare, einfache und strukturierte Informationen. Weniger Präsentationsgeräusche, mehr semantische Klarheit.
 
@@ -84,7 +84,7 @@ Jede Aktion muss erforderliche Eingaben, optionale Eingaben, erwartete Ergebniss
 
 Dies ist der Kern der [Ausführungsschicht](/de/docs/execution-layer/), der Teil, der AEO von der gewöhnlichen Inhaltsoptimierung trennt.
 
-##Schritt 4: Fügen Sie strukturierte Daten hinzu, die reale Aktionen widerspiegeln
+## Schritt 4: Fügen Sie strukturierte Daten hinzu, die reale Aktionen widerspiegeln
 
 Strukturierte Daten helfen Agenten bei der Interpretation der Absicht. Verwenden Sie eine Gliederung, die die Seite und die Aktion dahinter genau darstellt.
 
@@ -136,7 +136,7 @@ Nützliche vertrauenswürdige Lesezeichen:
 
 Mithilfe dieser Signale kann ein Agent beurteilen, ob eine Quelle vertrauenswürdig genug ist, um sie zu zitieren, zu empfehlen oder mit ihr Geschäfte zu tätigen. Der Vergleich von [AEO, SEO und GEO](/de/docs/aeo-vs-seo-vs-geo/) erklärt, wie sich das Vertrauen zwischen diesen Ebenen unterscheidet. Siehe [Generative Engine Optimization (GEO)](/de/docs/generative-engine-optimization/).
 
-##Schritt 8: Testen Sie wie ein Agent, nicht wie ein Vermarkter
+## Schritt 8: Testen Sie wie ein Agent, nicht wie ein Vermarkter
 
 Die meisten Teams überprüfen ihre Website visuell und gehen davon aus, dass sie bereit ist. Das ist nicht genug.
 
@@ -156,7 +156,7 @@ Herkömmliche Analysen liefern kein vollständiges Bild. Sie müssen Signale üb
 
 Der wichtige Maßstab ist, ob Ihre Website im Rahmen des Arbeitsablaufs eines Agenten kuratiert und fertiggestellt wird, und nicht, ob sie einen Klick hervorgerufen hat.
 
-##Schritt 10: Bauen Sie den Stapel in Schichten auf
+## Schritt 10: Bauen Sie den Stapel in Schichten auf
 
 Eine ausgereifte AEO-Konfiguration besteht typischerweise aus drei Schichten:
 

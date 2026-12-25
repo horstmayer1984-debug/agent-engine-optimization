@@ -2,7 +2,7 @@
 title: "AEO para empresas alemanas: Preparación para la IA en la UE"
 metaTitle: "AEO para empresas alemanas: Preparación para la IA en la UE"
 date: 2026-05-13
-weight: 106
+weight: 108
 category: "Guide"
 description: "AGuía práctica de AEO para empresas alemanas que preparan sitios web, datos, API y señales de confianza para agentes de IA según las expectativas de la UE."
 metaDescription: "AGuía práctica de AEO para empresas alemanas que preparan sitios web, datos, API y señales de confianza para agentes de IA según las expectativas de la UE."

@@ -36,7 +36,7 @@ x402 ermöglicht sofortige Mikrozahlungen auf HTTP-Ebene. Jeder Aufruf eines Too
 
 Jede Schicht baut auf der vorherigen auf. Entdeckung ohne Ausführung ist Information. Ausführung ohne Zusammenarbeit ist Isolation. Eine Zusammenarbeit ohne Bezahlung ist kostenlose Arbeit.
 
-##Wie eine Full-Stack-Interaktion funktioniert
+## Wie eine Full-Stack-Interaktion funktioniert
 
 Ein Agent benötigt erstklassige Marktanalysedaten. Durchsuchen Sie MCP-Datensätze und finden Sie Ihren Service über Ihre Agentenkarte. Lesen Sie die Datei „llms.txt“, um Informationen zu Preisen und Funktionen zu erhalten.
 
@@ -73,7 +73,7 @@ Zahlung hinzufügen: Stellen Sie x402-Middleware auf Ihren Premium-Endpunkten be
 
 Zusammenarbeit hinzufügen: A2A-Aufgabenendpunkte für Multi-Agent-Workflows verfügbar machen. Dies dauert je nach Komplexität 1 bis 2 Tage.
 
-Die Gesamtinvestition für den gesamten Stack beträgt weniger als eine Woche Entwicklungszeit für eine Site mit vorhandenen API-Endpunkten. Der [AEO-Implementierungsleitfaden] (/docs/implement-aeo/) beschreibt den Weg Schritt für Schritt.
+Die Gesamtinvestition für den gesamten Stack beträgt weniger als eine Woche Entwicklungszeit für eine Site mit vorhandenen API-Endpunkten. Der [AEO-Implementierungsleitfaden](/docs/implement-aeo/) beschreibt den Weg Schritt für Schritt.
 
 ---
 

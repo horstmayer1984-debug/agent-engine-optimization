@@ -2,7 +2,7 @@
 title: "AWS MCP Server GA: O que está mudando na infraestrutura de nuvem"
 metaTitle: "Servidor AWS MCP GA: Guia de infraestrutura AEO"
 date: 2026-05-12
-weight: 119
+weight: 129
 category: "Architecture"
 description: "O AWS MCP Server GA dá aos agentes de codificação de IA acesso controlado à AWS via MCP, políticas de firewall IAM e métricas no CloudWatch."
 metaDescription: "AWS MCP Server GA na prática: como expor recursos AWS via MCP com segurança IAM, auditoria CloudTrail e observabilidade CloudWatch para AEO."
@@ -26,7 +26,6 @@ A versão GA adiciona vários recursos voltados à produção:
 
 | Capacidade | O que faz | Por que importa para AEO |
 |---|---|---|
----|
 | `call_aws` | Permite que os agentes invoquem APIs da AWS por meio de uma única superfície de ferramenta | Reduza integrações frágeis de agente único |
 | Executando scripts no sandbox | Execute a lógica Python de várias etapas sem acesso ao shell local ou sistema de arquivos | Torna as ações complexas dos agentes mais determinísticas |
 | Habilidades do agente | Substitui carregamento estático SOP por orientação sob demanda | Reduz a sobrecarga de contexto preservando a qualidade processual |
@@ -100,4 +99,4 @@ Principalmente, mas as implicações atingem as equipes de produto, conformidade
 
 ## Fontes
 
-Principais referências: [Blog de notícias da AWS: Servidor AWS MCP agora com disponibilidade geral] (https://aws.amazon.com/blogs/aws/the-aws-mcp-server-is-now-generally-available/), [Notícias da AWS: Disponibilidade geral do servidor AWS MCP] (https://aws.amazon.com/about-aws/whats-new/2026/05/aws-mcp-server/) e [Atualização de monitoramento de visualização do servidor AWS MCP] (https://aws.amazon.com/about-aws/whats-new/2026/03/aws-mcp-server-preview-enhanced-monitoring/).
+Principais referências: [Blog de notícias da AWS: Servidor AWS MCP agora com disponibilidade geral](https://aws.amazon.com/blogs/aws/the-aws-mcp-server-is-now-generally-available/), [Notícias da AWS: Disponibilidade geral do servidor AWS MCP](https://aws.amazon.com/about-aws/whats-new/2026/05/aws-mcp-server/) e [Atualização de monitoramento de visualização do servidor AWS MCP](https://aws.amazon.com/about-aws/whats-new/2026/03/aws-mcp-server-preview-enhanced-monitoring/).

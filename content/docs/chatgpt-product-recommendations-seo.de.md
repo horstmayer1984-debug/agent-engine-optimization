@@ -2,7 +2,7 @@
 title: "SEO-Checkliste für Produktempfehlungen"
 metaTitle: "SEO-Checkliste für Produktempfehlungen"
 date: 2026-05-17
-weight: 116
+weight: 125
 category: "Guide"
 description: "ChatGPT kann Produktempfehlungen in der Suche anzeigen. Erfahren Sie, wie E-Commerce-Teams Daten, Tracking und Schemata vorbereiten können."
 metaDescription: "ChatGPT kann Produktempfehlungen in der Suche anzeigen. Erfahren Sie, wie E-Commerce-Teams Daten, Tracking und Schemata vorbereiten können."
@@ -44,7 +44,7 @@ Dadurch ändert sich das Optimierungsziel:
 
 Der [AEO-E-Commerce-Leitfaden](/de/docs/aeo-ecommerce/) erklärt den umfassenderen Wandel vom Seitenranking zum Agentenkauf.
 
-##Grundlegende Checkliste
+## Grundlegende Checkliste
 
 | Anforderung | Warum ist es wichtig |
 |---|---|

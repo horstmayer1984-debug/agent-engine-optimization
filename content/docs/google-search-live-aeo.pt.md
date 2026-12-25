@@ -2,7 +2,7 @@
 title: "Google Search Live e AEO: como a busca com IA em tempo real muda o conteúdo"
 metaTitle: "Google Search Live e AEO"
 date: 2026-05-23
-weight: 138
+weight: 170
 category: "Analysis"
 description: "O Google Search Live traz interações de IA direcionadas por voz para a Pesquisa. Descubra o que isso significa para AEO, estrutura de conteúdo, intenção."
 metaDescription: "O Google Search Live traz interações de IA direcionadas por voz para a Pesquisa. Descubra o que isso significa para AEO, estrutura de conteúdo, intenção."
@@ -20,7 +20,7 @@ O Google Search Live impulsiona a pesquisa em direção à exploração falada b
 
 ## O que é a Pesquisa Google Live?
 
-O Google introduziu a [Pesquisa ao vivo com entrada de voz no modo AI] (https://blog.google/products/search/search-live-ai-mode/) como uma forma de os usuários terem uma conversa por voz com a Pesquisa e explorar links de toda a web. O Google diz que o Search Live usa o modo IA e distribuição de consultas para exibir um conjunto mais amplo de conteúdo útil da web.
+O Google introduziu a [Pesquisa ao vivo com entrada de voz no modo AI](https://blog.google/products/search/search-live-ai-mode/) como uma forma de os usuários terem uma conversa por voz com a Pesquisa e explorar links de toda a web. O Google diz que o Search Live usa o modo IA e distribuição de consultas para exibir um conjunto mais amplo de conteúdo útil da web.
 
 A [documentação de recursos de IA] mais extensa do Google (https://developers.google.com/search/docs/appearance/ai-features) também explica que o modo IA pode lidar com comparações complexas e questões exploratórias.
 

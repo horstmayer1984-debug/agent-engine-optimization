@@ -19,7 +19,7 @@ As organizações esportivas usam análise de dados há anos. Dashboards, relat�
 
 Essa mudança já é visível na venda de ingressos, no envolvimento dos torcedores, na observação e nas operações dos dias de jogo.
 
-##Agentes de preços dinâmicos
+## Agentes de preços dinâmicos
 
 Historicamente, os preços dos bilhetes desportivos têm sido baseados em níveis estáticos ou curvas básicas de procura. Os sistemas de preços dos agentes ajustam continuamente os preços com base em sinais de demanda, previsões meteorológicas, força do oponente, padrões históricos de presença, atividade do mercado secundário e tempo até o evento.
 

@@ -2,7 +2,7 @@
 title: "Content-Signal for AI Crawler Policy: A Practical AEO Guide"
 metaTitle: "Content-Signal for AI Crawlers and AEO"
 date: 2026-07-02
-weight: 189
+weight: 213
 category: "Guide"
 description: "Content-Signal gives websites a machine-readable way to express AI content-use preferences. Learn how it fits robots.txt and AEO."
 metaDescription: "Content-Signal gives websites a machine-readable way to express AI content-use preferences. Learn how it fits robots.txt and AEO."

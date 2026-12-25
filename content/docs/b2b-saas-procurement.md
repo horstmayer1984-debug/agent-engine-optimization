@@ -2,7 +2,7 @@
 title: "B2B SaaS Procurement: How to Make Your Software Selectable by AI Buying Agents"
 metaTitle: "B2B SaaS Procurement for AI Buying Agents"
 date: 2026-03-22
-weight: 21
+weight: 24
 category: "Industry"
 description: "SaaS websites built for human buying committees fail AI procurement agents. How to expose machine-readable capabilities, decision-grade pricing, and typed."
 metaDescription: "Learn how B2B SaaS sites can expose machine-readable capabilities, decision-grade pricing, and next steps for AI procurement agents."

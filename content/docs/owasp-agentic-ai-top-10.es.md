@@ -2,7 +2,7 @@
 title: "OWASP Agentic AI Top 10 y seguridad AEO"
 metaTitle: "OWASP Agentic AI Top 10 y seguridad AEO"
 date: 2026-05-17
-weight: 117
+weight: 127
 category: "Guide"
 description: "OWASP Agentic AI Top 10 explica los riesgos de los agentes autónomos. Descubra cómo los equipos AEO deben manejar la agencia, las herramientas, la memoria."
 metaDescription: "OWASP Agentic AI Top 10 explica los riesgos de los agentes autónomos. Descubra cómo los equipos AEO deben manejar la agencia, las herramientas, la memoria."
@@ -71,7 +71,7 @@ Utilice permisos limitados:
 - caja de arena antes de la producción
 - aprobación humana ante acciones irreversibles
 
-La [guía de autorización de MCP] (/docs/mcp-authorization-oauth-ai-agents/) explica cómo los alcances ayudan a mantener las herramientas limitadas.
+La [guía de autorización de MCP](/docs/mcp-authorization-oauth-ai-agents/) explica cómo los alcances ayudan a mantener las herramientas limitadas.
 
 ## Riesgos de herramientas y flujo de trabajoLas herramientas de los agentes deben diseñarse como API de producción, no como atajos de demostración.
 

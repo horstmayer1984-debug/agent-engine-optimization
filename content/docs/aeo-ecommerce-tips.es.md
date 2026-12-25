@@ -2,7 +2,7 @@
 title: "12 consejos prácticos de AEO para tiendas de comercio electrónico en 2026"
 metaTitle: "12 consejos de AEO para tiendas online"
 date: 2026-03-22
-weight: 31
+weight: 36
 category: "Guide"
 description: "Doce consejos prácticos de AEO para tiendas de comercio electrónico. Desde estructuras de datos atómicos y formato de respuesta primero hasta KPI específicos."
 metaDescription: "Doce consejos prácticos de AEO para tiendas de comercio electrónico. Desde estructuras de datos atómicos y formato de respuesta primero hasta KPI específicos."

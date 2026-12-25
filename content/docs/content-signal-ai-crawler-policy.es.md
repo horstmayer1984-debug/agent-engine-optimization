@@ -2,7 +2,7 @@
 title: "Content-Signal para la política de rastreadores de IA: una guía"
 metaTitle: "Señal de contenido para rastreadores de IA y AEO"
 date: 2026-07-02
-weight: 189
+weight: 213
 category: "Guide"
 description: "Content-Signal brinda a los sitios web una forma legible por máquina para expresar las preferencias de uso de contenido de IA. Descubra cómo se adapta."
 metaDescription: "Content-Signal brinda a los sitios web una forma legible por máquina para expresar las preferencias de uso de contenido de IA. Descubra cómo se adapta."

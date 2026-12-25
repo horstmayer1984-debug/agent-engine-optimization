@@ -2,7 +2,7 @@
 title: "AEO for German Companies: EU AI Readiness"
 metaTitle: "AEO for German Companies: EU AI Readiness"
 date: 2026-05-13
-weight: 106
+weight: 108
 category: "Guide"
 description: "A practical AEO guide for German companies preparing websites, data, APIs, and trust signals for AI agents under EU expectations."
 metaDescription: "A practical AEO guide for German companies preparing websites, data, APIs, and trust signals for AI agents under EU expectations."

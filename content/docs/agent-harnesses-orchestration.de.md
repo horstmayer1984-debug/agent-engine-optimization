@@ -55,7 +55,7 @@ Beide Frameworks unterstützen das Supervisor-Muster, die dauerhafte Ausführung
 
 Der [Agent Native Marketing Stack Guide](/de/docs/agent-native-marketing-stack/) behandelt die Framework-Auswahl im Detail. Der [Multi-Agent-Management-Leitfaden](/de/docs/managing-multiple-ai-agents/) behandelt das Betriebsmanagement.
 
-##Vergleich: Single Agent vs. Multi-Agent Leveraged
+## Vergleich: Single Agent vs. Multi-Agent Leveraged
 
 | Faktor | Einzelagent | Multi-Agent-genutzt |
 |---|---|---|

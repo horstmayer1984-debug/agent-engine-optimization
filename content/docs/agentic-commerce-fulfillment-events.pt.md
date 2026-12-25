@@ -2,7 +2,7 @@
 title: "Eventos de atendimento de comércio agente: pedidos"
 metaTitle: "Eventos de conformidade comercial de agentes"
 date: 2026-05-25
-weight: 156
+weight: 187
 category: "Architecture"
 description: "Descubra por que os eventos de atendimento são importantes na negociação de agentes, como os agentes precisam do status do pedido e da entrega."
 metaDescription: "Descubra por que os eventos de atendimento são importantes na negociação de agentes, como os agentes precisam do status do pedido e da entrega."

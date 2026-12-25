@@ -2,7 +2,7 @@
 title: "Beweise aus Streitigkeiten über Agentengeschäfte: Hinweise"
 metaTitle: "Nachweis von Streitbeilegungsbevollmächtigten im Bereich der Handelsstreitigkeiten"
 date: 2026-05-25
-weight: 157
+weight: 188
 category: "Analysis"
 description: "Erfahren Sie, warum die Agentenbranche bessere Streitbeilegungstests benötigt, wie AP2 und Verifiable Intent Prüfpfade erstellen und was sie aufzeichnen sollten."
 metaDescription: "Erfahren Sie, warum die Agentenbranche bessere Streitbeilegungstests benötigt, wie AP2 und Verifiable Intent Prüfpfade erstellen und was sie aufzeichnen"
@@ -33,7 +33,7 @@ Dadurch entstehen neue Streitpunkte:
 
 Sowohl AP2 als auch Verifiable Intent konzentrieren sich darauf, Absicht und Autorisierung nachweisbar zu machen.
 
-##Beweisschichten
+## Beweisschichten
 
 | Schicht | Beweise erforderlich |
 |---|---|

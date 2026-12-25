@@ -3,7 +3,7 @@ title: "Autenticación de bots web para rastreadores de IA: una guía"
 metaTitle: "Autenticación de bots web para rastreadores de IA: una guía"
 date: 2026-05-23
 lastmod: 2026-12-03
-weight: 131
+weight: 157
 category: "Architecture"
 description: "Web Bot Auth utiliza firmas HTTP criptográficas para verificar bots y agentes automatizados. Descubra cómo se adapta a la confianza de los rastreadores."
 metaDescription: "Web Bot Auth utiliza firmas HTTP criptográficas para verificar bots y agentes automatizados. Descubra cómo se adapta a la confianza de los rastreadores."
@@ -21,7 +21,7 @@ Web Bot Auth es una forma para que los rastreadores y agentes automatizados demu
 
 ## ¿Qué es la autenticación de Web Bot?
 
-La [documentación de autenticación de Web Bot] (https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/) de Cloudflare lo describe como un método de autenticación que utiliza firmas criptográficas en mensajes HTTP para verificar que una solicitud proviene de un bot automatizado. Cloudflare lo utiliza para bots verificados y agentes firmados, basándose en borradores activos del IETF para el directorio de claves públicas y el comportamiento de firma de solicitudes.
+La [documentación de autenticación de Web Bot](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/) de Cloudflare lo describe como un método de autenticación que utiliza firmas criptográficas en mensajes HTTP para verificar que una solicitud proviene de un bot automatizado. Cloudflare lo utiliza para bots verificados y agentes firmados, basándose en borradores activos del IETF para el directorio de claves públicas y el comportamiento de firma de solicitudes.
 
 En términos sencillos: un rastreador publica una clave pública, firma solicitudes con su clave privada y la infraestructura receptora puede verificar si la solicitud realmente proviene de ese rastreador.
 

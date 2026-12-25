@@ -2,7 +2,7 @@
 title: "LangGraph エージェントのワークフロー: AEO にとっての意味"
 metaTitle: "LangGraph と AEO エージェントのワークフロー"
 date: 2026-06-28
-weight: 178
+weight: 204
 category: "Architecture"
 description: "LangGraph は、堅牢なエージェント ワークフローとして人気があります。グラフベースのエージェントが AEO やルーティングをどのように変更するかをご覧ください。"
 metaDescription: "LangGraph は、堅牢なエージェント ワークフローとして人気があります。グラフベースのエージェントが AEO やルーティングをどのように変更するかをご覧ください。"
@@ -51,7 +51,7 @@ LangGraph は、1 回限りのプロンプトから長期にわたるステー�
 
 取引の場合、これは [Trade Agent Attribution](/ja/docs/agentic-commerce-attribution/) および [Trade Agent Policy Engine](/ja/docs/merchant-agent-policy-engine/) に接続します。
 
-##ワークフローSEOチェックリスト
+## ワークフローSEOチェックリスト
 
 | SEO要素 |エージェントの追加ワークフロー |
 |---|---|

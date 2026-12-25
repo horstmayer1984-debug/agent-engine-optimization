@@ -2,7 +2,7 @@
 title: "Optimización del motor de agente frente a optimización del motor"
 metaTitle: "Optimización de agente versus motor de respuesta para comercio"
 date: 2026-03-22
-weight: 34
+weight: 39
 category: "Framework"
 description: "La optimización del motor de respuesta hace que se cite su tienda. Agent Engine Optimization permite realizar transacciones en su tienda. La distinción es."
 metaDescription: "Compare Answer Engine Optimization y Agent Engine Optimization para comercio electrónico, desde la visibilidad de las citas hasta las transacciones."

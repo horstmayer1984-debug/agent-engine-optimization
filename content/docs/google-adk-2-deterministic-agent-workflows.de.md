@@ -2,7 +2,7 @@
 title: "Google ADK 2.0 und deterministische Agent-Workflows"
 metaTitle: "Deterministische Agent-Workflows von Google ADK 2.0"
 date: 2026-07-02
-weight: 194
+weight: 218
 category: "Architecture"
 description: "Google ADK 2.0 legt Wert auf deterministische Arbeitsabläufe für vertrauenswürdige Agenten. Erfahren Sie, was es für AEO, Ausführungswege und Genehmigungen bedeutet."
 metaDescription: "Google ADK 2.0 legt Wert auf deterministische Arbeitsabläufe für vertrauenswürdige Agenten. Erfahren Sie, was es für AEO, Ausführungswege und Genehmigungen"

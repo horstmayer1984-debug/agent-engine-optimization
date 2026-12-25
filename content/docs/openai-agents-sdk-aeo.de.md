@@ -2,7 +2,7 @@
 title: "OpenAI Agent SDK und AEO: Was Website-Teams tun"
 metaTitle: "AEO-Leitfaden und OpenAI Agent SDK"
 date: 2026-06-28
-weight: 176
+weight: 202
 category: "Architecture"
 description: "Erfahren Sie, was das OpenAI Agents SDK zu AEO, agentenbereiten Websites, Tool-Design, Leitplanken, Tracking und SEO sagt."
 metaDescription: "Erfahren Sie, was das OpenAI Agents SDK zu AEO, agentenbereiten Websites, Tool-Design, Leitplanken, Tracking und SEO sagt."
@@ -26,7 +26,7 @@ Diese Beliebtheit ist hilfreich, aber der SEO-Aspekt lautet nicht: „Was ist da
 
 Dies stellt eine direkte Verbindung zu [der Ausführungsschicht](/de/docs/execution-layer/), [UX- und AEO-SEO-Agent](/de/docs/agent-ux-aeo-seo/) und [So implementieren Sie AEO](/de/docs/implement-aeo/) her.
 
-##AEO-Lektionen aus dem Agent SDK Design
+## AEO-Lektionen aus dem Agent SDK Design
 
 | SDK-Muster | Auswirkungen von AEO auf Websites |
 |---|---|
@@ -81,4 +81,4 @@ Ja, wenn Ihre Website auf Lead-Formularen, Warenkörben, Reservierungen, Support
 
 ## Quellen
 
-Primärquellen: [OpenAI Agents Python-Repository] (https://github.com/openai/openai-agents-python), [OpenAI Agents SDK-Dokumentation] (https://openai.github.io/openai-agents-python/) und [Model Context Protocol-Dokumentation] (https://modelcontextprotocol.io/docs/getting-started/intro).
+Primärquellen: [OpenAI Agents Python-Repository](https://github.com/openai/openai-agents-python), [OpenAI Agents SDK-Dokumentation](https://openai.github.io/openai-agents-python/) und [Model Context Protocol-Dokumentation](https://modelcontextprotocol.io/docs/getting-started/intro).

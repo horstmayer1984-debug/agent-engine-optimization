@@ -3,7 +3,7 @@ title: "AEO para servicios financieros: preparación de los agentes"
 metaTitle: "AEO para servicios financieros: preparación de los agentes"
 date: 2026-05-13
 lastmod: 2026-11-28
-weight: 105
+weight: 107
 category: "Industry"
 description: "Cómo los bancos, fintechs, asesores y plataformas financieras pueden preparar contenido, divulgaciones, API y señales de confianza para los agentes de IA."
 metaDescription: "Cómo los bancos y fintechs preparan APIs y gobernanza para agentes de IA. Actualizado en nov. 2026 con restricciones de Chase y Wells Fargo a agentes externos."

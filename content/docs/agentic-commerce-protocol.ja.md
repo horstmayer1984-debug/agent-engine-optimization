@@ -2,7 +2,7 @@
 title: "Agent Trading Protocol (ACP): どのトレーダーか"
 metaTitle: "Agent Trading Protocol (ACP): どのトレーダーか"
 date: 2026-05-17
-weight: 133
+weight: 160
 category: "Architecture"
 description: "Agent Merchant Protocol とは何か、ACP が AI 決済プロセスに適合する場所、および販売者が ACP をプロトコルとどのように比較する必要があるかを学びます。"
 metaDescription: "Agent Merchant Protocol とは何か、ACP が AI 決済プロセスに適合する場所、および販売者が ACP をプロトコルとどのように比較する必要があるかを学びます。"
@@ -49,7 +49,7 @@ ACP は次の場合に関連します。
 
 この最後の点は過小評価されがちです。支払いによっては、間違った商品データは引き換えられません。 [ChatGPT 製品推奨 SEO チェックリスト](/ja/docs/chatgpt-product-recommendations-seo/) では、選択する前に行う必要があることについて説明しています。
 
-##トレーダーは最初に何を準備する必要がありますか?
+## トレーダーは最初に何を準備する必要がありますか?
 
 |準備エリア |なぜそれが重要なのか |
 |---|---|

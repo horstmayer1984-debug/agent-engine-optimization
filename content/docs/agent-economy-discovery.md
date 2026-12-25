@@ -2,7 +2,7 @@
 title: "The Agent Economy in Numbers: 480,000 Active Agents and the Discovery Problem That AEO Solves"
 metaTitle: "Agent Economy Discovery: How AEO Helps Agents Find You"
 date: 2026-04-19
-weight: 115
+weight: 121
 category: "Analysis"
 description: "The agent economy already processes 165 million transactions worth $50 million. But discovery and reporting remain broken. How Agent Engine Optimization."
 metaDescription: "See how AEO helps match agents with services when agent activity is growing but discovery, attribution, crawler access, and reporting still lag."

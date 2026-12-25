@@ -2,7 +2,7 @@
 title: "OpenAI Agents SDK and AEO: What Website Teams Should Learn"
 metaTitle: "OpenAI Agents SDK and AEO Guide"
 date: 2026-06-28
-weight: 176
+weight: 202
 category: "Architecture"
 description: "Learn what the OpenAI Agents SDK signals for AEO, agent-ready websites, tool design, guardrails, tracing, and execution-layer SEO."
 metaDescription: "Learn what the OpenAI Agents SDK signals for AEO, agent-ready websites, tool design, guardrails, tracing, and execution-layer SEO."

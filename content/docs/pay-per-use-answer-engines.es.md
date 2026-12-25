@@ -2,7 +2,7 @@
 title: "Pago por uso para motores de respuesta: el próximo modelo"
 metaTitle: "Pago por uso para motores de respuesta y AEO"
 date: 2026-07-02
-weight: 192
+weight: 216
 category: "Analysis"
 description: "El pago por uso podría cambiar la forma en que los motores de respuesta compensan a los editores. Conozca lo que significan los experimentos de Cloudflare."
 metaDescription: "El pago por uso podría cambiar la forma en que los motores de respuesta compensan a los editores. Conozca lo que significan los experimentos de Cloudflare."

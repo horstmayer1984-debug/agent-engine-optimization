@@ -2,7 +2,7 @@
 title: "Visa Trusted Agent Protocol: o que significa para o comércio com IA"
 metaTitle: "Visa Trusted Agent Protocol"
 date: 2026-05-17
-weight: 134
+weight: 163
 category: "Architecture"
 description: "Saiba o que é o Protocolo de Agente Confiável Visa, por que a identidade do agente confiável é importante no comércio de IA e o que eles devem."
 metaDescription: "Saiba o que é o Protocolo de Agente Confiável Visa, por que a identidade do agente confiável é importante no comércio de IA e o que eles devem."
@@ -48,7 +48,7 @@ Agent Engine Optimization não se trata apenas de ser descoberto. Trata-se de se
 - auditabilidade
 - confiança do comerciante
 
-O [guia da camada de execução] (/docs/execution-layer/) explica por que confiança e ação devem ser projetadas juntas. A [Comparação de pagamento de agente Visa TAP vs Mastercard] (/docs/visa-tap-mastercard-agent-pay/) cobre o contraste mais amplo no nível da rede.
+O [guia da camada de execução](/docs/execution-layer/) explica por que confiança e ação devem ser projetadas juntas. A [Comparação de pagamento de agente Visa TAP vs Mastercard](/docs/visa-tap-mastercard-agent-pay/) cobre o contraste mais amplo no nível da rede.
 
 ## O que os traders devem preparar
 

@@ -2,7 +2,7 @@
 title: "IndexNow para visibilidade de pesquisa de IA"
 metaTitle: "IndexNow para visibilidade de pesquisa de IA: Guia AEO"
 date: 2026-05-17
-weight: 112
+weight: 117
 category: "Guide"
 description: "IndexNow ajuda os mecanismos de pesquisa a descobrir atualizações com mais rapidez. Descubra por que a atualização é importante para as respostas de IA."
 metaDescription: "IndexNow ajuda os mecanismos de pesquisa a descobrir atualizações com mais rapidez. Descubra por que a atualização é importante para as respostas de IA."
@@ -27,7 +27,7 @@ Fontes primárias:
 - [Índice Bing agora](https://www.bing.com/indexnow)
 - [Documentação do IndexNow](https://www.indexnow.org/documentation)
 - [Metadados do mecanismo de pesquisa IndexNow](https://www.indexnow.org/searchengines)
-- [Anúncio de desempenho do Bing AI] (https://blogs.bing.com/webmaster/February-2026-284b440771373a5a245425a5d31a8ad6/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)
+- [Anúncio de desempenho do Bing AI](https://blogs.bing.com/webmaster/February-2026-284b440771373a5a245425a5d31a8ad6/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)
 
 ## Por que a atualização é mais importante na pesquisa de IA
 
@@ -69,7 +69,7 @@ Para AEO, use todos eles. Um mapa do site fornece o mapa. IndexNow envia sinais 
 
 IndexNow não substitui conteúdo de qualidade. Isso apenas ajuda os sistemas participantes a perceber URLs modificados mais rapidamente.
 
-##Implementação prática
+## Implementação prática
 
 A maioria dos sites pode implementar o IndexNow por meio de um plugin, integração com CMS ou um pequeno script de implantação.
 

@@ -2,7 +2,7 @@
 title: "Fireblocks Agentic Payments Suite: qué significa para el comercio de agentes"
 metaTitle: "Fireblocks Agentic Payments Suite"
 date: 2026-05-23
-weight: 132
+weight: 158
 category: "Analysis"
 description: "Fireblocks lanzó una suite de pagos agentes para pagos de agentes basados ​​en monedas estables. Descubra cómo se adapta a x402, MPP, billeteras, gobernanza."
 metaDescription: "Fireblocks lanzó una suite de pagos agentes para pagos de agentes basados ​​en monedas estables. Descubra cómo se adapta a x402, MPP, billeteras, gobernanza."

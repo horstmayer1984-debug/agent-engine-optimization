@@ -2,7 +2,7 @@
 title: "AEO SEO: エージェント エンジンの最適化がどのように拡張されるか"
 metaTitle: "AEO SEO: エージェント エンジンの最適化が SEO を拡張する方法"
 date: 2026-06-16
-weight: 160
+weight: 191
 category: "Guide"
 description: "AEO SEO の意味、エージェント エンジンの最適化が従来の SEO をどのように拡張するか、ヘルプ ページのランクを修正する方法について学びます。"
 metaDescription: "AEO SEO の意味、エージェント エンジンの最適化が従来の SEO をどのように拡張するか、ヘルプ ページのランクを修正する方法について学びます。"
@@ -28,7 +28,7 @@ AEO SEO とは、従来の SEO を発見ベースとして使用し、AI 検索�
 
 簡単に言うと、AEO は SEO に代わるものではありません。彼はそれを延長します。
 
-Google の [SEO スターター ガイド] (https://developers.google.com/search/docs/fundamentals/seo-starter-guide) は、クロール可能性、有用なコンテンツ、リンク、タイトル、スニペット、サイト構造が基本層であるため、依然として重要です。 Google の [AI 機能ドキュメント] (https://developers.google.com/search/docs/appearance/ai-features) も、通常の検索資格が AI 機能にとって引き続き重要であることを明らかにしています。
+Google の [SEO スターター ガイド](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) は、クロール可能性、有用なコンテンツ、リンク、タイトル、スニペット、サイト構造が基本層であるため、依然として重要です。 Google の [AI 機能ドキュメント](https://developers.google.com/search/docs/appearance/ai-features) も、通常の検索資格が AI 機能にとって引き続き重要であることを明らかにしています。
 
 さらに詳細な比較については、[AEO vs SEO vs GEO](/ja/docs/aeo-vs-seo-vs-geo/) および [SEO vs GEO vs Answer AEO vs Agent AEO](/ja/docs/seo-vs-geo-vs-answer-aeo-vs-agent-aeo/) をご覧ください。
 

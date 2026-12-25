@@ -36,7 +36,7 @@ O x402 permite micropagamentos instantâneos no nível HTTP. Cada chamada para u
 
 Cada camada se baseia na anterior. Descoberta sem execução é informação. Execução sem colaboração é isolamento. Colaboração sem pagamento é trabalho gratuito.
 
-##Como funciona uma interação full stack
+## Como funciona uma interação full stack
 
 Um agente precisa de dados de análise de mercado premium. Pesquise registros MCP e encontre seu serviço através do seu Cartão de Agente. Leia o llms.txt para obter contexto sobre preços e recursos.
 
@@ -73,7 +73,7 @@ Adicione pagamento: implante middleware x402 em seus endpoints premium. Isso lev
 
 Adicione colaboração: exponha endpoints de tarefas A2A para fluxos de trabalho multiagentes. Isso leva de 1 a 2 dias dependendo da complexidade.
 
-O investimento total para a pilha completa é inferior a uma semana de desenvolvimento para um site com endpoints de API existentes. O [guia de implementação AEO] (/docs/implement-aeo/) cobre o caminho passo a passo.
+O investimento total para a pilha completa é inferior a uma semana de desenvolvimento para um site com endpoints de API existentes. O [guia de implementação AEO](/docs/implement-aeo/) cobre o caminho passo a passo.
 
 ---
 

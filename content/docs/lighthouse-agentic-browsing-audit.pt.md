@@ -2,7 +2,7 @@
 title: "Guia de auditoria de navegação do Lighthouse Agentic"
 metaTitle: "Auditoria de navegação agente do Lighthouse: Guia AEO"
 date: 2026-05-17
-weight: 110
+weight: 113
 category: "Guide"
 description: "O Chrome Lighthouse agora inclui verificações experimentais de navegação do agente. Descubra o que significam llms.txt, WebMCP e auditorias."
 metaDescription: "O Chrome Lighthouse agora inclui verificações experimentais de navegação do agente. Descubra o que significam llms.txt, WebMCP e auditorias."

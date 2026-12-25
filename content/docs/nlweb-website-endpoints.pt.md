@@ -2,7 +2,7 @@
 title: "Endpoints NLWeb: interfaces legíveis por máquina para agentes"
 metaTitle: "Endpoints NLWeb para agentes"
 date: 2026-06-28
-weight: 173
+weight: 199
 category: "Architecture"
 description: "NLWeb fornece sites com terminais de linguagem natural para humanos e agentes de IA. Descubra como ele usa Schema.org, RSS, MCP e dados do site."
 metaDescription: "NLWeb fornece sites com terminais de linguagem natural para humanos e agentes de IA. Descubra como ele usa Schema.org, RSS, MCP e dados do site."
@@ -20,7 +20,7 @@ NLWeb é um projeto de código aberto da Microsoft para adicionar interfaces de 
 
 ## O que é NLWeb?
 
-O [repositório NLWeb da Microsoft] (https://github.com/microsoft/NLWeb) descreve o NLWeb como uma forma de criar interfaces de conversação para sites. Seu README diz que suporta MCP nativamente, usa Schema.org e formatos semiestruturados semelhantes a RSS e fornece protocolos abertos mais código de implementação.
+O [repositório NLWeb da Microsoft](https://github.com/microsoft/NLWeb) descreve o NLWeb como uma forma de criar interfaces de conversação para sites. Seu README diz que suporta MCP nativamente, usa Schema.org e formatos semiestruturados semelhantes a RSS e fornece protocolos abertos mais código de implementação.
 
 Isso torna o NLWeb relevante para sites que desejam que os agentes façam perguntas estruturadas em vez de pesquisar páginas às cegas.
 
@@ -106,4 +106,4 @@ Não. Comece com sites onde os usuários ou agentes precisam fazer perguntas det
 
 ## Fontes
 
-Fontes primárias e de referência: [repositório Microsoft NLWeb GitHub] (https://github.com/microsoft/NLWeb), [fonte bruta README NLWeb] (https://raw.githubusercontent.com/microsoft/NLWeb/main/README.md), [documentação do Model Context Protocol] (https://modelcontextprotocol.io/docs/getting-started/intro), [Schema.org] (https://schema.org/) e [documentação de dados estruturados do Microsoft NLWeb] (https://modelcontextprotocol.io/docs/getting-started/intro). Google](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data).
+Fontes primárias e de referência: [repositório Microsoft NLWeb GitHub](https://github.com/microsoft/NLWeb), [fonte bruta README NLWeb](https://raw.githubusercontent.com/microsoft/NLWeb/main/README.md), [documentação do Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro), [Schema.org](https://schema.org/) e [documentação de dados estruturados do Microsoft NLWeb](https://modelcontextprotocol.io/docs/getting-started/intro). Google](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data).

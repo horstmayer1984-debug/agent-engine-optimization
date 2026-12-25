@@ -3,7 +3,7 @@ title: "AI クローラーの Webbot 認証: ガイド"
 metaTitle: "AI クローラーの Webbot 認証: ガイド"
 date: 2026-05-23
 lastmod: 2026-12-03
-weight: 131
+weight: 157
 category: "Architecture"
 description: "Web Bot Auth は、暗号化 HTTP 署名を使用してボットと自動エージェントを検証します。それがトラッカーの信頼とどのように一致するかを調べてください。"
 metaDescription: "Web Bot Auth は、暗号化 HTTP 署名を使用してボットと自動エージェントを検証します。それがトラッカーの信頼とどのように一致するかを調べてください。"

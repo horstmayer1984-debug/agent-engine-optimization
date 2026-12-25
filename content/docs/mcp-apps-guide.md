@@ -2,7 +2,7 @@
 title: "MCP Apps: Interactive Interfaces for Agent Workflows"
 metaTitle: "MCP Apps: Interactive Interfaces for Agent Workflows"
 date: 2026-05-17
-weight: 135
+weight: 164
 category: "Architecture"
 description: "Learn what MCP Apps are, how interactive UI components work inside MCP hosts, and when websites or tools should use them."
 metaDescription: "Learn what MCP Apps are, how interactive UI components work inside MCP hosts, and when websites or tools should use them."

@@ -2,7 +2,7 @@
 title: "12 Practical AEO Tips for Agent-Ready Websites"
 metaTitle: "12 Practical AEO Tips for Agent-Ready Websites"
 date: 2026-05-08
-weight: 116
+weight: 124
 category: "Guide"
 description: "Use 12 practical AEO tips to make websites easier for AI agents to discover, understand, verify, trust, and act on through clear next steps."
 metaDescription: "Use 12 practical AEO tips to make websites easier for AI agents to discover, understand, verify, trust, and act on through clear next steps."

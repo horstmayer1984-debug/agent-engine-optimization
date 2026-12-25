@@ -2,7 +2,7 @@
 title: "Guia de interoperabilidade do protocolo de negociação de agentes"
 metaTitle: "Guia de interoperabilidade do protocolo de negociação de agentes"
 date: 2026-05-25
-weight: 159
+weight: 190
 category: "Architecture"
 description: "Compare como as camadas de confiança da rede UCP, AP2, MCP, A2A, x402 e de cartão se encaixam na descoberta, no carrinho, no checkout e no atendimento."
 metaDescription: "Compare como as camadas de confiança da rede UCP, AP2, MCP, A2A, x402 e de cartão se encaixam na descoberta, no carrinho, no checkout e no atendimento."

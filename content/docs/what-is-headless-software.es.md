@@ -3,7 +3,7 @@ title: "¿Qué es el software headless? Significado, ejemplos y SEO"
 metaTitle: "¿Qué es el software headless? Definición, ejemplos y ventajas"
 date: 2026-05-13
 lastmod: 2026-12-13
-weight: 121
+weight: 136
 category: "Guide"
 description: "El software headless separa la lógica y los datos del backend de una interfaz fija para conectar sitios web, apps y agentes de IA mediante API. Ejemplos, ventajas y riesgos SEO."
 metaDescription: "Qué es el software headless: separación entre backend y frontend vía API. Ejemplos reales (CMS headless, comercio, navegadores), beneficios y riesgos para SEO."
@@ -56,13 +56,13 @@ Lea la guía de comercio: [Explicación del comercio sin cabeza](/es/docs/headle
 
 Un navegador sin cabeza carga e interactúa con sitios web sin mostrar una ventana visible del navegador. Tanto Playwright como Puppeteer admiten el funcionamiento del navegador sin cabeza. Esto es útil para pruebas, auditorías de SEO, capturas de pantalla, monitoreo, raspado cuando esté permitido y flujos de trabajo de agentes de IA basados ​​en navegador.
 
-Lea la guía de automatización: [Automatización del navegador sin cabeza] (/docs/headless-browser-automation/).
+Lea la guía de automatización: [Automatización del navegador sin cabeza](/docs/headless-browser-automation/).
 
 ### Componentes de la interfaz de usuario sin cabeza
 
 Los componentes de la interfaz de usuario sin cabeza proporcionan un comportamiento sin prescribir un diseño visual. Un componente de menú puede administrar la navegación del teclado, el enfoque y el comportamiento de ARIA mientras permite a los desarrolladores controlar el CSS. Esto es común en los paneles de control y los sistemas de diseño SaaS.
 
-Lea la guía de la interfaz de usuario: [Componentes de la interfaz de usuario sin cabeza] (/docs/headless-ui-components/).
+Lea la guía de la interfaz de usuario: [Componentes de la interfaz de usuario sin cabeza](/docs/headless-ui-components/).
 
 ### Software empresarial sin cabeza
 

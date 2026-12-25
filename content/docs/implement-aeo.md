@@ -2,7 +2,7 @@
 title: "How to Implement Agent Engine Optimization on Your Website in 2026"
 metaTitle: "AEO Implementation Guide: Make Your Website Agent-Ready"
 date: 2026-03-18
-weight: 10
+weight: 11
 category: "Guide"
 description: "A practical, step-by-step guide to making your website readable and actionable for autonomous AI agents. Covers content structure, action endpoints, trust."
 metaDescription: "Follow a practical AEO implementation guide covering content structure, action endpoints, trust signals, and measurement."

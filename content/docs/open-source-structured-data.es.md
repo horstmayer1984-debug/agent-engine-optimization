@@ -11,7 +11,7 @@ keywords:
   - "datos estructurados"
   - "AEO"
 date: 2026-11-22
-weight: 211
+weight: 235
 category: "Código Abierto"
 ---
 

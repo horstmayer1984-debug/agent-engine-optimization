@@ -2,7 +2,7 @@
 title: "Content-Signal für die AI-Tracker-Richtlinie: Ein Leitfaden"
 metaTitle: "Inhaltssignal für KI- und AEO-Crawler"
 date: 2026-07-02
-weight: 189
+weight: 213
 category: "Guide"
 description: "Content-Signal bietet Websites eine maschinenlesbare Möglichkeit, Präferenzen für die Nutzung von KI-Inhalten auszudrücken. Finden Sie heraus, wie es passt."
 metaDescription: "Content-Signal bietet Websites eine maschinenlesbare Möglichkeit, Präferenzen für die Nutzung von KI-Inhalten auszudrücken. Finden Sie heraus, wie es passt."

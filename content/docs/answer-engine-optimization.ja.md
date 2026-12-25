@@ -2,7 +2,7 @@
 title: "Answer Engine Optimization（AEO）とは？"
 metaTitle: "Answer Engine Optimization（AEO）とは？意味・GEOとの違いと実践ガイド"
 date: 2026-11-25
-weight: 120
+weight: 131
 category: "Framework"
 description: "AEO（Answer Engine Optimization）の意味、AI検索で直接回答として選ばれるための構造化手法、GEO・SEO・Agent Engine Optimizationとの違いを解説します。"
 metaDescription: "「AEO」を検索中の方へ：Answer Engine Optimization（AEO）の意味と直接回答最適化の仕組み、GEO・SEO・Agent Engine Optimizationとの違いを明確に解説。"

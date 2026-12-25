@@ -2,7 +2,7 @@
 title: "Redistribuição da procura de busca com IA: o tráfego muda, não desaparece apenas"
 metaTitle: "Redistribuição da procura de busca com IA"
 date: 2026-07-02
-weight: 196
+weight: 220
 category: "Analysis"
 description: "A pesquisa de IA está redistribuindo a demanda entre tipos de consulta e setores. Descubra o que as equipes de SEO e AEO deveriam medir mais detalhadamente."
 metaDescription: "A pesquisa de IA está redistribuindo a demanda entre tipos de consulta e setores. Descubra o que as equipes de SEO e AEO deveriam medir mais detalhadamente."
@@ -26,7 +26,7 @@ A análise revelou que uma grande proporção de palavras-chave de alto volume d
 
 Trate isso como uma análise do setor, não como um substituto para seus próprios dados do Search Console.
 
-##Por que as classificações podem parecer boas enquanto o tráfego enfraquece
+## Por que as classificações podem parecer boas enquanto o tráfego enfraquece
 
 Os relatórios clássicos de SEO costumam perguntar: “Ainda estamos classificando?” Em 2026, isso não será suficiente.
 
@@ -96,4 +96,4 @@ Crie um relatório de intenção de consulta que separe a demanda informativa, c
 
 ## Fontes
 
-Fonte: [Search Engine Land: O que 1 milhão de palavras-chave revelam sobre o impacto da IA na pesquisa] (https://searchengineland.com/what-1-million-keywords-reveal-about-ais-impact-on-search-481474). Contexto oficial relacionado: [Recursos de IA do Google e seu site](https://developers.google.com/search/docs/appearance/ai-features).
+Fonte: [Search Engine Land: O que 1 milhão de palavras-chave revelam sobre o impacto da IA na pesquisa](https://searchengineland.com/what-1-million-keywords-reveal-about-ais-impact-on-search-481474). Contexto oficial relacionado: [Recursos de IA do Google e seu site](https://developers.google.com/search/docs/appearance/ai-features).

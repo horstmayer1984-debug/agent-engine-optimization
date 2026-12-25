@@ -73,7 +73,7 @@ Agregue pago: implemente middleware x402 en sus terminales premium. Esto lleva d
 
 Agregue colaboración: exponga puntos finales de tareas A2A para flujos de trabajo de múltiples agentes. Esto demora de 1 a 2 días dependiendo de la complejidad.
 
-La inversión total para la pila completa es inferior a una semana de tiempo de desarrollo para un sitio con puntos finales API existentes. La [guía de implementación de AEO] (/docs/implement-aeo/) cubre el camino paso a paso.
+La inversión total para la pila completa es inferior a una semana de tiempo de desarrollo para un sitio con puntos finales API existentes. La [guía de implementación de AEO](/docs/implement-aeo/) cubre el camino paso a paso.
 
 ---
 

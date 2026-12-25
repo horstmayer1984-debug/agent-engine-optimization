@@ -2,7 +2,7 @@
 title: "Como programadores constroem sites para Agent Engine Optimization"
 metaTitle: "Sites para Agent Engine Optimization"
 date: 2026-03-22
-weight: 20
+weight: 22
 category: "Guide"
 description: "Um guia técnico para desenvolvedores que criam sites prontos para agentes. Abrange dados estruturados, design de API e testes de sandbox."
 metaDescription: "Um guia técnico para desenvolvedores que criam sites prontos para agentes. Abrange dados estruturados, design de API e testes de sandbox."

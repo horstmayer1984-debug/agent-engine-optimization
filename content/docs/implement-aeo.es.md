@@ -2,7 +2,7 @@
 title: "Cómo implementar la optimización de Agent Engine en su sitio web"
 metaTitle: "Cómo implementar la optimización del motor de agentes"
 date: 2026-03-18
-weight: 10
+weight: 11
 category: "Guide"
 description: "Una guía práctica paso a paso para hacer que su sitio web sea legible y procesable para agentes autónomos de IA. Cubre la estructura del contenido."
 metaDescription: "Siga una guía práctica de implementación de AEO que cubre la estructura del contenido, los puntos finales de acción, las señales de confianza y la medición."

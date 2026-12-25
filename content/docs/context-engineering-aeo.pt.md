@@ -54,7 +54,7 @@ Essas notas sobrevivem às redefinições da janela de contexto e reduzem a nece
 
 Alimente primeiro o contexto mínimo. Expanda somente quando o agente indicar que precisa de mais detalhes. Uma comparação de produtos não precisa de especificações completas antecipadamente. Primeiro você precisa de atributos resumidos, com a opção de detalhar detalhes específicos dos melhores candidatos.Arquitetura de página que suporta esse padrão: blocos de resumo na parte superior, seções detalhadas abaixo, com uma estrutura semântica clara para que os agentes possam navegar até o nível de detalhe necessário.
 
-##Como isso muda sua abordagem AEO
+## Como isso muda sua abordagem AEO
 
 A engenharia de contexto tem implicações diretas na forma como o conteúdo do site é estruturado.
 

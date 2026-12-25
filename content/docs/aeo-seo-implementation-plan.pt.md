@@ -2,7 +2,7 @@
 title: "Plano de implementação AEO SEO: 30 dias a partir da visibilidade"
 metaTitle: "Plano de implementação AEO SEO: roteiro de 30 dias"
 date: 2026-06-16
-weight: 163
+weight: 194
 category: "Guide"
 description: "Siga um plano de implementação de AEO SEO de 30 dias que transforma a demanda do Search Console em páginas melhores, visibilidade de pesquisa de IA e muito mais."
 metaDescription: "Siga um plano de implementação de AEO SEO de 30 dias que transforma a demanda do Search Console em páginas melhores, visibilidade de pesquisa de IA e muito"

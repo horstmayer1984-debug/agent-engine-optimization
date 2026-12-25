@@ -2,7 +2,7 @@
 title: "Casos de uso de optimización de Agent Engine para atención al"
 metaTitle: "Casos de uso de AEO para equipos de soporte"
 date: 2026-03-19
-weight: 22
+weight: 26
 category: "Guide"
 description: "Cómo AEO mejora la atención al cliente basada en IA: resolución autónoma de tickets, prevención proactiva de problemas, coordinación entre canales."
 metaDescription: "Vea cómo AEO mejora la atención al cliente con resolución autónoma, prevención proactiva, coordinación entre canales y verificación."

@@ -2,7 +2,7 @@
 title: "Estratégias de marketing para a Agentic Web"
 metaTitle: "Estratégias de marketing para a Agentic Web"
 date: 2026-03-22
-weight: 23
+weight: 31
 category: "Guide"
 description: "Como o marketing deve evoluir da persuasão para a clareza operacional. Abrange estratégia de conteúdo e reivindicações baseadas em dados."
 metaDescription: "Como o marketing deve evoluir da persuasão para a clareza operacional. Abrange estratégia de conteúdo e reivindicações baseadas em dados."

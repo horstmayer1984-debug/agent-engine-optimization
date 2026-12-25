@@ -2,7 +2,7 @@
 title: "Estratégia AEO para comércio eletrônico, marcas e empresas DTC"
 metaTitle: "Estratégia AEO para e-commerce, marcas DTC e empresas"
 date: 2026-04-19
-weight: 112
+weight: 116
 category: "Guide"
 description: "Estratégias personalizadas de AEO para três tipos de negócios: comércio eletrônico tradicional, marcas diretas ao consumidor e organizações empresariais."
 metaDescription: "Compare estratégias de AEO para e-commerce, marcas DTC e empresas, com prioridades diferentes dentro de uma estrutura comum."

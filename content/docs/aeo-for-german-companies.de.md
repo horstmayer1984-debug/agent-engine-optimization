@@ -2,7 +2,7 @@
 title: "AEO für deutsche Unternehmen: KI-Bereitschaft in der EU"
 metaTitle: "AEO für deutsche Unternehmen: KI-Bereitschaft in der EU"
 date: 2026-05-13
-weight: 106
+weight: 108
 category: "Guide"
 description: "AEO-Praxisleitfaden für deutsche Unternehmen, die Websites, Daten, APIs und Vertrauenssignale für KI-Agenten gemäß den EU-Erwartungen vorbereiten."
 metaDescription: "AEO-Praxisleitfaden für deutsche Unternehmen, die Websites, Daten, APIs und Vertrauenssignale für KI-Agenten gemäß den EU-Erwartungen vorbereiten."
@@ -36,7 +36,7 @@ Die [Protokollübersicht](/de/docs/protocols/) erläutert den Infrastrukturaspek
 
 Der [Bereitstellungsleitfaden](/de/docs/implement-aeo/) ist der beste Ausgangspunkt, um diese Prioritäten in Site-Änderungen umzusetzen.
 
-##Layer-Checkliste lesen
+## Layer-Checkliste lesen
 
 Jedes deutsche Unternehmen, das sich auf Agent Discovery konzentriert, sollte diese Seiten lesen:
 
@@ -50,7 +50,7 @@ Jedes deutsche Unternehmen, das sich auf Agent Discovery konzentriert, sollte di
 
 Verwenden Sie interne Links von Unternehmensseiten zu verweisenden Seiten. Beispielsweise sollte eine Produktseite einen Link zu Dokumentation, Datenschutzinformationen, Implementierungsdetails und Supportoptionen enthalten. Das [AEO Readiness Audit](/de/docs/audit/) kann Lücken in dieser Ebene identifizieren.
 
-##Checkliste für die Ausführungsebene
+## Checkliste für die Ausführungsebene
 
 Deutsche Unternehmen sollten es vermeiden, die Handlungen unbeschränkter Agenten zu früh aufzudecken. Beginnen Sie mit Maßnahmen mit geringem Risiko und fügen Sie nach und nach Kontrollen hinzu.
 

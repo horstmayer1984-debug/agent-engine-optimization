@@ -2,7 +2,7 @@
 title: "AI Shopping Catalog Readiness: Product Data for Agents"
 metaTitle: "AI Shopping Catalog Readiness: Product Data for Agents"
 date: 2026-05-25
-weight: 155
+weight: 186
 category: "Guide"
 description: "Learn how to prepare product catalogs for AI shopping agents with structured data, feeds, variants, availability, policies, and real-time commerce signals."
 metaDescription: "Learn how to prepare product catalogs for AI shopping agents with structured data, feeds, variants, availability, policies, and real-time commerce signals."

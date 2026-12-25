@@ -2,7 +2,7 @@
 title: "When to Use a Headless CMS: SEO and Business Checklist"
 metaTitle: "When to Use a Headless CMS: SEO and Business Checklist"
 date: 2026-05-23
-weight: 148
+weight: 179
 category: "Guide"
 description: "Learn when to use a headless CMS, when to avoid it, and how SEO, AI optimization, editors, developers, cost, and multi-channel needs should guide the decision."
 metaDescription: "Learn when to use a headless CMS, when to avoid it, and how SEO, AI optimization, editors, developers, cost, and multi-channel needs should guide the"

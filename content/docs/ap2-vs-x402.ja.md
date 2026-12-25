@@ -3,7 +3,7 @@ title: "AP2 vs x402: 認可層と決済層"
 metaTitle: "AP2 vs x402: 認可層と決済層"
 date: 2026-05-08
 lastmod: 2026-11-28
-weight: 120
+weight: 132
 category: "Architecture"
 description: "AI エージェントの支払いにおける AP2 と x402 の比較: 委任、信頼、認可、HTTP 402 決済、ステーブルコイン、ハイブリッド スタック。"
 metaDescription: "AP2の認可とx402の決済を比較。2026年11月更新：暗号資産ウォレット不要でAgentCore経由のAWS Marketplace USD請求に対応。"

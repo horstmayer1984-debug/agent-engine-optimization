@@ -2,7 +2,7 @@
 title: "ECサイトにAEOを導入する方法"
 metaTitle: "電子商取引の AEO: 実装ガイド"
 date: 2026-03-22
-weight: 30
+weight: 35
 category: "Guide"
 description: "e コマースの応答性の高いエンジン最適化を実装するための実践的な初心者ガイド。コンテンツ監査をカバーします。"
 metaDescription: "e コマースの応答性の高いエンジン最適化を実装するための実践的な初心者ガイド。コンテンツ監査をカバーします。"

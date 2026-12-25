@@ -62,7 +62,7 @@ Bis Ende 2026 wird die Integration zwischen x402 und Googles Agent Payments Prot
 | Verkäuferrisiko | Sperre | Neutral und interoperabel |
 | Streitbeilegung | Unternehmenspolitik | Smart Contract Escrow plus Community-Prozess |
 
-Der [Universal Control Plane-Artikel] (/docs/universal-control-plane/) erklärt, wie die x402-Governance in die breitere Governance der Ausführungsebene integriert wird.
+Der [Universal Control Plane-Artikel](/docs/universal-control-plane/) erklärt, wie die x402-Governance in die breitere Governance der Ausführungsebene integriert wird.
 
 ---
 

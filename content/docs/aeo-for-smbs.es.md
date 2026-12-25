@@ -2,7 +2,7 @@
 title: "AEO para PYMES: Preparación de agentes de IA para pequeñas"
 metaTitle: "AEO para PYMES: Preparación de agentes de IA para pequeñas"
 date: 2026-05-13
-weight: 107
+weight: 109
 category: "Guide"
 description: "A Lista de verificación práctica de AEO para pequeñas empresas que desean agentes de IA y motores de respuesta para comprender los servicios, precios."
 metaDescription: "A Lista de verificación práctica de AEO para pequeñas empresas que desean agentes de IA y motores de respuesta para comprender los servicios, precios."

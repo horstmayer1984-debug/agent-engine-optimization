@@ -2,7 +2,7 @@
 title: "AEO for Airlines: Optimizing Flight Data for Autonomous Booking Agents"
 metaTitle: "AEO for Airlines: AI Booking Readiness Guide"
 date: 2026-04-14
-weight: 102
+weight: 104
 category: "Industry"
 description: "Learn how airlines can prepare booking flows, fare rules, baggage data, and APIs for AI agents that compare and book flights."
 metaDescription: "Learn how airlines use real-time pricing, structured ancillary data, and deterministic ticketing endpoints for AI booking agents."

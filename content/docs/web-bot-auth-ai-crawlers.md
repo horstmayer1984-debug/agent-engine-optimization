@@ -3,7 +3,7 @@ title: "Web Bot Auth for AI Crawlers: A Practical AEO Guide"
 metaTitle: "Web Bot Auth for AI Crawlers: A Practical AEO Guide"
 date: 2026-05-23
 lastmod: 2026-12-03
-weight: 131
+weight: 157
 category: "Architecture"
 description: "Web Bot Auth uses cryptographic HTTP signatures to verify automated bots and agents. Learn how it fits crawler trust, AI search, and AEO."
 metaDescription: "Web Bot Auth uses cryptographic HTTP signatures to verify automated bots and agents. Learn how it fits crawler trust, AI search, and AEO."

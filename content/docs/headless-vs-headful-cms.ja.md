@@ -2,7 +2,7 @@
 title: "ヘッドレス CMS とヘッド付き CMS: SEO の意味"
 metaTitle: "ヘッドレス CMS とヘッド付き CMS: SEO の意味"
 date: 2026-05-23
-weight: 145
+weight: 176
 category: "Guide"
 description: "ヘッドレス CMS アーキテクチャとヘッドフル CMS アーキテクチャ、それぞれが SEO と AI の最適化にどのような影響を与えるか、ハイブリッド CMS モデルが最適な場合について理解します。"
 metaDescription: "ヘッドレス CMS アーキテクチャとヘッドフル CMS アーキテクチャ、それぞれが SEO と AI の最適化にどのような影響を与えるか、ハイブリッド CMS モデルが最適な場合について理解します。"
@@ -40,7 +40,7 @@ keywords:
 
 より広い概念については、[ヘッドレス ソフトウェアとは?](/ja/docs/what-is-headless-software/) を読んでください。
 
-##ヘッドレスとヘッド付きの比較
+## ヘッドレスとヘッド付きの比較
 
 |エリア |ヘッド付きCMS |ヘッドレスCMS |
 |---|---|---|

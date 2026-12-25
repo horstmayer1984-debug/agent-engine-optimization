@@ -2,7 +2,7 @@
 title: "La economía de los agentes en cifras: 480.000 agentes activos y el problema de descubrimiento"
 metaTitle: "Economía de los agentes: 480.000 agentes"
 date: 2026-04-19
-weight: 115
+weight: 121
 category: "Analysis"
 description: "La economía de agentes ya procesa 165 millones de transacciones por valor de 50 millones de dólares. Pero el descubrimiento y la presentación de informes."
 metaDescription: "Vea cómo AEO ayuda a conectar a los agentes con los servicios cuando la actividad de los agentes está creciendo pero el descubrimiento, la atribución."

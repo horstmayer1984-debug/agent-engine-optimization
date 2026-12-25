@@ -2,7 +2,7 @@
 title: "B2B-SaaS-Beschaffung: Wie man Einkäufer zu Agenten macht"
 metaTitle: "B2B-SaaS-Beschaffung für KI-Einkäufer"
 date: 2026-03-22
-weight: 21
+weight: 24
 category: "Industry"
 description: "SaaS-Websites, die für menschliche Einkaufsausschüsse erstellt wurden, scheitern an KI-Beschaffungsagenten. So stellen Sie maschinenlesbare Funktionen bereit."
 metaDescription: "SaaS-Websites, die für menschliche Einkaufsausschüsse erstellt wurden, scheitern an KI-Beschaffungsagenten. So stellen Sie maschinenlesbare Funktionen bereit."
@@ -25,7 +25,7 @@ Der klassische SaaS-Website-Stack reicht nicht mehr aus. Entworfen ausgefeilte P
 
 In einem Agentenbeschaffungsfluss beginnt das käuferseitige System mit der Erstellung eines Entscheidungsdiagramms. Vergleichen Sie Funktionsabdeckung, Preislogik, Integrationsanpassung, Compliance-Status, Bereitstellungsmodell und betriebliche Einschränkungen. Wenn diese Variablen nicht klar angegeben werden, wird der Lieferant ausgeschlossen, bevor der Verkauf ins Gespräch kommt.
 
-##Was die Leseschicht offenlegen muss
+## Was die Leseschicht offenlegen muss
 
 Ein SaaS-Anbieter benötigt strukturierte und dauerhafte Darstellungen dessen, was das Produkt tut, womit es verbunden ist, welche Grenzwerte gelten, welche Sicherheitskontrollen vorhanden sind und wie sich die Preisgestaltung verhält.
 

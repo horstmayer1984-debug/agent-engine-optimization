@@ -2,7 +2,7 @@
 title: "Bing AI Performance Report for GEO"
 metaTitle: "Bing AI Performance Report: GEO and AEO Guide"
 date: 2026-05-17
-weight: 111
+weight: 115
 category: "Guide"
 description: "Bing Webmaster Tools AI Performance shows AI citations, grounding queries, and cited pages. Learn how to use it for GEO and AEO."
 metaDescription: "Bing Webmaster Tools AI Performance shows AI citations, grounding queries, and cited pages. Learn how to use it for GEO and AEO."

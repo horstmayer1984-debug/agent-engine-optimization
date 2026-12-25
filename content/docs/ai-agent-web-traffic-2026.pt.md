@@ -2,7 +2,7 @@
 title: "Tráfego da Web do agente AI em 2026: quais são os proprietários"
 metaTitle: "AI Agent Web Traffic 2026: Métricas e análises de bot"
 date: 2026-06-28
-weight: 172
+weight: 198
 category: "Analysis"
 description: "O tráfego da Web de agentes de IA aumentará rapidamente em 2026. Aprenda o que os dados significam, o que pretendem tratar com cuidado e como fazê-lo."
 metaDescription: "O tráfego da Web de agentes de IA aumentará rapidamente em 2026. Aprenda o que os dados significam, o que pretendem tratar com cuidado e como fazê-lo."
@@ -66,7 +66,7 @@ Para medição do lado SEO, use [AI Referral Attribution for AEO SEO](/pt/docs/a
 
 Bloquear todo o tráfego automatizado não é mais uma opção padrão neutra. Você pode proteger recursos, mas também pode remover seu site dos tours assistidos por agentes.
 
-##Lista de verificação prática de tráfego de agentes
+## Lista de verificação prática de tráfego de agentes
 
 1. Documente quais agentes e rastreadores de IA são permitidos.
 2. Mantenha `robots.txt` explícito para rastreadores.

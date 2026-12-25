@@ -2,7 +2,7 @@
 title: "Policy Engines für Handelsvertreter: Regeln für den Verkauf"
 metaTitle: "Richtlinien-Engines für Handelsvertreter: Regeln und Kontrollen"
 date: 2026-05-25
-weight: 154
+weight: 185
 category: "Guide"
 description: "Erfahren Sie, warum Händler Richtlinien-Engines für KI-Agenten benötigen, welche Regeln definiert werden müssen und wie Agentenrichtlinien eine Verbindung herstellen."
 metaDescription: "Erfahren Sie, warum Händler Richtlinien-Engines für KI-Agenten benötigen, welche Regeln definiert werden müssen und wie Agentenrichtlinien eine Verbindung"
@@ -33,7 +33,7 @@ Beispiele:
 
 Untersuchungen von PayPal-Händlern zeigen, dass sich Unternehmen bereits auf den Agentenhandel vorbereiten und sich dabei auf Produktdaten, Protokolle, Vertrauen und Betriebsbereitschaft konzentrieren.
 
-##Richtliniendomänen
+## Richtliniendomänen
 
 | Domäne | Beispielregel |
 |---|---|
@@ -48,7 +48,7 @@ Untersuchungen von PayPal-Händlern zeigen, dass sich Unternehmen bereits auf de
 
 An dieser Stelle bewegt sich [AEO](/de/docs/what-is-aeo/) vom Inhalt zur Governance.
 
-##Richtlinien-Engine versus Betrugs-Engine
+## Richtlinien-Engine versus Betrugs-Engine
 
 | System | Hauptfrage |
 |---|---|
@@ -57,7 +57,7 @@ An dieser Stelle bewegt sich [AEO](/de/docs/what-is-aeo/) vom Inhalt zur Governa
 | Zahlungsautorisierung | Ist die Zahlung gültig und autorisiert? |
 | Compliance-System | Können wir diese Bestellung wie versprochen liefern? |
 
-Betrugssysteme sind notwendig, aber sie definieren nicht Ihre Geschäftshaltung gegenüber KI-Agenten. Die [Fünf Ebenen des Agentenhandels] (/docs/five-levels-agentic-commerce/) zeigen, warum sich diese Haltung ändern sollte, wenn Agenten von der Forschung zum delegierten Einkauf übergehen.
+Betrugssysteme sind notwendig, aber sie definieren nicht Ihre Geschäftshaltung gegenüber KI-Agenten. Die [Fünf Ebenen des Agentenhandels](/docs/five-levels-agentic-commerce/) zeigen, warum sich diese Haltung ändern sollte, wenn Agenten von der Forschung zum delegierten Einkauf übergehen.
 
 ## Checkliste für die Bereitstellung
 
@@ -69,7 +69,7 @@ Betrugssysteme sind notwendig, aber sie definieren nicht Ihre Geschäftshaltung 
 6. Erfassen Sie Richtlinienentscheidungen mit Ursachencodes.7. Veröffentlichen Sie bei Bedarf Zusammenfassungen der öffentlichen Ordnung.
 8. Überprüfen Sie die Regeln nach jeder neuen Protokollintegration.
 
-Im [Agent Trade Execution Guide] (/docs/agentic-commerce-execution/) wird erläutert, wie sich die Richtlinie an Transaktionsflüsse anpasst.
+Im [Agent Trade Execution Guide](/docs/agentic-commerce-execution/) wird erläutert, wie sich die Richtlinie an Transaktionsflüsse anpasst.
 
 ## AEO-Auswirkungen
 

@@ -11,7 +11,7 @@ keywords:
   - "Know Your Human"
   - "Visa決済"
 date: 2026-11-22
-weight: 206
+weight: 230
 category: "セキュリティ"
 ---
 

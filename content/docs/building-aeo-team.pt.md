@@ -2,7 +2,7 @@
 title: "Como criar uma equipa AEO: funções, competências e estrutura"
 metaTitle: "Como criar uma equipe AEO para agentes de IA e pesquisa"
 date: 2026-04-19
-weight: 113
+weight: 118
 category: "Guide"
 description: "Aprenda como construir uma equipe AEO que abranja funções de conteúdo, engenharia, análise, produto e governança sem excesso de pessoal."
 metaDescription: "Aprenda como construir uma equipe AEO que abranja funções de conteúdo, engenharia, análise, produto e governança sem excesso de pessoal."

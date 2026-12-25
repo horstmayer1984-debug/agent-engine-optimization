@@ -3,7 +3,7 @@ title: "OpenAEOと2026年12月のAEOエージェントスキル波"
 metaTitle: "OpenAEOと2026年12月のAEOエージェントスキル波"
 date: 2026-12-02
 lastmod: 2026-12-02
-weight: 216
+weight: 240
 category: "Analysis"
 description: "JamのOpenAEO、SulatによるResend独立テスト、Marmalade、OpenSEO、Graphed、Suede Open GEO、およびeGEOagentsのスコア警告を中立的に分析。"
 metaDescription: "JamのOpenAEO、SulatのResendテスト、Marmalade、OpenSEO、Graphed、Suede Open GEO：2026年12月AEOエージェントスキル波の実力を検証。"

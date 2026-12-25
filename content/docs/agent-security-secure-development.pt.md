@@ -12,7 +12,7 @@ keywords:
   - "device-code phishing"
 date: 2026-11-22
 lastmod: 2026-11-28
-weight: 207
+weight: 231
 category: "Segurança"
 ---
 

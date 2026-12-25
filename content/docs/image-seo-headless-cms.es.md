@@ -2,7 +2,7 @@
 title: "SEO de imágenes en un CMS headless: texto alternativo, URL"
 metaTitle: "SEO de imágenes en un CMS headless: texto alternativo, URL"
 date: 2026-05-23
-weight: 146
+weight: 177
 category: "Guide"
 description: "Aprenda a manejar el SEO de imágenes en un CMS sin cabeza, incluido texto alternativo, nombres de archivos, subtítulos, imágenes responsivas, datos."
 metaDescription: "Aprenda a manejar el SEO de imágenes en un CMS sin cabeza, incluido texto alternativo, nombres de archivos, subtítulos, imágenes responsivas, datos."

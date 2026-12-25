@@ -2,7 +2,7 @@
 title: "MCP 認証: AI エージェント用の OAuth"
 metaTitle: "AI エージェントの MCP 認証: OAuth ガイド"
 date: 2026-05-17
-weight: 114
+weight: 120
 category: "Architecture"
 description: "MCP 認証は、AI エージェントが HTTP 経由で制限されたツールにアクセスする方法を定義します。 OAuth、保護されたリソースのメタデータについて学びます。"
 metaDescription: "MCP 認証は、AI エージェントが HTTP 経由で制限されたツールにアクセスする方法を定義します。 OAuth、保護されたリソースのメタデータについて学びます。"

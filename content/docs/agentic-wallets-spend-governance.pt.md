@@ -2,7 +2,7 @@
 title: "Portfólios de Agentes e Governança de Gastos: Como Agentes de IA"
 metaTitle: "Carteiras de agentes e governança de gastos"
 date: 2026-05-25
-weight: 153
+weight: 184
 category: "Architecture"
 description: "Saiba como carteiras de agentes, limites de gastos, tokenização, registros de auditoria e controles de políticas fazem com que os pagamentos aconteçam."
 metaDescription: "Saiba como carteiras de agentes, limites de gastos, tokenização, registros de auditoria e controles de políticas fazem com que os pagamentos aconteçam."

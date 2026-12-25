@@ -2,7 +2,7 @@
 title: "Lista de verificação de SEO para recomendações de produtos"
 metaTitle: "Lista de verificação de SEO para recomendações de produtos"
 date: 2026-05-17
-weight: 116
+weight: 125
 category: "Guide"
 description: "ChatGPT pode mostrar recomendações de produtos na pesquisa. Aprenda como as equipes de comércio eletrônico podem preparar dados, rastreamento e esquemas."
 metaDescription: "ChatGPT pode mostrar recomendações de produtos na pesquisa. Aprenda como as equipes de comércio eletrônico podem preparar dados, rastreamento e esquemas."
@@ -25,7 +25,7 @@ O guia de descoberta de produtos da OpenAI diz que o ChatGPT Search pode incluir
 Fontes primárias:
 
 - [OpenAI: Ajude o ChatGPT a descobrir seus produtos](https://openai.com/chatgpt/search-product-discovery/)
-- [Ajuda OpenAI: Compre com pesquisa ChatGPT] (https://help.openai.com/en/articles/11128490-improved-shopping-results-from-chatgpt-search)
+- [Ajuda OpenAI: Compre com pesquisa ChatGPT](https://help.openai.com/en/articles/11128490-improved-shopping-results-from-chatgpt-search)
 - [Central da Pesquisa Google: dados estruturados do produto](https://developers.google.com/search/docs/appearance/structured-data/product)
 
 ## Comprar no ChatGPT não é SEO normal para comércio eletrônico
@@ -44,7 +44,7 @@ Isso muda o objetivo de otimização:
 
 O [guia de comércio eletrônico AEO](/pt/docs/aeo-ecommerce/) explica a mudança mais ampla da classificação da página para a compra do agente.
 
-##Lista de verificação básica
+## Lista de verificação básica
 
 | Requisito | Por que é importante |
 |---|---|

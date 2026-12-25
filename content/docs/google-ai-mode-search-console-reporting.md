@@ -2,7 +2,7 @@
 title: "Google AI Mode in Search Console: What SEO Teams Can Measure"
 metaTitle: "Google AI Mode in Search Console: What SEO Teams Can Measure"
 date: 2026-12-03
-weight: 129
+weight: 151
 category: "Guide"
 description: "Learn how Google AI Mode and AI Overviews appear in Search Console after the December 2026 updates: clicks, CTR, query groups, impression share, and platform properties."
 metaDescription: "Learn how Google AI Mode and AI Overviews appear in Search Console after the December 2026 updates: clicks, CTR, query groups, impression share, and platform"

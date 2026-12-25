@@ -2,7 +2,7 @@
 title: "Adquisición B2B SaaS: cómo hacer que los agentes de compras"
 metaTitle: "Adquisición B2B SaaS para agentes de compras de IA"
 date: 2026-03-22
-weight: 21
+weight: 24
 category: "Industry"
 description: "Los sitios web SaaS creados para comités de compras humanos fallan a los agentes de adquisiciones de IA. Cómo exponer capacidades legibles por máquina."
 metaDescription: "Descubra cómo los sitios B2B SaaS pueden exponer capacidades legibles por máquina, precios de grado de decisión y próximos pasos para los agentes."

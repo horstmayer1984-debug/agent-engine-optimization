@@ -30,7 +30,7 @@ MCP responde una pregunta: ¿qué me puede decir este sistema y qué herramienta
 
 Utilice MCP cuando los agentes necesiten acceder a los datos de su empresa (catálogos de productos, documentación, bases de conocimiento), cuando desee que cualquier agente compatible con MCP descubra y utilice sus herramientas sin una integración personalizada y cuando la interacción sea de lectura o de consultas en lugar de transaccional.
 
-La implementación técnica es un servidor JSON-RPC 2.0 que anuncia herramientas (funciones que los agentes pueden llamar), recursos (datos que los agentes pueden leer) y mensajes (plantillas que los agentes pueden usar). La [guía MCP vs API] (/docs/mcp-vs-api-for-agents/) cubre la implementación en detalle.
+La implementación técnica es un servidor JSON-RPC 2.0 que anuncia herramientas (funciones que los agentes pueden llamar), recursos (datos que los agentes pueden leer) y mensajes (plantillas que los agentes pueden usar). La [guía MCP vs API](/docs/mcp-vs-api-for-agents/) cubre la implementación en detalle.
 
 Para noviembre de 2026, los SDK oficiales de MCP han superado los 5.000 millones de descargas acumuladas, con la especificación priorizando una operación de servidor sin estado (stateless) para el escalado horizontal. Las primitivas centrales —incluida [MCP Elicitation](/es/docs/mcp-elicitation-human-input/), ya disponible de forma general en Claude y Claude Code— se mantienen diferenciadas de extensiones como Skills y Tasks (consulte [interfaces de agentes open source](/es/docs/open-source-agent-interfaces/) para ver el estado actual del ecosistema).
 
@@ -42,7 +42,7 @@ La innovación técnica más importante es la Declaración de Capacidad. Su tien
 
 UCP trabaja con el Protocolo de pagos de agentes (AP2) para mandatos de pago criptográfico y pistas de auditoría. Juntos, permiten a los agentes verificar el inventario, validar precios, autorizar pagos, enviar pedidos y realizar un seguimiento del cumplimiento a través de un único flujo estandarizado.Utilice UCP cuando venda productos o servicios a través de una tienda, cuando desee que los agentes que operan en Google AI Mode o Gemini realicen transacciones con usted y cuando necesite el ciclo de vida completo de la compra, desde el descubrimiento hasta la confirmación del cumplimiento.
 
-El [artículo sobre ejecución de comercio agente] (/docs/agentic-commerce-execution/) explica cómo funciona UCP en arquitecturas de comercio electrónico.
+El [artículo sobre ejecución de comercio agente](/docs/agentic-commerce-execution/) explica cómo funciona UCP en arquitecturas de comercio electrónico.
 
 ## ACP: pago dentro de ChatGPT
 
@@ -86,7 +86,7 @@ Si ChatGPT es un canal de ventas importante para su negocio: agregue ACP con int
 
 Si desea la máxima cobertura: implemente los tres. MCP para la capa de datos, UCP para el comercio del ecosistema de Google, ACP para el comercio ChatGPT. La lógica empresarial subyacente es compartida. Sólo difieren las interfaces de protocolo.
 
-Los [artículos sobre el protocolo x402] (/docs/x402-agent-payments/) cubren la capa de micropagos complementaria que funciona junto con los tres protocolos.
+Los [artículos sobre el protocolo x402](/docs/x402-agent-payments/) cubren la capa de micropagos complementaria que funciona junto con los tres protocolos.
 
 ---
 

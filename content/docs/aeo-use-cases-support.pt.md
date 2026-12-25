@@ -2,7 +2,7 @@
 title: "Casos de uso de otimização do Agent Engine para atendimento ao cliente"
 metaTitle: "Casos de uso de AEO para equipes de suporte"
 date: 2026-03-19
-weight: 22
+weight: 26
 category: "Guide"
 description: "Como o AEO melhora o atendimento ao cliente com tecnologia de IA: resolução autônoma de tickets, prevenção proativa de problemas, coordenação entre canais."
 metaDescription: "Como o AEO melhora o atendimento ao cliente com tecnologia de IA: resolução autônoma de tickets, prevenção proativa de problemas, coordenação entre canais."
@@ -40,7 +40,7 @@ Os usuários interagem por meio de vários canais: chat, e-mail, telefone, mídi
 
 AEO para suporte entre canais significa manter uma única fonte estruturada de verdade que é acessada por todas as interfaces do agente. Inconsistências entre canais (diferentes políticas de devolução citadas no chat versus e-mail, por exemplo) corroem a confiança tanto na experiência humana quanto na experiência do agente.
 
-##Escalonamento com preservação de contextoNem todos os problemas podem ser resolvidos de forma autônoma. Quando um agente passa a ser humano, a qualidade dessa transferência determina a experiência do cliente. Um agente que transmite um resumo estruturado (descrição do problema, etapas tentadas, detalhes relevantes da conta, sensibilidade ao tempo) economiza um esforço significativo do agente humano.
+## Escalonamento com preservação de contextoNem todos os problemas podem ser resolvidos de forma autônoma. Quando um agente passa a ser humano, a qualidade dessa transferência determina a experiência do cliente. Um agente que transmite um resumo estruturado (descrição do problema, etapas tentadas, detalhes relevantes da conta, sensibilidade ao tempo) economiza um esforço significativo do agente humano.
 
 O artigo [AEO multiagente](/pt/docs/multi-agent-aeo/) aborda detalhadamente a otimização de handover, já que o escalonamento é essencialmente uma transferência de agente para agente (ou de agente para humano).
 

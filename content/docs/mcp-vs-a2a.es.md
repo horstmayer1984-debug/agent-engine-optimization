@@ -2,7 +2,7 @@
 title: "MCP vs A2A: ¿Qué protocolo de agente necesita?"
 metaTitle: "MCP vs A2A: ¿Qué protocolo de agente necesita?"
 date: 2026-05-17
-weight: 131
+weight: 156
 category: "Architecture"
 description: "Compare MCP y A2A, en qué se diferencian, cuándo usar cada protocolo y por qué los sistemas listos para agentes a menudo necesitan tanto acceso."
 metaDescription: "Compare MCP y A2A, en qué se diferencian, cuándo usar cada protocolo y por qué los sistemas listos para agentes a menudo necesitan tanto acceso."

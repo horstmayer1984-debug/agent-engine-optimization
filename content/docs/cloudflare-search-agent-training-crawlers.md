@@ -2,7 +2,7 @@
 title: "Cloudflare Search, Agent, and Training Crawlers: What AEO Teams Should Do"
 metaTitle: "Cloudflare Search vs Agent vs Training Crawlers"
 date: 2026-07-02
-weight: 188
+weight: 212
 category: "Analysis"
 description: "Cloudflare now separates AI traffic into Search, Agent, and Training crawlers. Learn what this means for AEO, robots.txt, and crawler access."
 metaDescription: "Cloudflare now separates AI traffic into Search, Agent, and Training crawlers. Learn what this means for AEO, robots.txt, and crawler access."

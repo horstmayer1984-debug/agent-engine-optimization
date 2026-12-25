@@ -14,7 +14,7 @@ keywords:
   - "Mind2Web"
   - "lokale Tests"
 date: 2026-11-22
-weight: 214
+weight: 238
 category: "Open Source"
 ---
 

@@ -74,7 +74,7 @@ Isso amplia as pilhas de [AP2 vs x402](/pt/docs/ap2-vs-x402/) e [comércio agên
 
 Se você ainda estiver construindo a camada de leitura, concentre-se nela primeiro. x402 monetiza a camada de execução. Sem conteúdo detectável e acionável, não há nada para monetizar.
 
-O [artigo sobre modelos de negócios nativos de agentes] (/docs/agent-native-business-models/) explica como o x402 se encaixa na mudança mais ampla da economia da atenção para a economia do pagamento por tarefa.
+O [artigo sobre modelos de negócios nativos de agentes](/docs/agent-native-business-models/) explica como o x402 se encaixa na mudança mais ampla da economia da atenção para a economia do pagamento por tarefa.
 
 ---
 

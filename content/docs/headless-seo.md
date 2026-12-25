@@ -2,7 +2,7 @@
 title: "Headless SEO: How to Optimize Decoupled Websites"
 metaTitle: "Headless SEO: How to Optimize Decoupled Websites"
 date: 2026-05-23
-weight: 141
+weight: 173
 category: "Guide"
 description: "Headless SEO explains how to optimize decoupled CMS, commerce, and web app architectures for crawlability, metadata, performance, images, and AI search."
 metaDescription: "Headless SEO explains how to optimize decoupled CMS, commerce, and web app architectures for crawlability, metadata, performance, images, and AI search."

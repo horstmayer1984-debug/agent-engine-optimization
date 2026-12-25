@@ -2,7 +2,7 @@
 title: "AEO für E-Commerce: 10 Strategien für Agenten"
 metaTitle: "AEO für E-Commerce: 10 Strategien für KI-Shopping-Agenten"
 date: 2026-03-18
-weight: 11
+weight: 12
 category: "Industry"
 description: "10 AEO-Strategien für den E-Commerce, die Produktdaten, Vergleichsbereitschaft, Zahlungswege und Vertrauen abdecken."
 metaDescription: "Zehn AEO-Strategien für E-Commerce: Produktdaten, Vergleichbarkeit, Checkout-Pfade, Vertrauen in Bestandsdaten und Prüfung nach dem Kauf."

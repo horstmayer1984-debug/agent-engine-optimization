@@ -2,7 +2,7 @@
 title: "BrowserGym und AutomationBench: Agenten-Benchmarks"
 metaTitle: "BrowserGym und AutomationBench für AEO"
 date: 2026-06-28
-weight: 185
+weight: 211
 category: "Analysis"
 description: "BrowserGym und AutomationBench zeigen, wie Webagenten und APIs bewertet werden. Erfahren Sie, wie Sie diese Lektionen in praktische AEO-Tests umsetzen können."
 metaDescription: "BrowserGym und AutomationBench zeigen, wie Webagenten und APIs bewertet werden. Erfahren Sie, wie Sie diese Lektionen in praktische AEO-Tests umsetzen können."

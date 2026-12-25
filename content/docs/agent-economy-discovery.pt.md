@@ -2,7 +2,7 @@
 title: "A economia dos agentes em números: 480 mil agentes ativos e o problema da descoberta"
 metaTitle: "Economia dos agentes: 480 mil agentes"
 date: 2026-04-19
-weight: 115
+weight: 121
 category: "Analysis"
 description: "A economia agente já processa 165 milhões de transações no valor de US$ 50 milhões. Mas descoberta e relatórios."
 metaDescription: "A economia agente já processa 165 milhões de transações no valor de US$ 50 milhões. Mas descoberta e relatórios."

@@ -2,7 +2,7 @@
 title: "Visa Trusted Agent プロトコル: その意味"
 metaTitle: "Visa Trusted Agent プロトコル: その意味"
 date: 2026-05-17
-weight: 134
+weight: 163
 category: "Architecture"
 description: "Visa Trusted Agent Protocol とは何か、AI コマースにおいて信頼できるエージェントの ID が重要である理由、および信頼できるエージェントが負う義務について説明します。"
 metaDescription: "Visa Trusted Agent Protocol とは何か、AI コマースにおいて信頼できるエージェントの ID が重要である理由、および信頼できるエージェントが負う義務について説明します。"
@@ -48,7 +48,7 @@ Visaは、AIコマースのためのエコシステムベースのフレーム�
 - 監査可能性
 - 販売者の信頼
 
-[実行層ガイド] (/docs/execution-layer/) では、信頼とアクションを一緒に設計する必要がある理由が説明されています。 [Visa TAP vs Mastercard Agent Pay Comparison] (/docs/visa-tap-mastercard-agent-pay/) では、ネットワーク レベルでのより広範な対比をカバーしています。
+[実行層ガイド](/docs/execution-layer/) では、信頼とアクションを一緒に設計する必要がある理由が説明されています。 [Visa TAP vs Mastercard Agent Pay Comparison](/docs/visa-tap-mastercard-agent-pay/) では、ネットワーク レベルでのより広範な対比をカバーしています。
 
 ## トレーダーが準備すべきもの
 

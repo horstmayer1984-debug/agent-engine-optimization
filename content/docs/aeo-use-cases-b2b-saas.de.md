@@ -2,7 +2,7 @@
 title: "Anwendungsfälle zur Agent Engine-Optimierung für B2B SaaS"
 metaTitle: "Anwendungsfälle zur Agent Engine-Optimierung für B2B SaaS"
 date: 2026-03-19
-weight: 21
+weight: 23
 category: "Guide"
 description: "Wie B2B-SaaS-Unternehmen von AEO profitieren: KI-Agenten recherchieren Anbieter, vergleichen Funktionen, validieren die Compliance und führen sie ein."
 metaDescription: "Wie B2B-SaaS-Unternehmen von AEO profitieren: KI-Agenten recherchieren Anbieter, vergleichen Funktionen, validieren die Compliance und führen sie ein."

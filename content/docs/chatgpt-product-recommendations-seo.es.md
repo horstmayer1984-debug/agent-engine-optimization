@@ -2,7 +2,7 @@
 title: "Lista de verificación SEO de recomendaciones de productos"
 metaTitle: "Lista de verificación SEO de recomendaciones de productos"
 date: 2026-05-17
-weight: 116
+weight: 125
 category: "Guide"
 description: "ChatGPT puede mostrar recomendaciones de productos en la búsqueda. Descubra cómo los equipos de comercio electrónico pueden preparar datos, rastreo, esquemas."
 metaDescription: "ChatGPT puede mostrar recomendaciones de productos en la búsqueda. Descubra cómo los equipos de comercio electrónico pueden preparar datos, rastreo, esquemas."

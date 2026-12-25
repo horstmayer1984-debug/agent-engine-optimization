@@ -2,7 +2,7 @@
 title: "CMS sem cabeça vs. CMS tradicional: o que é melhor?"
 metaTitle: "Headless CMS vs CMS tradicional: diferenças, SEO e IA"
 date: 2026-11-25
-weight: 122
+weight: 138
 category: "Guide"
 aliases:
   - /pt/docs/cms-vs-headless-cms/

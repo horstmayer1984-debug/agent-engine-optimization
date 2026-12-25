@@ -12,7 +12,7 @@ keywords:
   - "camada de execução AEO"
 date: 2026-11-22
 lastmod: 2026-11-28
-weight: 212
+weight: 236
 category: "Código Aberto"
 ---
 

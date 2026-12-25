@@ -54,7 +54,7 @@ Estruturas de estudo como LangGraph e CrewAI. Entenda como vários agentes espec
 
 Implante um sistema de agente em um fluxo de trabalho real. Lidar com recuperação de erros, monitoramento, gerenciamento de custos e avaliação de qualidade. Especialize-se em uma indústria onde você tenha experiência no domínio.
 
-O [artigo Multi-Agent AEO] (/docs/multi-agent-aeo/) explica padrões de orquestração relevantes para sistemas voltados para a web.
+O [artigo Multi-Agent AEO](/docs/multi-agent-aeo/) explica padrões de orquestração relevantes para sistemas voltados para a web.
 
 ## Evolução do modelo de negócios
 
@@ -80,7 +80,7 @@ Passe 30 minutos por dia testando as capacidades de novos agentes em seu domíni
 
 ## O que isso significa para os AEOs
 
-A Otimização do Agent Engine é em si uma prática que se beneficia dessa preparação. Os sites, APIs e estruturas de dados que você otimiza devem atender a esses sistemas de agentes cada vez mais capazes. Compreender como os agentes trabalham internamente permitirá projetar melhor as interfaces que eles podem usar. O [guia da camada de execução] (/docs/execution-layer/) explica os requisitos técnicos. A [Auditoria de Preparação AEO] (/docs/audit/) avalia o status atual da sua infraestrutura digital.
+A Otimização do Agent Engine é em si uma prática que se beneficia dessa preparação. Os sites, APIs e estruturas de dados que você otimiza devem atender a esses sistemas de agentes cada vez mais capazes. Compreender como os agentes trabalham internamente permitirá projetar melhor as interfaces que eles podem usar. O [guia da camada de execução](/docs/execution-layer/) explica os requisitos técnicos. A [Auditoria de Preparação AEO](/docs/audit/) avalia o status atual da sua infraestrutura digital.
 
 ---
 

@@ -2,7 +2,7 @@
 title: "CrewAI Multi-Agent-Workflows: Was sie sollten"
 metaTitle: "CrewAI-Workflows: Website-Vorbereitung"
 date: 2026-06-28
-weight: 180
+weight: 206
 category: "Architecture"
 description: "CrewAI ist ein beliebtes Multi-Agent-Framework. Erfahren Sie, was rollenbasierte Agenten-Workflows für die AEO-Struktur bedeuten."
 metaDescription: "CrewAI ist ein beliebtes Multi-Agent-Framework. Erfahren Sie, was rollenbasierte Agenten-Workflows für die AEO-Struktur bedeuten."

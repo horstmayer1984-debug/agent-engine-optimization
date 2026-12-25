@@ -2,7 +2,7 @@
 title: "Optimizing B2B SaaS Platforms for AI Agent Discovery and Selection"
 metaTitle: "B2B SaaS AEO for AI Agent Discovery"
 date: 2026-03-22
-weight: 22
+weight: 28
 category: "Industry"
 description: "How B2B SaaS companies can structure pricing, features, compliance data, and booking flows so AI agents can evaluate, compare, and select software autonomously."
 metaDescription: "How B2B SaaS companies can structure pricing, features, compliance data, and booking flows so AI agents can evaluate, compare, and select software"

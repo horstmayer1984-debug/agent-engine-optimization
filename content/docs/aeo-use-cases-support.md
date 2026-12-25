@@ -2,7 +2,7 @@
 title: "Agent Engine Optimization Use Cases for Customer Support in 2026"
 metaTitle: "AEO Use Cases for Support Teams"
 date: 2026-03-19
-weight: 22
+weight: 26
 category: "Guide"
 description: "How AEO improves AI-driven customer support: autonomous ticket resolution, proactive issue prevention, cross-channel coordination, and post-resolution."
 metaDescription: "See how AEO improves customer support with autonomous resolution, proactive prevention, cross-channel coordination, and verification."
