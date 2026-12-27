@@ -15,3 +15,6 @@ audits/
 archive/
 Agent Engine Optimization/
 Screaming Frog/
+
+# Local, generated working notes (page sources live in content/docs/)
+/docs/

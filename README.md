@@ -5,6 +5,20 @@ a multilingual Hugo site about Agent Engine Optimization (AEO): the read layer
 that makes content discoverable and the execution layer that lets autonomous
 agents act on it.
 
+## Scope of this repository
+
+This repository is the only source of the live site. A separate local working
+folder named `Agent Engine Optimization` (with spaces) holds monetization
+research and a small German prototype. It is not part of this build, is never
+deployed and must not be merged into this repository.
+
+The AEO readiness checker (`static/**/tools/aeo-readiness-checker.html`) runs
+entirely in the browser. The `hygiene-aeo-checker` widget is a separate
+deliverable that needs its own API backend and is not embedded here.
+
+Newer Hugo releases (0.156+) removed template functions used by the pinned
+theme, so build locally with 0.147.0 as well.
+
 ## Stack
 
 - Hugo Extended **0.147.0** (the version pinned in CI)
