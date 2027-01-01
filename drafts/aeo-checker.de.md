@@ -17,7 +17,7 @@ keywords:
 
 # AEO-Checker: Teste deine Website in 15 Minuten
 
-Diese sechs Prüfungen zeigen, ob KI-Systeme eine Seite laden und verstehen können. Du brauchst einen Browser und ein Terminal. Für einen schnellen Überblick gibt es die [kostenlose Selbsteinschätzung](/de/tools/aeo-readiness-checker.html). Sie stellt Fragen und ruft deine Website nicht ab.
+Diese sechs Prüfungen zeigen häufige technische Hindernisse für KI-Systeme. Eine Firewall oder ein CDN, das einzelne Bots sperrt, erkennen sie nicht. Das zeigen deine Serverprotokolle. Du brauchst einen Browser und ein Terminal. Für einen schnellen Überblick gibt es die [kostenlose Selbsteinschätzung](/de/tools/aeo-readiness-checker.html). Sie stellt Fragen und ruft deine Website nicht ab.
 
 Ersetze `https://www.example.com/page` durch deine eigene Adresse. Teste nur Websites, für die du verantwortlich bist.
 
@@ -35,7 +35,11 @@ Suche nach `OAI-SearchBot`, `PerplexityBot`, `Googlebot` und `User-agent: *`. Ob
 curl -sIL https://www.example.com/page | grep -i -E "^HTTP|^location|^x-robots-tag"
 ```
 
-Gut ist: Status 200 nach höchstens einer Weiterleitung und kein `noindex`.
+Gut ist: Status 200 nach höchstens einer Weiterleitung und kein `noindex`. Die Regel kann auch im HTML stehen:
+
+```bash
+curl -sL https://www.example.com/page | grep -i -o '<meta[^>]*robots[^>]*>'
+```
 
 ## 3. Steht der Inhalt im HTML?
 
@@ -79,7 +83,7 @@ Eine Punktzahl fasst die Prüfungen zusammen, die ein Werkzeug ausgewählt hat. 
 
 ### Bringt mich ein gutes Ergebnis in ChatGPT?
 
-Das kann keine Prüfung versprechen. Sie räumt nur technische Hindernisse aus dem Weg.
+Das kann keine Prüfung versprechen. Sie zeigt nur technische Hindernisse.
 
 ### Brauche ich llms.txt?
 

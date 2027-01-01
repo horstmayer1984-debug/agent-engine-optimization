@@ -36,7 +36,7 @@ Können deine Entwickler Vorlagen selbst ändern und kümmert sich jemand um Inh
 1. Welche Seiten und Suchanfragen messt ihr, und wie oft?
 2. Bekommen wir die Rohdaten oder nur eine Punktzahl?
 3. Was habt ihr in einem vergleichbaren Projekt geändert, und was passierte in der Vergleichsgruppe?
-4. Wer schreibt den Code, und wer haftet, wenn eine Vorlage ausfällt?
+4. Wer schreibt den Code, und wer ist verantwortlich, wenn eine Vorlage ausfällt?
 5. Welche Crawler werden erlaubt oder gesperrt, und warum?
 6. Was versprecht ihr ausdrücklich nicht?
 7. Was behalten wir, wenn der Vertrag endet?

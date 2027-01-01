@@ -7,7 +7,7 @@ weight: 271
 category: "Tool"
 description: "Six checks you can run yourself with a browser and a terminal, plus a free self-assessment. No sign-up, no promised score."
 metaDescription: "Six checks you can run yourself with a browser and a terminal, plus a free self-assessment. No sign-up, no promised score."
-summary: "An AEO check you can do yourself: crawler access, raw HTML, canonical URL, structured data, facts and errors."
+summary: "An AEO check you can do yourself: crawler access, raw HTML, canonical URL, structured data, facts and the answer."
 keywords:
   - "aeo checker"
   - "aeo checking tool"
@@ -17,7 +17,7 @@ keywords:
 
 # AEO Checker: Test Your Website in 15 Minutes
 
-These six checks show whether AI systems can load and understand a page. You need a browser and a terminal. For a quick overview, use the [free self-assessment](/tools/aeo-readiness-checker.html). It asks questions and does not load your website.
+These six checks show common technical obstacles for AI systems. They cannot see a firewall or CDN that blocks certain bots. Your server logs show that. You need a browser and a terminal. For a quick overview, use the [free self-assessment](/tools/aeo-readiness-checker.html). It asks questions and does not load your website.
 
 Replace `https://www.example.com/page` with your own address. Only test websites you are responsible for.
 
@@ -35,7 +35,11 @@ Look for `OAI-SearchBot`, `PerplexityBot`, `Googlebot` and `User-agent: *`. Bloc
 curl -sIL https://www.example.com/page | grep -i -E "^HTTP|^location|^x-robots-tag"
 ```
 
-Good: status 200 after at most one redirect and no `noindex`.
+Good: status 200 after at most one redirect and no `noindex`. The rule can also be in the HTML:
+
+```bash
+curl -sL https://www.example.com/page | grep -i -o '<meta[^>]*robots[^>]*>'
+```
 
 ## 3. Is the content in the HTML?
 
@@ -79,7 +83,7 @@ A score sums up the checks a tool has chosen. Two tools can rate the same page d
 
 ### Does a good result get me into ChatGPT?
 
-No check can promise that. It only removes technical obstacles.
+No check can promise that. It only shows technical obstacles.
 
 ### Do I need llms.txt?
 
