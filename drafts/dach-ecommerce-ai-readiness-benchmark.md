@@ -51,7 +51,7 @@ Purely technical preliminary check of publicly accessible data, not legal advice
 {{< /callout >}}
 
 - **Selection:** 50 well-known retail websites, chosen by hand. The sample is not representative of all shops in the region.
-- **Scope:** homepage only, one visit with Chromium, no clicks, no forms. Product pages may contain JSON-LD that we did not see.
+- **Scope:** homepage only, one visit per run with Chromium, no clicks, no forms. Product pages may contain JSON-LD that we did not see.
 - **Politeness:** `robots.txt` was respected, the checker identified itself with its own user agent, and there was a pause between websites.
 - **Repeatability:** all 32 websites were scanned more than once that day. The JSON-LD and `llms.txt` results were identical across all runs on 31 of 32 websites each.
 - **Tracking:** we also checked for tracking in this run but do not publish the figures. The rules did not report scripts from googletagmanager.com when a consent banner was detected, so the numbers would be too low.

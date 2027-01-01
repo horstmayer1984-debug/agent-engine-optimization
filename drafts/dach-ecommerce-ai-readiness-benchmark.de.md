@@ -51,7 +51,7 @@ Rein technische Vorprüfung öffentlich abrufbarer Daten, keine Rechtsberatung.
 {{< /callout >}}
 
 - **Auswahl:** 50 bekannte Handelswebsites, von Hand gewählt. Die Stichprobe ist nicht repräsentativ für alle Shops der Region.
-- **Umfang:** nur die Startseite, ein Aufruf mit Chromium, keine Klicks, keine Formulare. Produktseiten können JSON-LD enthalten, das wir nicht gesehen haben.
+- **Umfang:** nur die Startseite, je Lauf ein Aufruf mit Chromium, keine Klicks, keine Formulare. Produktseiten können JSON-LD enthalten, das wir nicht gesehen haben.
 - **Rücksicht:** Die `robots.txt` wurde beachtet, das Prüfprogramm wies sich mit eigenem User-Agent aus, zwischen den Websites lag eine Pause.
 - **Wiederholbarkeit:** Alle 32 Websites wurden an diesem Tag mehrfach geprüft. Die Ergebnisse zu JSON-LD und `llms.txt` waren bei jeweils 31 von 32 Websites in allen Läufen gleich.
 - **Tracking:** Wir haben in diesem Lauf auch auf Tracking geprüft, veröffentlichen die Zahlen aber nicht. Die Regeln haben Skripte von googletagmanager.com nicht gemeldet, wenn ein Consent-Banner erkannt wurde. Die Werte wären zu niedrig.

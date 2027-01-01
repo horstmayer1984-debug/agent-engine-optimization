@@ -1,6 +1,7 @@
 # Confirmation widget (draft, not live)
 
-`aeo_confirm_widget.html` is an unchanged copy from `hygiene-aeo-checker/out/hugo_embed/`. It confirms an email address
+`aeo_confirm_widget.html` is a copy from `hygiene-aeo-checker/out/hugo_embed/` with one change: the wording "1-Seiten" / "1-page" was removed.
+A fresh copy brings the old wording back. It confirms an email address
 after a click (POST). Loading the page alone confirms nothing, so mail scanners cannot trigger it.
 
 Do not publish before all points are settled:
