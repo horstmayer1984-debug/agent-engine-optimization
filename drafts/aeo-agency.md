@@ -50,7 +50,7 @@ Question 3 matters most. AI answers change from day to day. Without comparison p
 - `llms.txt` sold as the main measure. It is a convention, not a ranking factor anyone has confirmed.
 - Hundreds of generated pages instead of better facts on the pages you have.
 
-Google says that AI Overviews and AI Mode need [no special optimizations](https://developers.google.com/search/docs/appearance/ai-features) beyond normal search fundamentals. An agency that claims otherwise for Google should show its evidence.
+Google says that its generative AI features need [no llms.txt and no special markup](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) and build on normal search. An agency that claims otherwise for Google should show its evidence.
 
 ## What does it cost?
 

@@ -27,7 +27,7 @@ Ersetze `https://www.example.com/page` durch deine eigene Adresse. Teste nur Web
 curl -s https://www.example.com/robots.txt
 ```
 
-Suche nach `OAI-SearchBot`, `PerplexityBot`, `Googlebot` und `User-agent: *`. Ob du Trainings-Crawler wie `GPTBot` sperrst, ist eine eigene Entscheidung. OpenAI [beschreibt seine Crawler getrennt](https://platform.openai.com/docs/bots).
+Suche nach `OAI-SearchBot`, `PerplexityBot`, `Googlebot` und `User-agent: *`. Ob du Trainings-Crawler wie `GPTBot` sperrst, ist eine eigene Entscheidung. OpenAI [beschreibt seine Crawler getrennt](https://developers.openai.com/api/docs/bots).
 
 ## 2. Lädt die Seite?
 

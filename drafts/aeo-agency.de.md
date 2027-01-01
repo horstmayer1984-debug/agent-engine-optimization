@@ -50,7 +50,7 @@ Frage 3 ist die wichtigste. KI-Antworten ändern sich von Tag zu Tag. Ohne Vergl
 - `llms.txt` als wichtigste Maßnahme. Die Datei ist eine Konvention, kein bestätigter Rankingfaktor.
 - Hunderte erzeugte Seiten statt besserer Fakten auf den vorhandenen.
 
-Google schreibt, dass AI Overviews und der AI Mode [keine besonderen Optimierungen](https://developers.google.com/search/docs/appearance/ai-features) über die üblichen Suchgrundlagen hinaus brauchen. Wer für Google etwas anderes behauptet, sollte es belegen.
+Google schreibt, dass seine KI-Funktionen [keine llms.txt und kein besonderes Markup](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) brauchen und auf der normalen Suche aufbauen. Wer für Google etwas anderes behauptet, sollte es belegen.
 
 ## Was kostet das?
 

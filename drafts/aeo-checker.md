@@ -27,7 +27,7 @@ Replace `https://www.example.com/page` with your own address. Only test websites
 curl -s https://www.example.com/robots.txt
 ```
 
-Look for `OAI-SearchBot`, `PerplexityBot`, `Googlebot` and `User-agent: *`. Blocking a training crawler such as `GPTBot` is a separate decision. OpenAI [describes its crawlers separately](https://platform.openai.com/docs/bots).
+Look for `OAI-SearchBot`, `PerplexityBot`, `Googlebot` and `User-agent: *`. Blocking a training crawler such as `GPTBot` is a separate decision. OpenAI [describes its crawlers separately](https://developers.openai.com/api/docs/bots).
 
 ## 2. Does the page load?
 
