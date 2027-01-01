@@ -3,7 +3,8 @@
 Unpublished articles. Hugo and the validators ignore this folder.
 
 `dach-ecommerce-ai-readiness-benchmark`: data comes from
-`dach-brand-intelligence/benchmark/benchmark_data.json`. Before publishing:
+`dach-brand-intelligence/benchmark/benchmark_data.json`. Do not take the tracking values from that file: the rules
+skipped googletagmanager.com when a consent banner was detected, so they are too low. Before publishing:
 
 1. Move the files to `content/docs/` and remove `draft: true`.
 2. Add the six missing translations (es, pt, ja, ru, zh, pl), translated from English.

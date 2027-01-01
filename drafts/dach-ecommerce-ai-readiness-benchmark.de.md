@@ -17,7 +17,7 @@ keywords:
 
 # DACH-Benchmark zur KI-Bereitschaft: Was 32 Handels-Startseiten zeigen
 
-Am 20. Dezember 2026 wollten wir 50 bekannte Handelswebsites aus Deutschland, Österreich und der Schweiz mit je einem automatischen, passiven Aufruf der Startseite prüfen. Für 32 davon liegen brauchbare Ergebnisse vor. Alle Zahlen stammen aus diesem Lauf und erscheinen nur als Summen.
+Am 20. Dezember 2026 wollten wir 50 bekannte Handelswebsites aus Deutschland, Österreich und der Schweiz mit automatischen, passiven Aufrufen der Startseite prüfen. Für 32 davon liegen brauchbare Ergebnisse vor. Die Ergebniszahlen stammen aus dem letzten Lauf dieses Tages, die Angabe zur Wiederholbarkeit aus allen Läufen des Tages. Sie erscheinen nur als Summen.
 
 **Beleggrad: SEEN.** Jede Zahl auf dieser Seite haben wir selbst gemessen. Einordnungen sind als solche gekennzeichnet.
 
@@ -75,7 +75,7 @@ Nein. Er umfasst 32 bekannte Handelswebsites, die von Hand gewählt wurden. Er z
 
 ### Schadet eine fehlende llms.txt der Sichtbarkeit?
 
-Das kann dieser Benchmark nicht beantworten. Gemessen wurde, ob die Datei vorhanden ist, nicht ihre Wirkung.
+Das kann dieser Benchmark nicht beantworten. Gemessen wurde, ob die Datei vorhanden ist oder auf der Startseite genannt wird, nicht ihre Wirkung.
 
 ### Welche Websites wurden geprüft?
 

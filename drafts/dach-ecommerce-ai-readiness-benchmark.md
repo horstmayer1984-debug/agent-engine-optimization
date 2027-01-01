@@ -17,7 +17,7 @@ keywords:
 
 # DACH E-Commerce AI Readiness Benchmark: What 32 Retail Homepages Show
 
-On December 20, 2026, we tried to check 50 well-known retail websites from Germany, Austria, and Switzerland with one automated, passive homepage visit each. We obtained usable results for 32. All figures below come from that run and are published only as totals.
+On December 20, 2026, we tried to check 50 well-known retail websites from Germany, Austria, and Switzerland with automated, passive homepage visits. We obtained usable results for 32. The result figures come from the last run that day, the repeatability figures from all runs that day. They are published only as totals.
 
 **Evidence level: SEEN.** Every number on this page was measured by us. Interpretations are marked as such.
 
@@ -75,7 +75,7 @@ No. It covers 32 well-known retail websites that were chosen by hand. It shows a
 
 ### Does a missing llms.txt hurt visibility?
 
-This benchmark cannot answer that. It measured whether the file exists, not its effect.
+This benchmark cannot answer that. It measured whether the file exists or is mentioned on the homepage, not its effect.
 
 ### Which websites were checked?
 
