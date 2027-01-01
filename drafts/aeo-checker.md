@@ -44,7 +44,7 @@ curl -sL https://www.example.com/page | grep -i -o '<meta[^>]*robots[^>]*>'
 ## 3. Is the content in the HTML?
 
 ```bash
-curl -s https://www.example.com/page | grep -c "a sentence from your page"
+curl -sL https://www.example.com/page | grep -c "a sentence from your page"
 ```
 
 The result `0` means the sentence is not in the delivered HTML. The page then probably needs JavaScript to show it.
@@ -52,7 +52,7 @@ The result `0` means the sentence is not in the delivered HTML. The page then pr
 ## 4. Is the address clear?
 
 ```bash
-curl -s https://www.example.com/page | grep -o '<link[^>]*canonical[^>]*>'
+curl -sL https://www.example.com/page | grep -o '<link[^>]*canonical[^>]*>'
 ```
 
 There should be one line with exactly the address you want to appear in search.

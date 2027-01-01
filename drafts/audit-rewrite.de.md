@@ -58,7 +58,7 @@ Eine SEO-Plattform zeigt Rankings, Links und Crawl-Fehler. Das Audit ergänzt, w
 
 ## Grenzen
 
-Ein Audit zeigt technische Hindernisse. Es kann keine Nennungen in KI-Antworten versprechen. Eine Punktzahl taugt nur für den Vergleich zweier Messungen derselben Seite mit derselben Methode.
+Ein Audit zeigt technische Hindernisse. Es kann keine Nennungen in KI-Antworten versprechen. Eine Punktzahl taugt nur für den Vergleich zweier Messungen derselben Website mit derselben Methode.
 
 ## Selbst anfangen
 

@@ -44,7 +44,7 @@ curl -sL https://www.example.com/page | grep -i -o '<meta[^>]*robots[^>]*>'
 ## 3. Steht der Inhalt im HTML?
 
 ```bash
-curl -s https://www.example.com/page | grep -c "ein Satz aus deiner Seite"
+curl -sL https://www.example.com/page | grep -c "ein Satz aus deiner Seite"
 ```
 
 Das Ergebnis `0` heißt: Der Satz fehlt im ausgelieferten HTML. Wahrscheinlich braucht die Seite JavaScript, um ihn anzuzeigen.
@@ -52,7 +52,7 @@ Das Ergebnis `0` heißt: Der Satz fehlt im ausgelieferten HTML. Wahrscheinlich b
 ## 4. Ist die Adresse eindeutig?
 
 ```bash
-curl -s https://www.example.com/page | grep -o '<link[^>]*canonical[^>]*>'
+curl -sL https://www.example.com/page | grep -o '<link[^>]*canonical[^>]*>'
 ```
 
 Richtig ist eine Zeile mit genau der Adresse, die in der Suche erscheinen soll.
