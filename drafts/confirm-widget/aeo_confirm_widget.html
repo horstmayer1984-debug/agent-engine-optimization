@@ -1,0 +1,170 @@
+<!--
+  AEO & Tracking Hygiene Check – Double-Opt-in Confirmation Partial (DE / EN, zero external CDNs).
+  Embed on:
+    - /de/check/bestaetigen/  (auto DE)
+    - /check/confirm/         (auto EN)
+  Usage: {{ partial "aeo_confirm_widget.html" . }}
+  Note: GET is read-only (safe against mail scanners). Confirmation only happens on button click (POST).
+-->
+<div class="aeo-confirm" id="aeo-confirm">
+  <style>
+    .aeo-confirm{
+      --ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--surface:#f8fafc;
+      --brand:#0284c7;--brand-dark:#0369a1;--ok:#15803d;--ok-bg:#f0fdf4;--ok-bd:#bbf7d0;
+      --err:#dc2626;--err-bg:#fef2f2;--err-bd:#fecaca;
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,"DejaVu Sans",sans-serif;
+      color:var(--ink);max-width:620px;margin:0 auto;line-height:1.55
+    }
+    .aeo-confirm *{box-sizing:border-box}
+    .aeo-confirm-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 10px 30px -12px rgba(15,23,42,.12)}
+    .aeo-confirm h2{margin:0 0 8px;font-size:1.45rem;letter-spacing:-.02em}
+    .aeo-confirm p{margin:0 0 16px;color:var(--muted);font-size:.95rem}
+    .aeo-confirm-btn{
+      appearance:none;border:0;border-radius:10px;padding:12px 22px;font-size:.98rem;font-weight:700;
+      cursor:pointer;background:var(--brand);color:#fff;display:inline-flex;align-items:center;gap:8px;text-decoration:none
+    }
+    .aeo-confirm-btn:hover:not(:disabled){background:var(--brand-dark)}
+    .aeo-confirm-btn:disabled{opacity:.6;cursor:wait}
+    .aeo-confirm-box{margin-top:16px;padding:12px 14px;border-radius:10px;font-size:.9rem;display:none}
+    .aeo-confirm-box.is-visible{display:block}
+    .aeo-confirm-box.ok{background:var(--ok-bg);border:1px solid var(--ok-bd);color:var(--ok)}
+    .aeo-confirm-box.err{background:var(--err-bg);border:1px solid var(--err-bd);color:var(--err)}
+    .aeo-confirm-dl{margin-top:14px;display:none}
+    .aeo-confirm-dl.is-visible{display:block}
+    .aeo-confirm-note{margin-top:16px;background:#fff7ed;border-left:4px solid #ea580c;border-radius:6px;padding:9px 12px;font-size:.78rem;color:#7c2d12}
+  </style>
+
+  <div class="aeo-confirm-card">
+    <h2 id="ac-title">E-Mail-Adresse bestätigen</h2>
+    <p id="ac-sub">Klicke auf den Button, um deine E-Mail-Adresse zu bestätigen und deinen 1-Seiten-PDF-Report freizuschalten.</p>
+    <button type="button" class="aeo-confirm-btn" id="ac-btn" disabled>Prüfe Link …</button>
+    <div class="aeo-confirm-box" id="ac-msg" role="status" aria-live="polite"></div>
+    <div class="aeo-confirm-dl" id="ac-dl-wrap">
+      <a class="aeo-confirm-btn" id="ac-dl" href="#" target="_blank" rel="noopener">PDF-Report herunterladen</a>
+    </div>
+    <div class="aeo-confirm-note" id="ac-disclaimer">Rein technische Vorprüfung öffentlich abrufbarer Daten, keine Rechtsberatung.</div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var API = (window.AEO_CHECKER_API || "https://api.agent-engine-optimization.com").replace(/\/$/, "");
+  var el = function (id) { return document.getElementById(id); };
+
+  function detectLang() {
+    if (window.AEO_CHECKER_LANG === "en" || window.AEO_CHECKER_LANG === "de") return window.AEO_CHECKER_LANG;
+    var docLang = (document.documentElement.getAttribute("lang") || "").slice(0, 2).toLowerCase();
+    if (docLang === "en" || docLang === "de") return docLang;
+    var p = (window.location.pathname || "").toLowerCase();
+    return (p === "/de" || p.indexOf("/de/") === 0) ? "de" : "en";
+  }
+
+  var lang = detectLang();
+  var T = {
+    de: {
+      title: "E-Mail-Adresse bestätigen",
+      sub: "Klicke auf den Button, um deine E-Mail-Adresse zu bestätigen und deinen 1-Seiten-PDF-Report freizuschalten.",
+      checking: "Prüfe Bestätigungslink …",
+      btnConfirm: "E-Mail bestätigen & PDF freischalten",
+      btnWorking: "Bestätige …",
+      btnDone: "Bestätigt",
+      dlBtn: "1-Seiten-PDF herunterladen",
+      missingToken: "Kein gültiger Bestätigungs-Token in der URL gefunden.",
+      expired: "Dieser Bestätigungslink ist leider abgelaufen. Bitte fordere den Report erneut an.",
+      notFound: "Dieser Bestätigungslink wurde nicht gefunden.",
+      already: "Deine E-Mail-Adresse wurde bereits bestätigt.",
+      confirmed: "Vielen Dank! Deine E-Mail ist bestätigt – dein PDF-Report steht bereit.",
+      netErr: "Netzwerkfehler – bitte versuche es gleich erneut.",
+      disclaimer: "Rein technische Vorprüfung öffentlich abrufbarer Daten, keine Rechtsberatung."
+    },
+    en: {
+      title: "Confirm your email address",
+      sub: "Click the button below to confirm your email address and unlock your 1-page PDF report.",
+      checking: "Checking confirmation link …",
+      btnConfirm: "Confirm email & unlock PDF",
+      btnWorking: "Confirming …",
+      btnDone: "Confirmed",
+      dlBtn: "Download 1-page PDF",
+      missingToken: "No valid confirmation token found in the URL.",
+      expired: "This confirmation link has expired. Please request a new report.",
+      notFound: "This confirmation link was not found.",
+      already: "Your email address has already been confirmed.",
+      confirmed: "Thank you! Your email is confirmed and your PDF report is ready.",
+      netErr: "Network error – please try again shortly.",
+      disclaimer: "Technical pre-check of publicly available data only. This is not legal advice."
+    }
+  }[lang];
+
+  el("ac-title").textContent = T.title;
+  el("ac-sub").textContent = T.sub;
+  el("ac-btn").textContent = T.checking;
+  el("ac-dl").textContent = T.dlBtn;
+  el("ac-disclaimer").textContent = T.disclaimer;
+
+  var msgEl = el("ac-msg");
+  var btn = el("ac-btn");
+  var dlWrap = el("ac-dl-wrap");
+  var dlLink = el("ac-dl");
+
+  function showMsg(text, kind) {
+    msgEl.textContent = text;
+    msgEl.className = "aeo-confirm-box is-visible " + kind;
+  }
+
+  var params = new URLSearchParams(window.location.search || "");
+  var token = (params.get("token") || "").trim();
+  if (token.length < 8) {
+    btn.style.display = "none";
+    showMsg(T.missingToken, "err");
+    return;
+  }
+
+  // Read-only preview (safe against mail scanners).
+  fetch(API + "/api/v1/lead-confirm?token=" + encodeURIComponent(token))
+    .then(function (resp) {
+      return resp.json().catch(function () { return {}; }).then(function (data) {
+        if (resp.status === 410) { btn.style.display = "none"; showMsg(T.expired, "err"); return; }
+        if (resp.status === 404 || resp.status === 400) { btn.style.display = "none"; showMsg(T.notFound, "err"); return; }
+        if (data.status === "already_confirmed") {
+          btn.style.display = "none";
+          showMsg(T.already, "ok");
+          dlLink.href = API + "/api/v1/lead-report/" + encodeURIComponent(token) + "/pdf";
+          dlWrap.classList.add("is-visible");
+          return;
+        }
+        btn.disabled = false;
+        btn.textContent = T.btnConfirm;
+      });
+    })
+    .catch(function () {
+      btn.disabled = false;
+      btn.textContent = T.btnConfirm;
+    });
+
+  btn.addEventListener("click", function () {
+    btn.disabled = true;
+    btn.textContent = T.btnWorking;
+    fetch(API + "/api/v1/lead-confirm?token=" + encodeURIComponent(token), {
+      method: "POST"
+    })
+      .then(function (resp) {
+        return resp.json().catch(function () { return {}; }).then(function (data) {
+          if (resp.status === 410) { btn.style.display = "none"; showMsg(T.expired, "err"); return; }
+          if (!resp.ok) { btn.disabled = false; btn.textContent = T.btnConfirm; showMsg(data.detail || T.netErr, "err"); return; }
+          btn.textContent = T.btnDone;
+          btn.style.display = "none";
+          showMsg(data.status === "already_confirmed" ? T.already : T.confirmed, "ok");
+          var dl = data.download_url || ("/api/v1/lead-report/" + encodeURIComponent(token) + "/pdf");
+          dlLink.href = API + dl;
+          dlWrap.classList.add("is-visible");
+        });
+      })
+      .catch(function () {
+        btn.disabled = false;
+        btn.textContent = T.btnConfirm;
+        showMsg(T.netErr, "err");
+      });
+  });
+})();
+</script>
