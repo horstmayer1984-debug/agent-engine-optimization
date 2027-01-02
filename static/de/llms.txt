@@ -321,3 +321,4 @@ Kataloge in anderen Sprachen:
 ## Contact and legal notice
 
 - [Agent-Ready Websites 2027: Was KI-Agenten brauchen und bezahlen](https://agent-engine-optimization.com/de/docs/agent-ready-websites-2027/)
+- [GEO-Audits, lokale B2B-Portale und BFSG-Abmahnungen: Wochenpuls (26.12.2026 bis 02.01.2027)](https://agent-engine-optimization.com/de/docs/aeo-geo-audits-bfsg-dach-pulse-2027/)

@@ -320,3 +320,4 @@ Agent Engine Optimization (AEO) готовит сайты, API, данные и 
 ## Contact and legal notice
 
 - [Сайты для ИИ-агентов в 2027 году: что им нужно и за что они платят](https://agent-engine-optimization.com/ru/docs/agent-ready-websites-2027/)
+- [GEO-аудиты, локальные B2B-каталоги и предупреждения BFSG: обзор недели (26 дек 2026 – 2 янв 2027)](https://agent-engine-optimization.com/ru/docs/aeo-geo-audits-bfsg-dach-pulse-2027/)

@@ -314,3 +314,4 @@ Spanish-language documentation is available at https://agent-engine-optimization
 ## Contact and legal notice
 
 - [Agent-Ready Websites in 2027: What AI Agents Need and Pay For](https://agent-engine-optimization.com/docs/agent-ready-websites-2027/)
+- [GEO Audits, Local B2B Directories & BFSG Warnings: Weekly Pulse (Dec 26, 2026 – Jan 2, 2027)](https://agent-engine-optimization.com/docs/aeo-geo-audits-bfsg-dach-pulse-2027/)

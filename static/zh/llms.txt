@@ -320,3 +320,4 @@ Agent Engine Optimization (AEO) 让网站、API、数据和服务能被自主 AI
 ## Contact and legal notice
 
 - [2027 年面向智能体的网站（Agent-Ready）：AI 智能体需要什么并愿意付费](https://agent-engine-optimization.com/zh/docs/agent-ready-websites-2027/)
+- [GEO 审计、本地 B2B 目录与 BFSG 警告：周度脉搏（2026年12月26日–2027年1月2日）](https://agent-engine-optimization.com/zh/docs/aeo-geo-audits-bfsg-dach-pulse-2027/)

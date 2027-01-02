@@ -320,3 +320,4 @@ Agent Engine Optimization (AEO) は、自律型AIエージェントがウェブ�
 ## Contact and legal notice
 
 - [2027年エージェント対応ウェブサイト：AIエージェントが必要とし対価を払うもの](https://agent-engine-optimization.com/ja/docs/agent-ready-websites-2027/)
+- [GEO監査・地域B2Bディレクトリ・BFSG警告：週間パルス（2026年12月26日〜2027年1月2日）](https://agent-engine-optimization.com/ja/docs/aeo-geo-audits-bfsg-dach-pulse-2027/)

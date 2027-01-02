@@ -320,3 +320,4 @@ Katalogi w innych językach:
 ## Contact and legal notice
 
 - [Strony agent-ready w 2027: czego potrzebują i za co płacą agenci AI](https://agent-engine-optimization.com/pl/docs/agent-ready-websites-2027/)
+- [Audyty GEO, lokalne katalogi B2B i wezwania BFSG: przegląd tygodnia (26 gru 2026 – 2 sty 2027)](https://agent-engine-optimization.com/pl/docs/aeo-geo-audits-bfsg-dach-pulse-2027/)
