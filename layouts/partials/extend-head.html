@@ -1,5 +1,7 @@
-<!-- Robots -->
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<!-- Robots & AI Discovery -->
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="ai-usage" content="allowed">
+<link rel="alternate" type="text/plain" title="llms.txt" href="{{ if eq .Language.Lang "en" }}/llms.txt{{ else }}/{{ .Language.Lang }}/llms.txt{{ end }}">
 
 <!-- Favicon -->
 <link rel="icon" href="/favicon.ico" sizes="any">

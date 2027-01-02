@@ -5,7 +5,7 @@ date: 2026-04-19
 weight: 113
 category: "Guide"
 description: "Dowiedz się, jak zbudować zespół AEO obejmujący role contentowe, inżynieryjne, analityczne, produktowe i zarządcze bez nadmiernego zatrudnienia."
-metaDescription: "Dowiedz się, jakich ról potrzebuje zespół AEO, jakich umiejętności szukać, jak podzielić odpowiedzialność i jak skalować od jednoosobowego operatora do zespołu enterprise."
+metaDescription: "Jakich ról i umiejętności potrzebuje zespół AEO, jak podzielić odpowiedzialność i skalować od jednej osoby do zespołu enterprise."
 summary: "AEO wymaga umiejętności łączących treści, inżynierię i analitykę. Oto jak zbudować zespół od jednoosobowego operatora do funkcji korporacyjnej, z konkretnymi definicjami ról i priorytetami rekrutacji."
 keywords:
   - zespoły aeo

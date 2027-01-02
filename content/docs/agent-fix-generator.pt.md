@@ -2,7 +2,7 @@
 title: "Agent Fix Generator: criar llms.txt, robots.txt e JSON-LD"
 metaTitle: "Agent Fix Generator: gerador de llms.txt, robots.txt e JSON-LD"
 description: "Como o Agent Fix Generator gratuito cria os arquivos legíveis por máquina que os agentes de IA precisam: llms.txt, regras de robots.txt, JSON-LD e um manifesto de agente."
-metaDescription: "Como o Agent Fix Generator gratuito cria os arquivos legíveis por máquina que os agentes de IA precisam: llms.txt, regras de robots.txt, JSON-LD e um manifesto de agente."
+metaDescription: "Como o Agent Fix Generator gratuito cria arquivos para agentes de IA: llms.txt, regras de robots.txt, JSON-LD e manifesto de agente."
 summary: "Ferramenta gratuita de navegador que gera llms.txt, regras de robots.txt para agentes de IA, JSON-LD e um manifesto de agente."
 keywords:
   - "Agent Fix Generator"

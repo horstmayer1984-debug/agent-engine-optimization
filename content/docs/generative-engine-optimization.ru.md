@@ -1,6 +1,6 @@
 ---
 title: "Что такое Generative Engine Optimization (GEO)?"
-metaTitle: "Generative Engine Optimization (GEO): определение, цитирование и руководство"
+metaTitle: "Generative Engine Optimization (GEO): как попасть в цитаты"
 date: 2026-11-25
 weight: 121
 category: "Framework"

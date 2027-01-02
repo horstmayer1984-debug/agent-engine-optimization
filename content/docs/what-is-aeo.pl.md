@@ -1,6 +1,6 @@
 ---
 title: "Czym jest Agent Engine Optimization (AEO)?"
-metaTitle: "Czym jest AEO? Warstwa odczytu, warstwa wykonawcza i architektura (2026)"
+metaTitle: "Czym jest AEO? Warstwa odczytu i wykonania (2026)"
 description: "Dowiedz się, co oznacza AEO pod koniec 2026 roku, czym różni się od SEO i GEO oraz jak strony internetowe stają się odkrywalne, bezpieczne i wykonalne dla agentów AI."
 metaDescription: "Zaktualizowany przewodnik z listopada 2026: co oznacza AEO, jak rozszerza SEO i GEO o warstwę wykonawczą oraz jak zabezpieczać i weryfikować strony gotowe na agenty."
 summary: "Zaktualizowana definicja Agent Engine Optimization na 2026 rok obejmująca warstwę odczytu, warstwę wykonawczą, działające protokoły agentowe oraz bezpieczeństwo agentów."

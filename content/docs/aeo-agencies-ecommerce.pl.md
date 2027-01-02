@@ -5,7 +5,7 @@ date: 2026-04-19
 weight: 110
 category: "Guide"
 description: "Jak oceniać agencje AEO dla e-commerce. Na co zwracać uwagę, czego unikać i jak odróżnić prawdziwą wiedzę o Agent Engine Optimization od przemianowanych usług."
-metaDescription: "Dowiedz się, jak oceniać agencje AEO dla e-commerce, rozpoznawać słabe obietnice, porównywać kompetencje i wybierać partnerów poprawiających widoczność w wyszukiwaniu AI."
+metaDescription: "Jak oceniać agencje AEO dla e-commerce, rozpoznawać puste obietnice, porównywać kompetencje i wybrać partnera od widoczności w wyszukiwaniu AI."
 summary: "Większość agencji sprzedających AEO oferuje przemianowane GEO. Prawdziwe Agent Engine Optimization dla e-commerce wymaga kompetencji w warstwie wykonawczej. Oto jak oceniać agencje i czego oczekiwać."
 keywords:
   - agencja AEO e-commerce

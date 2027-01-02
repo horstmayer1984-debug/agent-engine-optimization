@@ -1,6 +1,6 @@
 ---
 title: "Google Search Live i AEO: Jak wyszukiwanie AI w czasie rzeczywistym zmienia treści"
-metaTitle: "Google Search Live AEO: Przewodnik wyszukiwania AI w czasie rzeczywistym"
+metaTitle: "Google Search Live i AEO: wyszukiwanie AI na żywo"
 date: 2026-05-23
 weight: 138
 category: "Analysis"

@@ -71,7 +71,7 @@ Link: <https://agent-engine-optimization.com/.well-known/tdm-reservation.json>; 
 ```
 
 Para conciliar a proteção de direitos com a presença em motores de resposta:
-* **Bloquear treinamento sem impedir a recuperação:** Impeça o acesso de bots de extração para treino e autorize expressamente agentes de consulta em tempo real (`GPTBot`, `ClaudeBot`, `Google-Extended`) necessários para citações.
+* **Bloquear treinamento sem impedir a recuperação:** Se você não quer uso para treino, bloqueie rastreadores como `GPTBot`, `ClaudeBot` e o token `Google-Extended`, e autorize expressamente os rastreadores de busca `OAI-SearchBot`, `Claude-SearchBot` e `PerplexityBot`, dos quais os motores de resposta dependem para citar você. O `Google-Extended` não afeta a Busca do Google.
 * **Declarar metadados explícitos de TDM:** Inclua referências à sua reserva de direitos no `robots.txt` e nos manifestos na raiz do domínio.
 * **Oferecer catálogos de conteúdo estruturado:** Mantenha um arquivo `/llms.txt` válido para entregar versões em texto limpo com baixo consumo de tokens.
 

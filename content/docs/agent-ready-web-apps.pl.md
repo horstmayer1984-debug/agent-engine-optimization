@@ -5,7 +5,7 @@ date: 2026-04-12
 weight: 64
 category: "Guide"
 description: "Skorzystaj z tej listy kontrolnej dewelopera, aby aplikacje webowe były czytelne i wykonalne dla agentów AI dzięki jasnym interfejsom, API, stanom i błędom."
-metaDescription: "Skorzystaj z listy kontrolnej dewelopera dla aplikacji webowych gotowych na agenty: podejście backend-first, czyste API, MCP, bezpieczeństwo i pętle informacji zwrotnej."
+metaDescription: "Lista kontrolna dla aplikacji gotowych na agentów: podejście backend-first, czyste API, MCP, bezpieczeństwo i pętle informacji zwrotnej."
 summary: "Aplikacja webowa gotowa na agenty zaczyna się od backendu, a nie od frontendu. Czyste API, natywny MCP, uwierzytelnianie specyficzne dla agentów, limity kosztów i publiczne punkty zwrotne. Oto lista kontrolna dewelopera."
 keywords:
   - aplikacje webowe gotowe na agenty

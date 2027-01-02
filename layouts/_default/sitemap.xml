@@ -25,19 +25,23 @@
   {{- $code := .Language.LanguageCode -}}
   {{- $langs := slice "en" "es" "pt" "de" "ja" "ru" "zh" "pl" -}}
   {{- $codes := dict "en" "en" "es" "es" "pt" "pt-BR" "de" "de" "ja" "ja" "ru" "ru" "zh" "zh-CN" "pl" "pl" -}}
-  {{- $toolPath := "/tools/aeo-readiness-checker.html" -}}
+  {{- $tools := slice "aeo-readiness-checker.html" "agent-fix-generator.html" "agent-task-simulator.html" -}}
+  {{- range $tool := $tools }}
+  {{- $toolPath := printf "/tools/%s" $tool -}}
   {{- if ne $lang "en" -}}
-    {{- $toolPath = printf "/%s/tools/aeo-readiness-checker.html" $lang -}}
-  {{- end -}}
+    {{- $toolPath = printf "/%s/tools/%s" $lang $tool -}}
+  {{- end }}
   <url>
     <loc>https://agent-engine-optimization.com{{ $toolPath }}</loc>
-    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     {{- range $langs }}
-    <xhtml:link rel="alternate" hreflang="{{ index $codes . }}" href="https://agent-engine-optimization.com{{ if eq . "en" }}/tools/aeo-readiness-checker.html{{ else }}/{{ . }}/tools/aeo-readiness-checker.html{{ end }}"/>
+    <xhtml:link rel="alternate" hreflang="{{ index $codes . }}" href="https://agent-engine-optimization.com{{ if eq . "en" }}/tools/{{ $tool }}{{ else }}/{{ . }}/tools/{{ $tool }}{{ end }}"/>
     {{- end }}
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agent-engine-optimization.com/tools/{{ $tool }}"/>
   </url>
+  {{- end }}
   {{- $llmsPath := "/llms.txt" -}}
   {{- $fullPath := "/llms-full.txt" -}}
   {{- if ne $lang "en" -}}

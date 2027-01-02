@@ -5,7 +5,7 @@ date: 2026-04-14
 weight: 102
 category: "Industry"
 description: "Dowiedz się, jak linie lotnicze mogą przygotować procesy rezerwacji, reguły taryfowe, dane o bagażu oraz interfejsy API dla agentów AI porównujących i rezerwujących loty."
-metaDescription: "Dowiedz się, jak linie lotnicze wykorzystują wycenę w czasie rzeczywistym, ustrukturyzowane dane o usługach dodatkowych i deterministyczne punkty końcowe wystawiania biletów dla agentów rezerwacyjnych AI."
+metaDescription: "Jak linie lotnicze obsługują agentów AI: ceny w czasie rzeczywistym, ustrukturyzowane usługi dodatkowe i deterministyczne wystawianie biletów."
 summary: "Agenci AI rezerwują loty, porównując ceny w czasie rzeczywistym, sprawdzając koszty usług dodatkowych i realizując wystawienie biletu w kilka sekund. Linie lotnicze dostarczające ustrukturyzowane dane z czasem odpowiedzi poniżej sekundy przejmują rezerwacje agentowe."
 keywords:
   - AEO linie lotnicze

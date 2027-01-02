@@ -71,7 +71,7 @@ Link: <https://agent-engine-optimization.com/.well-known/tdm-reservation.json>; 
 ```
 
 To balance legal protection with organic visibility in answer engines:
-* **Block training without blocking retrieval:** Disallow training scrapers (such as unverified bulk harvesters) while explicitly allowing live retrieval agents (`GPTBot`, `ClaudeBot`, `Google-Extended`) required for citations in answer engines.
+* **Block training without blocking retrieval:** Disallow training crawlers such as `GPTBot`, `ClaudeBot` and the `Google-Extended` token if you object to training use, while explicitly allowing the search crawlers `OAI-SearchBot`, `Claude-SearchBot` and `PerplexityBot` that answer engines rely on to cite you. `Google-Extended` does not affect Google Search.
 * **Deploy explicit TDM metadata:** Reference your machine-readable rights reservation in both `robots.txt` and root-level manifest files.
 * **Expose structured content manifests:** Maintain a validated `/llms.txt` file to offer pre-processed, token-efficient versions of documentation and product sheets.
 

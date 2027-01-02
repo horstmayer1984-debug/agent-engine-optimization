@@ -5,7 +5,7 @@ date: 2026-03-22
 weight: 44
 category: "Industry"
 description: "Organizacje sportowe wykorzystują agentowe AI do dynamicznego ustalania cen, angażowania kibiców, skautingu i operacji. Jak platformy wertykalne takie jak Jump osadzają agenty."
-metaDescription: "Zobacz, jak platformy sportowe wykorzystują agenty AI do wyceny, angażowania kibiców, skautingu, operacji treściowych, sponsoringu, marketingu i przepływów pracy zespołów."
+metaDescription: "Jak sport wykorzystuje agenty AI: wycena, zaangażowanie kibiców, skauting, treści, sponsoring, marketing i przepływy pracy zespołów."
 summary: "Agentic AI w sporcie wykracza poza dashboardy analityczne. Platformy wertykalne osadzają autonomiczne agenty w przepływach pracy wyceny, marketingu, skautingu i operacji do podejmowania decyzji w czasie rzeczywistym."
 keywords:
   - agentic AI w sporcie

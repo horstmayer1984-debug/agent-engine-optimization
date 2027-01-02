@@ -5,7 +5,7 @@ date: 2026-04-14
 weight: 96
 category: "Guide"
 description: "Mapa drogowa CEO dla Agent Engine Optimization, obejmująca budżet, wyrównanie celów zespołów, KPI, governance oraz priorytety warstwy wykonawczej."
-metaDescription: "Postępuj zgodnie z 90-dniową mapą drogową AEO dla CEO, obejmującą budżet, wyrównanie organizacyjne, KPI, priorytety warstwy wykonawczej i trwałą przewagę konkurencyjną."
+metaDescription: "90-dniowa mapa drogowa AEO dla CEO: budżet, organizacja zespołów, KPI, priorytety warstwy wykonawczej i trwała przewaga konkurencyjna."
 summary: "AEO nie jest zadaniem technicznym. To strategiczna fosa obronna. Ta 90-dniowa mapa drogowa obejmuje wyrównanie na poziomie zarządu, alokację budżetu, mandaty organizacyjne oraz pomiar dla kadry zarządzającej."
 keywords:
   - mapa drogowa AEO dla CEO

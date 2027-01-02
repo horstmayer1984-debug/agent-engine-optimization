@@ -2,7 +2,7 @@
 title: "Dostęp i tożsamość agentów: rozróżnianie i weryfikacja agentów AI"
 metaTitle: "Dostęp i tożsamość agentów: Web Bot Auth i RFC 9421"
 description: "Jak witryny rozpoznają kryptograficznie podpisane agenty takie jak ChatGPT Dots, konfigurują ochronę przed botami i przypisują dedykowane tożsamości agentów."
-metaDescription: "Jak witryny weryfikują podpisane agenty AI, konfigurują reguły botów i oceniają projekt Accountable Agents Framework (AAF) dla identyfikatorów agentów (listopad 2026)."
+metaDescription: "Jak witryny weryfikują podpisane agenty AI, ustawiają reguły botów i oceniają projekt Accountable Agents Framework (AAF) (11.2026)."
 summary: "Analiza dostępu i tożsamości agentów: Web Bot Auth, polityki Cloudflare Personal Agents, ChatGPT Wallet oraz dedykowane poświadczenia agentów."
 keywords:
   - "dostęp agentów"

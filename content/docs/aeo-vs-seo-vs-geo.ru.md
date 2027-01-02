@@ -1,6 +1,6 @@
 ---
 title: "AEO vs. SEO vs. GEO — реальное разграничение"
-metaTitle: "SEO vs GEO vs AEO: ключевые отличия поисковой, генеративной и агентной оптимизации"
+metaTitle: "SEO vs GEO vs AEO: ключевые отличия оптимизации"
 description: "Сравните SEO, GEO, Answer Engine Optimization и Agent Engine Optimization по целям, аудитории, техническому слою и метрикам для построения правильной стратегии ИИ-поиска."
 metaDescription: "Чёткое разделение между SEO (позиции), GEO (цитирование в ИИ-ответах), Answer Engine Optimization (прямые ответы) и Agent Engine Optimization (уровень выполнения)."
 summary: "Структурированное сравнение, разделяющее SEO, GEO, Answer Engine Optimization и Agent Engine Optimization по обнаружению, цитированию и выполнению действий."

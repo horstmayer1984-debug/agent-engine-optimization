@@ -5,7 +5,7 @@ date: 2026-03-22
 weight: 40
 category: "Analysis"
 description: "Poznaj modele biznesowe natywne dla agentów: od infrastruktury protokołów i rynków narzędzi po usługi agentowe rozliczane za wynik."
-metaDescription: "Porównaj pięć modeli biznesowych natywnych dla agentów opartych na ekonomii pay-per-task, delegowanych przepływach pracy, wycenie za użycie i popycie generowanym przez agenty."
+metaDescription: "Pięć modeli biznesowych dla agentów: pay-per-task, delegowane przepływy pracy, opłaty za użycie i popyt generowany przez agenty."
 summary: "Gospodarka internetowa przebudowuje się wokół interakcji machine-to-machine. Modele natywne dla agentów sprzedają rezultaty i zadania, a nie stanowiska i dashboardy. Kształtuje się już pięć głównych modeli."
 keywords:
   - modele biznesowe natywne dla agentów

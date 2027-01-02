@@ -71,7 +71,7 @@ Link: <https://agent-engine-optimization.com/.well-known/tdm-reservation.json>; 
 ```
 
 Aby zrównoważyć ochronę prawną z widocznością organiczną w silnikach odpowiedzi:
-* **Blokuj trenowanie bez blokowania wyszukiwania:** Zakaż scraperom treningowym (takim jak niezweryfikowane masowe zbieracze), jednocześnie jawnie zezwalając agentom wyszukiwania na żywo (`GPTBot`, `ClaudeBot`, `Google-Extended`) wymaganym do cytowań w silnikach odpowiedzi.
+* **Blokuj trenowanie bez blokowania wyszukiwania:** Jeśli nie chcesz, by treści służyły do trenowania, zablokuj crawlery treningowe, takie jak `GPTBot`, `ClaudeBot` oraz token `Google-Extended`, a jawnie dopuść crawlery wyszukujące `OAI-SearchBot`, `Claude-SearchBot` i `PerplexityBot`, z których korzystają silniki odpowiedzi przy cytowaniu. `Google-Extended` nie wpływa na wyszukiwarkę Google.
 * **Wdróż jawne metadane TDM:** Odwołuj się do swojego czytelnego dla maszyn zastrzeżenia praw zarówno w `robots.txt`, jak i w plikach manifestu w katalogu głównym.
 * **Udostępnij ustrukturyzowane manifesty treści:** Utrzymuj zwalidowany plik `/llms.txt`, aby oferować wstępnie przetworzone, oszczędne pod względem tokenów wersje dokumentacji i kart produktów.
 

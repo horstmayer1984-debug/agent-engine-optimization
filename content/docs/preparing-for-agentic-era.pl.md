@@ -5,7 +5,7 @@ date: 2026-03-22
 weight: 42
 category: "Guide"
 description: "Przygotuj się na erę agentową dzięki praktycznym zmianom w umiejętnościach, modelach biznesowych, zarządzaniu, przepływach pracy i gotowości stron internetowych."
-metaDescription: "Skorzystaj z 12-miesięcznej mapy drogowej przejścia od wykonywania zadań do orkiestracji agentów, obejmującej umiejętności, modele, infrastrukturę, zarządzanie i nawyki."
+metaDescription: "12-miesięczna mapa drogowa od wykonywania zadań do orkiestracji agentów: umiejętności, modele, infrastruktura, zarządzanie i nawyki."
 summary: "Era agentowa wymaga przejścia od wykonywania zadań do orkiestracji agentów. Ta mapa drogowa opisuje umiejętności, zmiany w modelach biznesowych i zmiany operacyjne potrzebne w ciągu najbliższych 12 miesięcy."
 keywords:
   - przygotowanie do agentowego AI

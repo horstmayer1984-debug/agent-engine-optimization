@@ -6,7 +6,7 @@ lastmod: 2026-11-28
 weight: 105
 category: "Industry"
 description: "Jak banki, fintechy, doradcy i platformy finansowe mogą przygotować treści, ujawnienia, interfejsy API oraz sygnały zaufania dla agentów AI."
-metaDescription: "Jak banki i fintechy przygotowują API i governance dla agentów AI. Zaktualizowano w listopadzie 2026 r. o ograniczenia Chase i Wells Fargo dla zewnętrznych agentów AI."
+metaDescription: "Jak banki i fintechy przygotowują API i nadzór dla agentów AI. Z ograniczeniami Chase i Wells Fargo dla zewnętrznych agentów (11.2026)."
 summary: "Przewodnik AEO dla usług finansowych dotyczący czynienia produktów, zasad kwalifikowalności, ujawnień, procesów wsparcia oraz działań skierowanych do agentów czytelnymi i zarządzanymi."
 keywords:
   - AEO usługi finansowe

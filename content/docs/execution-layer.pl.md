@@ -2,7 +2,7 @@
 title: "Warstwa wykonawcza (Execution Layer): Gdzie działają agenci AI"
 metaTitle: "Warstwa wykonawcza agentów AI: Jak witryny udostępniają akcje"
 description: "Dowiedz się, czym jest warstwa wykonawcza, dlaczego agenci AI jej potrzebują oraz jak witryny udostępniają akcje, dane w czasie rzeczywistym, weryfikację i protokoły."
-metaDescription: "Dowiedz się, jak warstwa wykonawcza agentów udostępnia akcje i dane w czasie rzeczywistym, w tym eksperymentalne narzędzia stron w przeglądarce przez WebMCP (listopad 2026)."
+metaDescription: "Jak warstwa wykonawcza udostępnia agentom akcje i dane na żywo, w tym eksperymentalne narzędzia stron w przeglądarce przez WebMCP (11.2026)."
 summary: "Przewodnik po warstwie wykonawczej: infrastrukturze pozwalającej autonomicznym agentom AI działać poprzez API, narzędzia, dane i endpointy transakcyjne."
 keywords:
   - warstwa wykonawcza

@@ -5,7 +5,7 @@ date: 2026-12-03
 weight: 264
 category: "Guide"
 description: "Что нужно знать разработчикам и администраторам об обновлении Google Workspace от 24 ноября 2026 года: MCP-серверы, CLI, обязательный переход с 1 февраля 2027 г., биллинг Scaled с 1 апреля 2027 г., is_agentic OAuth и HITL."
-metaDescription: "Google Workspace обязывает ИИ-агентов перейти с REST на MCP-серверы или CLI с 1 февраля 2027 года; биллинг Scaled — с 1 апреля 2027 года, добавлен флаг OAuth is_agentic."
+metaDescription: "С 1 февраля 2027 года ИИ-агенты в Google Workspace работают через MCP или CLI вместо REST. Биллинг Scaled с 1 апреля, флаг OAuth is_agentic."
 summary: "Обзор обновления Google Workspace от 24 ноября 2026 года: управляемые MCP-серверы и CLI вместо прямого REST-доступа для ИИ-агентов, ключевые даты 2027 года, флаг OAuth is_agentic, подтверждения человеком и журналы аудита."
 keywords:
   - Google Workspace MCP сервер

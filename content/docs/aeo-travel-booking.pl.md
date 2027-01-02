@@ -1,12 +1,12 @@
 ---
 title: "AEO dla podróży i rezerwacji: jak branża przebudowuje się pod agentów AI"
-metaTitle: "AEO dla marek turystycznych: przewodnik gotowości na rezerwacje agentów AI"
+metaTitle: "AEO w turystyce: gotowość na rezerwacje agentów AI"
 date: 2026-11-25
 lastmod: 2026-11-28
 weight: 100
 category: "Industry"
 description: "Dowiedz się, jak witryny turystyczne i rezerwacyjne mogą udostępniać dostępność, ceny, polityki i działania rezerwacyjne użyteczne dla autonomicznych agentów AI."
-metaDescription: "Jak hotele, linie lotnicze i touroperatorzy stają się możliwi do zarezerwowania przez agentów AI: checkout bez rejestracji w rezerwacjach bezpośrednich, jasne polityki i agregatory jak Expedia."
+metaDescription: "Jak hotele, linie lotnicze i touroperatorzy umożliwiają rezerwacje agentom AI: checkout bez rejestracji, jasne zasady i agregatory takie jak Expedia."
 summary: "Podróże to jedno z najwyraźniejszych pól bitwy AEO. Agenci AI rezerwujący loty, porównujący hotele i układający plany podróży potrzebują API czasu rzeczywistego, ustrukturyzowanych danych o dostępności i deterministycznych ścieżek checkoutu."
 keywords:
   - AEO branża turystyczna

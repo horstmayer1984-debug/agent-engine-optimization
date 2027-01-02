@@ -71,7 +71,7 @@ Link: <https://agent-engine-optimization.com/.well-known/tdm-reservation.json>; 
 ```
 
 Um rechtlichen Schutz mit organischer Sichtbarkeit in Antwortmaschinen zu verbinden:
-* **Training blockieren, Retrieval erlauben:** Sperren Sie reine Scraping-Bots für Trainingsdatensätze, während Sie Live-Retrieval-Agenten (`GPTBot`, `ClaudeBot`, `Google-Extended`) für Zitate in Antwortmaschinen gezielt zulassen.
+* **Training blockieren, Retrieval erlauben:** Wenn Sie die Nutzung fürs Training ablehnen, sperren Sie Trainings-Crawler wie `GPTBot`, `ClaudeBot` und das Token `Google-Extended`. Die Such-Crawler `OAI-SearchBot`, `Claude-SearchBot` und `PerplexityBot`, auf die Antwortmaschinen für Zitate angewiesen sind, lassen Sie ausdrücklich zu. `Google-Extended` wirkt sich nicht auf die Google-Suche aus.
 * **Explizite TDM-Metadaten hinterlegen:** Verweisen Sie in der `robots.txt` und in Root-Manifesten auf Ihren maschinenlesbaren Rechtsvorbehalt.
 * **Strukturierte Inhaltskataloge bereitstellen:** Pflegen Sie eine geprüfte `/llms.txt`, um Sprachmodellen token-effiziente Textfassungen wichtiger Dokumentationen anzubieten.
 

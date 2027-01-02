@@ -6,7 +6,7 @@ lastmod: 2026-11-28
 weight: 70
 category: "Analysis"
 description: "x402 dodaje brakującą warstwę ekonomiczną do AEO. Agenty AI mogą teraz odkrywać, działać i płacić w jednym przepływie HTTP za pomocą stablecoinów."
-metaDescription: "Dowiedz się, jak x402 pozwala agentom AI płacić za każde żądanie w jednym przepływie HTTP — za pomocą stablecoinów lub rozliczeń w USD w AWS Marketplace przez AgentCore (listopad 2026)."
+metaDescription: "Jak x402 pozwala agentom AI płacić za każde żądanie w HTTP: stablecoinami lub w USD przez AWS Marketplace i AgentCore (listopad 2026)."
 summary: "x402 zamienia AEO z odkrywalności i działania w monetyzowalną gospodarkę autonomiczną. Agenty płacą za każde żądanie używając USDC przez HTTP 402, bez kont, sesji ani zatwierdzania przez człowieka."
 keywords:
   - płatności agentów x402

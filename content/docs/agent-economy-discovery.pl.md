@@ -1,6 +1,6 @@
 ---
 title: "Gospodarka agentowa w liczbach: 480 000 aktywnych agentów i problem odkrywalności, który rozwiązuje AEO"
-metaTitle: "Odkrywalność w gospodarce agentowej: jak AEO pomaga agentom Cię znaleźć"
+metaTitle: "Odkrywalność w gospodarce agentowej: przewodnik AEO"
 date: 2026-04-19
 weight: 115
 category: "Analysis"

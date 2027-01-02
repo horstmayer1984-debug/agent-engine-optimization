@@ -6,7 +6,7 @@ lastmod: 2026-11-28
 weight: 165
 category: "Guide"
 description: "Dowiedz się, jak mierzyć AEO SEO za pomocą zapytań Search Console, odesłań AI, sesji pochodzących od agentów, luk atrybucji oraz wyników warstwy wykonania."
-metaDescription: "Mierz odesłania AI i luki atrybucji. Badanie Similarweb (listopad 2026) wykazało, że tylko 8,8% wizyt pod wpływem ChatGPT dociera przez AI; większość trafia przez wyszukiwarkę."
+metaDescription: "Mierz ruch z AI i luki atrybucji. Similarweb (11.2026): tylko 8,8% wizyt po wpływie ChatGPT przychodzi przez AI, większość przez wyszukiwarkę."
 summary: "Przewodnik pomiarowy dla AEO SEO, obejmujący sygnały zapytań Search Console, odesłania AI, atrybucję agentic commerce, odkrywanie llms.txt oraz wyniki zadań."
 keywords:
   - atrybucja odesłań AI SEO

@@ -1,6 +1,6 @@
 ---
 title: "Beweise aus Streitigkeiten über Agentengeschäfte: Hinweise"
-metaTitle: "Nachweis von Streitbeilegungsbevollmächtigten im Bereich der Handelsstreitigkeiten"
+metaTitle: "Streitfälle im Agentenhandel: Nachweise mit AP2"
 date: 2026-05-25
 weight: 188
 category: "Analysis"

@@ -5,7 +5,7 @@ date: 2026-12-03
 weight: 264
 category: "Guide"
 description: "Co programiści i administratorzy muszą wiedzieć o ogłoszeniu Google z 24 listopada 2026 r. dotyczącym serwerów MCP i CLI Workspace: egzekwowanie od 1 lutego 2027 r., rozliczenia Scaled od 1 kwietnia 2027 r., OAuth is_agentic i HITL."
-metaDescription: "Google Workspace wymaga od agentów AI korzystania z serwerów MCP lub Workspace CLI zamiast REST od 1 lutego 2027 r., z rozliczeniami Scaled od 1 kwietnia 2027 r. i flagą OAuth is_agentic."
+metaDescription: "Od 1 lutego 2027 agenty AI w Google Workspace używają MCP lub CLI zamiast REST. Rozliczenia Scaled od 1 kwietnia, flaga OAuth is_agentic."
 summary: "Podsumowanie aktualizacji Google Workspace z 24 listopada 2026 r.: zarządzane serwery MCP i CLI zastępujące bezpośredni dostęp REST dla agentów AI, terminy na 2027 r., flaga OAuth is_agentic, potwierdzenia człowieka i logi audytu."
 keywords:
   - Google Workspace MCP serwer

@@ -2,7 +2,7 @@
 title: "MCP, WebMCP и браузеры для агентов: рейтинг ключевых open-source репозиториев"
 metaTitle: "Лучшие open-source репозитории MCP и браузеров агентов (2026)"
 description: "Рейтинг open-source инструментов для взаимодействия и выполнения действий агентами: browser-use, Playwright MCP, Firecrawl MCP, WebMCP и официальные SDK."
-metaDescription: "Сравнение open-source инструментов MCP и браузеров для агентов. Обновлено в ноябре 2026: более 5 млрд загрузок MCP SDK, статус stateless-спецификации и расширения Skills/Tasks."
+metaDescription: "Open-source инструменты MCP и браузеры для агентов: более 5 млрд загрузок MCP SDK, stateless-спецификация, Skills и Tasks (ноябрь 2026)."
 summary: "Сравнительный рейтинг инструментов слоя выполнения для AEO: тестирование в браузере, серверы инструментов, черновики W3C WebMCP и фреймворки разработки."
 keywords:
   - "browser-use"

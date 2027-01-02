@@ -5,7 +5,7 @@ date: 2026-03-22
 weight: 231
 category: "Guide"
 description: "Techniczny przewodnik dla programistów budujących strony gotowe na agentów. Obejmuje dane ustrukturyzowane, projektowanie API, testy w sandboxie, uwierzytelnianie i optymalizację serwera."
-metaDescription: "Buduj strony gotowe na agentów dzięki danym ustrukturyzowanym, projektowaniu API, testom w sandboxie, uwierzytelnianiu, optymalizacji serwera i jasnym ścieżkom wykonania."
+metaDescription: "Buduj strony gotowe na agentów: dane strukturalne, projekt API, testy w sandboxie, uwierzytelnianie, wydajność serwera i jasne ścieżki działań."
 summary: "Programiści muszą wyjść poza projektowanie stron wyłącznie pod ludzi. Ten przewodnik omawia wymagania techniczne, dzięki którym strony stają się operacyjne dla autonomicznych agentów AI w warstwie wykonawczej."
 keywords:
   - AEO dla programistów

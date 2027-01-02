@@ -5,7 +5,7 @@ date: 2026-11-25
 weight: 131
 category: "Framework"
 description: "Was AEO (Answer Engine Optimization) bedeutet, wie Inhalte als direkte KI-Antwort ausgewählt werden und wie sich AEO von GEO, SEO und Agent Engine Optimization abgrenzt."
-metaDescription: "Sie suchen nach AEO? Erfahren Sie, was Answer Engine Optimization (AEO) bedeutet, wie direkte KI-Antworten funktionieren und wie sie sich von GEO und Agent AEO unterscheidet."
+metaDescription: "Was Answer Engine Optimization (AEO) bedeutet, wie direkte KI-Antworten funktionieren und wie sie sich von GEO und Agent Engine Optimization unterscheidet."
 summary: "Answer Engine Optimization (AEO) strukturiert Inhalte für direkte KI-Antworten. Klare Abgrenzung der zwei AEO-Bedeutungen sowie Unterschiede zu SEO und GEO."
 keywords:
   - AEO

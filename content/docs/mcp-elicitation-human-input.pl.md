@@ -6,7 +6,7 @@ lastmod: 2026-11-28
 weight: 134
 category: "Architecture"
 description: "MCP Elicitation pozwala serwerom żądać ustrukturyzowanych danych od użytkownika przez klienta. Dowiedz się, kiedy pomaga, o co nie może pytać i jak projektować bezpieczne agenty."
-metaDescription: "MCP Elicitation jest już ogólnie dostępne (GA) w Claude i Claude Code (listopad 2026). Dowiedz się, jak działa elicitation/create, jak łączy się z Tasks i czego unikać."
+metaDescription: "MCP Elicitation jest dostępne (GA) w Claude i Claude Code. Jak działa elicitation/create, jak łączy się z Tasks i czego unikać (11.2026)."
 summary: "Praktyczny przewodnik po MCP Elicitation, ustrukturyzowanych danych od użytkownika, przepływach accept/decline/cancel, projektowaniu human-in-the-loop i implikacjach dla AEO."
 keywords:
   - MCP Elicitation

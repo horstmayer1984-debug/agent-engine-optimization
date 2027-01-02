@@ -5,7 +5,7 @@ date: 2026-04-12
 weight: 86
 category: "Guide"
 description: "Projektuj Agent UX z zatwierdzeniami, podglądami, odwracalnością i czytelną informacją zwrotną o statusie, aby ludzie mogli bezpiecznie nadzorować działania AI o dużym wpływie."
-metaDescription: "Projektuj interfejsy dla ludzi i agentów AI z semantycznym HTML, zatwierdzeniami, ustrukturyzowaną informacją zwrotną, komunikatami statusu i wspólnymi przepływami pracy."
+metaDescription: "Interfejsy dla ludzi i agentów AI: semantyczny HTML, zatwierdzenia, ustrukturyzowane informacje zwrotne, statusy i wspólna praca."
 summary: "Nowoczesne interfejsy muszą obsługiwać dwie grupy odbiorców jednocześnie: użytkowników ludzkich i agenty AI. Projektowanie responsywne na agenty wykorzystuje semantyczny HTML, ustrukturyzowane punkty końcowe i pętle informacji zwrotnej, aby zadowolić obie strony."
 keywords:
   - projektowanie agent UX

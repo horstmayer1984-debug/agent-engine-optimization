@@ -5,7 +5,7 @@ date: 2026-03-22
 weight: 255
 category: "Architecture"
 description: "Warstwa wykonawcza staje się niebezpieczna bez zarządzania. Jak zbudować płaszczyznę sterowania, która oddziela odczyt od wykonania, egzekwuje polityki i obsługuje ponowienia."
-metaDescription: "Zbuduj płaszczyznę sterowania dla agentów AI: oddziel odczyt od wykonania, egzekwuj polityki, obsługuj ponowienia i utrzymuj odzyskiwalność autonomicznych przepływów pracy."
+metaDescription: "Płaszczyzna sterowania dla agentów AI: oddziel odczyt od wykonania, egzekwuj zasady, obsłuż ponowienia i odzyskiwanie po błędach."
 summary: "Gdy autonomiczne systemy zaczynają wchodzić w interakcję z usługami wewnętrznymi, strona internetowa staje się systemem brzegowym. Universal Control Plane zarządza tym, co można sprawdzić, co można wykonać i na jakich uprawnieniach."
 keywords:
   - architektura universal control plane

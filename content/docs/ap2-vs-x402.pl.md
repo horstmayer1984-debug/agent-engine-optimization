@@ -6,7 +6,7 @@ lastmod: 2026-11-28
 weight: 222
 category: "Architecture"
 description: "Porównanie AP2 i x402 dla płatności agentów AI: mandaty, zaufanie, autoryzacja, rozliczanie HTTP 402, stablecoiny i stosy hybrydowe."
-metaDescription: "Porównaj autoryzację AP2 i rozliczanie płatności x402. Zaktualizowano w listopadzie 2026 o rozliczenia AWS Marketplace x402 w USD przez AgentCore bez portfeli krypto."
+metaDescription: "Autoryzacja AP2 a rozliczenia x402 w porównaniu, z rozliczeniami x402 w USD przez AWS Marketplace i AgentCore bez portfeli krypto (11.2026)."
 summary: "Porównanie protokołów Google AP2 i x402, wyjaśniające, dlaczego AP2 jest warstwą zaufania, podczas gdy x402 jest warstwą rozliczania płatności."
 keywords:
   - AP2 vs x402

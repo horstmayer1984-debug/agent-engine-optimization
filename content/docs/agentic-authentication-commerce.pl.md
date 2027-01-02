@@ -6,7 +6,7 @@ lastmod: 2026-11-28
 weight: 152
 category: "Architecture"
 description: "Dowiedz się, jak powstaje uwierzytelnianie agentowe dla handlu, jak FIDO, AP2 i Verifiable Intent wspierają zakupy delegowane oraz co powinni przygotować sprzedawcy."
-metaDescription: "Dlaczego dzielenie poświadczeń zawodzi w przypadku agentów AI oraz jak FIDO, AP2 i Verifiable Intent umożliwiają zakupy delegowane — z zasadami odpowiedzialności banków w USA z listopada 2026 r."
+metaDescription: "Dlaczego dzielenie haseł z agentami AI zawodzi i jak FIDO, AP2 oraz Verifiable Intent umożliwiają zakupy delegowane. Z zasadami banków w USA (11.2026)."
 summary: "Przewodnik po uwierzytelnianiu agentowym w handlu, obejmujący grupy robocze FIDO, mandaty AP2, Mastercard Verifiable Intent, tożsamość, prywatność i zaufanie sprzedawców."
 keywords:
   - uwierzytelnianie agentowe handel

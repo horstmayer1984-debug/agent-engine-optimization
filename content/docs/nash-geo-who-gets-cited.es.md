@@ -5,7 +5,7 @@ date: 2026-12-03
 weight: 262
 category: "Research"
 description: "Resumen de Nash-GEO (arXiv:2612.00972) de Zhang, Wang y Li: por qué el material de respaldo supera a la edición estética en las citas de búsqueda generativa."
-metaDescription: "Resultados de Nash-GEO (arXiv:2612.00972): el material de respaldo supera la edición de presentación en un 7,0 % y reduce la ventaja de manipulación del 4,99 % al 0,51 %."
+metaDescription: "Nash-GEO (arXiv:2612.00972): aportar pruebas supera en un 7,0 % a editar la presentación y baja la manipulación del 4,99 % al 0,51 %."
 summary: "Resultados de teoría de juegos de Nash-GEO (arXiv:2612.00972, 1 dic 2026): redistribución de exposición bajo cupos fijos y brecha cuantitativa entre evidencia y manipulación."
 keywords:
   - Nash-GEO

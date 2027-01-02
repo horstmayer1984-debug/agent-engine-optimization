@@ -2,7 +2,7 @@
 title: "AEO vs. SEO vs. GEO — prawdziwy podział"
 metaTitle: "SEO vs GEO vs AEO: wyjaśnienie kluczowych różnic"
 description: "Porównaj SEO, GEO, Answer Engine Optimization oraz Agent Engine Optimization według celu, odbiorców, warstwy technicznej i metryk, aby zbudować właściwą strategię wyszukiwania AI."
-metaDescription: "Wyraźne rozdzielenie SEO (pozycje), GEO (cytowania w odpowiedziach AI), Answer Engine Optimization (bezpośrednie odpowiedzi) oraz Agent Engine Optimization (warstwa wykonawcza)."
+metaDescription: "SEO (pozycje), GEO (cytowania AI), Answer Engine Optimization (odpowiedzi) i Agent Engine Optimization (wykonanie): jasne różnice."
 summary: "Ustrukturyzowane porównanie oddzielające SEO, GEO, Answer Engine Optimization oraz Agent Engine Optimization w obszarach odkrywania, cytowań i wykonania."
 keywords:
   - AEO vs SEO vs GEO

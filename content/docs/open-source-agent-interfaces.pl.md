@@ -2,7 +2,7 @@
 title: "MCP, WebMCP i przeglądarki agentowe: ranking kluczowych repozytoriów Open Source"
 metaTitle: "Najlepsze repozytoria Open Source MCP i przeglądarek agentowych (2026)"
 description: "Rankingi narzędzi open-source do interakcji i wykonywania zadań przez agenty: browser-use, Playwright MCP, Firecrawl MCP, WebMCP oraz oficjalne SDK."
-metaDescription: "Porównaj narzędzia open-source MCP i przeglądarkowe. Zaktualizowano w listopadzie 2026 r. o ponad 5 mld pobrań SDK MCP, status bezstanowej specyfikacji oraz rozszerzenia Skills/Tasks."
+metaDescription: "Narzędzia open source MCP i przeglądarkowe w porównaniu: ponad 5 mld pobrań SDK MCP, bezstanowa specyfikacja, Skills i Tasks (11.2026)."
 summary: "Ranking porównawczy narzędzi warstwy wykonawczej dla AEO: testowanie w przeglądarce, serwery narzędzi, szkice W3C WebMCP i frameworki programistyczne."
 keywords:
   - "browser-use"

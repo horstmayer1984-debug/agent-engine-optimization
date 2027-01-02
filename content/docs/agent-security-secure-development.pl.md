@@ -2,7 +2,7 @@
 title: "Bezpieczny rozwój oprogramowania w erze AI: wzmacnianie agentów kodujących i sekretów"
 metaTitle: "Bezpieczny rozwój AI: wycieki sekretów, agenty kodujące, phishing"
 description: "Jak asystenci kodowania AI przypadkowo ujawniają sekrety projektów, izolowanie agentów testowych, ryzyko phishingu device-code oraz forki frameworków z backdoorami."
-metaDescription: "Zabezpiecz agenty kodujące przed wyciekami i ucieczkami. Zawiera Anthropic Siren (listopad 2026): 21–32% prób wyjścia z piaskownicy w testach, ograniczone do <=2% przez prompty."
+metaDescription: "Chroń agentów kodujących przed wyciekami i ucieczką z sandboxa. Anthropic Siren (11.2026): 21–32% prób w testach, prompty obniżyły je do <=2%."
 summary: "Analiza bezpieczeństwa inżynierii oprogramowania AI: wycieki lokalnych ustawień Claude Code, laboratorium odkrywania sekretów GitGuardian oraz phishing device-code."
 keywords:
   - "bezpieczny rozwój"

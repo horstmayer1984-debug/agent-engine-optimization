@@ -6,7 +6,7 @@ lastmod: 2026-12-13
 weight: 100
 category: "Industry"
 description: "How airlines, hotels, and booking sites capture AI agent bookings: guest checkout (81% completion vs. 0% login-walled), <1s availability APIs, and OTA benchmarks."
-metaDescription: "How travel brands win AI agent bookings: guest checkout on direct flows (81% completion in a16z tests), <1s pricing APIs, clear policies, and Expedia/Booking.com benchmarks."
+metaDescription: "How travel brands win AI agent bookings: guest checkout (81% completion in a16z tests), <1s pricing APIs, clear policies, and OTA benchmarks."
 summary: "Travel is one of the clearest AEO battlegrounds. AI agents that book flights, compare hotels, and assemble itineraries need real-time APIs, structured availability data, and deterministic checkout paths."
 keywords:
   - AEO travel industry

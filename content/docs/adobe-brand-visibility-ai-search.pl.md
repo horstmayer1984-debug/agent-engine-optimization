@@ -1,6 +1,6 @@
 ---
 title: "Adobe Brand Visibility: co oznacza dla optymalizacji pod wyszukiwanie AI"
-metaTitle: "Adobe Brand Visibility: wyjaśnienie narzędzia do widoczności w wyszukiwaniu AI"
+metaTitle: "Adobe Brand Visibility: widoczność marki w wyszukiwaniu AI"
 date: 2026-06-28
 weight: 171
 category: "Analysis"

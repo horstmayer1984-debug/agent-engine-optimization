@@ -71,7 +71,7 @@ Link: <https://agent-engine-optimization.com/.well-known/tdm-reservation.json>; 
 ```
 
 法的保護とAI回答エンジンでの発見可能性を両立させるための要点：
-* **学習は遮断し、回答生成は許可する：** 無作為な一括学習用スクレイパーを遮断する一方で、回答生成時の引用に必要なリアルタイムエージェント（`GPTBot`、`ClaudeBot`、`Google-Extended`）は明示的に許可します。
+* **学習は遮断し、回答生成は許可する：** 学習利用を望まない場合は、`GPTBot`、`ClaudeBot`、`Google-Extended` トークンなどの学習用アクセスを拒否し、回答エンジンの引用に使われる検索クローラー（`OAI-SearchBot`、`Claude-SearchBot`、`PerplexityBot`）は明示的に許可します。`Google-Extended` は Google 検索には影響しません。
 * **明示的なTDMメタデータの登録：** `robots.txt`およびルート階層のマニフェストファイルに機械可読な権利予約への参照を明記します。
 * **構造化コンテンツ目録の配備：** トークン効率に優れたプレーンテキスト版の重要ドキュメントを案内する`/llms.txt`を管理・運用します。
 

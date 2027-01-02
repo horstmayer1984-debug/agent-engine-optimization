@@ -71,7 +71,7 @@ Link: <https://agent-engine-optimization.com/.well-known/tdm-reservation.json>; 
 ```
 
 为平衡法律保护与答案引擎中的自然可见性：
-* **屏蔽训练但不屏蔽检索：** 禁止训练抓取器（如未经验证的批量采集器），同时明确允许答案引擎引用所需的实时检索代理（`GPTBot`、`ClaudeBot`、`Google-Extended`）。
+* **屏蔽训练但不屏蔽检索：** 如果您不希望内容被用于训练，可禁止 `GPTBot`、`ClaudeBot` 等训练爬虫以及 `Google-Extended` 标记，同时明确允许答案引擎引用内容所依赖的搜索爬虫（`OAI-SearchBot`、`Claude-SearchBot`、`PerplexityBot`）。`Google-Extended` 不影响 Google 搜索。
 * **部署显式 TDM 元数据：** 在 `robots.txt` 和根目录清单文件中同时引用你的机器可读权利保留声明。
 * **开放结构化内容清单：** 维护经过验证的 `/llms.txt` 文件，为文档和产品页提供经过预处理、节省 Token 的版本。
 

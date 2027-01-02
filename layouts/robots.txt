@@ -27,6 +27,15 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 # Machine-readable site summaries for AI agents:
 # {{ "llms.txt" | absURL }}
 # {{ "llms-full.txt" | absURL }}

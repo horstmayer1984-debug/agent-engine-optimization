@@ -6,7 +6,7 @@ lastmod: 2026-12-13
 weight: 54
 category: "Guide"
 description: "Five AEO KPIs beyond traffic: AI citation rate, agent usage rate, agent conversions, feedback loop accuracy, and retention. Includes Nov 2026 attribution benchmarks."
-metaDescription: "Measure AEO success with 5 concrete KPIs: AI citations, agent traffic, endpoint conversions, accuracy, and 30-day retention, plus Similarweb & a16z Nov 2026 benchmarks."
+metaDescription: "Measure AEO with 5 KPIs: AI citations, agent traffic, endpoint conversions, accuracy, and 30-day retention, plus Similarweb & a16z Nov 2026 benchmarks."
 summary: "Traditional web analytics do not capture AEO performance. These five KPIs measure AI citation rate, agent usage, agent-driven conversions, feedback loop accuracy, and agent retention."
 keywords:
   - AEO KPIs

@@ -1,6 +1,6 @@
 ---
 title: "Agent Engine Optimization против Answer Engine Optimization для электронной коммерции"
-metaTitle: "Agent Engine Optimization против Answer Engine Optimization для e-commerce"
+metaTitle: "Agent Engine vs Answer Engine Optimization для e-commerce"
 date: 2026-03-22
 weight: 34
 category: "Framework"
