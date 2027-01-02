@@ -89,7 +89,7 @@ Catálogos en otros idiomas:
 
 ## Daily research additions
 
-- [¿Qué es el software sin cabeza? Significado, ejemplos](https://agent-engine-optimization.com/es/docs/what-is-headless-software/)
+- [¿Qué es el software headless? Significado, ejemplos y SEO](https://agent-engine-optimization.com/es/docs/what-is-headless-software/)
 - [CMS sin cabeza frente a CMS tradicional: ¿cuál es mejor?](https://agent-engine-optimization.com/es/docs/headless-cms-vs-traditional-cms/)
 - [Explicación del comercio sin cabeza: beneficios, riesgos, SEO](https://agent-engine-optimization.com/es/docs/headless-commerce-explained/)
 - [Automatización del navegador sin cabeza: cómo funciona](https://agent-engine-optimization.com/es/docs/headless-browser-automation/)
@@ -176,10 +176,10 @@ Catálogos en otros idiomas:
 ## Herramientas
 
 - [Comprobador gratuito de preparación AEO](https://agent-engine-optimization.com/es/tools/aeo-readiness-checker.html)
-- [Agent Fix Generator](https://agent-engine-optimization.com/es/tools/agent-fix-generator.html)
-- [Agent Task Simulator](https://agent-engine-optimization.com/es/tools/agent-task-simulator.html)
 - [Agent Fix Generator: crear llms.txt, robots.txt y JSON-LD](https://agent-engine-optimization.com/es/docs/agent-fix-generator/)
 - [Agent Task Simulator: ¿puede un agente de IA completar tareas en tu sitio?](https://agent-engine-optimization.com/es/docs/agent-task-simulator/)
+- [Comprobador gratuito de preparación AEO](https://agent-engine-optimization.com/es/tools/aeo-readiness-checker.html)
+- [Comprobador gratuito de preparación AEO](https://agent-engine-optimization.com/es/tools/aeo-readiness-checker.html)
 
 ## Servicios
 
@@ -315,3 +315,8 @@ Catálogos en otros idiomas:
 - Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
 
 ## Contact and legal notice
+
+
+## Contact and legal notice
+
+- [Sitios web agent-ready en 2027: qué necesitan y pagan los agentes de IA](https://agent-engine-optimization.com/es/docs/agent-ready-websites-2027/)

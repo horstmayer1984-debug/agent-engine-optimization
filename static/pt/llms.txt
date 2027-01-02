@@ -89,7 +89,7 @@ Catálogos noutros idiomas:
 
 ## Daily research additions
 
-- [O que é software sem cabeça? Ou seja, exemplos](https://agent-engine-optimization.com/pt/docs/what-is-headless-software/)
+- [O que é software headless? Significado, exemplos e SEO](https://agent-engine-optimization.com/pt/docs/what-is-headless-software/)
 - [CMS sem cabeça vs. CMS tradicional: o que é melhor?](https://agent-engine-optimization.com/pt/docs/headless-cms-vs-traditional-cms/)
 - [Explicação do comércio sem cabeça: benefícios, riscos, SEO](https://agent-engine-optimization.com/pt/docs/headless-commerce-explained/)
 - [Automação de browser headless: como funciona para agentes de IA, SEO e testes](https://agent-engine-optimization.com/pt/docs/headless-browser-automation/)
@@ -176,10 +176,10 @@ Catálogos noutros idiomas:
 ## Ferramentas
 
 - [Teste gratuito de preparação AEO](https://agent-engine-optimization.com/pt/tools/aeo-readiness-checker.html)
-- [Agent Fix Generator](https://agent-engine-optimization.com/pt/tools/agent-fix-generator.html)
-- [Agent Task Simulator](https://agent-engine-optimization.com/pt/tools/agent-task-simulator.html)
 - [Agent Fix Generator: criar llms.txt, robots.txt e JSON-LD](https://agent-engine-optimization.com/pt/docs/agent-fix-generator/)
 - [Agent Task Simulator: um agente de IA consegue concluir tarefas no seu site?](https://agent-engine-optimization.com/pt/docs/agent-task-simulator/)
+- [Teste gratuito de preparação AEO](https://agent-engine-optimization.com/pt/tools/aeo-readiness-checker.html)
+- [Teste gratuito de preparação AEO](https://agent-engine-optimization.com/pt/tools/aeo-readiness-checker.html)
 
 ## Serviços
 
@@ -315,3 +315,8 @@ Catálogos noutros idiomas:
 - Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
 
 ## Contact and legal notice
+
+
+## Contact and legal notice
+
+- [Sites agent-ready em 2027: o que agentes de IA precisam e pagam](https://agent-engine-optimization.com/pt/docs/agent-ready-websites-2027/)

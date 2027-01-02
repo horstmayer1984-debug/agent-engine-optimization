@@ -89,7 +89,7 @@ Kataloge in anderen Sprachen:
 
 ## Laufende Recherche
 
-- [Was ist Headless-Software? Bedeutung, Beispiele](https://agent-engine-optimization.com/de/docs/what-is-headless-software/)
+- [Was ist Headless-Software? Bedeutung, Beispiele & SEO](https://agent-engine-optimization.com/de/docs/what-is-headless-software/)
 - [Headless CMS vs. traditionelles CMS: Was ist besser?](https://agent-engine-optimization.com/de/docs/headless-cms-vs-traditional-cms/)
 - [Headless Commerce erklärt: Nutzen, Risiken, SEO und passende Einsatzfälle](https://agent-engine-optimization.com/de/docs/headless-commerce-explained/)
 - [Headless Browser-Automatisierung – So funktioniert es](https://agent-engine-optimization.com/de/docs/headless-browser-automation/)
@@ -178,8 +178,8 @@ Kataloge in anderen Sprachen:
 - [Kostenloser AEO-Bereitschaftstest](https://agent-engine-optimization.com/de/tools/aeo-readiness-checker.html)
 - [Agent Fix Generator: llms.txt, robots.txt und JSON-LD erstellen](https://agent-engine-optimization.com/de/docs/agent-fix-generator/)
 - [Agent Task Simulator: Kann ein KI-Agent Aufgaben auf Ihrer Website erledigen?](https://agent-engine-optimization.com/de/docs/agent-task-simulator/)
-- [Agent Fix Generator](https://agent-engine-optimization.com/de/tools/agent-fix-generator.html)
-- [Agent Task Simulator](https://agent-engine-optimization.com/de/tools/agent-task-simulator.html)
+- [Kostenloser AEO-Bereitschaftstest](https://agent-engine-optimization.com/de/tools/aeo-readiness-checker.html)
+- [Kostenloser AEO-Bereitschaftstest](https://agent-engine-optimization.com/de/tools/aeo-readiness-checker.html)
 
 ## Leistungen
 
@@ -316,3 +316,8 @@ Kataloge in anderen Sprachen:
 - Agent manifest: https://agent-engine-optimization.com/.well-known/agent-manifest.json
 
 ## Contact and legal notice
+
+
+## Contact and legal notice
+
+- [Agent-Ready Websites 2027: Was KI-Agenten brauchen und bezahlen](https://agent-engine-optimization.com/de/docs/agent-ready-websites-2027/)
