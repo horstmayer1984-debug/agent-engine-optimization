@@ -69,3 +69,18 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Checkout IndexNow script
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/submit_indexnow.py
+            static
+      - name: Set up Python for IndexNow
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Submit live sitemap to IndexNow
+        continue-on-error: true
+        run: |
+          python -X utf8 scripts/submit_indexnow.py \
+            --sitemap-url https://agent-engine-optimization.com/sitemap.xml
